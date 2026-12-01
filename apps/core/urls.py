@@ -5,7 +5,7 @@ from . import views
 app_name = "core"
 
 urlpatterns = [
-    path("", views.home, name="home"),
+    path("tr/", views.home, name="home"),   # the Turkish home; "/" is the English home (intl:root)
     path("hizmetler/", views.services, name="services"),
     path("paketler/", views.packages, name="packages"),
     path("yontem/", views.method, name="method"),

@@ -91,14 +91,14 @@ class PageTests(TestCase):
         self.assertIn('hreflang="x-default"', body)
 
     def test_language_menu_on_turkish_site(self):
-        html = self.client.get("/").content.decode()
+        html = self.client.get("/tr/").content.decode()
         self.assertIn('class="lang-menu"', html)
-        self.assertIn('href="/en/" hreflang="en"', html)
+        self.assertIn('href="/" hreflang="en"', html)
         self.assertNotIn('hreflang="de"', html)   # agency pages are public in Turkish and English only
 
     def test_logo_leads_to_the_agency_home_of_the_language(self):
-        self.assertIn('href="/en/" class="brand"', self.client.get(page_path("en", "hub")).content.decode())
-        self.assertIn('href="/" class="brand"', self.client.get(page_path("tr", "hub")).content.decode())
+        self.assertIn('href="/" class="brand"', self.client.get(page_path("en", "hub")).content.decode())
+        self.assertIn('href="/tr/" class="brand"', self.client.get(page_path("tr", "hub")).content.decode())
 
     def test_follower_pages_of_a_retired_language_do_not_link_to_dental_pages(self):
         """German follower pages stay; their shell has no link into the retired German dental pages."""

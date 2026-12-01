@@ -36,7 +36,7 @@ PAGE_KEYS = (["home"] + [f"cluster:{k}" for k in CLUSTER_KEYS] + ["sectors"] + [
 def _tr_path(key):
     kind, _, slug = key.partition(":")
     return {
-        "home": "/",
+        "home": "/tr/",
         "cluster": f"/{slug}/",
         "sectors": "/sektorler/",
         "sector": f"/sektorler/{slug}/",
@@ -52,7 +52,7 @@ def page_path(code, key):
     c = CONTENT[code]
     kind, _, slug = key.partition(":")
     if kind == "home":
-        return f"/{code}/"
+        return "/" if code == ROOT_LANG else f"/{code}/"
     if kind == "cluster":
         return f"/{code}/{c['clusters'][slug]['slug']}/"
     if kind in ("sectors", "guides", "about"):
@@ -65,6 +65,9 @@ def active_codes():
     """The /<code>/ languages whose agency pages are public (settings.AGENCY_LANGS)."""
     return [code for code in INTL_CODES if code in settings.AGENCY_LANGS]
 
+
+# The site root is the English home; /en/ redirects there and the Turkish home is /tr/.
+ROOT_LANG = "en"
 
 is_active = is_public   # whether the agency pages are public in this language (Turkish is the main site)
 

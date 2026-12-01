@@ -111,7 +111,7 @@ class PageTests(TestCase):
                     self.assertEqual(r.status_code, 301)
                     self.assertEqual(r["Location"], page_path("en", key))
         r = self.client.get(page_path("de", "home") + "?utm_source=x")
-        self.assertEqual(r["Location"], "/en/?utm_source=x")
+        self.assertEqual(r["Location"], "/?utm_source=x")
 
     def test_a_language_can_be_brought_back(self):
         with override_settings(AGENCY_LANGS=["en", "de"]):
@@ -128,8 +128,22 @@ class PageTests(TestCase):
         for key in PAGE_KEYS:
             self.assertNotIn(f'href="{page_path("de", key)}"', html)   # no link into a redirect
         english = self.client.get(growth_path("en", "main", "instagram")).content.decode()
-        self.assertIn('<a href="/en/" class="brand"', english)
+        self.assertIn('<a href="/" class="brand"', english)
         self.assertIn(f'href="{page_path("en", "about")}"', english)
+
+    def test_the_root_is_the_english_home_and_the_turkish_home_is_tr(self):
+        html = self.client.get("/").content.decode()
+        self.assertIn('<html lang="en"', html)
+        self.assertIn('<link rel="canonical" href="https://sterragency.com/">', html)
+        for code, url in (("en", "/"), ("tr", "/tr/"), ("x-default", "/")):
+            self.assertIn(f'hreflang="{code}" href="https://sterragency.com{url}"', html)
+        r = self.client.get("/en/?utm_source=x")
+        self.assertEqual((r.status_code, r["Location"]), (301, "/?utm_source=x"))
+        turkish = self.client.get("/tr/").content.decode()
+        self.assertIn('<html lang="tr"', turkish)
+        self.assertIn('<link rel="canonical" href="https://sterragency.com/tr/">', turkish)
+        self.assertIn('"name":"Ana sayfa","item":"https://sterragency.com/tr/"', self.client.get("/rehber/").content.decode())
+        self.assertEqual(self.client.get("/hizmetler/").status_code, 200)   # the other Turkish pages keep their addresses
 
     def test_unknown_slug_404(self):
         self.assertEqual(self.client.get("/de/nope/").status_code, 404)

@@ -18,7 +18,7 @@ from apps.leads.ga4 import hashed_user_data
 from apps.leads.views import _client_ip
 
 from .about import FOUNDER_INSTAGRAM
-from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, SECTOR_KEYS, alternates, fill, is_active,
+from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, fill, is_active,
                       lang_links, page_path, resolve)
 from .forms import IntlLeadForm
 from .notifications import notify_intl_lead
@@ -110,10 +110,19 @@ def _render(request, code, key, form=None, status=200):
     return render(request, ctx["template"], ctx, status=status)
 
 
+def root(request):
+    """sterragency.com/: the English home (the Turkish one is /tr/)."""
+    return _render(request, ROOT_LANG, "home")
+
+
 def intl_page(request, lang, first=None, second=None):
     key = resolve(lang, first, second)
     if key is None:
         raise Http404
+    if lang == ROOT_LANG and key == "home":
+        # /en/ moved to the site root for good.
+        query = request.META.get("QUERY_STRING", "")
+        return HttpResponsePermanentRedirect("/" + (f"?{query}" if query else ""))
     if not is_active(lang):
         # A retired language: the same page in English, for good.
         query = request.META.get("QUERY_STRING", "")
