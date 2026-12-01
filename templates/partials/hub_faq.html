@@ -1,0 +1,6 @@
+{% if hub.faqs %}<section class="section section--line" id="faq">
+  <div class="container split">
+    <div class="reveal"><p class="eyebrow">SSS</p><h2 class="h2">Sık sorulan <span class="serif">sorular.</span></h2></div>
+    <div class="reveal">{% include "partials/faq.html" with faqs=hub.faqs %}</div>
+  </div>
+</section>{% endif %}

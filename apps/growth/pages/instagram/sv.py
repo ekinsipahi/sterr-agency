@@ -469,7 +469,7 @@ DATA = {
     },
     "non_drop": {
         "title": "Instagram-följare som inte försvinner: riktiga människor",
-        "description": "Följare som stannar är ingen funktion, de är ett resultat: riktiga människor försvinner inte i rensningsvågor som bottar. Gradvis tillväxt, inget lösenord.",
+        "description": "Instagram följare som stannar: riktiga människor försvinner inte i rensningar som bottar. ✓ Gradvis tillväxt ✓ Inget lösenord. Från $79.99 i månaden.",
         "h1": ("Instagram-följare som stannar. ", "För att de är äkta."),
         "lede": "Följare försvinner när de är bottar och Instagram raderar dem. Riktiga människor försvinner inte i vågor. Det är det enda ärliga sättet att få Instagram-följare som inte försvinner, det som ibland kallas non drop.",
         "body": [
@@ -582,7 +582,7 @@ DATA = {
     },
     "packages": {
         "title": "Köpa Instagram-följare, likes och visningar: influencerpaket",
-        "description": "Influencerpaket med äkta följare, likes, visningar och kommentarer i ett, utspritt över 30 dagar. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Influencerpaket för Instagram: äkta följare, likes, Reels-visningar och kommentarer i ett, över 30 dagar. ✓ Inget lösenord ✓ Säg upp när du vill.",
         "h1": ("Influencerpaket. ", "Följare, likes, visningar och kommentarer i ett."),
         "lede": "Vi är en byrå, så vi säljer tillväxt som paket, inte som lösa siffror. Varje paket ger riktiga människor som följer dig, gillar dina inlägg, tittar på dina Reels och kommenterar, utspritt över 30 dagar.",
         "body": [
@@ -640,8 +640,8 @@ DATA = {
         ],
     },
     "likes_monthly": {
-        "title": "Köpa Instagram likes varje månad: automatiska likes från människor",
-        "description": "Instagram likes varje månad från riktiga människor: varje paket förnyas månadsvis och ger likes på varje nytt inlägg. Inga bottar, säg upp när du vill.",
+        "title": "Köp Instagram likes varje månad från riktiga människor",
+        "description": "Köp Instagram likes som kommer varje månad, från riktiga människor på varje nytt inlägg. ✓ Inget lösenord ✓ Inga bottar ✓ Säg upp när du vill. Från $79.99.",
         "h1": ("Instagram likes varje månad. ", "Varje nytt inlägg, varje månad."),
         "lede": "Köpa automatiska Instagram likes varje månad på byråvis: ditt paket förnyas varje månad, och riktiga människor fortsätter att hitta din profil och gilla det du publicerar.",
         "body": [

@@ -584,7 +584,7 @@ DATA = {
     },
     "packages": {
         "title": "Kjøp Instagram-følgere, likes og visninger: influencerpakker",
-        "description": "Influencerpakker med ekte følgere, likes, visninger og kommentarer i ett, fordelt over 30 dager. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Influencerpakker for Instagram: ekte følgere, likes, Reels-visninger og kommentarer i ett, over 30 dager. ✓ Ingen passord ✓ Si opp når du vil.",
         "h1": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i ett."),
         "lede": "Vi er et byrå, så vi selger vekst som pakker, ikke som løse tall. Hver pakke gir ekte mennesker som følger deg, liker innleggene dine, ser Reels-videoene dine og kommenterer, fordelt over 30 dager.",
         "body": [

@@ -269,8 +269,8 @@ DATA = {
         ],
     },
     "real": {
-        "title": "Echte TikTok volgers kopen: actieve mensen die reageren",
-        "description": "Echte, actieve TikTok volgers kopen: authentieke mensen uit de locatie die u kiest, die uit zichzelf kijken, liken en reageren. Geen bots, vanaf $79.99 per maand.",
+        "title": "Echte TikTok volgers kopen: actieve mensen, geen bots",
+        "description": "Echte, actieve TikTok volgers uit de locatie die u kiest: mensen die zelf kijken, liken en reageren. ✓ Geen wachtwoord ✓ Verspreid over 30 dagen. Vanaf $79.99.",
         "h1": ("Echte, actieve TikTok volgers. ", "Authentieke mensen."),
         "lede": "Wilt u echte TikTok volgers kopen, dan is de vraag simpel: zit er achter elke volg een mens? Bij ons altijd. Echte actieve TikTok volgers, gericht op uw locatie, elke dag.",
         "body": [
@@ -318,8 +318,8 @@ DATA = {
         ],
     },
     "pack_1k": {
-        "title": "1000 TikTok volgers kopen: echte mensen, geen bots",
-        "description": "1000 TikTok volgers kopen die echte mensen zijn, met likes en reacties van dezelfde mensen. Starter Creator: $79.99 per maand, altijd opzegbaar.",
+        "title": "1000 TikTok volgers kopen: echte mensen, $79.99 per maand",
+        "description": "1000 TikTok volgers kopen die echte mensen zijn, met likes en reacties van dezelfde mensen. ✓ Geen wachtwoord ✓ Geen bots ✓ Altijd opzegbaar.",
         "h1": ("1.000 echte TikTok volgers. ", "Plus likes en reacties."),
         "lede": "1k TikTok volgers van echte mensen, met likes en reacties van dezelfde mensen. Met het pakket Starter Creator haalt u dat meestal al in de eerste maand.",
         "body": [
@@ -578,7 +578,7 @@ DATA = {
     },
     "packages": {
         "title": "TikTok volgers, likes en views kopen: influencerpakketten",
-        "description": "Influencerpakketten met echte volgers, likes, views en reacties in één, verspreid over 30 dagen. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "TikTok influencerpakketten: echte volgers, likes, videoviews en reacties in één, over 30 dagen. ✓ Geen wachtwoord ✓ Altijd opzegbaar.",
         "h1": ("Influencerpakketten. ", "Volgers, likes, views en reacties in één."),
         "lede": "We zijn een bureau, dus we verkopen groei in pakketten, niet als losse getallen. Elk pakket brengt echte mensen die u volgen, uw posts liken, uw video's bekijken en reageren, verspreid over 30 dagen.",
         "body": [
@@ -954,8 +954,8 @@ DATA = {
         ],
     },
     "blog_more_views": {
-        "title": "Meer views op TikTok: 10 manieren voor meer video views",
-        "description": "Meer views op TikTok: 10 manieren om uw video views te laten groeien en TikTok likes op posts te krijgen, en hoe echte groeipakketten helpen.",
+        "title": "Meer views op TikTok: 10 manieren die echt werken (2026)",
+        "description": "Hoe krijg je meer views en likes op TikTok? 10 concrete manieren om je video's te laten groeien, en waarom echte kijkers meer doen dan nepcijfers.",
         "h1": ("10 manieren voor meer TikTok views. ", "En meer likes op elke post."),
         "lede": "Wilt u dat TikTok uw video's aan meer mensen toont op de Voor jou-pagina? Deze 10 gewoonten helpen, en echte mensen die uw profiel ontdekken helpen nog meer.",
         "minutes": 5,

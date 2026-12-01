@@ -6,6 +6,7 @@ from apps.core.models import Package
 
 from .cities import CITIES_ALPHA, CITY_BY_SLUG, cities_by_region, cities_in_region
 from .guides import GUIDE_BY_SLUG, GUIDES
+from .hubs import HUBS
 from .sectors import SECTOR_BY_SLUG, SECTORS
 from .services import CLUSTER_BY_SLUG, CLUSTERS, city_page
 
@@ -49,12 +50,12 @@ def city(request, cluster, city):
 def regions(request):
     return render(request, "seo/regions.html", {
         "regions": cities_by_region(), "clusters": CLUSTERS, "city_count": len(CITIES_ALPHA),
-        "crumbs": [("Hizmet bölgeleri", None)],
+        "crumbs": [("Hizmet bölgeleri", None)], "hub": HUBS["regions"],
     })
 
 
 def sectors(request):
-    return render(request, "seo/sectors.html", {"sectors": SECTORS, "crumbs": [("Sektörler", None)]})
+    return render(request, "seo/sectors.html", {"sectors": SECTORS, "crumbs": [("Sektörler", None)], "hub": HUBS["sectors"]})
 
 
 def sector(request, slug):
@@ -70,7 +71,7 @@ def sector(request, slug):
 
 
 def guides(request):
-    return render(request, "seo/guides.html", {"guides": GUIDES, "crumbs": [("Rehber", None)]})
+    return render(request, "seo/guides.html", {"guides": GUIDES, "crumbs": [("Rehber", None)], "hub": HUBS["guides"]})
 
 
 def guide(request, slug):

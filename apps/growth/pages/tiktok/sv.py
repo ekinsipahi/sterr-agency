@@ -470,7 +470,7 @@ DATA = {
     },
     "non_drop": {
         "title": "TikTok-följare som inte försvinner: riktiga människor",
-        "description": "Följare som stannar är ingen funktion, de är ett resultat: riktiga människor försvinner inte i rensningsvågor som bottar. Gradvis tillväxt, inget lösenord.",
+        "description": "TikTok följare som stannar: riktiga människor stannar när bottar rensas bort. ✓ Gradvis tillväxt över 30 dagar ✓ Inget lösenord. Från $79.99 i månaden.",
         "h1": ("TikTok-följare som stannar. ", "För att de är äkta."),
         "lede": "Följare försvinner när de är bottar och TikTok raderar dem. Riktiga människor försvinner inte i vågor. Det är det enda ärliga sättet att få TikTok-följare som inte försvinner, det som ibland kallas non drop.",
         "body": [
@@ -583,7 +583,7 @@ DATA = {
     },
     "packages": {
         "title": "Köpa TikTok-följare, likes och visningar: influencerpaket",
-        "description": "Influencerpaket med äkta följare, likes, visningar och kommentarer i ett, utspritt över 30 dagar. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Influencerpaket för TikTok: äkta följare, likes, videovisningar och kommentarer i ett, över 30 dagar. ✓ Inget lösenord ✓ Säg upp när du vill.",
         "h1": ("Influencerpaket. ", "Följare, likes, visningar och kommentarer i ett."),
         "lede": "Vi är en byrå, så vi säljer tillväxt som paket, inte som lösa siffror. Varje paket ger riktiga människor som följer dig, gillar dina inlägg, tittar på dina videor och kommenterar, utspritt över 30 dagar.",
         "body": [

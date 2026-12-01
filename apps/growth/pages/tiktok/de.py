@@ -524,8 +524,8 @@ DATA = {
         ],
     },
     "guide_buy": {
-        "title": "TikTok Follower kaufen – sinnvoll? Risiken, Sperren, Optionen",
-        "description": "Kann man TikTok Follower kaufen, ist das legal, wird man gesperrt, lohnt sich das? Ehrliche Vor- und Nachteile und wie Sie sicher zu echten Followern kommen.",
+        "title": "TikTok Follower kaufen: sinnvoll oder Risiko? Ehrliche Antwort",
+        "description": "Kann man TikTok Follower kaufen, ohne gesperrt zu werden? Ehrliche Vor- und Nachteile, die echten Risiken und der sichere Weg zu echten Followern.",
         "h1": ("TikTok Follower kaufen: sinnvoll? ", "Eine ehrliche Antwort."),
         "lede": "Ja, Sie können. Ob es sinnvoll ist, hängt ganz davon ab, wer diese Follower sind. Hier sind die Risiken, die Vor- und Nachteile und worauf Sie achten sollten.",
         "minutes": 5,
@@ -584,7 +584,7 @@ DATA = {
     },
     "packages": {
         "title": "TikTok Follower, Likes & Views kaufen: Influencer-Pakete",
-        "description": "Influencer-Pakete mit echten Followern, Likes, Views und Kommentaren in einem, verteilt über 30 Tage. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "TikTok Influencer-Pakete: echte Follower, Likes, Video-Views und Kommentare in einem, über 30 Tage. ✓ Kein Passwort ✓ Monatlich kündbar.",
         "h1": ("Influencer-Pakete. ", "Follower, Likes, Views und Kommentare in einem."),
         "lede": "Wir sind eine Agentur, darum verkaufen wir Wachstum als Pakete, nicht als lose Zahlen. Jedes Paket bringt echte Menschen, die Ihnen folgen, Ihre Beiträge liken, Ihre Videos schauen und kommentieren, verteilt über 30 Tage.",
         "body": [
@@ -611,8 +611,8 @@ DATA = {
         ],
     },
     "likes": {
-        "title": "TikTok Likes kaufen von echten Menschen | Agenturpakete",
-        "description": "TikTok Likes kaufen von echten Menschen, nicht von Bots: 2–3 Likes pro neuem Follower in unseren Influencer-Paketen. Echte Konten, organisch, ab $79.99 im Monat.",
+        "title": "TikTok Likes kaufen: echte Menschen statt Bots | ab $79.99",
+        "description": "Echte TikTok Likes von Menschen, die Ihre Videos wirklich ansehen: 2–3 pro neuem Follower. ✓ Kein Passwort ✓ Keine Bots ✓ Monatlich kündbar.",
         "h1": ("TikTok Likes von echten Menschen. ", "In jedem Paket."),
         "lede": "TikTok Likes helfen nur, wenn hinter jedem ein echter Mensch steht. Wir verkaufen keine Likes im Tausenderpack; unsere Pakete bringen echte Menschen, die Ihnen folgen und Ihre Beiträge liken: typischerweise 2–3 Likes pro neuem Follower.",
         "body": [

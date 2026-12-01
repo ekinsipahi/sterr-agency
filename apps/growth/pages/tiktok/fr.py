@@ -588,7 +588,7 @@ DATA = {
     },
     "packages": {
         "title": "Acheter abonnés, likes et vues TikTok : packs influenceur",
-        "description": "Des packs influenceur avec de vrais abonnés, likes, vues et commentaires réunis, répartis sur 30 jours. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Packs influenceur TikTok : vrais abonnés, likes, vues de vidéos et commentaires réunis, sur 30 jours. ✓ Sans mot de passe ✓ Résiliable à tout moment.",
         "h1": ("Packs influenceur. ", "Abonnés, likes, vues et commentaires réunis."),
         "lede": "Nous sommes une agence : nous vendons la croissance sous forme de packs, pas en chiffres isolés. Chaque pack vous amène de vraies personnes qui vous suivent, aiment vos publications, regardent vos vidéos et commentent, sur 30 jours.",
         "body": [

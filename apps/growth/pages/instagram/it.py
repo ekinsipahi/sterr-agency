@@ -586,7 +586,7 @@ DATA = {
     },
     "packages": {
         "title": "Comprare follower, like e visualizzazioni Instagram: pacchetti",
-        "description": "Pacchetti influencer con follower, like, visualizzazioni e commenti reali in uno, distribuiti su 30 giorni. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Pacchetti influencer Instagram: follower reali, like, visualizzazioni dei Reel e commenti in uno, in 30 giorni. ✓ Senza password ✓ Disdici quando vuoi.",
         "h1": ("Pacchetti influencer. ", "Follower, like, visualizzazioni e commenti in uno."),
         "lede": "Siamo un'agenzia, quindi vendiamo la crescita in pacchetti, non in numeri sciolti. Ogni pacchetto porta persone reali che ti seguono, mettono like ai tuoi post, guardano i tuoi Reel e commentano, nell'arco di 30 giorni.",
         "body": [
@@ -693,8 +693,8 @@ DATA = {
         ],
     },
     "likes_reels": {
-        "title": "Comprare like per i Reel Instagram: persone reali che guardano",
-        "description": "Ottieni like sui Reel Instagram da persone reali che li guardano davvero. Like per i Reel dentro i nostri pacchetti influencer, dal paese che scegli.",
+        "title": "Comprare like Reel Instagram reali | Persone che guardano",
+        "description": "Like sui Reel Instagram da persone reali che li guardano davvero. ✓ Senza password ✓ Dal paese che scegli ✓ Disdici quando vuoi. Nei pacchetti da $79.99.",
         "h1": ("Like sui Reel. ", "Da persone che li hanno guardati."),
         "lede": "I Reel vivono o muoiono nelle prime ore. Comprare like per i Reel Instagram alla maniera di un'agenzia significa persone reali che scoprono il tuo profilo, guardano i tuoi Reel e mettono like.",
         "body": [
@@ -942,8 +942,8 @@ DATA = {
         ],
     },
     "blog_comment_limit": {
-        "title": "C'è un limite di commenti su Instagram? Lunghezza e limiti",
-        "description": "C'è un limite di commenti su Instagram? Il limite di 2.200 caratteri, hashtag e menzioni, e perché commentare troppo in fretta porta a un action block.",
+        "title": "Limite commenti Instagram: 2.200 caratteri e action block",
+        "description": "C'è un limite di commenti su Instagram? Il limite di 2.200 caratteri, hashtag e menzioni, e il ritmo giusto per evitare l'action block.",
         "h1": ("C'è un limite di commenti su Instagram? ", "In breve: sì."),
         "lede": "Instagram limita quanto può essere lungo un commento e quanto velocemente puoi commentare. Ecco cosa sapere.",
         "minutes": 3,

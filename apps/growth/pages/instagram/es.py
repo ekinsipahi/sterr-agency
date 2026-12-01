@@ -333,8 +333,8 @@ DATA = {
         ],
     },
     "main": {
-        "title": "Comprar seguidores Instagram | Personas reales, likes y comentarios",
-        "description": "Compra seguidores de Instagram que son personas reales: 1.000–4.000 al mes, con likes y comentarios de ellas. Paquetes de agencia desde $79.99 al mes.",
+        "title": "Comprar seguidores Instagram reales: 1.000–4.000 al mes",
+        "description": "Seguidores de Instagram que son personas reales, con sus likes y comentarios. Repartidos en 30 días. ✓ Sin contraseña ✓ Cancela cuando quieras. Desde $79.99.",
         "h1": ("Comprar seguidores en Instagram. ", "Personas reales, likes y comentarios."),
         "lede": "Paquetes de agencia para tu cuenta: cada día, personas reales descubren tu perfil, te siguen, dan like a tus publicaciones y comentan, por su cuenta. Normalmente 1.000–4.000 seguidores nuevos al mes. Sin bots, sin contraseña, cancela cuando quieras.",
         "steps": [
@@ -406,7 +406,7 @@ DATA = {
     },
     "pricing": {
         "title": "¿Seguidores Instagram baratos? Los reales, desde $79.99 al mes",
-        "description": "Los seguidores baratos son bots que desaparecen. Los reales: desde $79.99 al mes, unos 1.000–4.000 seguidores, con likes y comentarios. Cancela cuando quieras.",
+        "description": "Precio de seguidores de Instagram: los baratos son bots que desaparecen. Reales desde $79.99 al mes: 1.000–4.000 seguidores con likes. ✓ Cancela cuando quieras.",
         "h1": ("¿Seguidores de Instagram baratos? ", "Esto cuestan los reales."),
         "lede": "Los seguidores más baratos son bots. Nuestros paquetes de agencia son un precio bajo y mensual por personas reales: seguidores, likes y comentarios juntos.",
         "body": [
@@ -576,7 +576,7 @@ DATA = {
     },
     "non_drop": {
         "title": "Seguidores que no bajan en Instagram: personas que se quedan",
-        "description": "Los seguidores sin bajas no son una función, son un resultado: las personas reales no desaparecen en oleadas como los bots. Crecimiento gradual, sin contraseña.",
+        "description": "Seguidores de Instagram sin bajas: personas reales que no desaparecen en las limpiezas como los bots. ✓ Crecimiento gradual ✓ Sin contraseña. Desde $79.99.",
         "h1": ("Seguidores de Instagram que se quedan. ", "Porque son reales."),
         "lede": "Los seguidores bajan cuando son bots y Instagram los elimina. Las personas reales no desaparecen en oleadas. Esa es la única forma honesta de tener seguidores que no bajan (lo que en el sector llaman no drop).",
         "body": [
@@ -689,7 +689,7 @@ DATA = {
     },
     "packages": {
         "title": "Comprar seguidores, likes y visualizaciones de Instagram: paquetes",
-        "description": "Paquetes para influencers: seguidores reales, likes, visualizaciones y comentarios en uno, en 30 días. Starter Creator, Rising Influencer y Pro Influencer.",
+        "description": "Paquetes de influencer para Instagram: seguidores reales, likes, vistas de Reels y comentarios en uno, en 30 días. ✓ Sin contraseña ✓ Cancela cuando quieras.",
         "h1": ("Paquetes para influencers. ", "Seguidores, likes, visualizaciones y comentarios en uno."),
         "lede": "Somos una agencia, así que vendemos el crecimiento en paquetes, no en cifras sueltas. Cada paquete trae personas reales que te siguen, dan like a tus publicaciones, miran tus Reels y comentan, repartido en 30 días.",
         "body": [
@@ -716,8 +716,8 @@ DATA = {
         ],
     },
     "likes": {
-        "title": "Comprar likes Instagram de personas reales | Paquetes de agencia",
-        "description": "Compra likes de Instagram de personas reales, no de bots: 2–3 likes por cada seguidor nuevo en nuestros paquetes. Cuentas reales, orgánicos, desde $79.99 al mes.",
+        "title": "Comprar likes Instagram reales | Personas, no bots",
+        "description": "Likes reales en Instagram: 2–3 por cada seguidor nuevo, de personas que de verdad miran tus posts. ✓ Sin contraseña ✓ Sin bots. Paquetes desde $79.99 al mes.",
         "h1": ("Likes de Instagram de personas reales. ", "Dentro de cada paquete."),
         "lede": "Los likes de Instagram solo ayudan cuando hay una persona real detrás de cada uno. No vendemos likes por miles; nuestros paquetes traen personas reales que te siguen y dan like a tus publicaciones: normalmente 2–3 likes por cada seguidor nuevo.",
         "body": [
@@ -1045,8 +1045,8 @@ DATA = {
         ],
     },
     "blog_comment_limit": {
-        "title": "¿Hay un límite de comentarios en Instagram? Longitud y ritmo",
-        "description": "¿Hay un límite de comentarios en Instagram? El límite de 2.200 caracteres, hashtags y menciones, y por qué comentar demasiado rápido provoca un bloqueo de acciones.",
+        "title": "¿Cuántos comentarios se pueden hacer en Instagram? Límites 2026",
+        "description": "Cuántos comentarios puedes hacer en Instagram sin bloqueo: el límite de 2.200 caracteres, hashtags y menciones, y el ritmo que evita el bloqueo de acciones.",
         "h1": ("¿Hay un límite de comentarios en Instagram? ", "Respuesta corta: sí."),
         "lede": "Instagram limita lo largo que puede ser un comentario y lo rápido que puedes comentar. Esto es lo que debes saber.",
         "minutes": 3,

@@ -1,0 +1,7 @@
+{% if hub.blocks %}<section class="section section--line">
+  <div class="container">
+    <article class="prose reveal">
+      {% for block in hub.blocks %}{% with t=block.0 %}{% if t == "h2" %}<h2>{{ block.1 }}</h2>{% elif t == "p" %}<p>{{ block.1 }}</p>{% elif t == "ul" %}<ul>{% for i in block.1 %}<li>{{ i }}</li>{% endfor %}</ul>{% endif %}{% endwith %}{% endfor %}
+    </article>
+  </div>
+</section>{% endif %}

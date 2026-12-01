@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "pseo_hub", "page_type": "regions"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title="Hizmet Bölgeleri | 81 İlde Dijital Pazarlama — Sterr Agency" description="Türkiye'nin 81 ilinde dijital pazarlama, sosyal medya ajansı ve sosyal medya yönetimi hizmeti. İlinizi seçin, size özel stratejiyi görün." %}{% endblock %}
+{% block schema %}{% if hub.faqs %}{% with faqs=hub.faqs %}{% include "partials/faq_schema.html" %}{% endwith %}{% endif %}{% endblock %}
 {% block content %}
 <section class="page-hero">
   <div class="container">
@@ -26,5 +27,7 @@
     <div class="grid grid-2">{% for c in clusters %}<a class="card reveal" href="{% url 'seo:cluster' c.slug %}"><h3 class="h3">{{ c.name }}</h3><p>{{ c.national_intro }}</p></a>{% endfor %}</div>
   </div>
 </section>
+{% include "partials/hub_blocks.html" %}
+{% include "partials/hub_faq.html" %}
 {% include "partials/cta.html" %}
 {% endblock %}

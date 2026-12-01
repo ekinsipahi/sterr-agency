@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "sektor", "page_type": "sector_list"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title="Sektörler | Özel Ders, E-Ticaret, Klinik — Sterr Agency" description="Özel ders öğretmenleri, matematik ve fizik hocaları, e-ticaret markaları, klinikler ve profesyonel hizmetler için müşteri getiren dijital pazarlama." %}{% endblock %}
+{% block schema %}{% if hub.faqs %}{% with faqs=hub.faqs %}{% include "partials/faq_schema.html" %}{% endwith %}{% endif %}{% endblock %}
 {% block content %}
 <section class="page-hero">
   <div class="container">
@@ -16,5 +17,7 @@
     {% endfor %}
   </div>
 </section>
+{% include "partials/hub_blocks.html" %}
+{% include "partials/hub_faq.html" %}
 {% include "partials/cta.html" %}
 {% endblock %}

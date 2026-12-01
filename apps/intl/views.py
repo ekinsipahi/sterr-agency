@@ -21,6 +21,7 @@ from .about import FOUNDER_INSTAGRAM
 from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, fill, is_active,
                       lang_links, page_path, resolve)
 from .forms import IntlLeadForm
+from .hubs import HUBS
 from .notifications import notify_intl_lead
 from .pricing import price_for
 
@@ -95,12 +96,14 @@ def _render(request, code, key, form=None, status=200):
         ctx.update(p=data["clusters"][slug], faqs=data["clusters"][slug]["faqs"], template="intl/cluster.html",
                    others=[(cl, url) for cl, url in ctx["urls"]["clusters"] if cl is not data["clusters"][slug]])
     elif kind == "sectors":
-        ctx.update(p=data["sectors_index"], faqs=None, template="intl/sectors.html")
+        hub = HUBS.get(code, {}).get("sectors", {})
+        ctx.update(p=data["sectors_index"], hub=hub, faqs=hub.get("faqs"), template="intl/sectors.html")
     elif kind == "sector":
         ctx.update(p=data["sectors"][slug], faqs=data["sectors"][slug]["faqs"], template="intl/sector.html",
                    others=[(s, url) for s, url in ctx["urls"]["sector_list"] if s is not data["sectors"][slug]])
     elif kind == "guides":
-        ctx.update(p=data["guides_index"], faqs=None, template="intl/guides.html")
+        hub = HUBS.get(code, {}).get("guides", {})
+        ctx.update(p=data["guides_index"], hub=hub, faqs=hub.get("faqs"), template="intl/guides.html")
     elif kind == "about":
         ctx.update(p=data["about"], a=data["about"], faqs=None, template="intl/about.html",
                    instagram=FOUNDER_INSTAGRAM, contact_label=ctx["ui"]["contact"], proof="intl/_work.html")

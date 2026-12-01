@@ -465,7 +465,7 @@ DATA = {
     },
     "non_drop": {
         "title": "Instagram-følgere, der bliver: rigtige mennesker, ikke bots",
-        "description": "Følgere, der ikke forsvinder, er ikke en funktion, men et resultat: rigtige mennesker forsvinder ikke i oprydningsbølger som bots. Gradvis vækst, ingen adgangskode.",
+        "description": "Instagram følgere, der bliver: rigtige mennesker forsvinder ikke i oprydninger som bots. ✓ Gradvis vækst ✓ Ingen adgangskode. Fra $79.99 om måneden.",
         "h1": ("Instagram-følgere, der bliver. ", "Fordi de er ægte."),
         "lede": "Følgere forsvinder, når de er bots, og Instagram sletter dem. Rigtige mennesker forsvinder ikke i bølger. Det er den eneste ærlige måde at få følgere, der ikke forsvinder, det man også kalder non drop.",
         "body": [
@@ -578,7 +578,7 @@ DATA = {
     },
     "packages": {
         "title": "Køb Instagram-følgere, likes og visninger: influencerpakker",
-        "description": "Influencerpakker med ægte følgere, likes, visninger og kommentarer i én, fordelt over 30 dage. Starter Creator, Rising Influencer og Pro Influencer.",
+        "description": "Influencerpakker til Instagram: ægte følgere, likes, Reels-visninger og kommentarer i én, over 30 dage. ✓ Ingen adgangskode ✓ Opsig når som helst.",
         "h1": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i én."),
         "lede": "Vi er et bureau, så vi sælger vækst som pakker, ikke som løse tal. Hver pakke giver rigtige mennesker, der følger dig, liker dine opslag, ser dine Reels og kommenterer, fordelt over 30 dage.",
         "body": [

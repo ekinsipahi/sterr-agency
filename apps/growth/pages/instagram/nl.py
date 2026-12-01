@@ -578,7 +578,7 @@ DATA = {
     },
     "packages": {
         "title": "Instagram volgers, likes en views kopen: influencerpakketten",
-        "description": "Influencerpakketten met echte volgers, likes, views en reacties in één, verspreid over 30 dagen. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Instagram influencerpakketten: echte volgers, likes, Reels-views en reacties in één, over 30 dagen. ✓ Geen wachtwoord ✓ Altijd opzegbaar.",
         "h1": ("Influencerpakketten. ", "Volgers, likes, views en reacties in één."),
         "lede": "We zijn een bureau, dus we verkopen groei in pakketten, niet als losse getallen. Elk pakket brengt echte mensen die u volgen, uw posts liken, uw Reels bekijken en reageren, verspreid over 30 dagen.",
         "body": [

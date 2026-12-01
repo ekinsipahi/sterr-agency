@@ -579,7 +579,7 @@ DATA = {
     },
     "packages": {
         "title": "Cumpără urmăritori, like-uri și vizualizări Instagram: pachete",
-        "description": "Pachete pentru influenceri cu urmăritori reali, like-uri, vizualizări și comentarii, pe parcursul a 30 de zile. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Pachete de influencer pentru Instagram: urmăritori reali, like-uri, vizualizări la Reels și comentarii, în 30 de zile. ✓ Fără parolă ✓ Anulezi oricând.",
         "h1": ("Pachete pentru influenceri. ", "Urmăritori, like-uri, vizualizări și comentarii la un loc."),
         "lede": "Suntem o agenție, așa că vindem creșterea sub formă de pachete, nu ca cifre separate. Fiecare pachet aduce oameni reali care te urmăresc, îți dau like la postări, îți privesc Reels-urile și comentează, pe parcursul a 30 de zile.",
         "body": [

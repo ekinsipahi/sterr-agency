@@ -583,7 +583,7 @@ DATA = {
     },
     "packages": {
         "title": "Instagram Follower, Likes & Views kaufen: Influencer-Pakete",
-        "description": "Influencer-Pakete mit echten Followern, Likes, Views und Kommentaren in einem, verteilt über 30 Tage. Starter Creator, Rising Influencer, Pro Influencer.",
+        "description": "Instagram Influencer-Pakete: echte Follower, Likes, Reels-Views und Kommentare in einem, über 30 Tage. ✓ Kein Passwort ✓ Monatlich kündbar.",
         "h1": ("Influencer-Pakete. ", "Follower, Likes, Views und Kommentare in einem."),
         "lede": "Wir sind eine Agentur, darum verkaufen wir Wachstum als Pakete, nicht als lose Zahlen. Jedes Paket bringt echte Menschen, die Ihnen folgen, Ihre Beiträge liken, Ihre Reels schauen und kommentieren, verteilt über 30 Tage.",
         "body": [
@@ -690,8 +690,8 @@ DATA = {
         ],
     },
     "likes_reels": {
-        "title": "Instagram Likes für Reels kaufen: echte Menschen, die zuschauen",
-        "description": "Instagram Likes auf Reels bekommen, von echten Menschen, die sie wirklich schauen. Likes für Reels in unseren Influencer-Paketen, aus dem Land Ihrer Wahl.",
+        "title": "Reels Likes kaufen: echte Menschen, die wirklich zuschauen",
+        "description": "Instagram Likes auf Reels bekommen, von echten Menschen, die sie wirklich ansehen. ✓ Kein Passwort ✓ Aus dem Land Ihrer Wahl ✓ Monatlich kündbar. Ab $79.99.",
         "h1": ("Likes auf Reels. ", "Von Menschen, die sie geschaut haben."),
         "lede": "Reels stehen und fallen mit den ersten Stunden. Instagram Likes für Reels kaufen, auf Agenturart: echte Menschen, die Ihr Profil entdecken, Ihre Reels schauen und sie liken.",
         "body": [

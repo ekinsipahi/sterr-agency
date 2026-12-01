@@ -1310,6 +1310,21 @@ class GoogleOrderTests(FreshCache, TestCase):
         self.assertNotIn("google_order", self.client.session)
 
 
+class MetaTests(SimpleTestCase):
+    def test_no_two_pages_share_a_title_or_description(self):
+        """Search engines read a shared description as duplicate content (the Nov 2026 site audit found 28 pairs)."""
+        seen = {}
+        for platform in PLATFORMS:
+            for code, data in CONTENT[platform].items():
+                pages = [(k, v) for k, v in data.items() if isinstance(v, dict) and "description" in v]
+                pages += [(f"geo:{k}", v) for k, v in data.get("geo", {}).items()]
+                for key, page in pages:
+                    for field in ("title", "description"):
+                        where = f"{code}/{platform}/{key}"
+                        other = seen.setdefault((field, page[field]), where)
+                        self.assertEqual(other, where, f"{field} shared by {other} and {where}")
+
+
 class PromoTests(FreshCache, TestCase):
     """The promotion pages (apps/growth/promo.py): copy, page, sitemap, nav and the order flow back to them."""
 
