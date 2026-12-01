@@ -146,7 +146,7 @@ def platform_home(code, platform):
 
 def followers_menu(code):
     """[(label, url)] for the navbar 'Followers' dropdown: per platform followers, packages, likes,
-    views and comments; then creators and the account. A platform this language has no pages
+    views and comments; the promotion pages; then creators and the account. A platform this language has no pages
     for (YouTube outside English) gets one link to its English hub."""
     from django.urls import reverse
 
@@ -160,6 +160,8 @@ def followers_menu(code):
                       if page in navs and has_page(code, page, p)]
         elif DEFAULT in CONTENT[p]:
             items.append((f"{PLATFORM_NAMES[p]} (EN)", page_path(DEFAULT, "main", p)))
+    from .promo import menu_items
+    items += menu_items(code)
     if code in CREATORS and is_public(code):
         items.append((CREATORS[code]["nav"], creator_path(code, "main")))
     if items:

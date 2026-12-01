@@ -141,3 +141,74 @@ def check(code):
         if set(data.get("keywords", {})) != set(page_keys):
             problems.append(f"{where}: keywords must list every page")
     return problems
+
+
+# Promotion pages (apps/growth/promo.py): our network is "our own network", never its site or brand.
+PROMO_FORBIDDEN = re.compile(r"linksterr|link ?shortener|kostenlos|darmowy|darmowa|gratuito|gratuita|gratuit|bezpłatn", re.I)
+
+
+def check_promo(code):
+    """Problems of a language's promotion pages (empty when complete and clean)."""
+    from . import promo
+
+    problems = []
+    try:
+        data = import_module(f"apps.growth.pages.promo.{code}").DATA
+        ref = import_module("apps.growth.pages.promo.en").DATA
+    except Exception as exc:  # noqa: BLE001 - report import/syntax errors as a problem
+        return [f"{code}: cannot import promo: {exc!r}"]
+    numbers = promo.network(code)
+    ui, ref_ui = data.get("ui", {}), ref["ui"]
+    if set(ui) != set(promo.UI_KEYS):
+        problems.append(f"{code} promo ui keys: missing {sorted(set(promo.UI_KEYS) - set(ui))}, extra {sorted(set(ui) - set(promo.UI_KEYS))}")
+    for key, value in ref_ui.items():
+        if key in ui and shape(ui[key]) != shape(value):
+            problems.append(f"{code} promo ui[{key!r}] shape differs from English")
+        for ph in re.findall(r"\{[a-z_]+\}", json.dumps(value)):
+            if key in ui and ph not in json.dumps(ui[key], ensure_ascii=False):
+                problems.append(f"{code} promo ui[{key!r}] lost placeholder {ph}")
+    ui_text = json.dumps(ui, ensure_ascii=False)
+    for rule in (FORBIDDEN, PROMO_FORBIDDEN):
+        if rule.search(ui_text):
+            problems.append(f"{code} promo ui: forbidden word {rule.search(ui_text).group(0)!r}")
+    for platform in ("instagram", "tiktok"):
+        if platform in ui_text.lower():
+            problems.append(f"{code} promo ui: names {platform} (the ui is shared by both platforms)")
+    slugs = []
+    for platform in promo.PROMO_PLATFORMS:
+        p = data.get(platform)
+        where = f"{code}/promo/{platform}"
+        if p is None:
+            continue
+        if set(p) != set(promo.PAGE_KEYS):
+            problems.append(f"{where}: keys must be {sorted(promo.PAGE_KEYS)}")
+            continue
+        if shape(p, skip=("body", "faqs", "keywords", "compare_rows")) != shape(ref[platform], skip=("body", "faqs", "keywords", "compare_rows")):
+            problems.append(f"{where}: page structure differs from English")
+        if not re.fullmatch(r"[a-z0-9-]+", p["slug"]):
+            problems.append(f"{where}: slug must be lowercase ASCII and hyphens")
+        slugs.append(p["slug"])
+        if any(len(row) != 3 for row in p["compare_rows"]) or len(p["compare_rows"]) < 4:
+            problems.append(f"{where}: compare_rows must be 4+ (label, ads, ours) rows")
+        if len(p["faqs"]) < 4 or any(len(qa) != 2 for qa in p["faqs"]):
+            problems.append(f"{where}: 4+ FAQs, each a (question, answer) pair")
+        filled = promo.fill(p, numbers)
+        if len(filled["title"]) > TITLE_MAX:
+            problems.append(f"{where}: title {len(filled['title'])} > {TITLE_MAX}: {filled['title']}")
+        if len(filled["description"]) > DESCRIPTION_MAX:
+            problems.append(f"{where}: description {len(filled['description'])} > {DESCRIPTION_MAX}")
+        text = page_text(filled)
+        for rule in (FORBIDDEN, STALE, PROMO_FORBIDDEN):
+            if rule.search(text):
+                problems.append(f"{where}: forbidden word {rule.search(text).group(0)!r}")
+        if re.search(r"\{[a-z_]+\}", text):
+            problems.append(f"{where}: unfilled placeholder {re.search(r'{[a-z_]+}', text).group(0)}")
+        for other in OTHER_PLATFORMS[platform]:
+            if other in text:
+                problems.append(f"{where}: mentions {other}")
+        for kw in p["keywords"]:
+            if fold(kw) not in page_text({k: v for k, v in filled.items() if k != "keywords"}):
+                problems.append(f"{where}: keyword not used: {kw!r}")
+    if len(set(slugs)) != len(slugs):
+        problems.append(f"{code} promo: slugs must be unique")
+    return problems

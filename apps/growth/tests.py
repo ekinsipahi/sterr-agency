@@ -83,7 +83,7 @@ class ContentTests(SimpleTestCase):
         self.assertEqual(labels, ["Instagram Followers", "Instagram Packages", "Instagram Likes", "Instagram Views", "Instagram Comments",
                                   "TikTok Followers", "TikTok Packages", "TikTok Likes", "TikTok Views", "TikTok Comments",
                                   "YouTube Subscribers", "YouTube Packages", "YouTube Likes", "YouTube Views", "YouTube Comments",
-                                  "For creators", "My account"])
+                                  "Instagram promotion", "TikTok promotion", "For creators", "My account"])
         # A language without YouTube pages links to the English hub instead.
         for code in ("tr", "de"):
             self.assertIn(("YouTube (EN)", "/en/youtube-subscribers/"), followers_menu(code))
@@ -1308,3 +1308,81 @@ class GoogleOrderTests(FreshCache, TestCase):
         self.client.post(reverse("growth:order"), data)  # went to Google, never came back
         self.client.get(reverse("growth:google") + "?lang=en")  # later: plain sign-in
         self.assertNotIn("google_order", self.client.session)
+
+
+class PromoTests(FreshCache, TestCase):
+    """The promotion pages (apps/growth/promo.py): copy, page, sitemap, nav and the order flow back to them."""
+
+    def test_every_promotion_language_passes_the_copy_check(self):
+        from .promo import PROMO
+        from .validate import check_promo
+
+        self.assertTrue({"en", "tr", "de"} <= set(PROMO))
+        for code in PROMO:
+            with self.subTest(code=code):
+                self.assertEqual(check_promo(code), [])
+
+    def test_page_has_the_packages_form_network_numbers_and_publisher(self):
+        from . import promo
+
+        for code, platform in (("en", "instagram"), ("tr", "tiktok"), ("de", "instagram")):
+            with self.subTest(code=code, platform=platform):
+                path = promo.path(code, platform)
+                html = self.client.get(path).content.decode()
+                self.assertIn(f'<link rel="canonical" href="https://sterragency.com{path}">', html)
+                self.assertIn('name="page" value="promo"', html)
+                self.assertIn(f'name="platform" value="{platform}"', html)
+                self.assertIn("$79.99", html)
+                self.assertIn(promo.network(code)["people"], html)
+                self.assertIn("Sterr Technologies OÜ", html)
+                self.assertIn(promo.TRUSTPILOT_URL, html)
+                self.assertNotIn("noindex", html)
+                self.assertNotRegex(html.lower(), r"linksterr|\{people\}|\{countries\}|\{as_of\}")
+                for code_alt, url in promo.alternates(platform):
+                    self.assertIn(f'hreflang="{code_alt}" href="https://sterragency.com{url}"', html)
+
+    def test_sitemap_nav_and_the_noindex_flag(self):
+        from . import promo
+
+        sitemap = self.client.get(reverse("core:sitemap_section", args=["promotion"])).content.decode()
+        self.assertIn("https://sterragency.com/en/instagram-promotion/", sitemap)
+        self.assertIn("https://sterragency.com/tiktok-reklam/", sitemap)
+        self.assertIn(("Instagram promotion", "/en/instagram-promotion/"), followers_menu("en"))
+        self.assertIn(("TikTok reklam", "/tiktok-reklam/"), followers_menu("tr"))
+        with mock.patch.dict(promo.PROMO["de"], {"index": False}):
+            html = self.client.get("/de/instagram-werbung/").content.decode()
+            self.assertIn('content="noindex,follow"', html)
+            self.assertNotIn('hreflang="de"', html.split("</head>")[0].replace('hreflang="de" href="https://sterragency.com/de/"', ""))
+            self.assertNotIn(("de", "/de/instagram-werbung/"), promo.alternates("instagram"))
+            from apps.core.views import growth_sitemap_urls
+            self.assertNotIn("/de/instagram-werbung/", [row[0] for row in growth_sitemap_urls()])
+
+    def test_an_invalid_order_shows_the_promotion_page_again(self):
+        r = self.client.post(reverse("growth:order"), order_data(page="promo", plan="mega"))
+        self.assertEqual(r.status_code, 400)
+        self.assertTemplateUsed(r, "growth/promo.html")
+        self.assertContains(r, "Instagram promotion ", status_code=400)
+        # A language without a promotion page falls back to the follower page.
+        r = self.client.post(reverse("growth:order"), order_data(lang="ro", page="promo", plan="mega"))
+        self.assertTemplateUsed(r, "growth/page.html")
+
+    @override_settings(**STRIPE_ON)
+    def test_checkout_cancel_and_google_go_back_to_the_promotion_page(self):
+        user = get_user_model().objects.create_user("me@example.com", "me@example.com", "pass-word-1")
+        Customer.objects.create(user=user, email_verified=True)
+        self.client.force_login(user)
+        data = order_data(lang="tr", platform="tiktok", page="promo")
+        del data["email"], data["password"]
+        session = SimpleNamespace(id="cs_test_1", url="https://checkout.stripe.com/c/pay/cs_test_1")
+        with mock.patch("apps.growth.billing.create_checkout", return_value=session) as create:
+            r = self.client.post(reverse("growth:order"), data)
+        self.assertEqual(r.status_code, 303)
+        self.assertEqual(create.call_args.args[2], "https://sterragency.com/tiktok-reklam/?canceled=1#start")
+        with mock.patch("apps.growth.billing.create_checkout", side_effect=stripe.APIConnectionError("down")):
+            r = self.client.post(reverse("growth:order"), data)
+        self.assertEqual(r.status_code, 502)
+        self.assertTemplateUsed(r, "growth/promo.html")
+        self.client.logout()
+        with override_settings(GOOGLE_OAUTH_CLIENT_ID="id", GOOGLE_OAUTH_CLIENT_SECRET="secret"):
+            r = self.client.post(reverse("growth:order"), order_data(page="promo", via="google"))
+        self.assertIn("next=/en/instagram-promotion/%23start", r["Location"])

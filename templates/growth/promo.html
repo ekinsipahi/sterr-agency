@@ -1,0 +1,86 @@
+{% extends base_template %}
+{% block html_lang %}{{ code }}{% endblock %}
+{% block html_dir %}{% if current_lang.rtl %} dir="rtl"{% endif %}{% endblock %}
+{% block ga_page %}{"content_group": "{{ platform }}_promotion", "page_type": "promotion", "language": "{{ code }}"}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title=p.title description=p.description robots=robots %}{% endblock %}
+{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.nav|escapejs }}","serviceType":"{{ platform_name }} promotion","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","legalName":"Sterr Technologies OÜ","url":"{{ SITE_URL }}/"},"areaServed":"Worldwide","url":"{{ canonical_url }}","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"{{ plans.0.value }}","highPrice":"{% with last=plans|last %}{{ last.value }}{% endwith %}","offerCount":"{{ plans|length }}"}}</script>{% endlocalize %}
+{% if faqs %}{% include "partials/faq_schema.html" %}{% endif %}{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow reveal">{{ pu.eyebrow }}</p>
+    <h1 class="display hero__title reveal">{{ p.h1.0 }}<span class="serif">{{ p.h1.1 }}</span></h1>
+    {% include "growth/_prices.html" %}
+    <div class="hero__bottom">
+      <div class="reveal">
+        <p class="lede">{{ p.lede }}</p>
+        <div class="btn-row mt-m"><a class="btn btn--signal btn--lg" href="#start">{{ pu.cta }} {% include "partials/icons/arrow.svg" %}</a><a class="btn btn--ghost btn--lg" href="#compare">{{ pu.compare_link }}</a></div>
+      </div>
+      <div class="reveal"><ul class="check">{% for t in gu.trust %}<li>{% include "partials/icons/check.svg" %}<span>{{ t }}</span></li>{% endfor %}</ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--line" id="network">
+  <div class="container">
+    <div class="section-head reveal"><p class="eyebrow">{{ pu.network_eyebrow }}</p><h2 class="h2">{{ pu.network_title.0 }}<span class="serif">{{ pu.network_title.1 }}</span></h2><p class="lede">{{ pu.network_text }}</p></div>
+    <div class="stats reveal">
+      <div class="stat"><div class="stat__value">{{ pu.network_people.0 }}</div><div class="stat__label">{{ pu.network_people.1 }}</div></div>
+      <div class="stat"><div class="stat__value">{{ pu.network_countries.0 }}</div><div class="stat__label">{{ pu.network_countries.1 }}</div></div>
+      <div class="stat"><div class="stat__value">{{ plans.0.amount }}</div><div class="stat__label">{{ plans.0.name }} · {{ gu.per_month }}</div></div>
+    </div>
+    <p class="muted mt-s reveal" style="font-size:13.5px">{{ pu.network_note }}</p>
+  </div>
+</section>
+
+<section class="section section--line" id="compare">
+  <div class="container">
+    <div class="section-head reveal"><h2 class="h2">{{ pu.compare_title.0 }}<span class="serif">{{ pu.compare_title.1 }}</span></h2></div>
+    <div class="prose reveal" style="max-width:none"><div class="table-wrap"><table class="compare">
+      <tr>{% for col in pu.compare_cols %}<th>{{ col }}</th>{% endfor %}</tr>
+      {% for label, ads, ours in p.compare_rows %}<tr><th>{{ label }}</th><td>{{ ads }}</td><td class="compare__good">{{ ours }}</td></tr>{% endfor %}
+    </table></div></div>
+  </div>
+</section>
+
+{% include "growth/_body.html" %}
+
+{% include "growth/_order.html" %}
+
+<section class="section section--line">
+  <div class="container">
+    <div class="section-head reveal"><h2 class="h2">{{ pu.steps_title.0 }}<span class="serif">{{ pu.steps_title.1 }}</span></h2></div>
+    <div class="steps">
+      {% for title, when, text in pu.steps %}
+      <div class="step reveal"><span class="step__num">{{ forloop.counter|stringformat:"02d" }}</span><div><h3 class="h3">{{ title }}</h3><span class="step__when">{{ when }}</span></div><p>{{ text }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--line" id="who">
+  <div class="container split">
+    <div class="reveal"><h2 class="h2">{{ pu.who_title.0 }}<span class="serif">{{ pu.who_title.1 }}</span></h2></div>
+    <div class="reveal">
+      <p class="lede">{{ pu.who_text }}</p>
+      <div class="prose mt-s" style="max-width:none"><div class="table-wrap"><table class="compare">
+        {% for label, value in pu.who_rows %}<tr><th scope="row">{{ label }}</th><td>{{ value }}</td></tr>{% endfor %}
+      </table></div></div>
+      <p class="mt-s"><a class="link-arrow" href="{{ trustpilot_url }}" rel="noopener" target="_blank">{{ pu.trustpilot }} {% include "partials/icons/arrow.svg" %}</a></p>
+      <p class="muted mt-s" style="font-size:13.5px">{{ pu.updated }}</p>
+    </div>
+  </div>
+</section>
+
+{% include "growth/_faq.html" %}
+
+<section class="section section--line">
+  <div class="container">
+    <div class="section-head reveal"><h2 class="h2">{{ pu.also_title.0 }}<span class="serif">{{ pu.also_title.1 }}</span></h2></div>
+    <div class="grid grid-3 hub">
+      <a class="card reveal" href="{{ growth_url }}"><span class="card__num">{{ platform_name }}</span><h3 class="h3">{{ growth_label }}</h3><p>{{ pu.also_growth }}</p><span class="card__foot link-arrow">{{ gu.read_more }} {% include "partials/icons/arrow.svg" %}</span></a>
+      {% for o in other_promo %}<a class="card reveal" href="{{ o.url }}"><span class="card__num">{{ o.label }}</span><h3 class="h3">{{ o.label }}</h3><p>{{ pu.also_other }}</p><span class="card__foot link-arrow">{{ gu.read_more }} {% include "partials/icons/arrow.svg" %}</span></a>{% endfor %}
+    </div>
+  </div>
+</section>
+{% endblock %}

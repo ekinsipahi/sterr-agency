@@ -2,6 +2,7 @@ from django.urls import path
 
 from . import accounts, api, views
 from .content import creator_routes, routes
+from .promo import routes as promo_routes
 
 app_name = "growth"
 
@@ -33,4 +34,7 @@ urlpatterns = [
 ] + [
     path(route, views.creators, {"lang": code, "page": page}, name=f"creators_{code}_{page}")
     for route, code, page in creator_routes()
+] + [
+    path(route, views.promotion, {"lang": code, "platform": platform}, name=f"promo_{platform}_{code}")
+    for route, code, platform in promo_routes()
 ]

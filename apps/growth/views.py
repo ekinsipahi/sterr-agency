@@ -19,7 +19,7 @@ from apps.core.languages import DEFAULT, LANG_BY_CODE, is_public
 from apps.leads.ga4 import hashed_user_data
 from apps.leads.views import _client_ip
 
-from . import billing, evidence, linksterr
+from . import billing, evidence, linksterr, promo
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
                       PLATFORM_NAMES, PLATFORMS, alternates, creator_alternates, creator_lang_links, creator_path, lang_links,
                       page_path, ui_for)
@@ -56,7 +56,19 @@ def verify_link(user, sub=None):
 
 
 def _valid_page(code, page, platform):
-    return has_page(code, page, platform)
+    return promo.has(code, platform) if page == "promo" else has_page(code, page, platform)
+
+
+def _origin(code, page, platform):
+    """Path of the page an order came from: a follower page or a promotion page."""
+    return promo.path(code, platform) if page == "promo" else page_path(code, page, platform)
+
+
+def _order_page(request, code, page, platform, form, status):
+    """The page an order came from again, with the form's errors."""
+    if page == "promo":
+        return render(request, "growth/promo.html", _promo_context(request, code, platform, form=form), status=status)
+    return render(request, "growth/page.html", _context(request, code, page, platform, form=form), status=status)
 
 
 def _platform(value):
@@ -111,6 +123,29 @@ def _context(request, code, page, platform="instagram", form=None):
 
 def page(request, lang, page, platform="instagram"):
     return render(request, "growth/page.html", _context(request, lang, page, platform))
+
+
+def _promo_context(request, code, platform, form=None):
+    """A promotion page: its copy, the packages and the order form of the follower pages."""
+    ctx = _context(request, code, "main", platform, form=form)
+    ui, p = promo.page(code, platform)
+    other = [q for q in promo.PROMO_PLATFORMS if q != platform and promo.has(code, q)]
+    ctx.update({
+        "page": "promo", "kind": "promo", "p": p, "pu": ui, "faqs": p["faqs"],
+        "robots": "" if promo.indexed(code) else "noindex,follow",
+        "lang_links": promo.lang_links(platform),
+        "alternates": promo.alternates(platform) if promo.indexed(code) else [],
+        "canonical_url": settings.SITE_URL + promo.path(code, platform),
+        "growth_url": page_path(code, "main", platform),
+        "growth_label": ctx["g"]["nav"],
+        "other_promo": [{"url": promo.path(code, q), "label": promo.PROMO[code][q]["nav"]} for q in other],
+        "trustpilot_url": promo.TRUSTPILOT_URL,
+    })
+    return ctx
+
+
+def promotion(request, lang, platform):
+    return render(request, "growth/promo.html", _promo_context(request, lang, platform))
 
 
 def creators(request, lang, page):
@@ -197,7 +232,7 @@ def order(request):
             Customer.objects.create(user=user, lang=code)
             signed_up = True
     if form.errors or not form.is_valid():
-        return render(request, "growth/page.html", _context(request, code, page_key, platform, form=form), status=400)
+        return _order_page(request, code, page_key, platform, form, 400)
     cache.set(rate_key, cache.get(rate_key, 0) + 1, RATE_WINDOW)
 
     pending = {"platform": platform, "lang": code, "page": page_key, "ip": ip,
@@ -206,7 +241,7 @@ def order(request):
                **{f: request.POST.get(f, "")[:300 if f == "source_page" else 150] for f in SOURCE_FIELDS}}
     if via_google:
         request.session["google_order"] = pending
-        back = f"{page_path(code, page_key, platform)}#start"
+        back = f"{_origin(code, page_key, platform)}#start"
         return redirect(f"{reverse('growth:google')}?lang={code}&order=1&next={quote(back)}")
     if not request.user.is_authenticated:
         login(request, user, backend="django.contrib.auth.backends.ModelBackend")
@@ -215,7 +250,7 @@ def order(request):
     response = place_order(request, user, pending)
     if response is None:  # Stripe failed: show the form again with the error
         form.add_error(None, gu["err_payment"])
-        return render(request, "growth/page.html", _context(request, code, page_key, platform, form=form), status=502)
+        return _order_page(request, code, page_key, platform, form, 502)
     return response
 
 
@@ -245,7 +280,7 @@ def place_order(request, user, pending):
             send_verification(user.email, verify_link(user, sub), sub)
             return redirect(f"{reverse('growth:account')}?lang={code}&verify=sent")
         try:
-            return see_other(start_checkout(sub, f"{page_path(code, pending['page'], platform)}?canceled=1#start"))
+            return see_other(start_checkout(sub, f"{_origin(code, pending['page'], platform)}?canceled=1#start"))
         except Exception:
             logger.exception("Stripe checkout failed for subscription #%s", sub.pk)
             return None
