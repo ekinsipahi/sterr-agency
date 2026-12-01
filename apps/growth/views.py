@@ -105,6 +105,9 @@ def _context(request, code, page, platform="instagram", form=None):
                             "label": ui_for(code, q)["other_platform"]} for q in other],
         "creators_link": ({"url": creator_path(code, "main"), "p": CREATORS[code]["main"], "label": CREATORS[code]["nav"]}
                           if code in CREATORS and is_public(code) else None),
+        # The promotion page of this platform in this language: a link from every follower page.
+        "promo_link": ({"url": promo.path(code, platform), "p": promo.page(code, platform)[1], "label": promo.PROMO[code][platform]["nav"]}
+                       if promo.has(code, platform) else None),
         "blocks": [(gu["engagement_title"], gu["engagement_text"]), (gu["instant_title"], gu["instant_text"]),
                    (gu["bots_title"], gu["bots_text"])],
         "signed_in": gu["signed_in_as"].replace("{email}", request.user.email) if request.user.is_authenticated else "",

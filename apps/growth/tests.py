@@ -1357,6 +1357,13 @@ class PromoTests(FreshCache, TestCase):
             from apps.core.views import growth_sitemap_urls
             self.assertNotIn("/de/instagram-werbung/", [row[0] for row in growth_sitemap_urls()])
 
+    def test_follower_pages_link_to_their_promotion_page(self):
+        for path, promo_url in (("/en/instagram-followers/", "/en/instagram-promotion/"), ("/tiktok-takipci/", "/tiktok-reklam/"),
+                                (page_path("de", "pricing", "instagram"), "/de/instagram-werbung/")):
+            with self.subTest(path=path):
+                self.assertIn(f'<a class="card reveal" href="{promo_url}">', self.client.get(path).content.decode())
+        self.assertNotIn("-promotion/", self.client.get("/en/youtube-subscribers/").content.decode().split('class="grid grid-3 hub"')[1].split("</section>")[0])
+
     def test_an_invalid_order_shows_the_promotion_page_again(self):
         r = self.client.post(reverse("growth:order"), order_data(page="promo", plan="mega"))
         self.assertEqual(r.status_code, 400)
