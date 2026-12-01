@@ -1317,7 +1317,8 @@ class PromoTests(FreshCache, TestCase):
         from .promo import PROMO
         from .validate import check_promo
 
-        self.assertTrue({"en", "tr", "de"} <= set(PROMO))
+        self.assertTrue({"en", "tr", "de", "ru", "uk", "ro", "ar", "sv"} <= set(PROMO))
+        self.assertNotIn("da", PROMO)   # the fallback test below needs a language without promotion pages
         for code in PROMO:
             with self.subTest(code=code):
                 self.assertEqual(check_promo(code), [])
@@ -1370,7 +1371,7 @@ class PromoTests(FreshCache, TestCase):
         self.assertTemplateUsed(r, "growth/promo.html")
         self.assertContains(r, "Instagram promotion ", status_code=400)
         # A language without a promotion page falls back to the follower page.
-        r = self.client.post(reverse("growth:order"), order_data(lang="ro", page="promo", plan="mega"))
+        r = self.client.post(reverse("growth:order"), order_data(lang="da", page="promo", plan="mega"))
         self.assertTemplateUsed(r, "growth/page.html")
 
     @override_settings(**STRIPE_ON)

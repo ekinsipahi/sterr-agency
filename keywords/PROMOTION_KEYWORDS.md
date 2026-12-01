@@ -5,7 +5,7 @@ They are organic pages and Google Ads landing pages at once, with the same packa
 
 Source: Ubersuggest, 1 December 2026. Volume is monthly searches in the country named; CPC is in US dollars.
 
-## Live (8 languages)
+## Live (13 languages)
 
 | Lang | Instagram page | TikTok page | Main search terms (volume, CPC) |
 |---|---|---|---|
@@ -17,16 +17,19 @@ Source: Ubersuggest, 1 December 2026. Volume is monthly searches in the country 
 | fr | /fr/publicite-instagram/ | /fr/publicite-tiktok/ | publicité instagram 590 ($5.57) · publicité tiktok 170 ($16.59) · publicité instagram prix 140 · publicité tiktok prix 110 · prix publicité tiktok 90 · tarif publicité instagram 70 |
 | es | /es/publicidad-instagram/ | /es/publicidad-tiktok/ | Spain: publicidad instagram 210 ($3.91) · precios publicidad instagram 170 · precio publicidad instagram 140 · pagar publicidad instagram 110 · promocionar instagram 90 · publicidad tiktok 70 ($38.85) · Mexico: publicidad instagram 170 |
 | en | /en/instagram-promotion/ | /en/tiktok-promotion/ | US: tiktok promotion 8,100 ($10.17) · is tiktok promotion worth it 880 · instagram promotion 480 ($12.85) · instagram promotion services 320 · tiktok promotion pack 210 ($17.95) · instagram promotion service 170 ($17.05) · tiktok promotion cost 110 |
+| ru | /ru/reklama-v-instagram/ | /ru/reklama-v-tiktok/ | Kazakhstan (Russian): реклама в инстаграм 260 ($2.45). Ubersuggest has no Russia location, and Google Ads doesn't serve ads in Russia. |
+| uk | /uk/reklama-v-instagram/ | /uk/reklama-v-tiktok/ | реклама в інстаграм 320 ($2.45) · скільки коштує реклама в інстаграм 50 ($0.89) · реклама в інстаграм ціна 30 |
+| ro | /ro/promovare-instagram/ | /ro/promovare-tiktok/ | promovare tiktok 170 ($5.03) · promovare instagram 110 ($1.24) · promovare tiktok pret 90 ($2.49) |
+| ar | /ar/iilanat-instagram/ | /ar/iilanat-tiktok/ | Saudi Arabia: اعلان تيك توك 390 ($2.41) · اعلانات انستقرام 140 ($10.09) · اعلان انستقرام 90 ($10.38). Many of these searches look for the ads manager itself. |
+| sv | /sv/annonsera-pa-instagram/ | /sv/annonsera-pa-tiktok/ | annonsera på instagram 170 ($7.54) · instagram annonsering 170 ($6.97) |
 
-## Not live yet (small or unclear demand)
+## Not live yet (small demand)
 
-| Lang | Terms (volume) | Note |
+| Lang | Terms (volume, CPC) | Note |
 |---|---|---|
-| uk | реклама в інстаграм 320 · скільки коштує реклама в інстаграм 50 | Small; could be an ad-only page (`"index": False`) |
-| ro | promovare tiktok 170 · promovare instagram 110 · promovare tiktok pret 90 | Small |
-| ar (Saudi Arabia) | اعلان تيك توك 390 · اعلانات انستقرام 140 ($10) · اعلان انستقرام 90 | Mostly people looking for the ads manager itself |
-| ru | No data | Ubersuggest has no Russia location |
-| sv, da, no, az | Not checked | Small markets |
+| da | annoncering på instagram 50 ($3.16) | Could be an ad-only page (`"index": False`) |
+| no | annonsering på instagram 50 ($3.96) | Same |
+| az | instagram reklam 50 ($3.58) | Same |
 
 ## Things to know when writing or running ads
 
