@@ -29,6 +29,7 @@ DATA = {
         "who_text": "Sterr Agency is een groeibureau van Sterr Technologies OÜ, een in Estland geregistreerd bedrijf. Deze pagina en de pakketten erop publiceert het bedrijf zelf.",
         "who_rows": (
             ("Uitgever", "Sterr Technologies OÜ"),
+            ("Opgericht", "2026"),
             ("Register", "Ests handelsregister · 17591465"),
             ("Adres", "Tornimäe tn 5, 10145 Tallinn, Estland"),
             ("Betaling", "Stripe, maandabonnement"),

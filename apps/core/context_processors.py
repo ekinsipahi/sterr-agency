@@ -22,6 +22,8 @@ def site(request):
         # Footer Instagram: the admin setting, else the founder's account.
         "instagram_link": settings_obj.instagram_url or f"https://www.instagram.com/{FOUNDER_INSTAGRAM}/",
         "company": COMPANY,
+        # Guides and blog posts are written by the founder (Article schema + the byline).
+        "author": {"name": "Ekin Sipahi", "instagram": FOUNDER_INSTAGRAM, "url": f"https://www.instagram.com/{FOUNDER_INSTAGRAM}/"},
         "SITE_URL": settings.SITE_URL,
         "canonical_url": settings.SITE_URL + request.path,
         "whatsapp_url": f"https://wa.me/{settings.WHATSAPP_NUMBER}?text={quote(WHATSAPP_TEXT)}",

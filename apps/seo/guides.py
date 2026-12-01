@@ -53,6 +53,7 @@ GUIDES = [
         keywords=("sosyal medya ajansı nedir", "sosyal medya ajansı ne demek", "sosyal medya ajansı ne yapar", "sosyal medya ajansları"),
         minutes=5,
         faqs=(
+            ("Sosyal medya ajanslarının sunduğu hizmetler nelerdir?", "Genellikle içerik planı ve üretimi, paylaşım takvimi, reklam yönetimi, topluluk yönetimi (yorum ve mesajlara cevap) ve aylık raporlama. Bazı ajanslar fotoğraf ve video çekimi de yapar; teklif alırken hangilerinin fiyata dahil olduğunu mutlaka sorun."),
             ("Sosyal medya ajansı takipçi satın alır mı?", "Ciddi bir ajans almaz. Sahte takipçi etkileşimi düşürür ve reklam performansını bozar. Biz takipçi değil, müşteri hedefliyoruz."),
             ("Sosyal medya ajansı ile freelancer arasındaki fark nedir?", "Freelancer genellikle tek bir alanda (tasarım, paylaşım) çalışır. Ajans; strateji, prodüksiyon, reklam ve raporlamayı ekip olarak yürütür."),
         ),

@@ -25,6 +25,7 @@
   <div class="container">
     <p class="eyebrow reveal">{{ gu.eyebrow }}{% if is_guide %} · {{ p.minutes }} {{ gu.minutes }}{% endif %}</p>
     <h1 class="h1 reveal" style="max-width:1000px">{{ p.h1.0 }}<span class="serif">{{ p.h1.1 }}</span></h1>
+    {% if is_guide %}{% include "partials/byline.html" %}{% endif %}
     <p class="lede reveal">{{ p.lede }}</p>
     {% if not is_guide %}<ul class="check check--row mt-m reveal">{% for t in gu.trust %}<li>{% include "partials/icons/check.svg" %}<span>{{ t }}</span></li>{% endfor %}</ul>{% endif %}
     {% include "growth/_prices.html" %}

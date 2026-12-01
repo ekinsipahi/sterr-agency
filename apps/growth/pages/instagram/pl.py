@@ -126,7 +126,7 @@ DATA = {
             "przestać obserwować",
             "spadki",
         ],
-        "guide_speed": [
+        "guide_speed": ["jak zdobyć obserwujących na instagramie", 
             "natychmiastowi obserwujący",
             "natychmiastowa dostawa",
             "szybka dostawa",
@@ -605,6 +605,7 @@ DATA = {
             ("callout", "Chcesz wzrostu, który jest prawdziwy? Wybierz pakiet i patrz, jak rośnie dzień po dniu."),
         ],
         "faqs": [
+            ("Jak zdobyć obserwujących na Instagramie?", "Publikuj regularnie, dbaj o jasny profil i docieraj do prawdziwych ludzi zainteresowanych twoim tematem. Jeśli nie chcesz czekać, pakiet Starter Creator daje zwykle 1000–4000 prawdziwych obserwujących miesięcznie, rozłożonych na 30 dni, nigdy naraz."),
             ("Czy dostawa drip feed jest bezpieczna?", "Tylko jeśli obserwujący są prawdziwi. Drip feed z botów to po prostu wolniejsza szkoda."),
             ("Czy możecie dostarczyć szybciej?", "Nie. Szybciej znaczyłoby boty."),
             ("Kiedy zobaczę pierwszych nowych obserwujących?", "Zwykle w pierwszych dniach po płatności."),

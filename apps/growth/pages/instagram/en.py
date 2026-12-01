@@ -57,7 +57,7 @@ DATA = {
         "agency": ["instagram growth agency", "instagram agency", "instagram management agency", "instagram promotion agency",
                    "instagram followers agency", "reels", "content agency", "best instagram growth agency", "instagram boost agency", "instagram engagement agency", "increase instagram followers"],
         "non_drop": ["non drop instagram followers", "followers that don't drop", "followers that stay", "permanent", "unfollow", "drop"],
-        "guide_speed": ["instant instagram followers", "instant delivery", "fast delivery", "gradual delivery", "drip feed", "daily"],
+        "guide_speed": ["how to get 1k instagram followers", "instant instagram followers", "instant delivery", "fast delivery", "gradual delivery", "drip feed", "daily"],
         "guide_buy": ["can you buy instagram followers", "get you banned", "legal", "worth it", "pros and cons", "iphone", "android",
                       "how many followers", "private account", "without getting banned", "no ban", "how to buy instagram followers without people knowing"],
         "packages": [
@@ -530,6 +530,7 @@ DATA = {
             ("callout", "Want growth that's real? Choose your package and watch it build day by day."),
         ],
         "faqs": [
+            ("How do you get 1k Instagram followers?", "Post regularly, keep the profile clear and reach real people who care about your topic. If you'd rather not wait, a Starter Creator package typically brings 1,000–4,000 real followers a month, spread over 30 days. That's how to get 1k Instagram followers without bots: in weeks, not minutes."),
             ("Is drip feed delivery safe?", "Only if the followers are real. A drip feed of bots is just slower damage."),
             ("Can you deliver faster?", "No. Faster would mean bots."),
             ("When do I see the first new followers?", "Usually within the first days after payment."),
@@ -904,6 +905,7 @@ DATA = {
             ("callout", "Our packages pass every check: real people, spread over 30 days, no password."),
         ],
         "faqs": [
+            ("Can you buy likes on Instagram?", "Yes, and many sites sell them, but most are bots that vanish and can hurt your reach. Ours come inside a package, from real people who follow you and like your posts: typically 2–3 likes per new follower."),
             ("What's a good first package?", "Starter Creator: $79.99 a month for real followers, likes and comments."),
             ("How do I know the likes are real?", "Look at who liked: real accounts have photos, posts and followers of their own."),
         ],
@@ -931,6 +933,8 @@ DATA = {
             ("callout", "Grow the real audience brands pay for: choose a package."),
         ],
         "faqs": [
+            ("How many views do you need to get paid on Instagram?", "There's no view count that switches payment on. Money on Instagram comes from brand deals, subscriptions and gifts, and for some creators from invite-only bonus programs with their own rules. Brands look at how real and engaged the audience is, not at the raw number."),
+            ("How much does Instagram pay for 100k views?", "Nothing on their own: there's no public rate per 1,000 or per 100k views, so any fixed number you see online is a guess. 100k views from a real audience can still lead to a paid partnership."),
             ("How much does Instagram pay per 1,000 views?", "There's no fixed rate. Most creators earn through brand deals, not views."),
             ("Do bought bot views help me earn?", "No. Brands check engagement, and bot views have none."),
         ],

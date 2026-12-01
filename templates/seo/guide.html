@@ -2,7 +2,7 @@
 {% block ga_page %}{"content_group": "rehber", "page_type": "guide", "guide": "{{ guide.slug }}"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title=guide.title description=guide.description og_type="article" %}{% endblock %}
 {% block schema %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"{{ guide.h1|escapejs }}","description":"{{ guide.description|escapejs }}","inLanguage":"tr-TR","author":{"@id":"{{ SITE_URL }}/#org"},"publisher":{"@id":"{{ SITE_URL }}/#org"},"mainEntityOfPage":"{{ canonical_url }}"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"{{ guide.h1|escapejs }}","description":"{{ guide.description|escapejs }}","inLanguage":"tr-TR","author":{"@type":"Person","name":"{{ author.name|escapejs }}","url":"{{ author.url }}","sameAs":["{{ author.url }}"]},"publisher":{"@id":"{{ SITE_URL }}/#org"},"mainEntityOfPage":"{{ canonical_url }}"}</script>
 {% if guide.faqs %}{% with faqs=guide.faqs %}{% include "partials/faq_schema.html" %}{% endwith %}{% endif %}
 {% endblock %}
 {% block content %}
@@ -11,6 +11,7 @@
     {% include "partials/breadcrumbs.html" %}
     <p class="eyebrow reveal">Rehber · {{ guide.minutes }} dk okuma</p>
     <h1 class="h1 reveal" style="max-width:1000px">{{ guide.h1 }}</h1>
+    {% include "partials/byline.html" %}
     <p class="lede reveal">{{ guide.lede }}</p>
   </div>
 </section>

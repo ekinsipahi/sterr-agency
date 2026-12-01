@@ -978,6 +978,7 @@ DATA = {
             ("callout", "Meer video views van echte mensen: kies een pakket."),
         ],
         "faqs": [
+            ("Hoe krijg je meer likes op TikTok?", "Met dezelfde dingen die meer views opleveren: een sterke eerste seconde, regelmatig posten en reageren op reacties. En hoe meer echte mensen u volgen, hoe meer likes elke nieuwe video krijgt, omdat zij uw video's echt bekijken."),
             ("Hoe lang moet een TikTok-video zijn?", "Lang genoeg voor één idee, kort genoeg om opnieuw te bekijken. Langer dan één minuut als u in Creator Rewards zit."),
             ("Helpen hashtags nog?", "Een paar relevante helpen mensen u te vinden; ze tellen minder dan kijktijd."),
         ],

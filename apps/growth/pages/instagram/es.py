@@ -135,7 +135,7 @@ DATA = {
             "dejar de seguir",
             "no drop",
         ],
-        "guide_speed": [
+        "guide_speed": ["ganar seguidores en instagram", 
             "seguidores instantáneos",
             "entrega instantánea",
             "entrega rápida",
@@ -623,6 +623,7 @@ DATA = {
             ("callout", "¿Quieres un crecimiento real? Elige tu paquete y míralo crecer día a día."),
         ],
         "faqs": [
+            ("¿Cómo ganar seguidores en Instagram?", "Publica con constancia, mantén el perfil claro y llega a personas reales interesadas en tu tema. Si no quieres esperar, el paquete Starter Creator trae normalmente 1.000–4.000 seguidores reales al mes, repartidos en 30 días, nunca de golpe."),
             ("¿Es segura la entrega por goteo?", "Solo si los seguidores son reales. Un goteo de bots es solo un daño más lento."),
             ("¿Podéis ir más rápido?", "No. Más rápido significaría bots."),
             ("¿Cuándo veré los primeros seguidores nuevos?", "Normalmente en los primeros días tras el pago."),
@@ -1016,6 +1017,7 @@ DATA = {
             ("callout", "Haz crecer el público real por el que pagan las marcas: elige un paquete."),
         ],
         "faqs": [
+            ("¿Cuánto paga Instagram por un millón de vistas?", "Por sí solas, nada: no existe una tarifa pública por cada 1.000 ni por un millón de vistas, así que cualquier cifra fija que veas en internet es una suposición. Un millón de vistas de un público real sí puede traer un acuerdo pagado con una marca."),
             ("¿Cuánto paga Instagram por cada 1.000 visualizaciones?", "No hay una tarifa fija. La mayoría de creadores gana con acuerdos con marcas, no con visualizaciones."),
             ("¿Las visualizaciones de bots compradas me ayudan a ganar?", "No. Las marcas revisan la interacción, y las visualizaciones de bots no tienen ninguna."),
         ],

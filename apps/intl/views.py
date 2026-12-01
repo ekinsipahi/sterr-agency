@@ -29,7 +29,6 @@ RATE_LIMIT, RATE_WINDOW = 5, 60 * 60
 
 # Our live projects, captions come from ui[<key>].
 WORK = [
-    {"key": "work_linksterr", "name": "linksterr.com", "url": "https://linksterr.com/", "img": "img/works/linksterr.webp"},
     {"key": "work_dt", "name": "dentaltourism.tr", "url": "https://dentaltourism.tr/", "img": "img/works/dentaltourism.webp"},
     {"key": "work_clinic", "name": "drdevrim.com", "url": "https://drdevrim.com/", "img": "img/works/drdevrim.webp"},
 ]

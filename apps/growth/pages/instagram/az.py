@@ -56,7 +56,7 @@ DATA = {
         "agency": ["instagram böyütmə agentliyi", "instagram agentliyi", "instagram idarəetmə agentliyi", "instagram reklam agentliyi",
                    "instagram izləyici agentliyi", "smm agentliyi", "reels", "kontent agentliyi"],
         "non_drop": ["düşməyən instagram izləyiciləri", "düşməyən izləyici", "qalıcı", "daimi", "izləməni dayandır", "düş"],
-        "guide_speed": ["ani instagram izləyici", "ani izləyici", "ani çatdırılma", "sürətli çatdırılma", "tədrici çatdırılma",
+        "guide_speed": ["instagram izləyici artırmaq", "ani instagram izləyici", "ani izləyici", "ani çatdırılma", "sürətli çatdırılma", "tədrici çatdırılma",
                         "drip feed", "gündəlik"],
         "guide_buy": ["instagram izləyici almaq olarmı", "izləyici almaq təhlükəsizdirmi", "ban ola", "qanunidirmi", "dəyərmi",
                       "müsbət və mənfi tərəflər", "iphone", "android", "neçə izləyici", "gizli hesab"],
@@ -515,6 +515,7 @@ DATA = {
             ("callout", "Real böyümə istəyirsiniz? Paketinizi seçin və onun gün-gün necə böyüdüyünü izləyin."),
         ],
         "faqs": [
+            ("Instagram izləyici artırmaq üçün nə etməli?", "Müntəzəm paylaşım edin, profili aydın saxlayın və mövzunuzla maraqlanan real insanlara çatın. Gözləmək istəmirsinizsə, Starter Creator paketi adətən ayda 1000–4000 real izləyici gətirir, hamısı birdən yox, 30 günə yayılaraq."),
             ("Drip feed çatdırılma təhlükəsizdirmi?", "Yalnız izləyicilər realdırsa. Botların drip feed ilə gəlməsi sadəcə daha yavaş zərərdir."),
             ("Daha tez çatdıra bilərsiniz?", "Xeyr. Daha tez olsa, bot deməkdir."),
             ("İlk yeni izləyiciləri nə vaxt görəcəyəm?", "Adətən ödənişdən sonrakı ilk günlərdə."),

@@ -59,7 +59,7 @@ DATA = {
                    "agenție de conținut"],
         "non_drop": ["urmăritori instagram care nu scad", "non drop", "urmăritori care nu pleacă", "care rămân", "permanent",
                      "unfollow", "scad"],
-        "guide_speed": ["urmăritori instagram instant", "livrarea instant", "livrare rapidă", "livrare treptată", "drip feed", "zilnic"],
+        "guide_speed": ["cum să crești urmăritorii pe instagram", "urmăritori instagram instant", "livrarea instant", "livrare rapidă", "livrare treptată", "drip feed", "zilnic"],
         "guide_buy": ["merită să cumperi urmăritori instagram", "poți cumpăra urmăritori instagram", "ban", "legal", "merită",
                       "avantaje și dezavantaje", "iphone", "android", "câți urmăritori", "cont privat", "fără ban"],
         "packages": [
@@ -513,6 +513,7 @@ DATA = {
             ("callout", "Vrei o creștere reală? Alege-ți pachetul și urmărește cum se construiește zi de zi."),
         ],
         "faqs": [
+            ("Cum să crești urmăritorii pe Instagram?", "Postează constant, ține profilul clar și ajunge la oameni reali interesați de subiectul tău. Dacă nu vrei să aștepți, pachetul Starter Creator aduce de obicei 1.000–4.000 de urmăritori reali pe lună, împărțiți pe 30 de zile, niciodată deodată."),
             ("Este sigură livrarea drip feed?", "Doar dacă urmăritorii sunt reali. Un drip feed de boți înseamnă doar o pagubă mai lentă."),
             ("Puteți livra mai repede?", "Nu. Mai repede ar însemna boți."),
             ("Când văd primii urmăritori noi?", "De obicei în primele zile după plată."),

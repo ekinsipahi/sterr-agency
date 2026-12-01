@@ -1,6 +1,6 @@
 {% extends "intl/base.html" %}
 {% block schema %}
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"{{ p.h1|escapejs }}","description":"{{ p.description|escapejs }}","inLanguage":"{{ L.code }}","author":{"@id":"{{ SITE_URL }}/#org"},"publisher":{"@id":"{{ SITE_URL }}/#org"},"mainEntityOfPage":"{{ canonical_url }}"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"{{ p.h1|escapejs }}","description":"{{ p.description|escapejs }}","inLanguage":"{{ L.code }}","author":{"@type":"Person","name":"{{ author.name|escapejs }}","url":"{{ author.url }}","sameAs":["{{ author.url }}"]},"publisher":{"@id":"{{ SITE_URL }}/#org"},"mainEntityOfPage":"{{ canonical_url }}"}</script>
 {% if faqs %}{% include "partials/faq_schema.html" %}{% endif %}
 {% endblock %}
 {% block content %}
@@ -8,6 +8,7 @@
   <div class="container">
     <p class="eyebrow reveal">{{ ui.eyebrow_guides }} · {{ p.minutes }} {{ ui.minutes }}</p>
     <h1 class="h1 reveal" style="max-width:1000px">{{ p.h1 }}</h1>
+    {% include "partials/byline.html" %}
     <p class="lede reveal">{{ p.lede }}</p>
   </div>
 </section>

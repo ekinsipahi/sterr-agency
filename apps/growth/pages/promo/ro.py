@@ -28,6 +28,7 @@ DATA = {
         "who_text": "Sterr Agency este o agenție de creștere a Sterr Technologies OÜ, o companie înregistrată în Estonia. Această pagină și pachetele de pe ea sunt publicate chiar de companie.",
         "who_rows": (
             ("Editor", "Sterr Technologies OÜ"),
+            ("Înființată", "2026"),
             ("Registru", "Registrul comerțului din Estonia · 17591465"),
             ("Adresă", "Tornimäe tn 5, 10145 Tallinn, Estonia"),
             ("Plată", "Stripe, abonament lunar"),

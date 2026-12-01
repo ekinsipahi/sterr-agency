@@ -61,7 +61,7 @@ DATA = {
                    "agence de contenu"],
         "non_drop": ["abonnés instagram qui ne partent pas", "abonnés qui restent", "non drop", "permanents",
                      "se désabonner", "perte d'abonnés"],
-        "guide_speed": ["abonnés instagram instantanés", "livraison instantanée", "livraison rapide",
+        "guide_speed": ["gagner des abonnés instagram", "abonnés instagram instantanés", "livraison instantanée", "livraison rapide",
                         "livraison progressive", "drip feed", "chaque jour"],
         "guide_buy": ["peut-on acheter des abonnés instagram", "banni", "légal", "vaut le coup",
                       "avantages et inconvénients", "iphone", "android", "combien d'abonnés", "compte privé",
@@ -522,6 +522,7 @@ DATA = {
             ("callout", "Vous voulez une croissance bien réelle ? Choisissez votre pack et regardez-la se construire jour après jour."),
         ],
         "faqs": [
+            ("Comment gagner des abonnés Instagram ?", "Publier régulièrement, garder un profil clair et toucher de vraies personnes intéressées par votre sujet. Si vous ne voulez pas attendre, le pack Starter Creator apporte en général 1 000 à 4 000 vrais abonnés par mois, répartis sur 30 jours, jamais d'un coup."),
             ("La livraison en drip feed est-elle sans risque ?", "Seulement si les abonnés sont réels. Un drip feed de bots, ce sont juste des dégâts plus lents."),
             ("Pouvez-vous aller plus vite ?", "Non. Plus vite, ce seraient des bots."),
             ("Quand verrai-je les premiers nouveaux abonnés ?", "Généralement dans les premiers jours après le paiement."),

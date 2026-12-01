@@ -29,6 +29,7 @@ DATA = {
         "who_text": "Sterr Agency, Estonya'da kayıtlı Sterr Technologies OÜ'nün işlettiği bir büyüme ajansıdır. Bu sayfayı ve üzerindeki paketleri şirketin kendisi yayınlar.",
         "who_rows": (
             ("Yayıncı", "Sterr Technologies OÜ"),
+            ("Kuruluş", "2026"),
             ("Sicil", "Estonya Ticaret Sicili · 17591465"),
             ("Adres", "Tornimäe tn 5, 10145 Tallinn, Estonya"),
             ("Ödeme", "Stripe, aylık abonelik"),
