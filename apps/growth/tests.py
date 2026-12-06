@@ -7,6 +7,7 @@ from unittest import mock
 
 import requests
 import stripe
+from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core import mail
 from django.core.management import call_command
@@ -418,6 +419,23 @@ class CheckoutTests(FreshCache, TestCase):
         self.assertEqual(subjects.count("Your campaign has started: Starter Creator for @brand on Instagram"), 1)
         self.assertEqual(sum("(ödendi)" in s for s in subjects), 1)
 
+    def test_success_page_confirms_an_earlier_paid_session(self):
+        user = self.signed_in()
+        sub = AgencySubscription.objects.create(user=user, email=user.email, handle="brand", location="Rome", plan="starter",
+                                                amount="79.99", stripe_checkout_session_id="cs_second")
+        data = {"id": "cs_first", "status": "complete", "payment_status": "paid", "subscription": "sub_1",
+                "client_reference_id": str(sub.pk),
+                "metadata": {"subscription_id": str(sub.pk), "platform": "instagram", "handle": "brand", "plan": "starter"},
+                "success_url": f"{settings.SITE_URL}{reverse('growth:success')}?lang=en&platform=instagram&sub={sub.pk}"}
+        session = SimpleNamespace(**{k: data[k] for k in ("id", "status", "payment_status", "subscription")},
+                                  to_dict=lambda: data)
+        url = f"{reverse('growth:success')}?lang=en&platform=instagram&sub={sub.pk}&session_id=cs_first"
+        with mock.patch("apps.growth.billing.retrieve_checkout", return_value=session), \
+             mock.patch("apps.growth.billing.retrieve_subscription", return_value=stripe_sub()):
+            self.assertIn("purchase-event", self.client.get(url).content.decode())
+        sub.refresh_from_db()
+        self.assertEqual(sub.status, "active")
+
     def test_billing_portal(self):
         user = self.signed_in()
         AgencySubscription.objects.create(user=user, email=user.email, handle="brand", location="Rome", amount="79.99",
@@ -550,6 +568,40 @@ class WebhookTests(TestCase):
         self.sub.refresh_from_db()
         self.assertEqual((self.sub.status, self.sub.stripe_subscription_id), ("pending", ""))
         self.assertFalse(mail.outbox)
+
+    def earlier_session(self, **extra):
+        meta = {"subscription_id": str(self.sub.pk), "platform": "instagram", "handle": "brand", "plan": "rising"}
+        return {"id": "cs_0", "mode": "subscription", "payment_status": "paid", "client_reference_id": str(self.sub.pk),
+                "subscription": "sub_1", "metadata": meta,
+                "success_url": f"{settings.SITE_URL}{reverse('growth:success')}?lang=de&platform=instagram&sub={self.sub.pk}"
+                               "&session_id={CHECKOUT_SESSION_ID}", **extra}
+
+    def test_paying_the_first_of_two_opened_checkouts_activates(self):
+        # 6 Dec 2026, #12: checkout opened twice, the first session paid; the stored id was the second one.
+        self.send("evt_inv", "invoice.paid", {"id": "in_1", "subscription": "sub_1", "billing_reason": "subscription_create"})
+        self.sub.refresh_from_db()
+        self.assertEqual(self.sub.status, "pending")             # the invoice alone does not know the package yet
+        self.send("evt_c0", "checkout.session.completed", self.earlier_session())
+        self.sub.refresh_from_db()
+        self.assertEqual((self.sub.status, self.sub.stripe_subscription_id), ("active", "sub_1"))
+        self.assertEqual(len(self.team("paketi (ödendi)")), 1)
+
+    def test_an_earlier_session_must_be_ours_in_every_detail(self):
+        growsterr = "https://growsterr.com/growth/success/?sub=%s" % self.sub.pk
+        for i, extra in enumerate(({"success_url": growsterr}, {"client_reference_id": "999"},
+                                   {"metadata": {"subscription_id": str(self.sub.pk), "platform": "instagram",
+                                                 "handle": "someone_else", "plan": "rising"}})):
+            self.send(f"evt_x{i}", "checkout.session.completed", self.earlier_session(**extra))
+        self.sub.refresh_from_db()
+        self.assertEqual((self.sub.status, self.sub.stripe_subscription_id), ("pending", ""))
+        self.assertFalse(mail.outbox)
+
+    def test_a_second_paid_session_does_not_rebind_an_active_package(self):
+        self.checkout()
+        self.send("evt_c2", "checkout.session.completed", self.earlier_session(id="cs_9", subscription="sub_2"),
+                  stripe_obj=stripe_sub(sub_id="sub_2"))
+        self.sub.refresh_from_db()
+        self.assertEqual(self.sub.stripe_subscription_id, "sub_1")
 
     def test_failed_payment_and_its_recovery_are_told_and_linksterr_is_asked_at_once(self):
         with mock.patch("apps.growth.linksterr.ping_soon") as ping:

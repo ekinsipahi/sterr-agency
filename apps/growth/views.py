@@ -387,13 +387,18 @@ def success(request):
     session_id = request.GET.get("session_id", "")
     if sub_id.isdigit() and request.user.is_authenticated:
         sub = AgencySubscription.objects.filter(pk=int(sub_id), user=request.user).first()
-    if sub is not None and session_id and billing.enabled() and session_id == sub.stripe_checkout_session_id:
+    ours = sub is not None and bool(session_id) and session_id == sub.stripe_checkout_session_id
+    if sub is not None and session_id and billing.enabled():
         try:
             session = billing.retrieve_checkout(session_id)
-            if session.status == "complete" and session.payment_status == "paid" and session.subscription:
+            if not ours and hasattr(session, "to_dict"):        # paid an earlier session (see _earlier_session_sub)
+                found = _earlier_session_sub(session.to_dict())
+                ours = found is not None and found.pk == sub.pk
+            if ours and session.status == "complete" and session.payment_status == "paid" and session.subscription:
                 sub = sync(billing.retrieve_subscription(session.subscription), sub.pk) or sub
         except Exception:
             logger.exception("Could not confirm checkout session")
+    if ours and billing.enabled():
         seen = request.session.get("growth_purchases", [])
         if sub.status == "active" and session_id not in seen:
             purchase = {
@@ -415,10 +420,37 @@ def success(request):
 
 # --- Stripe webhooks --------------------------------------------------------------
 
+def _earlier_session_sub(obj):
+    """The subscription an EARLIER Checkout session of ours was opened for, or None.
+
+    Opening checkout again stores the new session's id, but the first session stays payable. On 6 Dec 2026 (#12) the
+    customer paid the first one a minute after the second was opened: the payment matched no stored id and the
+    package stayed "pending". Other sites share this Stripe account AND this code, so a matching number alone is not
+    ours: the session must return to OUR success page and carry the same id, platform, handle and plan. A package
+    that is already tied to another Stripe subscription is not rebound (paid twice: the team refunds one)."""
+    if not isinstance(obj, dict):
+        return None
+    meta = obj.get("metadata") or {}
+    ref = str(meta.get("subscription_id") or "")
+    if not ref.isdigit() or str(obj.get("client_reference_id") or "") != ref:
+        return None
+    if not str(obj.get("success_url") or "").startswith(f"{settings.SITE_URL}{reverse('growth:success')}?"):
+        return None
+    sub = AgencySubscription.objects.filter(pk=int(ref), platform=meta.get("platform") or "-",
+                                            handle=meta.get("handle") or "-", plan=meta.get("plan") or "-").first()
+    if sub is not None and sub.stripe_subscription_id and sub.stripe_subscription_id != obj.get("subscription"):
+        logger.error("Subscription #%s already has %s; a second paid session brought %s", sub.pk,
+                     sub.stripe_subscription_id, obj.get("subscription"))
+        return None
+    return sub
+
+
 def _on_checkout(obj):
     # Other sites share this Stripe account and their events arrive here too: only a
     # Checkout session we created is ours.
     sub = AgencySubscription.objects.filter(stripe_checkout_session_id=obj.get("id") or "-").first()
+    if sub is None and obj.get("subscription"):
+        sub = _earlier_session_sub(obj)
     if sub is None or obj.get("mode") != "subscription" or obj.get("payment_status") != "paid" or not obj.get("subscription"):
         return
     sync(billing.retrieve_subscription(obj["subscription"]), sub.pk)
