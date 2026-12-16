@@ -41,7 +41,7 @@ DATA = {
         "comments": "Instagram Comments",
     },
     "keywords": {
-        "main": ["buy instagram followers", "buy followers on instagram", "instagram followers", "buy instagram followers online",
+        "main": ["instagram growth service", "organic instagram growth service", "instagram marketing service", "buy instagram followers", "buy followers on instagram", "instagram followers", "buy instagram followers online",
                  "purchase instagram followers", "best site to buy instagram followers", "best place to buy instagram followers",
                  "platform to buy instagram followers", "website", "likes", "comments", "agency package", "by country", "italian", "german", "2026", "viral"],
         "real": ["buy real instagram followers", "real active instagram followers", "active instagram followers",
@@ -247,6 +247,8 @@ DATA = {
             ("Your password", "Often asked for", "Never"),
         ],
         "body": [
+            ("h2", "An Instagram growth service, not a follower shop"),
+            ("p", "Most sites that sell followers are follower shops: a number, delivered in minutes, gone within a month. We are an Instagram growth service. Real people from our own network find your profile every day for a month and decide for themselves to follow, like and comment. That is what an organic Instagram growth service should be, and why businesses use our packages as their Instagram marketing service: one monthly price, no password, no bots."),
             ("h2", "The best place to buy Instagram followers sends people"),
             ("p", "Most sites that sell Instagram followers sell bots: thousands in an hour for a few dollars. If you want to buy Instagram followers online without hurting your account, only one thing matters: who is behind each follow. Our platform to buy Instagram followers sends real people from the location you choose, and nothing else."),
             ("h2", "What one month of Starter Creator brings"),

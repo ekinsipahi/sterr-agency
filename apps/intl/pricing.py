@@ -19,11 +19,13 @@ logger = logging.getLogger(__name__)
 
 FX_URL = "https://open.er-api.com/v6/latest/USD"
 MAX_AGE = timedelta(hours=24)
-TIER_MULTIPLIERS = (1, 1.8, 3)  # same ratios as the Turkish packages (50K / 90K / 150K+)
+# The three plans in USD (user decision, 2026-12-16): Spark / Momentum / Dominance. A market whose base
+# price (Market.usd_price) differs scales them; the English (USD) market shows them exactly.
+TIER_PRICES_USD = (749, 1499, 2499)
 
 # lang: (country, currency, usd_price). 900 USD for economically harder markets.
 DEFAULT_MARKETS = {
-    "en": ("International (US, UK, …)", "USD", 1000),
+    "en": ("International (US, UK, …)", "USD", 749),
     "de": ("Deutschland, Österreich, Schweiz", "EUR", 1000),
     "nl": ("Nederland, België", "EUR", 1000),
     "fr": ("France, Belgique", "EUR", 1000),
@@ -130,7 +132,11 @@ def price_for(lang):
     """Starting price and the three tiers for a language market, in local currency."""
     _, currency, usd = market(lang)
     rate = rates().get(currency, FALLBACK_RATES.get(currency, 1))
-    amounts = [nice_round(usd * m * rate) for m in TIER_MULTIPLIERS]
+    scale = usd / TIER_PRICES_USD[0]
+    if currency == "USD" and usd == TIER_PRICES_USD[0]:
+        amounts = list(TIER_PRICES_USD)   # $749, $1,499, $2,499 as set, not rounded
+    else:
+        amounts = [nice_round(p * scale * rate) for p in TIER_PRICES_USD]
     return {
         "currency": currency,
         "usd": usd,

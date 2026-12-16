@@ -6,6 +6,7 @@ from apps.core.languages import LANG_BY_CODE
 from apps.dental.languages import page_path as dental_path
 from apps.growth.content import FOLLOWERS_NAV, followers_menu
 from apps.intl.about import FOUNDER_INSTAGRAM
+from apps.intl.offers import path as offer_path
 from apps.intl.content import CLUSTER_KEYS, GUIDE_KEYS, SECTOR_KEYS, alternates, lang_links
 
 from .company import COMPANY
@@ -32,6 +33,7 @@ def site(request):
         "phone_tel": "+" + settings.WHATSAPP_NUMBER,
         "contact_email": settings.CONTACT_EMAIL,
         "dental_url": dental_path("tr", "hub"),
+        "website_url": offer_path("tr", "main"),
         "followers_nav": FOLLOWERS_NAV["tr"],
         "followers_menu": followers_menu("tr"),
         "GA4_ID": settings.GA4_ID,

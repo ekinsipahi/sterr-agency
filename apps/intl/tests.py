@@ -190,3 +190,31 @@ class LeadTests(TestCase):
         with mock.patch("apps.intl.pricing.requests.get", side_effect=OSError):
             self.assertFalse(refresh_rates(force=True))
         self.assertTrue(price_for("sv")["display"])
+
+
+class OfferTests(TestCase):
+    """The website + customer acquisition pages (apps.intl.offers)."""
+
+    def test_copy_is_clean_and_uses_its_keywords(self):
+        from . import offers
+        for code in offers.OFFER_LANGS:
+            with self.subTest(code=code):
+                self.assertEqual(offers.check(code, offers.lowest_price(code)), [])
+
+    def test_english_plans_are_749_1499_2499(self):
+        self.assertEqual(price_for("en")["tiers"], ["$749", "$1,499", "$2,499"])
+
+    def test_pages_render_with_prices_form_hreflang_and_nav(self):
+        from . import offers
+        en = self.client.get(offers.path("en", "main")).content.decode()
+        for snippet in ("$749", "$1,499", "$2,499", 'id="contact"', '"FAQPage"', '<link rel="canonical" href="https://sterragency.com/en/small-business-website-design/">',
+                        'hreflang="tr" href="https://sterragency.com/web-sitesi-yaptirma/"', ">Websites</a>"):
+            self.assertIn(snippet, en)
+        tr = self.client.get(offers.path("tr", "main")).content.decode()
+        for snippet in ('href="/basvuru/"', 'hreflang="en" href="https://sterragency.com/en/small-business-website-design/"', ">Web sitesi</a>"):
+            self.assertIn(snippet, tr)
+        for code in offers.OFFER_LANGS:
+            for key in offers.PAGE_KEYS:
+                self.assertEqual(self.client.get(offers.path(code, key)).status_code, 200)
+        sitemap = self.client.get("/sitemaps/website.xml").content.decode()
+        self.assertEqual(sitemap.count("<url>"), 8)

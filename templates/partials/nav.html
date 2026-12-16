@@ -6,6 +6,7 @@
     </a>
     <nav class="nav__links" aria-label="Ana menü">
       <a href="{{ u_services }}" {% if request.path == u_services %}aria-current="page"{% endif %}>Hizmetler</a>
+      <a href="{{ website_url }}" {% if request.path == website_url %}aria-current="page"{% endif %}>Web sitesi</a>
       <a href="{{ u_method }}" {% if request.path == u_method %}aria-current="page"{% endif %}>Yöntem</a>
       <a href="{{ u_sectors }}" {% if u_sectors in request.path %}aria-current="page"{% endif %}>Sektörler</a>
       <a href="{{ u_works }}" {% if u_works in request.path %}aria-current="page"{% endif %}>Çalışmalar</a>

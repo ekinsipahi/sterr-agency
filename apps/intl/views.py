@@ -34,6 +34,14 @@ WORK = [
 ]
 
 
+def _website(code):
+    """(url, label) of the website offer's main page in this language, or None."""
+    from . import offers
+    if code not in offers.OFFER_LANGS:
+        return None
+    return offers.path(code, "main"), offers.OFFERS[code]["pages"]["main"]["nav"]
+
+
 def _home(code):
     """Where the logo leads: the agency home, or, in a language whose agency pages are retired,
     that language's follower pages (which keep this shell)."""
@@ -73,6 +81,7 @@ def _base_context(code, key, form=None):
             "guides": page_path(code, "guides"),
             "about": page_path(code, "about"),
             "dental": dental_path(code, "hub"),
+            "website": _website(code),
             "clusters": [(data["clusters"][k], page_path(code, f"cluster:{k}")) for k in CLUSTER_KEYS],
             "sector_list": [(data["sectors"][k], page_path(code, f"sector:{k}")) for k in SECTOR_KEYS],
             "guide_list": [(data["guides"][k], page_path(code, f"guide:{k}")) for k in GUIDE_KEYS],
@@ -115,6 +124,29 @@ def _render(request, code, key, form=None, status=200):
 def root(request):
     """sterragency.com/: the English home (the Turkish one is /tr/)."""
     return _render(request, ROOT_LANG, "home")
+
+
+def offer(request, lang, key):
+    """The website + customer acquisition pages (apps.intl.offers), Turkish at the root, English under /en/."""
+    from apps.core.models import Package
+
+    from . import offers
+
+    price = offers.lowest_price(lang)
+    ou, p = offers.page(lang, key, price)
+    if lang == "tr":
+        ctx = {"base_template": "base.html", "packages": Package.objects.filter(is_active=True)}
+    else:
+        ctx = _base_context(lang, "home")
+        ctx["base_template"] = "intl/base.html"
+    ctx.update({
+        "code": lang, "current_lang": LANG_BY_CODE[lang], "offer_key": key, "ou": ou, "p": p, "faqs": p["faqs"],
+        "canonical_url": settings.SITE_URL + offers.path(lang, key),
+        "alternates": offers.alternates(key), "lang_links": offers.lang_links(key),
+        "others": [{"url": offers.path(lang, k), "p": offers.page(lang, k, price)[1]} for k in offers.PAGE_KEYS if k != key],
+        "og_locale": LANG_BY_CODE[lang].og_locale,
+    })
+    return render(request, "intl/offer.html", ctx)
 
 
 def intl_page(request, lang, first=None, second=None):

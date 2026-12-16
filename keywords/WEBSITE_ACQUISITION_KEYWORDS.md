@@ -64,3 +64,28 @@ difficulty of ranking organically (0–100).
 - Easiest to rank organically (low SD): "cheap small business website design" (SD 10), "small business website design
   near me" (SD 11), "typical website design cost" (SD 16), "client acquisition system" (SD 17).
 - Never write "SEO" on these pages (site rule). Talk about customers, leads, calls and forms instead.
+
+## Turkish (Ubersuggest, Turkey, 16 December 2026)
+| Keyword | Volume | CPC | SD | Page |
+|---|---|---|---|---|
+| web tasarım ajansı | 4,400 | 3.38 | 50 | /web-sitesi-yaptirma/ |
+| web sitesi fiyatları | 1,900 | 3.09 | 12 | /web-sitesi-fiyatlari/ |
+| kurumsal web sitesi | 720 | 3.98 | 9 | /web-sitesi-yaptirma/ |
+| web sitesi yaptırmak | 590 | 3.56 | 12 | /web-sitesi-yaptirma/ |
+| kurumsal web tasarım ajansı | 260 | 2.33 | 8 | /web-sitesi-yaptirma/ |
+| web sitesi yaptırmak istiyorum | 260 | 4.90 | 18 | /web-sitesi-yaptirma/ |
+| profesyonel web sitesi fiyatları | 210 | 2.84 | 9 | /web-sitesi-fiyatlari/ |
+| hazır web sitesi fiyatları | 170 | 3.14 | 30 | /web-sitesi-fiyatlari/ |
+| kurumsal web sitesi fiyatları | 110 | 2.61 | 22 | /web-sitesi-fiyatlari/ |
+| web sitesi fiyatları 2026 | 90 | 0.97 | 14 | /web-sitesi-fiyatlari/ |
+| yapay zekaya web sitesi yaptırmak | 30 | 2.42 | 30 | /yapay-zekaya-web-sitesi-yaptirmak/ |
+
+City variants ("izmir web tasarım ajansı" 480, "mersin …" 390) were left out on purpose: no city pages (pSEO risk).
+
+## Pages (apps/intl/offers, live after push)
+EN: /en/small-business-website-design/ · /en/lead-generation-website/ · /en/website-design-cost/ · /en/ai-website-builder-vs-agency/
+TR: /web-sitesi-yaptirma/ · /musteri-getiren-web-sitesi/ · /web-sitesi-fiyatlari/ · /yapay-zekaya-web-sitesi-yaptirmak/
+
+## Growth-service keywords added to the English Instagram follower page (/en/instagram-followers/)
+instagram marketing service 5,400 ($38.97, SD 24) · instagram growth service 590 ($13.86, SD 25) · best instagram growth service 390 ·
+organic instagram growth service 90. "instagram promotion" stays on /en/instagram-promotion/ so the two pages don't compete.

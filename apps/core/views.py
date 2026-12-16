@@ -134,6 +134,12 @@ def growth_sitemap_urls():
                    for route, code, page in creator_routes() if is_public(code)]
 
 
+def website_sitemap_urls():
+    """(path, priority, alternates) for the website + customer acquisition pages (apps.intl.offers)."""
+    from apps.intl import offers
+    return [("/" + route, "0.9" if key != "ai" else "0.7", offers.alternates(key)) for route, code, key in offers.routes()]
+
+
 def _url(site, path, prio, alts=None):
     links = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{site}{a}"/>' for c, a in alts or [])
     return f"<url><loc>{site}{path}</loc><priority>{prio}</priority>{links}</url>"
@@ -152,6 +158,7 @@ def _sections():
         "youtube-subscribers": lambda: [row for row in growth if row[3] == "youtube"],
         "creators": lambda: [row for row in growth if row[3] == "creators"],
         "promotion": lambda: [row for row in growth if row[3] == "promotion"],
+        "website": website_sitemap_urls,
     }
 
 
