@@ -34,14 +34,14 @@ GUIDES = [
     Guide(
         slug="dijital-pazarlama-ajansi-fiyatlari",
         title="Dijital Pazarlama Ajansı Fiyatları 2026 | Neye Göre Değişir?",
-        description="Dijital pazarlama ajansı fiyatları neye göre belirlenir? Aylık hizmet bedeli, reklam bütçesi ve gizli maliyetler. Sterr paketleri 50.000 ₺'den başlar.",
+        description="Dijital pazarlama ajansı fiyatları neye göre belirlenir? Aylık hizmet bedeli, reklam bütçesi ve gizli maliyetler. Sterr paketleri 38.499 ₺'den başlar.",
         h1="Dijital pazarlama ajansı fiyatları: 2026'da gerçekçi bütçe",
         lede="Ucuz ajans pahalıya patlar; pahalı ajans da her zaman iyi değildir. Fiyatı belirleyen unsurları ve kendi paket fiyatlarımızı şeffafça anlatıyoruz.",
         keywords=("dijital pazarlama ajansı fiyatları", "dijital ajans fiyatları", "dijital pazarlama fiyatları", "dijital pazarlama ajansı ücretleri"),
         minutes=5,
         faqs=(
             ("Reklam bütçesi ajans ücretine dahil mi?", "Hayır. Reklam bütçesi doğrudan Google ve Meta'ya ödenir; ajans ücreti yönetim, strateji ve içerik üretimini kapsar."),
-            ("Neden 50.000 ₺'den başlıyorsunuz?", "Çünkü tek bir kanalı değil; reklam, içerik ve funnel'ı birlikte kuruyoruz. Bu kapsamın altında müşteri getiren bir sistem kurmak gerçekçi değil."),
+            ("Neden 38.499 ₺'den başlıyorsunuz?", "Çünkü tek bir kanalı değil; reklam, içerik ve funnel'ı birlikte kuruyoruz. Bu kapsamın altında müşteri getiren bir sistem kurmak gerçekçi değil."),
         ),
     ),
     Guide(

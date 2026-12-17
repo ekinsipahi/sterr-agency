@@ -58,7 +58,7 @@ CLUSTERS = [
         descriptions=(
             "{loc} dijital pazarlama ajansı mı arıyorsunuz? Reklam ve içeriği tek sistemde birleştirip size müşteri getiriyoruz. Aylık rapor, net hedef.",
             "{city} için performans odaklı dijital pazarlama: Google & Meta reklam, içerik üretimi. Beğeni değil, satış ve randevu. Ön görüşme alın.",
-            "{loc} işletmenize müşteri getiren dijital pazarlama. Reklam + AI destekli içerik yayılımı. Paketler aylık 50.000 ₺'den.",
+            "{loc} işletmenize müşteri getiren dijital pazarlama. Reklam + AI destekli içerik yayılımı. Paketler aylık 38.499 ₺'den.",
         ),
         h1="{city} Dijital Pazarlama Ajansı",
         intros=(
@@ -76,7 +76,7 @@ CLUSTERS = [
         ),
         faqs=(
             ("{loc} dijital pazarlama ajansı ile çalışmak için ofisinize gelmem gerekiyor mu?", "Hayır. Türkiye'nin 81 ilinde uzaktan çalışıyoruz; strateji görüşmeleri online yapılır. İçerik çekimi gerektiğinde ekibimiz {city} dahil bulunduğunuz yere gelir."),
-            ("Dijital pazarlama ajansı fiyatları {loc} ne kadar?", "Paketlerimiz aylık 50.000 ₺'den başlar. Ödeme her ayın başında peşin alınır. Reklam bütçesi hizmet bedelinden ayrıdır."),
+            ("Dijital pazarlama ajansı fiyatları {loc} ne kadar?", "Paketlerimiz aylık 38.499 ₺'den başlar. Ödeme her ayın başında peşin alınır. Reklam bütçesi hizmet bedelinden ayrıdır."),
             ("Ne kadar sürede sonuç alırım?", "Reklam kanalında ilk nitelikli talepler genellikle ilk haftalarda gelir. Marka yayılımı ise 3–6 ay içinde birikerek büyür; bu yüzden ikisini birlikte kurgularız."),
             ("Hangi sektörlerle çalışıyorsunuz?", "Özel ders öğretmenlerinden e-ticaret markalarına, kliniklerden profesyonel hizmetlere kadar talebin ölçülebildiği her sektörle çalışıyoruz."),
         ),
@@ -106,7 +106,7 @@ CLUSTERS = [
         descriptions=(
             "{loc} sosyal medya ajansı arıyorsanız: beğeni değil müşteri getiren içerik + reklam sistemi kuruyoruz. İçerik ekibimiz size gelir. Ön görüşme alın.",
             "{city} sosyal medya ajansı Sterr: Instagram, TikTok ve Meta reklamlarını satışa bağlayan strateji. Aylık rapor, net hedef, 81 ilde hizmet.",
-            "{city} için sosyal medya yönetimi, içerik prodüksiyonu ve reklam. Takipçi toplamıyoruz; size talep getiriyoruz. Paketler 50.000 ₺'den.",
+            "{city} için sosyal medya yönetimi, içerik prodüksiyonu ve reklam. Takipçi toplamıyoruz; size talep getiriyoruz. Paketler 38.499 ₺'den.",
         ),
         h1="{city} Sosyal Medya Ajansı",
         intros=(
@@ -124,7 +124,7 @@ CLUSTERS = [
             ("Aylık rapor", "Erişim değil; kaç mesaj, kaç randevu, kaç satış geldiğini gösteren rapor."),
         ),
         faqs=(
-            ("{loc} sosyal medya ajansı fiyatları ne kadar?", "Sosyal medya dahil paketlerimiz aylık 50.000 ₺'den başlar. İçerik prodüksiyonu, reklam yönetimi ve raporlama pakete dahildir; reklam bütçesi ayrıca planlanır."),
+            ("{loc} sosyal medya ajansı fiyatları ne kadar?", "Sosyal medya dahil paketlerimiz aylık 38.499 ₺'den başlar. İçerik prodüksiyonu, reklam yönetimi ve raporlama pakete dahildir; reklam bütçesi ayrıca planlanır."),
             ("İçerik çekimi için {city} işletmeme gelir misiniz?", "Evet. İçeriğiniz yoksa özel içerik ekibimiz Türkiye'nin 81 ilinde yerinde çekim planlar."),
             ("Hangi platformları yönetiyorsunuz?", "Instagram, Facebook, TikTok, YouTube ve LinkedIn. Sektörünüze göre en çok müşteri getiren kanala odaklanırız."),
             ("Sözleşme süresi ne kadar?", "Aylık abonelik modeliyle çalışıyoruz: ödeme her ayın başında peşin alınır, sonuçlar her ay raporlanır."),
@@ -174,7 +174,7 @@ CLUSTERS = [
             ("{loc} sosyal medya yönetimi hizmetine neler dahil?", "İçerik planı, prodüksiyon, paylaşım, DM/yorum yönetimi, reklam kurulumu ve aylık rapor. Paket seviyesine göre içerik adedi ve kanal sayısı değişir."),
             ("Hesaplarımın erişimi bende kalır mı?", "Evet. Tüm hesaplar ve reklam hesapları sizin mülkiyetinizde kalır; biz yetkili kullanıcı olarak çalışırız."),
             ("Paylaşımları onaylayabilir miyim?", "Evet. Aylık içerik planı yayından önce onayınıza sunulur."),
-            ("Fiyatlar nasıl belirleniyor?", "Paketlerimiz aylık 50.000 ₺'den başlar; kanal sayısı, içerik hacmi ve reklam kapsamına göre üç seviye sunuyoruz."),
+            ("Fiyatlar nasıl belirleniyor?", "Paketlerimiz aylık 38.499 ₺'den başlar; kanal sayısı, içerik hacmi ve reklam kapsamına göre üç seviye sunuyoruz."),
         ),
         pricing_heading="{city} sosyal medya yönetimi fiyatları",
         related_guides=("sosyal-medya-ajansi-nedir", "sosyal-medya-ajansi-fiyatlari"),
@@ -200,7 +200,7 @@ CLUSTERS = [
         descriptions=(
             "{loc} dijital pazarlama uzmanı mı arıyorsunuz? Tek bir uzman maaşına reklam, içerik ve strateji uzmanlarından oluşan bir ekip. Ön görüşme alın.",
             "{city} için dijital pazarlama uzmanları: reklam, sosyal medya ve içerik ekibi tek pakette. İşe alım yükü yok, sonuç odaklı sistem var.",
-            "{loc}ki işletmenize kıdemli dijital pazarlama uzmanları. Google, Meta ve içerik — aylık rapor, net hedef. Paketler 50.000 ₺'den.",
+            "{loc}ki işletmenize kıdemli dijital pazarlama uzmanları. Google, Meta ve içerik — aylık rapor, net hedef. Paketler 38.499 ₺'den.",
         ),
         h1="{city} Dijital Pazarlama Uzmanı",
         intros=(
@@ -220,7 +220,7 @@ CLUSTERS = [
             ("{loc} dijital pazarlama uzmanı işe almak yerine neden ajans?", "Tek uzman maaşı ve yan maliyetleriyle kıyaslandığında, aynı bütçeyle farklı alanlarda uzmanlaşmış bir ekibe ve kurumsal araçlara erişirsiniz."),
             ("Uzmanlarınızla doğrudan iletişim kurabilir miyim?", "Evet. Size atanan proje sorumlusu ve WhatsApp hattı üzerinden doğrudan iletişim kurarsınız."),
             ("Hangi araçları kullanıyorsunuz?", "Google Ads, Meta Business, GA4 ve kendi AI içerik altyapımız."),
-            ("Ücretlendirme nasıl?", "Aylık abonelik: paketler 50.000 ₺'den başlar, ödeme her ayın başında peşin alınır."),
+            ("Ücretlendirme nasıl?", "Aylık abonelik: paketler 38.499 ₺'den başlar, ödeme her ayın başında peşin alınır."),
         ),
         pricing_heading="{city} dijital pazarlama uzmanı maliyeti",
         related_guides=("dijital-pazarlama-uzmani-nedir",),

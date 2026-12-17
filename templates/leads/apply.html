@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "basvuru", "page_type": "lead_form"}{% endblock %}
 {% load humanize %}
-{% block meta %}{% include "partials/meta.html" with title="Başvuru | Sterr Agency ile Çalışın" description="2 dakikalık başvuru formunu doldurun; işletmenizi inceleyip 24 saat içinde size özel bir yol haritasıyla dönüş yapalım. Paketler aylık 50.000 ₺'den." %}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title="Başvuru | Sterr Agency ile Çalışın" description="2 dakikalık başvuru formunu doldurun; işletmenizi inceleyip 24 saat içinde size özel bir yol haritasıyla dönüş yapalım. Paketler aylık 38.499 ₺'den." %}{% endblock %}
 {% block content %}
 <section class="page-hero" style="padding-bottom:0">
   <div class="container apply">
@@ -48,7 +48,7 @@
         <p class="fstep__label">Adım 3 / 5</p>
         <h3>Aylık pazarlama yatırımı için ayırabileceğiniz bütçe?</h3>
         {% include "leads/_radios.html" with field=form.budget %}
-        <p class="hint hint--warn" data-budget-warn hidden>Paketlerimiz aylık 50.000 ₺'den başlıyor. Yine de başvurabilirsiniz; size en doğru yolu önermekten memnuniyet duyarız.</p>
+        <p class="hint hint--warn" data-budget-warn hidden>Paketlerimiz aylık 38.499 ₺'den başlıyor. Yine de başvurabilirsiniz; size en doğru yolu önermekten memnuniyet duyarız.</p>
         <div class="form-nav"><button class="btn btn--ghost btn--sm" data-prev>Geri</button><button class="btn btn--signal btn--sm" data-next>Devam {% include "partials/icons/arrow.svg" %}</button></div>
       </div>
 

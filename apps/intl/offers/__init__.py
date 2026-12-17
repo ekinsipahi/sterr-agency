@@ -50,7 +50,7 @@ def lowest_price(code):
     if code == "tr":
         from apps.core.models import Package
         low = Package.objects.filter(is_active=True).order_by("price").values_list("price", flat=True).first()
-        return f"{low:,}".replace(",", ".") + " ₺" if low else "50.000 ₺"   # the /paketler/ starting price
+        return f"{low:,}".replace(",", ".") + " ₺" if low else "38.499 ₺"   # the /paketler/ starting price
     from apps.intl.pricing import price_for
     return price_for(code)["display"]
 
