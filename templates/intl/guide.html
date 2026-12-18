@@ -28,7 +28,7 @@
       {% elif kind == "ol" %}<ol>{% for i in block.1 %}<li>{{ i }}</li>{% endfor %}</ol>
       {% elif kind == "callout" %}<div class="callout">{{ block.1 }}</div>
       {% elif kind == "table" %}<div class="table-wrap"><table>{% for row in block.1 %}<tr>{% for cell in row %}{% if forloop.parentloop.first %}<th>{{ cell }}</th>{% else %}<td>{{ cell }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</table></div>
-      {% elif kind == "pricing" %}<div class="table-wrap"><table>{% for name, tagline, features, amount in tiers %}<tr><td><strong>{{ name }}</strong></td><td>{% if forloop.last %}{{ ui.pricing_from }} {% endif %}{{ amount }} / {{ ui.pricing_month }}</td><td>{{ tagline }}</td></tr>{% endfor %}</table></div>
+      {% elif kind == "pricing" %}<div class="table-wrap"><table>{% for name, tagline, features, amount, key in tiers %}<tr><td><strong>{{ name }}</strong></td><td>{% if forloop.last %}{{ ui.pricing_from }} {% endif %}{{ amount }} / {{ ui.pricing_month }}</td><td>{{ tagline }}</td></tr>{% endfor %}</table></div>
       {% endif %}{% endwith %}{% endfor %}
       {% if faqs %}<h2>{{ ui.faq_title }}</h2>{% for q, a in faqs %}<h3>{{ q }}</h3><p>{{ a }}</p>{% endfor %}{% endif %}
     </article>

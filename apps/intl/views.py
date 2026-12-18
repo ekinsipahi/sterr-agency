@@ -1,3 +1,4 @@
+import logging
 from urllib.parse import quote
 
 from django.conf import settings
@@ -20,12 +21,15 @@ from apps.leads.views import _client_ip
 from .about import FOUNDER_INSTAGRAM
 from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, fill, is_active,
                       lang_links, page_path, resolve)
+from .checkout import TIER_KEYS, enabled as checkout_enabled
 from .forms import IntlLeadForm
+from .offers import AI as OFFER_AI
 from .hubs import HUBS
 from .notifications import notify_intl_lead
 from .pricing import price_for
 
 RATE_LIMIT, RATE_WINDOW = 5, 60 * 60
+logger = logging.getLogger(__name__)
 
 # Our live projects, captions come from ui[<key>].
 WORK = [
@@ -86,7 +90,9 @@ def _base_context(code, key, form=None):
             "sector_list": [(data["sectors"][k], page_path(code, f"sector:{k}")) for k in SECTOR_KEYS],
             "guide_list": [(data["guides"][k], page_path(code, f"guide:{k}")) for k in GUIDE_KEYS],
         },
-        "tiers": [(n, t, f, amount) for (n, t, f), amount in zip(ui["tiers"], price["tiers"])],
+        "tiers": [(n, t, f, amount, key) for (n, t, f), amount, key in zip(ui["tiers"], price["tiers"], TIER_KEYS)],
+        "checkout": checkout_enabled(code),   # 'Start now' buttons that open Stripe (English plans)
+        "ai": OFFER_AI.get(code) if is_active(code) else None,   # 'Google & AI visibility' above the plans
         "work": WORK,
         "followers_nav": FOLLOWERS_NAV.get(code, ""),
         "followers_menu": followers_menu(code),
@@ -135,7 +141,7 @@ def offer(request, lang, key):
     price = offers.lowest_price(lang)
     ou, p = offers.page(lang, key, price)
     if lang == "tr":
-        ctx = {"base_template": "base.html", "packages": Package.objects.filter(is_active=True)}
+        ctx = {"base_template": "base.html", "packages": Package.objects.filter(is_active=True), "ai": offers.AI["tr"]}
     else:
         ctx = _base_context(lang, "home")
         ctx["base_template"] = "intl/base.html"
@@ -164,6 +170,27 @@ def intl_page(request, lang, first=None, second=None):
         query = request.META.get("QUERY_STRING", "")
         return HttpResponsePermanentRedirect(page_path(DEFAULT, key) + (f"?{query}" if query else ""))
     return _render(request, lang, key)
+
+
+@require_POST
+def checkout(request):
+    """'Start now' on a website plan: straight to Stripe Checkout (apps.intl.checkout)."""
+    from . import checkout as plans
+
+    back = request.POST.get("back", "/")
+    if not back.startswith("/") or back.startswith("//"):
+        back = "/"
+    key, currency = request.POST.get("plan", ""), request.POST.get("currency", "usd")
+    if not plans.enabled("en") or plans.price(key, currency) is None:
+        return redirect(f"{back}#contact")
+    try:
+        url = plans.create_session(key, currency, back, request.POST.get("source_page", ""))
+    except Exception:
+        logger.exception("Stripe checkout failed for plan %s", key)
+        return redirect(f"{back}#contact")
+    response = redirect(url)
+    response.status_code = 303
+    return response
 
 
 @require_POST

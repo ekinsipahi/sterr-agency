@@ -67,6 +67,7 @@
 </section>
 
 {% if code == "tr" %}
+{% include "intl/_ai.html" %}
 <section class="section section--line" id="paketler">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">Paketler</p><h2 class="h2">Aylık paketler, <span class="serif">site dahil.</span></h2></div>
@@ -81,6 +82,7 @@
 </section>
 {% else %}
 {% if p.plan %}
+{% include "intl/_ai.html" %}
 <section class="section section--line" id="pricing">
   <div class="container container--narrow">
     <div class="plan plan--featured reveal">
@@ -89,7 +91,10 @@
       <div class="plan__price"><span class="plan__amount">{{ p.plan.price|money:money_plan }}</span><span class="plan__per"> / {{ p.plan.per }}</span></div>
       <ul class="check mt-s">{% for t in p.plan.items %}<li>{% include "partials/icons/check.svg" %}<span>{{ t }}</span></li>{% endfor %}</ul>
       <p class="muted mt-s" style="font-size:13.5px">{{ p.plan.note }}</p>
-      <a class="btn btn--signal btn--lg mt-s" href="#contact">{{ p.plan.cta }} {% include "partials/icons/arrow.svg" %}</a>
+      {% if checkout %}<form method="post" action="{% url 'intl:checkout' %}" class="mt-s">{% csrf_token %}<input type="hidden" name="plan" value="trades"><input type="hidden" name="currency" value="gbp" id="cur-input"><input type="hidden" name="back" value="{{ request.path }}"><input type="hidden" name="source_page" value="{{ request.path }}">
+        <button class="btn btn--signal btn--lg" type="submit">Start now {% include "partials/icons/arrow.svg" %}</button></form>
+      <a class="link-arrow mt-s" href="#contact" style="display:inline-block;font-size:14px">or ask for a proposal</a>
+      {% else %}<a class="btn btn--signal btn--lg mt-s" href="#contact">{{ p.plan.cta }} {% include "partials/icons/arrow.svg" %}</a>{% endif %}
     </div>
   </div>
 </section>
@@ -103,7 +108,7 @@
   </div>
 </section>
 <style>.cur{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:999px;margin:6px 0 14px}.cur button{border:0;border-radius:999px;padding:8px 14px;font:inherit;font-size:14px;font-weight:600;background:transparent;color:inherit;cursor:pointer}.cur button[aria-pressed=true]{background:var(--signal);color:#0a0a09}</style>
-<script>{const bs=document.querySelectorAll('[data-cur]');const set=c=>{document.querySelectorAll('.px').forEach(e=>{e.textContent=c==='usd'?e.dataset.usd:e.dataset.gbp});bs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cur===c)));try{localStorage.setItem('sterr-cur',c)}catch(e){}};bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.cur)));let c='gbp';try{c=localStorage.getItem('sterr-cur')||c}catch(e){}set(c)}</script>
+<script>{const bs=document.querySelectorAll('[data-cur]');const set=c=>{document.querySelectorAll('.px').forEach(e=>{e.textContent=c==='usd'?e.dataset.usd:e.dataset.gbp});bs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.cur===c)));const ci=document.getElementById('cur-input');if(ci)ci.value=c;try{localStorage.setItem('sterr-cur',c)}catch(e){}};bs.forEach(b=>b.addEventListener('click',()=>set(b.dataset.cur)));let c='gbp';try{c=localStorage.getItem('sterr-cur')||c}catch(e){}set(c)}</script>
 {% else %}{% include "intl/_faq.html" %}{% endif %}
 {% endif %}
 

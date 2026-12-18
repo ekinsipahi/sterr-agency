@@ -1,5 +1,5 @@
 <div class="pricing">
-  {% for name, tagline, features, amount in tiers %}
+  {% for name, tagline, features, amount, key in tiers %}
   <article class="plan{% if forloop.counter == 2 %} plan--featured{% endif %} reveal">
     {% if forloop.counter == 2 %}<span class="plan__badge">{{ ui.pricing_popular }}</span>{% endif %}
     <h3 class="plan__name">{{ name }}</h3>
@@ -10,7 +10,10 @@
     </div>
     <p class="plan__ideal"></p>
     <ul>{% for f in features %}<li>{% include "partials/icons/check.svg" %}<span>{{ f }}</span></li>{% endfor %}</ul>
-    <a class="btn {% if forloop.counter == 2 %}btn--signal{% else %}btn--ghost{% endif %} btn--block" href="#contact">{{ ui.nav_cta }} {% include "partials/icons/arrow.svg" %}</a>
+    {% if checkout %}<form method="post" action="{% url 'intl:checkout' %}">{% csrf_token %}<input type="hidden" name="plan" value="{{ key }}"><input type="hidden" name="currency" value="usd"><input type="hidden" name="back" value="{{ request.path }}"><input type="hidden" name="source_page" value="{{ request.path }}">
+      <button class="btn {% if forloop.counter == 2 %}btn--signal{% else %}btn--ghost{% endif %} btn--block" type="submit">Start now {% include "partials/icons/arrow.svg" %}</button></form>
+    <a class="link-arrow mt-s" href="#contact" style="display:inline-block;font-size:14px">or ask for a proposal</a>
+    {% else %}<a class="btn {% if forloop.counter == 2 %}btn--signal{% else %}btn--ghost{% endif %} btn--block" href="#contact">{{ ui.nav_cta }} {% include "partials/icons/arrow.svg" %}</a>{% endif %}
   </article>
   {% endfor %}
 </div>

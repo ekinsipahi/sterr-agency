@@ -27,6 +27,32 @@ TITLE_MAX, DESCRIPTION_MAX = 68, 165
 
 OFFERS = {code: import_module(f"apps.intl.offers.{code}").DATA for code in OFFER_LANGS}
 
+# "Google & AI visibility", shown right above the plans (user decision, 2026-12-19). Never the word SEO.
+AI = {
+    "en": {
+        "eyebrow": "Google & AI visibility",
+        "title": ("Found on Google Maps. ", "Recommended by AI."),
+        "text": "People don't only search any more: they ask ChatGPT, Google's AI and Maps for a business they can trust. Every plan makes your business easy to find there, and easy to recommend.",
+        "points": (
+            ("Google Maps", "A complete Business Profile with photos, services and reviews that match your website."),
+            ("AI answers", "Clear pages on what you do and where, so assistants like ChatGPT and Google's AI can understand you and suggest you."),
+            ("Reviews", "A simple way to ask happy customers for a review, so your proof keeps growing."),
+            ("One identity everywhere", "The same name, address and phone on every listing, so Google and AI tools are sure it's you."),
+        ),
+    },
+    "tr": {
+        "eyebrow": "Google ve yapay zeka görünürlüğü",
+        "title": ("Google Haritalar'da bulunun. ", "Yapay zeka sizi önersin."),
+        "text": "İnsanlar artık sadece arama yapmıyor; güvenebilecekleri bir işletmeyi ChatGPT'ye, Google'ın yapay zekasına ve Haritalar'a soruyor. Her pakette işletmenizi orada kolay bulunan ve kolay önerilen hale getiriyoruz.",
+        "points": (
+            ("Google Haritalar", "Fotoğrafları, hizmetleri ve sitenizle uyumlu yorumlarıyla eksiksiz bir işletme profili."),
+            ("Yapay zeka cevapları", "Ne yaptığınızı ve nerede olduğunuzu anlatan net sayfalar; ChatGPT ve Google'ın yapay zekası sizi anlayıp önerebilsin."),
+            ("Yorumlar", "Memnun müşterilerden kolayca yorum istemenin bir yolu; kanıtınız sürekli büyür."),
+            ("Her yerde aynı kimlik", "Her listede aynı ad, adres ve telefon; Google ve yapay zeka araçları sizden emin olsun."),
+        ),
+    },
+}
+
 
 def keys(code):
     return PAGE_KEYS + EXTRA_KEYS.get(code, ())

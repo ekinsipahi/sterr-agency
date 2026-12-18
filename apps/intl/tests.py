@@ -222,3 +222,52 @@ class OfferTests(TestCase):
         self.assertIn('<span class="px" data-gbp="£599" data-usd="$749">£599</span>', trades)
         self.assertIn('data-cur="usd"', trades)
         self.assertNotIn('hreflang="tr"', trades.split("</head>")[0].replace('hreflang="tr" href="https://sterragency.com/tr/"', ""))
+
+
+class CheckoutTests(TestCase):
+    """'Start now' on the website plans: straight to Stripe (apps.intl.checkout)."""
+
+    @override_settings(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x")
+    def test_start_now_opens_stripe_with_the_plan_price(self):
+        from types import SimpleNamespace
+        with mock.patch("apps.growth.billing._client") as client:
+            create = client.return_value.v1.checkout.sessions.create
+            create.return_value = SimpleNamespace(url="https://checkout.stripe.com/x")
+            r = self.client.post("/intl/checkout/", {"plan": "momentum", "currency": "usd", "back": "/en/website-design-cost/"})
+            self.assertEqual((r.status_code, r["Location"]), (303, "https://checkout.stripe.com/x"))
+            item = create.call_args.kwargs["params"]["line_items"][0]["price_data"]
+            self.assertEqual((item["currency"], item["unit_amount"], item["recurring"]["interval"]), ("usd", 149900, "month"))
+            self.client.post("/intl/checkout/", {"plan": "trades", "currency": "gbp", "back": "/en/websites-for-plumbers-and-electricians/"})
+            params = create.call_args.kwargs["params"]
+            self.assertEqual((params["line_items"][0]["price_data"]["currency"], params["line_items"][0]["price_data"]["unit_amount"]), ("gbp", 59900))
+            self.assertEqual(params["metadata"]["app"], "sterr-agency-plan")
+            r = self.client.post("/intl/checkout/", {"plan": "spark", "currency": "gbp", "back": "/en/website-design-cost/"})
+            self.assertEqual(r["Location"], "/en/website-design-cost/#contact")   # no pound price for Spark
+            self.client.post("/intl/checkout/", {"plan": "spark", "currency": "usd", "back": "https://evil.example/"})
+            self.assertTrue(create.call_args.kwargs["params"]["cancel_url"].startswith("https://sterragency.com/#"))   # never off-site
+
+    def test_buttons_only_when_payments_are_on(self):
+        with override_settings(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x"):
+            self.assertIn('name="plan" value="spark"', self.client.get("/").content.decode())
+        with override_settings(GROWTH_PAYMENTS=False):
+            self.assertNotIn('name="plan" value="spark"', self.client.get("/").content.decode())
+
+    @override_settings(LEAD_NOTIFY_EMAILS=["owner@example.com"], EMAIL_BACKEND="django.core.mail.backends.locmem.EmailBackend")
+    def test_a_paid_plan_becomes_a_lead_and_tells_the_team(self):
+        from apps.growth.views import _on_checkout
+        _on_checkout({"id": "cs_1", "mode": "subscription", "payment_status": "paid", "subscription": "sub_x",
+                      "metadata": {"app": "sterr-agency-plan", "plan": "trades", "currency": "gbp", "source_page": "/en/x/"},
+                      "customer_details": {"name": "Sam", "email": "sam@example.com", "phone": "+447700900123", "address": {"country": "GB"}},
+                      "custom_fields": [{"key": "business", "text": {"value": "EC Electrical"}}]})
+        lead = IntlLead.objects.get()
+        self.assertEqual((lead.company, lead.quoted_price, lead.country), ("EC Electrical", "£599", "GB"))
+        self.assertIn("sub_x", lead.message)
+        self.assertEqual(len(mail.outbox), 1)
+
+    def test_ai_visibility_sits_right_above_the_plans(self):
+        home = self.client.get("/").content.decode()
+        self.assertLess(home.index('id="ai-visibility"'), home.index('id="pricing"'))
+        tr = self.client.get("/web-sitesi-yaptirma/").content.decode()
+        self.assertLess(tr.index('id="ai-visibility"'), tr.index('id="paketler"'))
+        for html in (home, tr):
+            self.assertIsNone(re.search(r"\bSEO\b", re.sub(r"<[^>]+>", " ", html)))

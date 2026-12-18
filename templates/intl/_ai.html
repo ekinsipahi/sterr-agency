@@ -1,0 +1,6 @@
+{% if ai %}<section class="section section--line" id="ai-visibility">
+  <div class="container">
+    <div class="section-head reveal"><p class="eyebrow">{{ ai.eyebrow }}</p><h2 class="h2">{{ ai.title.0 }}<span class="serif">{{ ai.title.1 }}</span></h2><p class="lede">{{ ai.text }}</p></div>
+    <div class="grid grid-2">{% for t, x in ai.points %}<div class="card reveal"><h3 class="h3">{{ t }}</h3><p>{{ x }}</p></div>{% endfor %}</div>
+  </div>
+</section>{% endif %}

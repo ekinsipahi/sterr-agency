@@ -446,6 +446,11 @@ def _earlier_session_sub(obj):
 
 
 def _on_checkout(obj):
+    # A website + customer acquisition plan bought on the agency pages (apps.intl.checkout).
+    from apps.intl.checkout import APP as PLAN_APP, on_paid
+    if (obj.get("metadata") or {}).get("app") == PLAN_APP:
+        on_paid(obj)
+        return
     # Other sites share this Stripe account and their events arrive here too: only a
     # Checkout session we created is ours.
     sub = AgencySubscription.objects.filter(stripe_checkout_session_id=obj.get("id") or "-").first()
