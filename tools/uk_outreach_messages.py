@@ -1,6 +1,10 @@
 """A personal WhatsApp message for every business in a lead list from uk_no_website_leads.py.
 
     .venv/bin/python tools/uk_outreach_messages.py leads/uk_no_website_2026-12-18.csv
+    .venv/bin/python tools/uk_outreach_messages.py leads/... --again     # rebuild a list already sent
+
+Everyone in a new list is written to leads/contacted.csv; later lists skip those phone numbers, so nobody
+is messaged twice.
 
 Writes <list>_messages.csv next to it: the message, and for mobiles a wa.me link that opens WhatsApp with
 the message already typed. The offer: £599 a month for website + agency service + customer acquisition;
@@ -35,7 +39,7 @@ def proof(reviews, rating):
         return f"{reviews} reviews and {shown}, great work!"
     if reviews >= 10:
         return f"{reviews} reviews, great work!"
-    return "your Google profile looks good."
+    return "your profile looks good."
 
 
 def message(row, i):
@@ -45,21 +49,48 @@ def message(row, i):
     rating = row["rating"].rstrip("0").rstrip(".") if row["rating"] else ""
     opener = OPENERS[i % len(OPENERS)].format(name=name)
     return (
-        f"{opener}: {proof(reviews, rating)} But there's no website, so people in {row['city']} who find you there "
-        f"have nowhere to click, and some of them call the next {word}.\n\n"
-        "We're Sterr Agency. For £599 a month you get more than a website: we build your site, run your marketing "
-        "as your agency and run a customer acquisition programme that sends local jobs your way. We bring you "
-        "customers. If nobody calls in the first 90 days, you get your money back and the website stays yours as a gift. "
-        "It's that simple.\n\n"
-        "Everything is above board: we're Sterr Technologies OÜ, registered in Estonia and run from inside the EU, "
-        f"and payments go through Stripe.\n\nShall we get started together? Here's how it works: {PAGE}\n\n"
-        "(If you're not interested, just reply \"no thanks\" and I won't message again.)"
+        f"{opener}: {proof(reviews, rating)}\n\n"
+        f"But there's no website, so people in {row['city']} who find you can't see more, and more and more of them "
+        f"now ask ChatGPT or Google's AI for \"a good {word} near me\". If you're not properly online, you're not the one it suggests.\n\n"
+        "We're Sterr Agency. For £599 a month we build your website, run your marketing as your agency and run a "
+        "customer acquisition programme. We'll make you stand out more on Google Maps and in AI answers like ChatGPT, "
+        "and bring you more people. "
+        "We bring you customers: if nobody calls in the first 90 days, you get your money back and keep the website as a gift.\n\n"
+        "We're Sterr Technologies OÜ, a registered EU company (Estonia), and payments go through Stripe. "
+        f"Shall we start together? {PAGE}\n\n"
+        "(Not interested? Just reply \"no thanks\" and I won't message again.)"
     )
 
 
-def main(path):
+CONTACTED = pathlib.Path(__file__).resolve().parents[1] / "leads" / "contacted.csv"
+
+
+def digits(phone):
+    return "".join(c for c in phone if c.isdigit())[-10:]   # last 10 digits: same number with or without +44/0
+
+
+def contacted():
+    if not CONTACTED.exists():
+        return set()
+    return {row["phone_key"] for row in csv.DictReader(CONTACTED.open(encoding="utf-8"))}
+
+
+def remember(rows, list_name):
+    """Every business in a message list counts as contacted, so later lists skip it."""
+    new = not CONTACTED.exists()
+    with CONTACTED.open("a", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        if new:
+            w.writerow(["phone_key", "name", "city", "list"])
+        for row in rows:
+            w.writerow([digits(row["phone"]), row["name"], row["city"], list_name])
+
+
+def main(path, again=False):
+    """again: rebuild a list that was already sent (keeps everyone, records no one twice)."""
     src = pathlib.Path(path)
-    rows = list(csv.DictReader(src.open(encoding="utf-8")))
+    done = set() if again else contacted()
+    rows = [r for r in csv.DictReader(src.open(encoding="utf-8")) if r["phone"] and digits(r["phone"]) not in done]
     out = src.with_name(src.stem + "_messages.csv")
     with out.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -69,6 +100,8 @@ def main(path):
             link = f"{row['whatsapp']}?text={urllib.parse.quote(text)}" if row["whatsapp"] else ""
             w.writerow([row["name"], row["city"], row["sector"], row["reviews"], row["rating"], row["phone"], link, text])
     write_html(src.with_name(src.stem + "_messages.html"), rows)
+    if not again:
+        remember(rows, src.name)
     print(f"{len(rows)} messages ({sum(1 for r in rows if r['whatsapp'])} with a WhatsApp link) -> {out} and .html")
 
 
@@ -97,4 +130,4 @@ body{font-family:system-ui,sans-serif;background:#0f0f0f;color:#eee;margin:0;pad
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], again="--again" in sys.argv)

@@ -44,7 +44,6 @@ DEFAULT_MARKETS = {
 
 # Approximate rates used only until the first successful fetch.
 FALLBACK_RATES = {
-    "GBP": 0.79,   # the UK trades plan is priced in pounds; its dollar equivalent uses this rate
     "USD": 1, "EUR": 0.86, "PLN": 3.65, "RUB": 80, "UAH": 41.5, "SAR": 3.75,
     "SEK": 9.5, "DKK": 6.4, "NOK": 10.1, "RON": 4.35, "AZN": 1.7,
 }
