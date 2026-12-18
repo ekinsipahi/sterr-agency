@@ -1,8 +1,8 @@
-{% extends base_template %}{% load offer_money %}
+{% extends base_template %}{% load offer_money static %}
 {% block html_lang %}{{ code }}{% endblock %}
 {% block ga_page %}{"content_group": "website_offer", "page_type": "offer_{{ offer_key }}", "language": "{{ code }}"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title=p.title description=p.description og_locale=og_locale %}{% endblock %}
-{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.h1.0|escapejs }}{{ p.h1.1|escapejs }}","serviceType":"Website design and customer acquisition","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","legalName":"Sterr Technologies OÜ","url":"{{ SITE_URL }}/"},"areaServed":"Worldwide","url":"{{ canonical_url }}"}</script>{% endlocalize %}
+{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.h1.0|escapejs }}{{ p.h1.1|escapejs }}","serviceType":"Website design and customer acquisition","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","legalName":"Sterr Technologies OÜ","url":"{{ SITE_URL }}/","sameAs":["{{ company.google_profile }}","{{ company.trustpilot }}"]},"areaServed":"Worldwide","url":"{{ canonical_url }}"}</script>{% endlocalize %}
 {% include "partials/faq_schema.html" %}{% endblock %}
 {% block content %}
 <section class="page-hero">
@@ -55,6 +55,14 @@
       <div class="step reveal"><span class="step__num">{{ forloop.counter|stringformat:"02d" }}</span><div><h3 class="h3">{{ title }}</h3><span class="step__when">{{ when }}</span></div><p>{{ text }}</p></div>
       {% endfor %}
     </div>
+  </div>
+</section>
+
+<section class="section section--line" id="work">
+  <div class="container">
+    <div class="section-head reveal"><h2 class="h2">{{ ou.proof_title.0 }}<span class="serif">{{ ou.proof_title.1 }}</span></h2><p class="lede">{{ ou.proof_text }}</p></div>
+    <div class="grid grid-3">{% for name, url, img, caption in ou.proof_work %}<a class="card reveal" href="{{ url }}" target="_blank" rel="noopener"><img src="{% static img %}" alt="{{ name }}" width="600" height="375" loading="lazy" style="width:100%;height:auto;border-radius:10px;margin-bottom:12px"><h3 class="h3">{{ name }}</h3><p>{{ caption }}</p></a>{% endfor %}</div>
+    <div class="btn-row mt-m reveal"><a class="btn btn--signal" href="{{ company.google_profile }}" target="_blank" rel="noopener">{{ ou.proof_google }} {% include "partials/icons/arrow.svg" %}</a><a class="btn btn--ghost" href="{{ company.trustpilot }}" target="_blank" rel="noopener">{{ ou.proof_trustpilot }}</a></div>
   </div>
 </section>
 

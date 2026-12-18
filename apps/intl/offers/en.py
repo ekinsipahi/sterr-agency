@@ -25,6 +25,15 @@ DATA = {
             ("We report and improve", "Every month", "A clear report: enquiries, cost per enquiry, what worked and what we change next."),
         ),
         "faq_title": "Questions",
+        "proof_title": ("Work you can check ", "before you decide."),
+        "proof_text": "These are sites we built and run. Open them, look around, and contact our references to ask what working with us is like. You can also read our clients' Google reviews.",
+        "proof_work": (
+            ("dentaltourism.tr", "https://dentaltourism.tr/", "img/works/dentaltourism.webp", "A patient platform that brings enquiries in 16 languages."),
+            ("drdevrim.com", "https://drdevrim.com/", "img/works/drdevrim.webp", "A multilingual dental clinic site with booking and WhatsApp."),
+            ("devrimbirikensipahi.com.tr", "https://devrimbirikensipahi.com.tr/", "img/works/devrimbirikensipahi.webp", "A second clinic site, built for local patients."),
+        ),
+        "proof_google": "Read our Google reviews",
+        "proof_trustpilot": "Our reviews on Trustpilot",
         "also_title": ("More about ", "websites that sell."),
     },
     "pages": {

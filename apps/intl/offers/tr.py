@@ -27,6 +27,15 @@ DATA = {
             ("Raporlayıp geliştiriyoruz", "Her ay", "Net bir rapor: talep sayısı, talep başı maliyet, neyin işe yaradığı ve neyi değiştireceğimiz."),
         ),
         "faq_title": "Sık sorulan sorular",
+        "proof_title": ("Karar vermeden önce ", "işlerimize bakın."),
+        "proof_text": "Bunlar kurduğumuz ve yönettiğimiz siteler. Açın, inceleyin; referanslarımıza ulaşıp bizimle çalışmanın nasıl olduğunu sorabilirsiniz. Müşterilerimizin Google yorumlarını da okuyabilirsiniz.",
+        "proof_work": (
+            ("dentaltourism.tr", "https://dentaltourism.tr/", "img/works/dentaltourism.webp", "16 dilde hasta talebi getiren platform."),
+            ("drdevrim.com", "https://drdevrim.com/", "img/works/drdevrim.webp", "Randevu ve WhatsApp'lı, çok dilli diş kliniği sitesi."),
+            ("devrimbirikensipahi.com.tr", "https://devrimbirikensipahi.com.tr/", "img/works/devrimbirikensipahi.webp", "Yerel hastalar için kurulan ikinci klinik sitesi."),
+        ),
+        "proof_google": "Google yorumlarımızı okuyun",
+        "proof_trustpilot": "Trustpilot'taki yorumlarımız",
         "also_title": ("Satış yapan siteler ", "hakkında daha fazlası."),
     },
     "pages": {
