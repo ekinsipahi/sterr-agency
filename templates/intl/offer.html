@@ -26,8 +26,8 @@
 
 <section class="section section--line">
   <div class="container split">
-    <div class="reveal"><h2 class="h2">{{ ou.refund_title.0 }}<span class="serif">{{ ou.refund_title.1 }}</span></h2></div>
-    <p class="lede reveal">{{ ou.refund_text }}</p>
+    {% with title=p.refund|default:ou.refund_title %}<div class="reveal"><h2 class="h2">{{ title.0 }}<span class="serif">{{ title.1 }}</span></h2></div>{% endwith %}
+    <p class="lede reveal">{{ p.refund_text|default:ou.refund_text }}</p>
   </div>
 </section>
 
@@ -71,7 +71,22 @@
   </div>
 </section>
 {% else %}
+{% if p.plan %}
+<section class="section section--line" id="pricing">
+  <div class="container container--narrow">
+    <div class="plan plan--featured reveal">
+      <p class="plan__name">{{ p.plan.name }}</p>
+      <p class="muted">{{ p.plan.for }}</p>
+      <div class="plan__price"><span class="plan__amount">{{ p.plan.price }}</span><span class="plan__per"> / {{ p.plan.per }}{% if plan_usd %} · about ${{ plan_usd }}{% endif %}</span></div>
+      <ul class="check mt-s">{% for t in p.plan.items %}<li>{% include "partials/icons/check.svg" %}<span>{{ t }}</span></li>{% endfor %}</ul>
+      <p class="muted mt-s" style="font-size:13.5px">{{ p.plan.note }}</p>
+      <a class="btn btn--signal btn--lg mt-s" href="#contact">{{ p.plan.cta }} {% include "partials/icons/arrow.svg" %}</a>
+    </div>
+  </div>
+</section>
+{% else %}
 {% include "intl/_pricing.html" %}
+{% endif %}
 {% include "intl/_faq.html" %}
 {% endif %}
 

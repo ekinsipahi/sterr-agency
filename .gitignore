@@ -6,3 +6,6 @@ db.sqlite3
 media/
 staticfiles/
 .qodo/
+
+# UK outreach lists (business phone numbers): never committed
+/leads/

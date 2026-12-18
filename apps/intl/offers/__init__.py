@@ -19,11 +19,21 @@ from importlib import import_module
 from apps.core.languages import DEFAULT
 
 OFFER_LANGS = ("en", "tr")
-PAGE_KEYS = ("main", "leads", "cost", "ai")
+PAGE_KEYS = ("main", "leads", "cost", "ai")           # in every offer language
+EXTRA_KEYS = {"en": ("trades",)}                       # pages of one language only (UK plumbers & electricians, £599)
 PAGE_FIELDS = ("slug", "nav", "title", "description", "h1", "lede", "keywords", "body", "faqs")
+OPTIONAL_FIELDS = ("plan", "refund", "refund_text")   # a single plan instead of the three tiers; its own promise
 TITLE_MAX, DESCRIPTION_MAX = 68, 165
 
 OFFERS = {code: import_module(f"apps.intl.offers.{code}").DATA for code in OFFER_LANGS}
+
+
+def keys(code):
+    return PAGE_KEYS + EXTRA_KEYS.get(code, ())
+
+
+def langs_with(key):
+    return [code for code in OFFER_LANGS if key in keys(code)]
 
 
 def path(code, key):
@@ -33,16 +43,17 @@ def path(code, key):
 
 def routes():
     """(path without leading slash, lang, key) for every offer page."""
-    return [(path(code, key)[1:], code, key) for code in OFFER_LANGS for key in PAGE_KEYS]
+    return [(path(code, key)[1:], code, key) for code in OFFER_LANGS for key in keys(code)]
 
 
 def lang_links(key):
     from apps.core.languages import LANG_BY_CODE
-    return [(LANG_BY_CODE[code], path(code, key)) for code in OFFER_LANGS]
+    return [(LANG_BY_CODE[code], path(code, key)) for code in langs_with(key)]
 
 
 def alternates(key):
-    return [(code, path(code, key)) for code in OFFER_LANGS] + [("x-default", path(DEFAULT, key))]
+    langs = langs_with(key)
+    return [(code, path(code, key)) for code in langs] + ([("x-default", path(DEFAULT, key))] if DEFAULT in langs else [])
 
 
 def lowest_price(code):
@@ -78,17 +89,17 @@ def check(code, price="$749"):
     """Problems in a language's offer copy (empty when clean)."""
     problems = []
     data = OFFERS[code]
-    if set(data["pages"]) != set(PAGE_KEYS):
-        problems.append(f"{code}: pages must be {PAGE_KEYS}")
+    if set(data["pages"]) != set(keys(code)):
+        problems.append(f"{code}: pages must be {keys(code)}")
     slugs = [p["slug"] for p in data["pages"].values()]
     if len(set(slugs)) != len(slugs) or any(not re.fullmatch(r"[a-z0-9-]+", s) for s in slugs):
         problems.append(f"{code}: slugs must be unique, lowercase ASCII and hyphens")
     if FORBIDDEN.search(json.dumps(data["ui"], ensure_ascii=False)):
         problems.append(f"{code} ui: forbidden word {FORBIDDEN.search(json.dumps(data['ui'], ensure_ascii=False)).group(0)!r}")
-    for key in PAGE_KEYS:
+    for key in keys(code):
         p = fill(data["pages"].get(key, {}), price)
         where = f"{code}/{key}"
-        if set(p) != set(PAGE_FIELDS):
+        if not set(PAGE_FIELDS) <= set(p) <= set(PAGE_FIELDS) | set(OPTIONAL_FIELDS):
             problems.append(f"{where}: fields must be {PAGE_FIELDS}")
             continue
         if len(p["title"]) > TITLE_MAX:

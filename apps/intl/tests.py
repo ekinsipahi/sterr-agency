@@ -217,4 +217,7 @@ class OfferTests(TestCase):
             for key in offers.PAGE_KEYS:
                 self.assertEqual(self.client.get(offers.path(code, key)).status_code, 200)
         sitemap = self.client.get("/sitemaps/website.xml").content.decode()
-        self.assertEqual(sitemap.count("<url>"), 8)
+        self.assertEqual(sitemap.count("<url>"), 9)
+        trades = self.client.get(offers.path("en", "trades")).content.decode()
+        self.assertIn("£599", trades)
+        self.assertNotIn('hreflang="tr"', trades.split("</head>")[0].replace('hreflang="tr" href="https://sterragency.com/tr/"', ""))

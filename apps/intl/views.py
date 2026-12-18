@@ -143,10 +143,20 @@ def offer(request, lang, key):
         "code": lang, "current_lang": LANG_BY_CODE[lang], "offer_key": key, "ou": ou, "p": p, "faqs": p["faqs"],
         "canonical_url": settings.SITE_URL + offers.path(lang, key),
         "alternates": offers.alternates(key), "lang_links": offers.lang_links(key),
-        "others": [{"url": offers.path(lang, k), "p": offers.page(lang, k, price)[1]} for k in offers.PAGE_KEYS if k != key],
+        "others": [{"url": offers.path(lang, k), "p": offers.page(lang, k, price)[1]} for k in offers.keys(lang) if k != key],
         "og_locale": LANG_BY_CODE[lang].og_locale,
+        "plan_usd": _plan_usd(p.get("plan")),
     })
     return render(request, "intl/offer.html", ctx)
+
+
+def _plan_usd(plan):
+    """'about $760' for a plan priced in pounds, at the day's rate."""
+    from .pricing import nice_round, rates
+    if not plan or not plan["price"].startswith("£"):
+        return ""
+    pounds = int("".join(c for c in plan["price"] if c.isdigit()))
+    return f"{nice_round(pounds / rates()['GBP']):,}"
 
 
 def intl_page(request, lang, first=None, second=None):
