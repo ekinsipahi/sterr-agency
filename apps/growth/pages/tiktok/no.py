@@ -594,7 +594,7 @@ DATA = {
             ("h2", "Tre pakker, hver 30. dag"),
             ("ul", [
                 "Starter Creator, $79.99 i måneden: vanligvis 1000–4000 nye følgere, 2000–12 000 likes, 100–400 kommentarer, pluss visninger.",
-                "Rising Influencer, $149.99 i måneden: vanligvis 2000–8000 nye følgere, 4000–24 000 likes, 200–800 kommentarer, pluss visninger, og du velger hvilke innlegg som får oppmerksomheten.",
+                "Rising Influencer, $149.99 i måneden: vanligvis 2000–8000 nye følgere, 4000–24 000 likes, 200–800 kommentarer, pluss visninger, med sterkere markedsføring.",
                 "Pro Influencer, $279.99 i måneden: vanligvis 4000–16 000 nye følgere, 8000–48 000 likes, 400–1600 kommentarer, pluss visninger, prioritert plassering og en direktelinje på WhatsApp.",
             ]),
             ("p", "Alle tre fordeler leveringen over 30 dager og fornyes månedlig til du sier opp. Vil du kjøpe TikTok-likes og delinger? Delinger og lagringer kommer på samme måte: fra ekte mennesker som liker det de ser."),
@@ -622,7 +622,7 @@ DATA = {
             ("h2", "Så mange likes gir hver pakke"),
             ("ul", [
                 "Starter Creator ($79.99 i måneden): vanligvis 2000–12 000 likes.",
-                "Rising Influencer ($149.99 i måneden): vanligvis 4000–24 000 likes, på innleggene du velger.",
+                "Rising Influencer ($149.99 i måneden): vanligvis 4000–24 000 likes, med sterkere markedsføring.",
                 "Pro Influencer ($279.99 i måneden): vanligvis 8000–48 000 likes, med prioritert plassering.",
             ]),
             ("p", "Leter du etter 5, 10, 25 eller 500 likes? Vi selger ikke pakker med et lite antall: hver pakke fordeler ekte likes på innleggene dine hele måneden. Prisen er den samme månedsprisen, uansett hvor mange videoer du har."),
@@ -654,7 +654,7 @@ DATA = {
             ("p", "Vekst er ikke en engangsgreie. Et abonnement holder ekte oppmerksomhet på kontoen din måned etter måned, så nye innlegg aldri havner i et tomt rom. Du kan si opp når du vil; måneden du har betalt for, løper ut."),
             ("ul", [
                 "Starter Creator: vanligvis 2000–12 000 likes i måneden.",
-                "Rising Influencer: vanligvis 4000–24 000 likes i måneden, på innleggene du velger.",
+                "Rising Influencer: vanligvis 4000–24 000 likes i måneden, med sterkere markedsføring.",
                 "Pro Influencer: vanligvis 8000–48 000 likes i måneden, med prioritert plassering.",
             ]),
             ("h2", "Om Trustpilot og anmeldelser"),
@@ -698,7 +698,7 @@ DATA = {
         "lede": "Videoer lever og dør i de første timene. Kjøpe TikTok-likes til videoer på byråmåten: ekte mennesker som oppdager profilen din, ser videoene dine og liker dem.",
         "body": [
             ("h2", "Slik kan du få TikTok-likes på videoer"),
-            ("p", "Hver pakke sender ekte mennesker til profilen din, og videoene er det de ser først. De som liker det de ser, gir likes på videoene dine, følger deg og kommer tilbake for neste video. Med Rising Influencer og Pro Influencer velger du hvilke videoer som får oppmerksomheten."),
+            ("p", "Hver pakke sender ekte mennesker til profilen din, og videoene er det de ser først. De som liker det de ser, gir likes på videoene dine, følger deg og kommer tilbake for neste video. Rising Influencer og Pro Influencer gir flere mennesker og sterkere markedsføring; hva de ser på og liker, bestemmer de selv."),
             ("h2", "Hvorfor bot-likes på videoer slår tilbake"),
             ("p", "TikTok måler hvor lenge folk ser på en video. Likes uten seertid bak er et misforhold algoritmen legger merke til, og videoen slutter å bli vist. Ekte mennesker ser og liker, så signalene stemmer."),
             ("h2", "Videolikes fra India og resten av verden"),
@@ -706,7 +706,7 @@ DATA = {
             ("callout", "Kjøp TikTok-likes på videoer med en pakke: fra $79.99 i måneden."),
         ],
         "faqs": [
-            ("Kan jeg velge hvilke videoer som får likes?", "Ja, med Rising Influencer og Pro Influencer."),
+            ("Kan jeg velge hvilke videoer som får likes?", "Nei. Besøkende engasjerer seg i det som interesserer dem, som regel de nyeste videoene dine. En større pakke gir flere følgere og sterkere markedsføring."),
             ("Følger menneskene meg også?", "Mange gjør det: likes og følginger kommer fra de samme ekte menneskene."),
             ("Hvor mange likes per video?", "Det avhenger av videoen og pakken; ekte mennesker liker det de liker."),
         ],
@@ -747,7 +747,7 @@ DATA = {
             ("ul", [
                 "Ekte mennesker oppdager profilen din og starter med videoene dine.",
                 "De ser, liker og følger ofte, så neste video starter sterkere.",
-                "Med Rising Influencer og Pro Influencer velger du hvilke videoer som får oppmerksomheten.",
+                "Rising Influencer og Pro Influencer gir flere mennesker og sterkere markedsføring.",
             ]),
             ("h2", "Billige TikTok-videovisninger? Les dette først"),
             ("p", "Tilbud om å kjøpe TikTok-visninger til videoer for noen få øre er bots. Selv det billigst i India eller andre steder koster deg det eneste som teller: at videoen blir vist til ekte mennesker."),
@@ -796,7 +796,7 @@ DATA = {
             ("h2", "Så mange kommentarer gir hver pakke"),
             ("ul", [
                 "Starter Creator: vanligvis 100–400 kommentarer i måneden.",
-                "Rising Influencer: vanligvis 200–800 kommentarer i måneden, på innleggene du velger.",
+                "Rising Influencer: vanligvis 200–800 kommentarer i måneden, med sterkere markedsføring.",
                 "Pro Influencer: vanligvis 400–1600 kommentarer i måneden.",
             ]),
             ("h2", "TikTok-kommentarer å kjøpe? Derfor selger vi dem ikke alene"),
@@ -809,7 +809,7 @@ DATA = {
         ],
         "faqs": [
             ("Skriver dere kommentarene?", "Nei. Ekte mennesker skriver sine egne kommentarer, og derfor høres de ekte ut."),
-            ("Kan jeg velge innleggene?", "Ja, med Rising Influencer og Pro Influencer."),
+            ("Kan jeg velge innleggene?", "Nei. Besøkende engasjerer seg i det som interesserer dem, som regel de nyeste innleggene dine. En større pakke gir flere følgere og sterkere markedsføring."),
             ("Får hvert innlegg kommentarer?", "Vi lover ikke noe antall: ekte mennesker velger selv hva de kommenterer. Vanligvis kommenterer én av 10 nye følgere."),
         ],
     },
@@ -827,7 +827,7 @@ DATA = {
             ("ul", [
                 "Avslutt bildeteksten med et spørsmål.",
                 "Svar på hver kommentar den første timen.",
-                "Med Rising Influencer eller Pro Influencer velger du innleggene som får oppmerksomheten.",
+                "Legg ut ofte: nye besøkende kommenterer det de ser først, som regel de nyeste innleggene dine.",
             ]),
             ("callout", "Få ekte, tilpassede kommentarer fra ekte mennesker: velg en pakke."),
         ],

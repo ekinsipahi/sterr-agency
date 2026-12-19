@@ -255,6 +255,25 @@
     }
   }
 
+  /* ---------- Follower mix chart: a slice or its legend row, hovered or tapped, shows in the middle ---------- */
+  document.querySelectorAll("[data-audience]").forEach(function (root) {
+    var value = root.querySelector("[data-audience-value]"), label = root.querySelector("[data-audience-name]");
+    var rows = root.querySelectorAll(".audience__legend li"), parts = root.querySelectorAll(".audience__slice");
+    var pick = function (i) {
+      root.classList.toggle("is-active", i !== null);
+      rows.forEach(function (r, n) { r.classList.toggle("is-on", n === i); });
+      parts.forEach(function (p, n) { p.classList.toggle("is-on", n === i); });
+      value.textContent = i === null ? value.dataset.default : rows[i].dataset.value;
+      label.textContent = i === null ? label.dataset.default : rows[i].dataset.name;
+    };
+    root.querySelectorAll("[data-i]").forEach(function (el) {
+      var i = Number(el.dataset.i);
+      el.addEventListener("pointerenter", function () { pick(i); });
+      el.addEventListener("pointerleave", function () { pick(null); });
+      el.addEventListener("click", function () { pick(i); });
+    });
+  });
+
   /* ---------- Influencer package form (Instagram / TikTok, 16 languages) ---------- */
   var gform = document.querySelector("[data-growth-form]");
   if (gform) {
@@ -264,7 +283,7 @@
     });
     var gsrc = gform.querySelector('[name="source_page"]');
     if (gsrc && !gsrc.value) gsrc.value = location.pathname + (stored.landing && stored.landing !== location.pathname ? " ← " + stored.landing : "");
-    var gAmount = gform.querySelector("[data-order-amount]");
+    var gAmounts = gform.querySelectorAll("[data-order-amount]"), gName = gform.querySelector("[data-order-name]");
     var gPick = function () { return gform.querySelector('input[name="plan"]:checked'); };
     var gItem = function (pick) {
       return { item_id: gform.dataset.formId.replace("_followers", "") + "_" + pick.value,
@@ -272,7 +291,8 @@
     };
     gform.addEventListener("change", function (e) {
       if (e.target.name !== "plan") return;
-      if (gAmount) gAmount.textContent = e.target.dataset.amount;
+      gAmounts.forEach(function (el) { el.textContent = e.target.dataset.amount; });
+      if (gName) gName.textContent = e.target.dataset.name;
       track("select_item", { item_list_id: gform.dataset.formId, items: [gItem(e.target)] });
     });
     document.querySelectorAll("[data-pick]").forEach(function (chip) {
@@ -297,6 +317,14 @@
         currency: "USD", items: [gItem(pick)] });
     });
     if (gform.dataset.formErrors) {
+      // The page came back with errors: go to the first one and put the cursor in it, no hunting for it.
+      var gBad = gform.querySelector(".errorlist, .form-alert");
+      if (gBad) {
+        var gField = gBad.closest(".field") || gBad;
+        gField.scrollIntoView({ block: "center" });
+        var gInput = gField.querySelector("input:not([type=hidden])");
+        if (gInput) gInput.focus({ preventScroll: true });
+      }
       track("lead_form_error", { form_id: gform.dataset.formId, error_fields: gform.dataset.formErrors.slice(0, 100) });
     }
   }

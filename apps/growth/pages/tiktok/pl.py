@@ -679,7 +679,7 @@ DATA = {
             ("h2", "Trzy pakiety, co 30 dni"),
             ("ul", [
                 "Starter Creator, $79.99 miesięcznie: zwykle 1000–4000 nowych obserwujących, 2000–12 000 polubień, 100–400 komentarzy, plus wyświetlenia.",
-                "Rising Influencer, $149.99 miesięcznie: zwykle 2000–8000 nowych obserwujących, 4000–24 000 polubień, 200–800 komentarzy, plus wyświetlenia, a Ty wybierasz, które posty dostają uwagę.",
+                "Rising Influencer, $149.99 miesięcznie: zwykle 2000–8000 nowych obserwujących, 4000–24 000 polubień, 200–800 komentarzy, plus wyświetlenia, z mocniejszą promocją profilu.",
                 "Pro Influencer, $279.99 miesięcznie: zwykle 4000–16 000 nowych obserwujących, 8000–48 000 polubień, 400–1600 komentarzy, plus wyświetlenia, priorytetowe miejsce w kolejce i bezpośrednia linia na WhatsAppie.",
             ]),
             ("p", "Wszystkie trzy rozkładają wzrost na 30 dni i odnawiają się co miesiąc, dopóki nie zrezygnujesz. Chcesz polubienia i udostępnienia? Udostępnienia i zapisy przychodzą tak samo: od prawdziwych ludzi, którym podoba się to, co widzą."),
@@ -707,7 +707,7 @@ DATA = {
             ("h2", "Ile polubień daje każdy pakiet"),
             ("ul", [
                 "Starter Creator ($79.99 miesięcznie): zwykle 2000–12 000 polubień.",
-                "Rising Influencer ($149.99 miesięcznie): zwykle 4000–24 000 polubień, pod wybranymi przez Ciebie postami.",
+                "Rising Influencer ($149.99 miesięcznie): zwykle 4000–24 000 polubień, z mocniejszą promocją profilu.",
                 "Pro Influencer ($279.99 miesięcznie): zwykle 8000–48 000 polubień, z priorytetowym miejscem w kolejce.",
             ]),
             ("p", "Szukasz 5, 10, 25 albo 500 polubień? Małe paczki to nie nasz model: każdy pakiet rozkłada prawdziwe polubienia na Twoje posty przez cały miesiąc. Cena zależy od pakietu, a nie od liczby lajków."),
@@ -739,7 +739,7 @@ DATA = {
             ("p", "Wzrost to nie jednorazowa akcja. Subskrypcja utrzymuje prawdziwą uwagę na Twoim koncie miesiąc po miesiącu, więc nowe posty nigdy nie trafiają do pustej sali. Możesz zrezygnować w dowolnym momencie; opłacony miesiąc trwa do końca."),
             ("ul", [
                 "Starter Creator: zwykle 2000–12 000 polubień miesięcznie.",
-                "Rising Influencer: zwykle 4000–24 000 polubień miesięcznie, pod wybranymi przez Ciebie postami.",
+                "Rising Influencer: zwykle 4000–24 000 polubień miesięcznie, z mocniejszą promocją profilu.",
                 "Pro Influencer: zwykle 8000–48 000 polubień miesięcznie, z priorytetowym miejscem w kolejce.",
             ]),
             ("h2", "Trustpilot i opinie"),
@@ -783,7 +783,7 @@ DATA = {
         "lede": "Filmy żyją albo umierają w pierwszych godzinach. Polubienia pod filmami na TikToku po agencyjnemu: prawdziwi ludzie odkrywają Twój profil, oglądają Twoje filmy i je lajkują.",
         "body": [
             ("h2", "Jak zdobyć polubienia pod filmami"),
-            ("p", "Każdy pakiet sprowadza prawdziwych ludzi na Twój profil, a filmy oglądają w pierwszej kolejności. Ci, którym się podobają, lajkują je, obserwują Cię i wracają po kolejny. Z Rising Influencer i Pro Influencer wybierasz, które filmy dostają uwagę. Tak rosną polubienia pod Twoimi filmami."),
+            ("p", "Każdy pakiet sprowadza prawdziwych ludzi na Twój profil, a filmy oglądają w pierwszej kolejności. Ci, którym się podobają, lajkują je, obserwują Cię i wracają po kolejny. Rising Influencer i Pro Influencer sprowadzają więcej osób i dają mocniejszą promocję profilu; co te osoby obejrzą i polubią, zależy już tylko od nich. Tak rosną polubienia pod Twoimi filmami."),
             ("h2", "Dlaczego polubienia od botów pod filmami szkodzą"),
             ("p", "TikTok mierzy, jak długo ludzie oglądają film. Polubienia bez czasu oglądania to niezgodność, którą algorytm zauważa, i film przestaje być pokazywany. Prawdziwi ludzie oglądają i lajkują, więc sygnały do siebie pasują."),
             ("h2", "Polubienia z Polski i nie tylko"),
@@ -791,7 +791,7 @@ DATA = {
             ("callout", "Polubienia pod filmami w pakiecie: od $79.99 miesięcznie."),
         ],
         "faqs": [
-            ("Czy mogę wybrać, które filmy dostaną polubienia?", "Tak, z Rising Influencer i Pro Influencer."),
+            ("Czy mogę wybrać, które filmy dostaną polubienia?", "Nie. Odwiedzający reagują na to, co ich zainteresuje, zwykle na najnowsze filmy. Większy pakiet to więcej obserwujących i mocniejsza promocja profilu."),
             ("Czy ci ludzie też mnie obserwują?", "Wielu tak: polubienia i obserwowania pochodzą od tych samych prawdziwych ludzi."),
             ("Ile polubień na jeden film?", "To zależy od filmu i pakietu; prawdziwi ludzie lajkują to, co im się podoba."),
         ],
@@ -832,7 +832,7 @@ DATA = {
             ("ul", [
                 "Prawdziwi ludzie odkrywają Twój profil i zaczynają od filmów.",
                 "Oglądają, lajkują i często obserwują, więc kolejny film startuje mocniej.",
-                "Z Rising Influencer i Pro Influencer wybierasz, które filmy dostają uwagę.",
+                "Rising Influencer i Pro Influencer sprowadzają więcej osób i dają mocniejszą promocję profilu.",
             ]),
             ("h2", "Tanie wyświetlenia filmów? Najpierw przeczytaj to"),
             ("p", "Oferty, w których możesz kupić wyświetlenia filmów za kilka groszy, to boty. Nawet najtańsze kosztują Cię to, co najważniejsze: to, że film jest pokazywany prawdziwym ludziom."),
@@ -881,7 +881,7 @@ DATA = {
             ("h2", "Ile komentarzy daje każdy pakiet"),
             ("ul", [
                 "Starter Creator: zwykle 100–400 komentarzy miesięcznie.",
-                "Rising Influencer: zwykle 200–800 komentarzy miesięcznie, pod wybranymi przez Ciebie postami.",
+                "Rising Influencer: zwykle 200–800 komentarzy miesięcznie, z mocniejszą promocją profilu.",
                 "Pro Influencer: zwykle 400–1600 komentarzy miesięcznie.",
             ]),
             ("h2", "Komentarze na TikToku do kupienia? Dlaczego nie sprzedajemy ich osobno"),
@@ -894,7 +894,7 @@ DATA = {
         ],
         "faqs": [
             ("Czy to Wy piszecie komentarze?", "Nie. Prawdziwi ludzie piszą własne komentarze i dlatego brzmią prawdziwie."),
-            ("Czy mogę wybrać posty?", "Tak, z Rising Influencer i Pro Influencer."),
+            ("Czy mogę wybrać posty?", "Nie. Odwiedzający reagują na to, co ich zainteresuje, zwykle na najnowsze posty. Większy pakiet to więcej obserwujących i mocniejsza promocja profilu."),
             ("Czy każdy post dostanie komentarze?", "Nie obiecujemy żadnej liczby: prawdziwi ludzie sami wybierają, co komentują. Zwykle komentuje mniej więcej jeden na 10 nowych obserwujących."),
         ],
     },
@@ -912,7 +912,7 @@ DATA = {
             ("ul", [
                 "Kończ opis pytaniem.",
                 "Odpowiadaj na każdy komentarz w pierwszej godzinie.",
-                "Z Rising Influencer lub Pro Influencer wybierz posty, które dostają uwagę.",
+                "Publikuj często: nowi odwiedzający komentują to, co zobaczą najpierw, zwykle najnowsze posty.",
             ]),
             ("callout", "Prawdziwe komentarze na miarę od prawdziwych ludzi: wybierz pakiet."),
         ],

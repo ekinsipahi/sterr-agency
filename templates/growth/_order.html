@@ -1,4 +1,4 @@
-<section class="section section--line" id="start">
+{% load audience %}<section class="section section--line" id="start">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">{{ gu.eyebrow }}</p><h2 class="h2">{{ gu.packages_title.0 }}<span class="serif">{{ gu.packages_title.1 }}</span></h2><p class="lede">{{ gu.packages_lead }}</p></div>
     <form class="order reveal" method="post" action="{% url 'growth:order' %}" novalidate data-growth-form data-form-id="{{ platform }}_followers" data-platform="{{ platform_name }}" data-payments="{% if payments %}on{% else %}off{% endif %}"{% if form.errors %} data-form-errors="{{ form.errors.keys|join:',' }}"{% endif %}>
@@ -8,7 +8,7 @@
       <input type="hidden" name="platform" value="{{ platform }}">
       <input type="hidden" name="source_page" value="">
       <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="gclid">
-      <fieldset class="plans">
+      <fieldset class="plans" id="plans">
         <legend class="sr-only">{{ gu.packages_title.0 }}</legend>
         {% for pk in plans %}
         <label class="plan-card{% if pk.popular %} plan-card--popular{% endif %}">
@@ -29,7 +29,8 @@
           <p class="muted mt-s" style="font-size:13.5px">{{ gu.estimate_note }}</p>
           <p class="muted mt-s" style="font-size:13.5px">{{ gu.policy }}</p>
         </div>
-        <div class="form-card">
+        <div class="form-card" id="order">
+          <p class="order-pick"><span class="order-pick__label">{{ gu.your_plan }}</span><b data-order-name>{% for pk in plans %}{% if pk.key == selected_plan %}{{ pk.name }}{% endif %}{% endfor %}</b><span class="order-pick__price"><span data-order-amount>{% for pk in plans %}{% if pk.key == selected_plan %}{{ pk.amount }}{% endif %}{% endfor %}</span> {{ gu.per_month }}</span><a href="#plans">{{ gu.change_plan }}</a></p>
           <h3 class="h3">{{ gu.form_title }}</h3>
           <div class="hp" aria-hidden="true">{{ form.fax }}</div>
           {% if canceled %}<div class="form-alert">{{ gu.canceled }}</div>{% endif %}
@@ -39,6 +40,7 @@
           <div class="field">{{ form.handle.label_tag }}{{ form.handle }}{% if gu.f_handle_help %}<small class="field__help">{{ gu.f_handle_help }}</small>{% endif %}{{ form.handle.errors }}</div>
           {% if form.video_url %}<div class="field">{{ form.video_url.label_tag }}{{ form.video_url }}<small class="field__help">{{ gu.f_video_help }}</small>{{ form.video_url.errors }}</div>{% endif %}
           <div class="field">{{ form.location.label_tag }}{{ form.location }}<small class="field__help">{{ gu.f_location_help }}</small>{{ form.location.errors }}</div>
+          {% audience_chart gu %}
           <div class="field">{{ form.phone.label_tag }}{{ form.phone }}<small class="field__help">{{ gu.f_phone_help }}</small>{{ form.phone.errors }}</div>
           <label class="consent">{{ form.consent }}<span>{{ form.consent.label }} <a href="{% url 'core:terms' %}" hreflang="tr" target="_blank" rel="noopener" aria-label="Terms">↗</a></span></label>
           {{ form.consent.errors }}

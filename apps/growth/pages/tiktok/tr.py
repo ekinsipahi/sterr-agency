@@ -590,7 +590,7 @@ DATA = {
             ("h2", "Üç paket, her 30 günde bir"),
             ("ul", [
                 "Starter Creator, aylık $79.99: genellikle 1.000–4.000 yeni takipçi, 2.000–12.000 beğeni, 100–400 yorum ve izlenmeler.",
-                "Rising Influencer, aylık $149.99: genellikle 2.000–8.000 yeni takipçi, 4.000–24.000 beğeni, 200–800 yorum ve izlenmeler; hangi gönderilerin ilgi göreceğini siz seçersiniz.",
+                "Rising Influencer, aylık $149.99: genellikle 2.000–8.000 yeni takipçi, 4.000–24.000 beğeni, 200–800 yorum ve izlenmeler; üstüne daha güçlü tanıtım.",
                 "Pro Influencer, aylık $279.99: genellikle 4.000–16.000 yeni takipçi, 8.000–48.000 beğeni, 400–1.600 yorum ve izlenmeler; üstüne öncelikli yerleşim ve doğrudan WhatsApp hattı.",
             ]),
             ("p", "Üç paket de teslimatı 30 güne yayar ve siz iptal edene kadar her ay yenilenir. TikTok beğeni ve paylaşım satın almak mı istiyorsunuz? Paylaşım ve kaydetmeler de aynı şekilde gelir: gördüğünü beğenen gerçek insanlardan."),
@@ -618,7 +618,7 @@ DATA = {
             ("h2", "Her paket kaç beğeni getirir?"),
             ("ul", [
                 "Starter Creator (aylık $79.99): genellikle 2.000–12.000 beğeni.",
-                "Rising Influencer (aylık $149.99): genellikle 4.000–24.000 beğeni, seçtiğiniz gönderilerde.",
+                "Rising Influencer (aylık $149.99): genellikle 4.000–24.000 beğeni, daha güçlü tanıtımla.",
                 "Pro Influencer (aylık $279.99): genellikle 8.000–48.000 beğeni, öncelikli yerleşimle.",
             ]),
             ("p", "5, 10, 25 ya da 500 beğeni mi arıyorsunuz? Az miktarda beğeni paketi satmıyoruz: her paket gerçek beğenileri ay boyunca gönderilerinize yayar. Fiyat, beğeni sayısına değil, gelen gerçek insanlara göre belirlenir."),
@@ -650,7 +650,7 @@ DATA = {
             ("p", "Büyüme tek seferlik bir iş değildir. Abonelik, hesabınızda ay be ay gerçek ilgi tutar; böylece yeni gönderiler asla boş bir odaya düşmez. Aylık TikTok beğeni satın almak istediğiniz zaman iptal edilebilir; ödemesini yaptığınız ay sonuna kadar devam eder."),
             ("ul", [
                 "Starter Creator: genellikle ayda 2.000–12.000 beğeni.",
-                "Rising Influencer: genellikle ayda 4.000–24.000 beğeni, seçtiğiniz gönderilerde.",
+                "Rising Influencer: genellikle ayda 4.000–24.000 beğeni, daha güçlü tanıtımla.",
                 "Pro Influencer: genellikle ayda 8.000–48.000 beğeni, öncelikli yerleşimle.",
             ]),
             ("h2", "Trustpilot ve yorumlar hakkında"),
@@ -694,7 +694,7 @@ DATA = {
         "lede": "Videolar ilk saatlerinde yükselir ya da söner. TikTok video beğeni satın almanın ajans yolu: profilinizi keşfeden, videolarınızı izleyen ve beğenen gerçek insanlar.",
         "body": [
             ("h2", "TikTok videolarına beğeni nasıl gelir?"),
-            ("p", "Her paket profilinize gerçek insanlar gönderir ve ilk izledikleri şey videolarınızdır. Beğenenler beğeni bırakır, sizi takip eder ve bir sonrakine geri gelir. Rising Influencer ve Pro Influencer ile hangi videoların ilgi göreceğini siz seçersiniz."),
+            ("p", "Her paket profilinize gerçek insanlar gönderir ve ilk izledikleri şey videolarınızdır. Beğenenler beğeni bırakır, sizi takip eder ve bir sonrakine geri gelir. Rising Influencer ve Pro Influencer daha çok insan ve daha güçlü tanıtım getirir; neyi izleyip beğeneceklerine ise kendileri karar verir."),
             ("h2", "Videolarda bot beğenisi neden ters teper?"),
             ("p", "TikTok insanların bir videoyu ne kadar izlediğini ölçer. Arkasında izlenme süresi olmayan beğeniler, algoritmanın fark ettiği bir uyumsuzluktur ve video gösterilmeyi bırakır. Gerçek insanlar izler ve beğenir, böylece sinyaller uyuşur."),
             ("h2", "Türkiye'den ve ötesinden video beğenisi"),
@@ -702,7 +702,7 @@ DATA = {
             ("callout", "Paketle videolarınıza beğeni alın: aylık $79.99'dan."),
         ],
         "faqs": [
-            ("Hangi videoların beğeni alacağını seçebilir miyim?", "Evet, Rising Influencer ve Pro Influencer ile."),
+            ("Hangi videoların beğeni alacağını seçebilir miyim?", "Hayır. Ziyaretçiler ilgilerini çeken içerikle etkileşime girer; bu da genellikle en yeni videolarınızdır. Daha büyük bir paket daha çok takipçi ve daha güçlü tanıtım getirir."),
             ("Bu insanlar beni takip de eder mi?", "Çoğu eder: beğeni ve takip aynı gerçek insanlardan gelir."),
             ("Video başına kaç beğeni gelir?", "Videoya ve pakete bağlı; gerçek insanlar hoşuna gideni beğenir."),
         ],
@@ -743,7 +743,7 @@ DATA = {
             ("ul", [
                 "Gerçek insanlar profilinizi keşfeder ve videolarınızla başlar.",
                 "İzler, beğenir ve çoğu zaman takip eder; böylece bir sonraki video daha güçlü başlar.",
-                "Rising Influencer ve Pro Influencer ile hangi videoların ilgi göreceğini siz seçersiniz.",
+                "Rising Influencer ve Pro Influencer daha çok insan ve daha güçlü tanıtım getirir.",
             ]),
             ("h2", "Ucuz TikTok video izlenme mi? Önce bunu okuyun"),
             ("p", "Birkaç kuruşa TikTok videoları için izlenme satan teklifler bottur. Hindistan'daki ya da başka yerdeki en ucuz teklifler bile size önemli olan tek şeye mal olur: videonun gerçek insanlara gösterilmesine."),
@@ -792,7 +792,7 @@ DATA = {
             ("h2", "Her paket kaç yorum getirir?"),
             ("ul", [
                 "Starter Creator: genellikle ayda 100–400 yorum.",
-                "Rising Influencer: genellikle ayda 200–800 yorum, seçtiğiniz gönderilerde.",
+                "Rising Influencer: genellikle ayda 200–800 yorum, daha güçlü tanıtımla.",
                 "Pro Influencer: genellikle ayda 400–1.600 yorum.",
             ]),
             ("h2", "TikTok yorum satın al mı? Neden tek başına satmıyoruz"),
@@ -805,7 +805,7 @@ DATA = {
         ],
         "faqs": [
             ("Yorumları siz mi yazıyorsunuz?", "Hayır. Gerçek insanlar kendi yorumlarını yazar; kulağa gerçek gelmelerinin sebebi de bu."),
-            ("Gönderileri seçebilir miyim?", "Evet, Rising Influencer ve Pro Influencer ile."),
+            ("Gönderileri seçebilir miyim?", "Hayır. Ziyaretçiler ilgilerini çeken içerikle etkileşime girer; bu da genellikle en yeni gönderilerinizdir. Daha büyük bir paket daha çok takipçi ve daha güçlü tanıtım getirir."),
             ("Her gönderiye yorum gelir mi?", "Bir sayı vaat edilmez: neye yorum yapacağını gerçek insanlar seçer. Genellikle her 10 yeni takipçiden biri yorum yapar."),
         ],
     },
@@ -823,7 +823,7 @@ DATA = {
             ("ul", [
                 "Açıklamanızı bir soruyla bitirin.",
                 "İlk bir saat içinde her yoruma cevap verin.",
-                "Rising Influencer ya da Pro Influencer ile ilgi görecek gönderileri seçin.",
+                "Sık paylaşın: yeni ziyaretçiler ilk gördükleri şeye yorum yapar, bu da genellikle en yeni gönderilerinizdir.",
             ]),
             ("callout", "Gerçek insanlardan gerçek, özel yorumlar alın: bir paket seçin."),
         ],

@@ -587,7 +587,7 @@ DATA = {
             ("h2", "Drie pakketten, elke 30 dagen"),
             ("ul", [
                 "Starter Creator, $79.99 per maand: meestal 1.000–4.000 nieuwe volgers, 2.000–12.000 likes, 100–400 reacties, plus views.",
-                "Rising Influencer, $149.99 per maand: meestal 2.000–8.000 nieuwe volgers, 4.000–24.000 likes, 200–800 reacties, plus views, en u kiest welke posts de aandacht krijgen.",
+                "Rising Influencer, $149.99 per maand: meestal 2.000–8.000 nieuwe volgers, 4.000–24.000 likes, 200–800 reacties, plus views, met sterkere promotie.",
                 "Pro Influencer, $279.99 per maand: meestal 4.000–16.000 nieuwe volgers, 8.000–48.000 likes, 400–1.600 reacties, plus views, voorrang en een directe WhatsApp-lijn.",
             ]),
             ("p", "Alle drie verspreiden de levering over 30 dagen en worden maandelijks verlengd tot u opzegt. Wilt u Instagram likes en shares kopen? Shares en saves komen op dezelfde manier: van echte mensen die mooi vinden wat ze zien."),
@@ -615,7 +615,7 @@ DATA = {
             ("h2", "Hoeveel likes elk pakket brengt"),
             ("ul", [
                 "Starter Creator ($79.99 per maand): meestal 2.000–12.000 likes.",
-                "Rising Influencer ($149.99 per maand): meestal 4.000–24.000 likes, op de posts die u kiest.",
+                "Rising Influencer ($149.99 per maand): meestal 4.000–24.000 likes, met sterkere promotie.",
                 "Pro Influencer ($279.99 per maand): meestal 8.000–48.000 likes, met voorrang.",
             ]),
             ("p", "Zoekt u 5, 10, 25 of 500 likes? We verkopen geen pakketjes met een klein aantal: elk pakket verspreidt echte likes over uw posts, de hele maand lang. De prijs is per maand, niet per like."),
@@ -647,7 +647,7 @@ DATA = {
             ("p", "Groei is geen eenmalige actie. Een abonnement houdt maand na maand echte aandacht op uw account, zodat nieuwe posts nooit in een lege zaal landen. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
             ("ul", [
                 "Starter Creator: meestal 2.000–12.000 likes per maand.",
-                "Rising Influencer: meestal 4.000–24.000 likes per maand, op de posts die u kiest.",
+                "Rising Influencer: meestal 4.000–24.000 likes per maand, met sterkere promotie.",
                 "Pro Influencer: meestal 8.000–48.000 likes per maand, met voorrang.",
             ]),
             ("h2", "Over Trustpilot en reviews"),
@@ -691,7 +691,7 @@ DATA = {
         "lede": "Reels staan of vallen met de eerste uren. Instagram likes voor Reels kopen op de manier van een bureau: echte mensen die uw profiel ontdekken, uw Reels bekijken en ze liken.",
         "body": [
             ("h2", "Zo kunt u Instagram likes op Reels krijgen"),
-            ("p", "Elk pakket stuurt echte mensen naar uw profiel, en Reels zijn wat ze als eerste bekijken. Wie ze leuk vindt, liket ze, volgt u en komt terug voor de volgende. Met Rising Influencer en Pro Influencer kiest u welke Reels de aandacht krijgen."),
+            ("p", "Elk pakket stuurt echte mensen naar uw profiel, en Reels zijn wat ze als eerste bekijken. Wie ze leuk vindt, liket ze, volgt u en komt terug voor de volgende. Rising Influencer en Pro Influencer brengen meer mensen en sterkere promotie; wat ze bekijken en liken, bepalen ze zelf."),
             ("h2", "Waarom botlikes op Reels averechts werken"),
             ("p", "Instagram meet hoe lang mensen naar een Reel kijken. Likes op Reels zonder kijktijd erachter zijn een mismatch die het algoritme opmerkt, en de Reel wordt niet meer getoond. Echte mensen kijken en liken, dus de signalen kloppen."),
             ("h2", "Nederlandse reel likes, en verder"),
@@ -699,7 +699,7 @@ DATA = {
             ("callout", "Likes op Reels met een pakket: vanaf $79.99 per maand."),
         ],
         "faqs": [
-            ("Kan ik kiezen welke Reels likes krijgen?", "Ja, met Rising Influencer en Pro Influencer."),
+            ("Kan ik kiezen welke Reels likes krijgen?", "Nee. Bezoekers liken wat hen aanspreekt, meestal uw nieuwste Reels. Een groter pakket brengt meer volgers en sterkere promotie."),
             ("Volgen die mensen mij ook?", "Velen wel: likes en volgers komen van dezelfde echte mensen."),
             ("Hoeveel likes per Reel?", "Dat hangt af van de Reel en het pakket; echte mensen liken wat ze leuk vinden."),
         ],
@@ -740,7 +740,7 @@ DATA = {
             ("ul", [
                 "Echte mensen ontdekken uw profiel en beginnen met uw Reels.",
                 "Ze kijken, liken en volgen vaak, dus de volgende Reel start sterker.",
-                "Met Rising Influencer en Pro Influencer kiest u welke Reels de aandacht krijgen.",
+                "Rising Influencer en Pro Influencer brengen meer mensen en sterkere promotie.",
             ]),
             ("h2", "Goedkoop Instagram reel views kopen? Lees dit eerst"),
             ("p", "Aanbiedingen om Instagram Reels views kopen voor een paar cent zijn bots. Zelfs de goedkoopste, in Nederland of elders, kosten u het enige wat telt: dat de Reel aan echte mensen wordt getoond."),
@@ -789,7 +789,7 @@ DATA = {
             ("h2", "Hoeveel reacties elk pakket brengt"),
             ("ul", [
                 "Starter Creator: meestal 100–400 reacties per maand.",
-                "Rising Influencer: meestal 200–800 reacties per maand, op de posts die u kiest.",
+                "Rising Influencer: meestal 200–800 reacties per maand, met sterkere promotie.",
                 "Pro Influencer: meestal 400–1.600 reacties per maand.",
             ]),
             ("h2", "Instagram reacties kopen? Daarom verkopen we ze niet los"),
@@ -802,7 +802,7 @@ DATA = {
         ],
         "faqs": [
             ("Schrijft u de reacties?", "Nee. Echte mensen schrijven hun eigen reacties, en daarom klinken ze echt."),
-            ("Kan ik de posts kiezen?", "Ja, met Rising Influencer en Pro Influencer."),
+            ("Kan ik de posts kiezen?", "Nee. Bezoekers reageren op wat hen aanspreekt, meestal op uw nieuwste posts. Een groter pakket brengt meer volgers en sterkere promotie."),
             ("Krijgt elke post reacties?", "Er wordt geen aantal beloofd: echte mensen kiezen zelf waarop ze reageren. Meestal reageert één op de 10 nieuwe volgers."),
         ],
     },
@@ -820,7 +820,7 @@ DATA = {
             ("ul", [
                 "Eindig uw caption met een vraag.",
                 "Antwoord op elke reactie in het eerste uur.",
-                "Kies met Rising Influencer of Pro Influencer de posts die de aandacht krijgen.",
+                "Post vaak: nieuwe bezoekers reageren op wat ze als eerste zien, meestal uw nieuwste posts.",
             ]),
             ("callout", "Krijg echte reacties op maat van echte mensen: kies een pakket."),
         ],

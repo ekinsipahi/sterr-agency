@@ -218,6 +218,48 @@ class PageTests(TestCase):
         css = open("static/css/site.css", encoding="utf-8").read()
         self.assertRegex(css, r"\.public-warning \{[^}]*color: #ff6b6b")
 
+    def test_order_form_shows_in_red_and_in_a_chart_where_followers_come_from(self):
+        """Instagram and TikTok only, right under the location field; every language has it."""
+        from apps.growth import audience
+        for code in ("en", "tr", "es", "ar"):
+            gu = ui_for(code, "instagram")
+            for platform in ("instagram", "tiktok"):
+                form = self.client.get(page_path(code, "main", platform)).content.decode().split('id="start"')[1].split("</form>")[0]
+                block = form.split('name="location"')[1].split('name="phone"')[0]
+                self.assertRegex(block, r'class="public-warning"[^>]*>.*' + re.escape(gu["country_notice"].replace("'", "&#x27;")))
+                self.assertEqual(block.count('class="audience__slice"'), audience.SHOWN + 1)      # eight languages and "Other"
+                self.assertEqual(block.count("<li data-i="), audience.SHOWN + 1)                    # the legend carries every number
+                self.assertIn(gu["audience_langs"]["en"], block)
+                self.assertIn(gu["audience_other"], block)
+        en, tr = ui_for("en", "tiktok"), ui_for("tr", "tiktok")
+        rows = audience.slices(en["audience_langs"], en["audience_other"], en["audience_pct"])
+        self.assertEqual([r["label"] for r in rows[:3]], ["56%", "9%", "6%"])
+        self.assertEqual(sum(int(r["label"].rstrip("%")) for r in rows), 100)                       # whole percents add up
+        self.assertAlmostEqual(sum(r["share"] for r in rows), 100, places=1)
+        self.assertEqual(len({r["color"] for r in rows}), len(rows))
+        self.assertEqual(audience.slices(tr["audience_langs"], tr["audience_other"], tr["audience_pct"])[0]["label"], "%56")
+        self.assertEqual(audience.biggest_hidden(en["audience_langs"]), "2%")
+        # A language without a name counts under "Other"; the rest keep their colours.
+        fewer = {k: v for k, v in en["audience_langs"].items() if k in ("en", "es")}
+        self.assertEqual([r["label"] for r in audience.slices(fewer, "Other")], ["56%", "9%", "35%"])
+        youtube = self.client.get("/en/youtube-subscribers/").content.decode().split('id="start"')[1].split("</form>")[0]
+        self.assertNotIn("data-audience", youtube)
+
+    def test_order_form_keeps_the_chosen_package_in_sight(self):
+        """The form names the chosen package, a price chip jumps straight to the form, and a page
+        that comes back with errors can be taken to the first one."""
+        html = self.client.get(page_path("en", "main", "instagram")).content.decode()
+        self.assertEqual(html.split('class="price-strip')[1].split("</div>")[0].count('href="#order" data-pick='), 3)
+        card = html.split('id="order"')[1].split("</form>")[0]
+        self.assertRegex(card, r'class="order-pick">.*Your package.*<b data-order-name>Rising Influencer</b>.*\$149\.99.*href="#plans">Change</a>')
+        self.assertIn('<fieldset class="plans" id="plans">', html)
+        bad = self.client.post(reverse("growth:order"), {"lang": "en", "page": "main", "platform": "instagram", "plan": "pro"}).content.decode()
+        self.assertIn("data-form-errors=", bad)
+        self.assertRegex(bad, r"<b data-order-name>Pro Influencer</b>")
+        js = open("static/js/site.js", encoding="utf-8").read()
+        self.assertIn('gField.scrollIntoView({ block: "center" })', js)
+        self.assertRegex(open("static/css/site.css", encoding="utf-8").read(), r"scroll-padding-top: \d+px")
+
     def test_youtube_pages_speak_of_subscribers_and_take_a_video(self):
         html = self.client.get("/en/youtube-subscribers/").content.decode()
         form = html.split('id="start"')[1].split("</form>")[0]

@@ -615,7 +615,7 @@ DATA = {
             ("h2", "Three packages, every 30 days"),
             ("ul", [
                 "Starter Creator, $79.99 a month: typically 1,000–4,000 new followers, 2,000–12,000 likes, 100–400 comments, plus views.",
-                "Rising Influencer, $149.99 a month: typically 2,000–8,000 new followers, 4,000–24,000 likes, 200–800 comments, plus views, and you choose which posts get the attention.",
+                "Rising Influencer, $149.99 a month: typically 2,000–8,000 new followers, 4,000–24,000 likes, 200–800 comments, plus views, with stronger promotion.",
                 "Pro Influencer, $279.99 a month: typically 4,000–16,000 new followers, 8,000–48,000 likes, 400–1,600 comments, plus views, priority placement and a direct WhatsApp line.",
             ]),
             ("p", "All three spread delivery over 30 days and renew monthly until you cancel. Want to buy TikTok likes and shares? Shares and saves come the same way: from real people who like what they see."),
@@ -643,7 +643,7 @@ DATA = {
             ("h2", "How many likes each package brings"),
             ("ul", [
                 "Starter Creator ($79.99 a month): typically 2,000–12,000 likes.",
-                "Rising Influencer ($149.99 a month): typically 4,000–24,000 likes, on the posts you choose.",
+                "Rising Influencer ($149.99 a month): typically 4,000–24,000 likes, with stronger promotion.",
                 "Pro Influencer ($279.99 a month): typically 8,000–48,000 likes, with priority placement.",
             ]),
             ("p", "Looking for 5, 10, 25, 100 or 500 likes, or for a pack of 1,000, 5,000 or 10k? We don't sell likes by the count, whether it is a small amount or a big one: every package spreads real likes across your posts all month long."),
@@ -680,7 +680,7 @@ DATA = {
             ("p", "Growth isn't a one-off. A subscription keeps real attention on your account month after month, so new posts never land in an empty room. You can cancel any time; the month you've paid for runs to its end."),
             ("ul", [
                 "Starter Creator: typically 2,000–12,000 likes a month.",
-                "Rising Influencer: typically 4,000–24,000 likes a month, on the posts you choose.",
+                "Rising Influencer: typically 4,000–24,000 likes a month, with stronger promotion.",
                 "Pro Influencer: typically 8,000–48,000 likes a month, with priority placement.",
             ]),
             ("h2", "About Trustpilot and reviews"),
@@ -724,7 +724,7 @@ DATA = {
         "lede": "Videos live and die by the first hours. Buy TikTok likes for videos the agency way: real people who discover your profile, watch your videos and like them.",
         "body": [
             ("h2", "How to get TikTok likes on videos"),
-            ("p", "Every package sends real people to your profile, and videos are what they watch first. Those who enjoy them like them, follow you and come back for the next one. With Rising Influencer and Pro Influencer you choose which videos get the attention."),
+            ("p", "Every package sends real people to your profile, and videos are what they watch first. Those who enjoy them like them, follow you and come back for the next one. Rising Influencer and Pro Influencer bring more people and stronger promotion; what they watch and like is their own choice."),
             ("h2", "Why bot likes on videos backfire"),
             ("p", "TikTok measures how long people watch a video. Likes with no watch time behind them are a mismatch the algorithm notices, and the video stops being shown. Real people watch and like, so the signals match."),
             ("h2", "Video likes from India and beyond"),
@@ -732,7 +732,7 @@ DATA = {
             ("callout", "Buy TikTok likes on videos with a package: from $79.99 a month."),
         ],
         "faqs": [
-            ("Can I pick which videos get likes?", "Yes, with Rising Influencer and Pro Influencer."),
+            ("Can I pick which videos get likes?", "No. Visitors engage with what interests them, usually your newest videos. A bigger package brings more followers and stronger promotion."),
             ("Do the people also follow me?", "Many do: likes and follows come from the same real people."),
             ("How many likes per video?", "It depends on the video and the package; real people like what they enjoy."),
         ],
@@ -778,7 +778,7 @@ DATA = {
 
             ("Do you sell high retention views?", "We don't sell a retention number. Real people watch for as long as a video holds them, and that is the only retention TikTok counts."),
             ("Will my views drop?", "Views from real people aren't removed. Counts drop when TikTok deletes views that automated accounts left."),
-            ("Can I choose which videos get the views?", "With Rising Influencer and Pro Influencer you choose the videos that get the attention. Visitors still watch what interests them, so views spread across your profile."),
+            ("Can I choose which videos get the views?", "No. Visitors watch what interests them, so views spread across your profile. A bigger package brings more followers and stronger promotion."),
         ],
     },
     "views_reels": {
@@ -793,7 +793,7 @@ DATA = {
             ("ul", [
                 "Real people discover your profile and start with your videos.",
                 "They watch, like and often follow, so the next video starts stronger.",
-                "With Rising Influencer and Pro Influencer you choose which videos get the attention.",
+                "Rising Influencer and Pro Influencer bring more people and stronger promotion.",
             ]),
             ("h2", "Buy TikTok video views cheap? Read this first"),
             ("p", "Offers to buy TikTok views for videos at a few cents are bots. Even the cheapest in India or elsewhere cost you the one thing that matters: the video being shown to real people."),
@@ -842,7 +842,7 @@ DATA = {
             ("h2", "How many comments each package brings"),
             ("ul", [
                 "Starter Creator: typically 100–400 comments a month.",
-                "Rising Influencer: typically 200–800 comments a month, on the posts you choose.",
+                "Rising Influencer: typically 200–800 comments a month, with stronger promotion.",
                 "Pro Influencer: typically 400–1,600 comments a month.",
             ]),
             ("h2", "TikTok comments to buy? Here's why we don't sell them alone"),
@@ -855,7 +855,7 @@ DATA = {
         ],
         "faqs": [
             ("Do you write the comments?", "No. Real people write their own comments, which is why they sound real."),
-            ("Can I choose the posts?", "Yes, with Rising Influencer and Pro Influencer."),
+            ("Can I choose the posts?", "No. Visitors engage with what interests them, usually your newest posts. A bigger package brings more followers and stronger promotion."),
             ("Will every post get comments?", "No number is promised: real people choose what to comment on. Typically one in 10 new followers comments."),
         ],
     },
@@ -873,7 +873,7 @@ DATA = {
             ("ul", [
                 "End your caption with a question.",
                 "Reply to every comment in the first hour.",
-                "With Rising Influencer or Pro Influencer, choose the posts that get the attention.",
+                "Post often: new visitors comment on what they see first, usually your newest posts.",
             ]),
             ("callout", "Get real custom comments from real people: choose a package."),
         ],

@@ -1,0 +1,16 @@
+{% if rows %}<div class="audience" data-audience>
+  <p class="public-warning" role="note">{% include "partials/icons/alert.svg" %}<span>{{ gu.country_notice }}</span></p>
+  <p class="audience__title">{{ gu.audience_title }}</p>
+  <div class="audience__body">
+    <div class="audience__chart">
+      <svg viewBox="0 0 100 100" role="img" aria-label="{{ gu.audience_title }}">
+        {% for r in rows %}<circle class="audience__slice" data-i="{{ forloop.counter0 }}" cx="50" cy="50" r="38" pathLength="100" stroke="{{ r.color }}" stroke-dasharray="{{ r.dash }}" stroke-dashoffset="{{ r.offset }}"><title>{{ r.name }}: {{ r.label }}</title></circle>{% endfor %}
+      </svg>
+      <p class="audience__center" aria-hidden="true"><b data-audience-value data-default="{{ top.label }}">{{ top.label }}</b><span data-audience-name data-default="{{ top.name }}">{{ top.name }}</span></p>
+    </div>
+    <ul class="audience__legend">
+      {% for r in rows %}<li data-i="{{ forloop.counter0 }}" data-name="{{ r.name }}" data-value="{{ r.label }}"><i style="background:{{ r.color }}"></i><span>{{ r.name }}</span><b>{{ r.label }}</b></li>{% endfor %}
+    </ul>
+  </div>
+  <p class="audience__note">{{ note }}</p>
+</div>{% endif %}

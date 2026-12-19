@@ -589,7 +589,7 @@ DATA = {
             ("h2", "Trei pachete, la fiecare 30 de zile"),
             ("ul", [
                 "Starter Creator, $79.99 pe lună: de obicei 1.000–4.000 de urmăritori noi, 2.000–12.000 de like-uri, 100–400 de comentarii, plus vizualizări.",
-                "Rising Influencer, $149.99 pe lună: de obicei 2.000–8.000 de urmăritori noi, 4.000–24.000 de like-uri, 200–800 de comentarii, plus vizualizări, iar tu alegi postările care primesc atenția.",
+                "Rising Influencer, $149.99 pe lună: de obicei 2.000–8.000 de urmăritori noi, 4.000–24.000 de like-uri, 200–800 de comentarii, plus vizualizări, cu o promovare mai puternică.",
                 "Pro Influencer, $279.99 pe lună: de obicei 4.000–16.000 de urmăritori noi, 8.000–48.000 de like-uri, 400–1.600 de comentarii, plus vizualizări, prioritate la afișare și o linie directă pe WhatsApp.",
             ]),
             ("p", "Toate trei împart livrarea pe 30 de zile și se reînnoiesc lunar până anulezi. Vrei like-uri și distribuiri? Distribuirile și salvările vin la fel: de la oameni reali cărora le place ce văd."),
@@ -617,7 +617,7 @@ DATA = {
             ("h2", "Câte like-uri aduce fiecare pachet"),
             ("ul", [
                 "Starter Creator ($79.99 pe lună): de obicei 2.000–12.000 de like-uri.",
-                "Rising Influencer ($149.99 pe lună): de obicei 4.000–24.000 de like-uri, la postările pe care le alegi.",
+                "Rising Influencer ($149.99 pe lună): de obicei 4.000–24.000 de like-uri, cu o promovare mai puternică.",
                 "Pro Influencer ($279.99 pe lună): de obicei 8.000–48.000 de like-uri, cu prioritate la afișare.",
             ]),
             ("p", "Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem pachete cu o cantitate mică: fiecare pachet împarte like-uri reale pe postările tale toată luna."),
@@ -649,7 +649,7 @@ DATA = {
             ("p", "Creșterea nu se face o singură dată. Un abonament păstrează atenția reală pe contul tău lună de lună, așa că postările noi nu ajung niciodată într-o cameră goală. Poți anula oricând; luna deja plătită continuă până la final."),
             ("ul", [
                 "Starter Creator: de obicei 2.000–12.000 de like-uri pe lună.",
-                "Rising Influencer: de obicei 4.000–24.000 de like-uri pe lună, la postările pe care le alegi.",
+                "Rising Influencer: de obicei 4.000–24.000 de like-uri pe lună, cu o promovare mai puternică.",
                 "Pro Influencer: de obicei 8.000–48.000 de like-uri pe lună, cu prioritate la afișare.",
             ]),
             ("h2", "Despre Trustpilot și recenzii"),
@@ -693,7 +693,7 @@ DATA = {
         "lede": "Reels-urile se joacă în primele ore. Cumpără like-uri pentru Reels Instagram în stil de agenție: oameni reali care îți descoperă profilul, îți privesc Reels-urile și le dau like.",
         "body": [
             ("h2", "Cum obții like-uri Instagram la Reels"),
-            ("p", "Fiecare pachet trimite oameni reali pe profilul tău, iar Reels-urile sunt primul lucru pe care îl privesc. Cei cărora le plac le dau like, te urmăresc și revin pentru următorul. Cu Rising Influencer și Pro Influencer tu alegi ce Reels primesc atenția."),
+            ("p", "Fiecare pachet trimite oameni reali pe profilul tău, iar Reels-urile sunt primul lucru pe care îl privesc. Cei cărora le plac le dau like, te urmăresc și revin pentru următorul. Rising Influencer și Pro Influencer aduc mai mulți oameni și o promovare mai puternică; ce privesc și la ce dau like este alegerea lor."),
             ("h2", "De ce like-urile de la boți la Reels se întorc împotriva ta"),
             ("p", "Instagram măsoară cât timp se uită oamenii la un Reel. Like-urile fără timp de vizionare în spate sunt o nepotrivire pe care algoritmul o observă, iar Reel-ul nu mai este arătat. Oamenii reali privesc și dau like, așa că semnalele se potrivesc."),
             ("h2", "Like-uri la Reels din India și de oriunde"),
@@ -701,7 +701,7 @@ DATA = {
             ("callout", "Cumpără like-uri la Reels cu un pachet: de la $79.99 pe lună."),
         ],
         "faqs": [
-            ("Pot alege ce Reels primesc like-uri?", "Da, cu Rising Influencer și Pro Influencer."),
+            ("Pot alege ce Reels primesc like-uri?", "Nu. Vizitatorii interacționează cu ce îi interesează, de obicei cu cele mai noi Reels-uri ale tale. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
             ("Oamenii mă și urmăresc?", "Mulți, da: like-urile și urmăririle vin de la aceiași oameni reali."),
             ("Câte like-uri primește un Reel?", "Depinde de Reel și de pachet; oamenii reali dau like la ce le place."),
         ],
@@ -742,7 +742,7 @@ DATA = {
             ("ul", [
                 "Oamenii reali îți descoperă profilul și încep cu Reels-urile.",
                 "Privesc, dau like și adesea te urmăresc, așa că următorul Reel pornește mai puternic.",
-                "Cu Rising Influencer și Pro Influencer tu alegi ce Reels primesc atenția.",
+                "Rising Influencer și Pro Influencer aduc mai mulți oameni și o promovare mai puternică.",
             ]),
             ("h2", "Vizualizări Reels ieftine? Citește asta întâi"),
             ("p", "Ofertele de vizualizări Reels ieftine, la câțiva cenți, sunt boți. Chiar și cele mai ieftine din India sau de altundeva te costă singurul lucru care contează: ca Reel-ul să fie arătat oamenilor reali."),
@@ -791,7 +791,7 @@ DATA = {
             ("h2", "Câte comentarii aduce fiecare pachet"),
             ("ul", [
                 "Starter Creator: de obicei 100–400 de comentarii pe lună.",
-                "Rising Influencer: de obicei 200–800 de comentarii pe lună, la postările pe care le alegi.",
+                "Rising Influencer: de obicei 200–800 de comentarii pe lună, cu o promovare mai puternică.",
                 "Pro Influencer: de obicei 400–1.600 de comentarii pe lună.",
             ]),
             ("h2", "Vrei să cumperi comentarii? Iată de ce nu le vindem separat"),
@@ -804,7 +804,7 @@ DATA = {
         ],
         "faqs": [
             ("Voi scrieți comentariile?", "Nu. Oamenii reali își scriu singuri comentariile, de aceea sună real."),
-            ("Pot alege postările?", "Da, cu Rising Influencer și Pro Influencer."),
+            ("Pot alege postările?", "Nu. Vizitatorii interacționează cu ce îi interesează, de obicei cu cele mai noi postări ale tale. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
             ("Fiecare postare va primi comentarii?", "Nu promitem un număr: oamenii reali aleg unde comentează. De obicei comentează unul din 10 urmăritori noi."),
         ],
     },
@@ -822,7 +822,7 @@ DATA = {
             ("ul", [
                 "Încheie descrierea cu o întrebare.",
                 "Răspunde la fiecare comentariu în prima oră.",
-                "Cu Rising Influencer sau Pro Influencer, alege postările care primesc atenția.",
+                "Postează des: vizitatorii noi comentează la ce văd mai întâi, de obicei la cele mai noi postări ale tale.",
             ]),
             ("callout", "Primești comentarii personalizate reale, de la oameni reali: alege un pachet."),
         ],

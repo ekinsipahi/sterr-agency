@@ -587,7 +587,7 @@ DATA = {
             ("h2", "Tre pakker, hver 30. dag"),
             ("ul", [
                 "Starter Creator, $79.99 om måneden: typisk 1.000–4.000 nye følgere, 2.000–12.000 likes, 100–400 kommentarer, plus visninger.",
-                "Rising Influencer, $149.99 om måneden: typisk 2.000–8.000 nye følgere, 4.000–24.000 likes, 200–800 kommentarer, plus visninger, og du vælger, hvilke opslag der får opmærksomheden.",
+                "Rising Influencer, $149.99 om måneden: typisk 2.000–8.000 nye følgere, 4.000–24.000 likes, 200–800 kommentarer, plus visninger, med stærkere markedsføring.",
                 "Pro Influencer, $279.99 om måneden: typisk 4.000–16.000 nye følgere, 8.000–48.000 likes, 400–1.600 kommentarer, plus visninger, prioriteret placering og en direkte linje på WhatsApp.",
             ]),
             ("p", "Alle tre fordeler leveringen over 30 dage og fornyes hver måned, indtil du opsiger. Vil du købe Instagram-likes og delinger? Delinger og gemte opslag kommer på samme måde: fra rigtige mennesker, der kan lide det, de ser."),
@@ -615,7 +615,7 @@ DATA = {
             ("h2", "Så mange likes giver hver pakke"),
             ("ul", [
                 "Starter Creator ($79.99 om måneden): typisk 2.000–12.000 likes.",
-                "Rising Influencer ($149.99 om måneden): typisk 4.000–24.000 likes, på de opslag, du vælger.",
+                "Rising Influencer ($149.99 om måneden): typisk 4.000–24.000 likes, med stærkere markedsføring.",
                 "Pro Influencer ($279.99 om måneden): typisk 8.000–48.000 likes, med prioriteret placering.",
             ]),
             ("p", "Leder du efter 5, 10, 25 eller 500 likes? Vi sælger ikke pakker med et lille antal: hver pakke fordeler ægte likes på dine opslag hele måneden."),
@@ -647,7 +647,7 @@ DATA = {
             ("p", "Vækst er ikke en engangsting. Et abonnement holder ægte opmærksomhed på din konto måned efter måned, så nye opslag aldrig lander i et tomt rum. Du kan opsige når som helst; den måned, du har betalt for, kører til ende."),
             ("ul", [
                 "Starter Creator: typisk 2.000–12.000 likes om måneden.",
-                "Rising Influencer: typisk 4.000–24.000 likes om måneden, på de opslag, du vælger.",
+                "Rising Influencer: typisk 4.000–24.000 likes om måneden, med stærkere markedsføring.",
                 "Pro Influencer: typisk 8.000–48.000 likes om måneden, med prioriteret placering.",
             ]),
             ("h2", "Om Trustpilot og anmeldelser"),
@@ -691,7 +691,7 @@ DATA = {
         "lede": "Reels lever og dør i de første timer. Køb Instagram-likes til Reels på bureauets måde: rigtige mennesker, der opdager din profil, ser dine Reels og liker dem.",
         "body": [
             ("h2", "Sådan får du Instagram-likes på Reels"),
-            ("p", "Hver pakke sender rigtige mennesker til din profil, og Reels er det første, de ser. Dem, der kan lide dem, liker dem, følger dig og kommer tilbage efter den næste. Med Rising Influencer og Pro Influencer vælger du, hvilke Reels der får opmærksomheden. Det er sådan, du kan få Instagram-likes på Reels, der holder."),
+            ("p", "Hver pakke sender rigtige mennesker til din profil, og Reels er det første, de ser. Dem, der kan lide dem, liker dem, følger dig og kommer tilbage efter den næste. Rising Influencer og Pro Influencer bringer flere mennesker og stærkere markedsføring; hvad de ser og liker, bestemmer de selv. Det er sådan, du kan få Instagram-likes på Reels, der holder."),
             ("h2", "Hvorfor bot-likes på Reels giver bagslag"),
             ("p", "Instagram måler, hvor længe folk ser en Reel. Likes uden visningstid bag dem er et misforhold, algoritmen lægger mærke til, og så holder Reelen op med at blive vist. Rigtige mennesker ser og liker, så signalerne passer sammen."),
             ("h2", "Reel-likes fra Indien og resten af verden"),
@@ -699,7 +699,7 @@ DATA = {
             ("callout", "Køb Instagram-likes på Reels med en pakke: fra $79.99 om måneden."),
         ],
         "faqs": [
-            ("Kan jeg vælge, hvilke Reels der får likes?", "Ja, med Rising Influencer og Pro Influencer."),
+            ("Kan jeg vælge, hvilke Reels der får likes?", "Nej. De besøgende engagerer sig i det, der interesserer dem, som regel dine nyeste Reels. En større pakke giver flere følgere og stærkere markedsføring."),
             ("Følger folkene mig også?", "Mange gør: likes og følgere kommer fra de samme rigtige mennesker."),
             ("Hvor mange likes pr. Reel?", "Det afhænger af Reelen og pakken; rigtige mennesker liker det, de kan lide."),
         ],
@@ -740,7 +740,7 @@ DATA = {
             ("ul", [
                 "Rigtige mennesker opdager din profil og starter med dine Reels.",
                 "De ser, liker og følger ofte, så den næste Reel starter stærkere.",
-                "Med Rising Influencer og Pro Influencer vælger du, hvilke Reels der får opmærksomheden.",
+                "Rising Influencer og Pro Influencer bringer flere mennesker og stærkere markedsføring.",
             ]),
             ("h2", "Billige reel-visninger? Læs det her først"),
             ("p", "Tilbud på billige reel-visninger til nogle få øre stykket er bots. Selv de billigste i Indien eller andre steder koster dig det eneste, der betyder noget: at Reelen bliver vist for rigtige mennesker."),
@@ -789,7 +789,7 @@ DATA = {
             ("h2", "Så mange kommentarer giver hver pakke"),
             ("ul", [
                 "Starter Creator: typisk 100–400 kommentarer om måneden.",
-                "Rising Influencer: typisk 200–800 kommentarer om måneden, på de opslag, du vælger.",
+                "Rising Influencer: typisk 200–800 kommentarer om måneden, med stærkere markedsføring.",
                 "Pro Influencer: typisk 400–1.600 kommentarer om måneden.",
             ]),
             ("h2", "Vil du købe kommentarer på Instagram? Derfor sælger vi dem ikke alene"),
@@ -802,7 +802,7 @@ DATA = {
         ],
         "faqs": [
             ("Skriver I kommentarerne?", "Nej. Rigtige mennesker skriver deres egne kommentarer, og derfor lyder de ægte."),
-            ("Kan jeg vælge opslagene?", "Ja, med Rising Influencer og Pro Influencer."),
+            ("Kan jeg vælge opslagene?", "Nej. De besøgende engagerer sig i det, der interesserer dem, som regel dine nyeste opslag. En større pakke giver flere følgere og stærkere markedsføring."),
             ("Får hvert opslag kommentarer?", "Der loves intet antal: rigtige mennesker vælger selv, hvad de kommenterer på. Typisk kommenterer én ud af 10 nye følgere."),
         ],
     },
@@ -820,7 +820,7 @@ DATA = {
             ("ul", [
                 "Slut din billedtekst med et spørgsmål.",
                 "Svar på hver kommentar i den første time.",
-                "Med Rising Influencer eller Pro Influencer vælger du de opslag, der får opmærksomheden.",
+                "Post ofte: nye besøgende kommenterer det, de ser først, som regel dine nyeste opslag.",
             ]),
             ("callout", "Få ægte, personlige kommentarer fra rigtige mennesker: vælg en pakke. Fra $79.99 om måneden."),
         ],

@@ -699,7 +699,7 @@ DATA = {
             ("h2", "Tres paquetes, cada 30 días"),
             ("ul", [
                 "Starter Creator, $79.99 al mes: normalmente 1.000–4.000 seguidores nuevos, 2.000–12.000 likes, 100–400 comentarios y, además, visualizaciones.",
-                "Rising Influencer, $149.99 al mes: normalmente 2.000–8.000 seguidores nuevos, 4.000–24.000 likes, 200–800 comentarios, visualizaciones, y tú eliges qué publicaciones reciben la atención.",
+                "Rising Influencer, $149.99 al mes: normalmente 2.000–8.000 seguidores nuevos, 4.000–24.000 likes, 200–800 comentarios, visualizaciones y una promoción más fuerte.",
                 "Pro Influencer, $279.99 al mes: normalmente 4.000–16.000 seguidores nuevos, 8.000–48.000 likes, 400–1.600 comentarios, visualizaciones, posición prioritaria y línea directa por WhatsApp.",
             ]),
             ("p", "Los tres reparten la entrega en 30 días y se renuevan cada mes hasta que canceles. ¿Quieres comprar likes y compartidos de Instagram? Los compartidos y los guardados llegan igual: de personas reales a las que les gusta lo que ven."),
@@ -727,7 +727,7 @@ DATA = {
             ("h2", "Cuántos likes trae cada paquete"),
             ("ul", [
                 "Starter Creator ($79.99 al mes): normalmente 2.000–12.000 likes.",
-                "Rising Influencer ($149.99 al mes): normalmente 4.000–24.000 likes, en las publicaciones que elijas.",
+                "Rising Influencer ($149.99 al mes): normalmente 4.000–24.000 likes, con una promoción más fuerte.",
                 "Pro Influencer ($279.99 al mes): normalmente 8.000–48.000 likes, con posición prioritaria.",
             ]),
             ("p", "¿Buscas 5, 10, 25 o 500 likes? No vendemos packs de una pequeña cantidad: cada paquete reparte likes reales entre tus publicaciones durante todo el mes."),
@@ -759,7 +759,7 @@ DATA = {
             ("p", "El crecimiento no es cosa de una vez. Una suscripción mantiene atención real en tu cuenta mes tras mes, así que tus publicaciones nuevas nunca caen en una sala vacía. Puedes cancelar cuando quieras; el mes que ya pagaste sigue hasta el final."),
             ("ul", [
                 "Starter Creator: normalmente 2.000–12.000 likes al mes.",
-                "Rising Influencer: normalmente 4.000–24.000 likes al mes, en las publicaciones que elijas.",
+                "Rising Influencer: normalmente 4.000–24.000 likes al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 8.000–48.000 likes al mes, con posición prioritaria.",
             ]),
             ("h2", "Sobre Trustpilot y las opiniones"),
@@ -803,7 +803,7 @@ DATA = {
         "lede": "Los Reels se juegan su suerte en las primeras horas. Comprar likes para Reels de Instagram al estilo de una agencia: personas reales que descubren tu perfil, miran tus Reels y les dan like.",
         "body": [
             ("h2", "Cómo conseguir likes en Reels de Instagram"),
-            ("p", "Cada paquete envía personas reales a tu perfil, y los Reels son lo primero que miran. A quien le gustan, les da like, te sigue y vuelve para el siguiente. Con Rising Influencer y Pro Influencer eliges qué Reels reciben la atención."),
+            ("p", "Cada paquete envía personas reales a tu perfil, y los Reels son lo primero que miran. A quien le gustan, les da like, te sigue y vuelve para el siguiente. Rising Influencer y Pro Influencer traen más personas y una promoción más fuerte; qué miran y a qué le dan like lo deciden ellas."),
             ("h2", "Por qué los likes de bots en Reels salen caros"),
             ("p", "Instagram mide cuánto tiempo mira la gente un Reel. Los likes sin tiempo de visualización detrás son un desajuste que el algoritmo detecta, y el Reel deja de mostrarse. Las personas reales miran y dan like, así que las señales cuadran."),
             ("h2", "Likes en Reels desde India y más allá"),
@@ -811,7 +811,7 @@ DATA = {
             ("callout", "Compra likes para Reels de Instagram con un paquete: desde $79.99 al mes."),
         ],
         "faqs": [
-            ("¿Puedo elegir qué Reels reciben likes?", "Sí, con Rising Influencer y Pro Influencer."),
+            ("¿Puedo elegir qué Reels reciben likes?", "No. Los visitantes interactúan con lo que les interesa, normalmente tus Reels más recientes. Un paquete mayor trae más seguidores y una promoción más fuerte."),
             ("¿Esas personas también me siguen?", "Muchas sí: los likes y los follows vienen de las mismas personas reales."),
             ("¿Cuántos likes por Reel?", "Depende del Reel y del paquete; las personas reales dan like a lo que les gusta."),
         ],
@@ -852,7 +852,7 @@ DATA = {
             ("ul", [
                 "Personas reales descubren tu perfil y empiezan por tus Reels.",
                 "Miran, dan like y a menudo te siguen, así que el siguiente Reel arranca con más fuerza.",
-                "Con Rising Influencer y Pro Influencer eliges qué Reels reciben la atención.",
+                "Rising Influencer y Pro Influencer traen más personas y una promoción más fuerte.",
             ]),
             ("h2", "¿Visualizaciones de Reels baratas? Lee esto antes"),
             ("p", "Las ofertas para comprar reproducciones de Reels por unos céntimos son bots. Incluso las más baratas en India o en cualquier otro sitio te cuestan lo único que importa: que el Reel se muestre a personas reales."),
@@ -901,7 +901,7 @@ DATA = {
             ("h2", "Cuántos comentarios trae cada paquete"),
             ("ul", [
                 "Starter Creator: normalmente 100–400 comentarios al mes.",
-                "Rising Influencer: normalmente 200–800 comentarios al mes, en las publicaciones que elijas.",
+                "Rising Influencer: normalmente 200–800 comentarios al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 400–1.600 comentarios al mes.",
             ]),
             ("h2", "¿Comprar comentarios en Instagram? Por qué no los vendemos sueltos"),
@@ -914,7 +914,7 @@ DATA = {
         ],
         "faqs": [
             ("¿Escribís vosotros los comentarios?", "No. Las personas reales escriben sus propios comentarios, por eso suenan reales."),
-            ("¿Puedo elegir las publicaciones?", "Sí, con Rising Influencer y Pro Influencer."),
+            ("¿Puedo elegir las publicaciones?", "No. Los visitantes interactúan con lo que les interesa, normalmente tus publicaciones más recientes. Un paquete mayor trae más seguidores y una promoción más fuerte."),
             ("¿Todas las publicaciones recibirán comentarios?", "No prometemos ninguna cifra: las personas reales eligen qué comentar. Normalmente comenta uno de cada 10 seguidores nuevos."),
         ],
     },
@@ -932,7 +932,7 @@ DATA = {
             ("ul", [
                 "Termina tu texto con una pregunta.",
                 "Responde a cada comentario en la primera hora.",
-                "Con Rising Influencer o Pro Influencer, elige las publicaciones que reciben la atención.",
+                "Publica a menudo: los visitantes nuevos comentan lo primero que ven, normalmente tus publicaciones más recientes.",
             ]),
             ("callout", "Consigue comentarios personalizados de verdad, de personas reales: elige un paquete."),
         ],
