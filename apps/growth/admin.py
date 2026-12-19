@@ -67,9 +67,21 @@ class AgencySubscriptionAdmin(admin.ModelAdmin):
         updated = linksterr.sync(list(queryset.exclude(started_at=None)), force=True)
         self.message_user(request, f"{updated} abonelik güncellendi.")
 
+    change_list_template = "admin/growth/agencysubscription/change_list.html"   # + "Linksterr kitlesi" button
+
     def get_urls(self):
         return [path("<int:pk>/evidence/", self.admin_site.admin_view(self.evidence_view),
-                     name="growth_agencysubscription_evidence")] + super().get_urls()
+                     name="growth_agencysubscription_evidence"),
+                path("linksterr-audience/", self.admin_site.admin_view(self.audience_view),
+                     name="growth_agencysubscription_audience")] + super().get_urls()
+
+    def audience_view(self, request):
+        """Linksterr's audience by language and country, % of the last 30 days (owner 2026-12-19): which audiences
+        a package can actually reach before it is sold."""
+        data = linksterr.audience(force=request.GET.get("refresh") == "1")
+        return render(request, "admin/growth/audience.html", {**self.admin_site.each_context(request), "data": data,
+                                                               "enabled": linksterr.enabled(),
+                                                               "title": "Linksterr kitlesi: dil ve ülke"})
 
     def evidence_view(self, request, pk):
         sub = get_object_or_404(AgencySubscription, pk=pk)

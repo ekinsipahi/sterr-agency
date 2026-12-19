@@ -1,0 +1,40 @@
+{% extends "admin/base_site.html" %}
+{% block content %}
+<style>
+  .audience { max-width: 760px; }
+  .audience .cols { display: flex; flex-wrap: wrap; gap: 32px; }
+  .audience table { min-width: 300px; }
+  .audience td.pct { text-align: right; font-variant-numeric: tabular-nums; }
+  .audience .bar { display: inline-block; height: 8px; background: var(--primary, #79aec8); border-radius: 2px; vertical-align: middle; }
+</style>
+<div class="audience">
+  {% if not enabled %}
+    <p>LINKSTERR_AGENCY_TOKEN ayarlı değil.</p>
+  {% elif not data %}
+    <p>Linksterr şu an okunamadı. <a href="?refresh=1">Tekrar dene</a></p>
+  {% else %}
+    <p>Linksterr linklerindeki tekil gerçek ziyaretçiler (botlar hariç), son {{ data.days|default:30 }} gün
+      ({{ data.since }} – {{ data.until }}, UTC). Dil = cihazın tercih ettiği dil. Paketler bu kitleye gösterilir:
+      payı küçük bir dil için satış yaparken teslimat yavaş olur. <a href="?refresh=1">Yenile</a></p>
+    <div class="cols">
+      <table>
+        <thead><tr><th>Dil</th><th class="pct">%</th><th></th></tr></thead>
+        <tbody>
+        {% for r in data.languages %}
+          <tr><td>{{ r.name }}</td><td class="pct">{{ r.pct|floatformat:1 }}%</td><td><span class="bar" style="width: {% widthratio r.pct 100 300 %}px"></span></td></tr>
+        {% empty %}<tr><td colspan="3">Veri yok</td></tr>{% endfor %}
+        </tbody>
+      </table>
+      <table>
+        <thead><tr><th>Ülke</th><th class="pct">%</th><th></th></tr></thead>
+        <tbody>
+        {% for r in data.countries %}
+          <tr><td>{{ r.name }}</td><td class="pct">{{ r.pct|floatformat:1 }}%</td><td><span class="bar" style="width: {% widthratio r.pct 100 300 %}px"></span></td></tr>
+        {% empty %}<tr><td colspan="3">Veri yok</td></tr>{% endfor %}
+        </tbody>
+      </table>
+    </div>
+    <p style="color: var(--body-quiet-color, #666)">Linksterr'da hesaplandı: {{ data.generated_at }}</p>
+  {% endif %}
+</div>
+{% endblock %}

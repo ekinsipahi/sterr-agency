@@ -27,6 +27,8 @@ logger = logging.getLogger(__name__)
 
 PATH = "/user-api/v1/agency/accounts/"
 SYNC_PATH = "/user-api/v1/agency/sync/"
+AUDIENCE_PATH = "/user-api/v1/agency/audience/"   # languages + countries of Linksterr traffic, % only
+AUDIENCE_CACHE, AUDIENCE_SECONDS = "linksterr-audience", 3600
 TIMEOUT = (3, 8)            # connect, read: the dashboard waits for this at most
 FRESH_SECONDS = 10 * 60     # a subscription is fetched at most this often (unless forced)
 FINAL_AFTER_DAYS = 2        # a day fetched after it ended is settled once it is this old
@@ -263,3 +265,45 @@ def ping_soon():
     """ping() without holding up the request or the Stripe webhook that changed a subscription."""
     if enabled():
         threading.Thread(target=ping, daemon=True).start()
+
+
+def _shares(value):
+    """Only well-formed rows of Linksterr's audience lists: code, name, pct (0-100)."""
+    rows = []
+    for row in value if isinstance(value, list) else []:
+        if not isinstance(row, dict):
+            continue
+        code, name, pct = row.get("code"), row.get("name"), row.get("pct")
+        if (isinstance(code, str) and isinstance(name, str) and isinstance(pct, (int, float))
+                and not isinstance(pct, bool) and 0 <= pct <= 100):
+            rows.append({"code": code[:8], "name": name[:60], "pct": round(float(pct), 1)})
+    return rows[:40]
+
+
+def audience(force=False):
+    """Who the people on Linksterr links are (owner 2026-12-19): {"since", "until", "days", "generated_at",
+    "languages": [{"code", "name", "pct"}], "countries": [...]}, percentages of the last 30 days' unique human
+    visitors (language = the device's preferred language). The packages are delivered to these people, so it says
+    which audiences a package can reach. None if the token is unset or Linksterr cannot be read. Cached an hour."""
+    if not enabled():
+        return None
+    data = None if force else cache.get(AUDIENCE_CACHE)
+    if data is not None:
+        return data
+    try:
+        response = requests.get(settings.LINKSTERR_API_URL.rstrip("/") + AUDIENCE_PATH, timeout=TIMEOUT,
+                                headers={"Authorization": f"Bearer {settings.LINKSTERR_AGENCY_TOKEN}"})
+        response.raise_for_status()
+        raw = response.json()
+        if not isinstance(raw, dict):
+            raise ValueError("not an object")
+    except (requests.RequestException, ValueError) as e:
+        logger.warning(f"Linksterr audience: {e}")
+        return None
+    days = raw.get("days")
+    data = {"since": str(raw.get("since") or "")[:10], "until": str(raw.get("until") or "")[:10],
+            "days": days if isinstance(days, int) and not isinstance(days, bool) else None,
+            "generated_at": str(raw.get("generated_at") or "")[:25],
+            "languages": _shares(raw.get("languages")), "countries": _shares(raw.get("countries"))}
+    cache.set(AUDIENCE_CACHE, data, AUDIENCE_SECONDS)
+    return data
