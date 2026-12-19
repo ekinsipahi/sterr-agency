@@ -67,7 +67,7 @@ UI = {
     "request_note": "Nessun pagamento ora. Ti scriviamo entro 24 ore per farti partire.",
     "policy": "Addebito mensile, disdici quando vuoi dal tuo account. La disdetta blocca il pagamento successivo; il mese già pagato prosegue fino alla fine e non viene rimborsato.",
     "public_warning": "Il tuo profilo deve essere pubblico, non privato. Non possiamo far crescere un profilo privato: tienilo pubblico finché il pacchetto è attivo.",
-    "country_notice": "Al momento la maggior parte dei follower arriva da paesi in cui si parlano queste lingue, qualunque località tu indichi.",
+    "country_notice": "Al momento la maggior parte dei follower parla le lingue qui sotto, qualunque località tu indichi.",
     "audience_title": "Da dove arrivano i follower in questo momento",
     "audience_note": "In base alla lingua delle persone nella nostra rete. Ogni altra lingua resta sotto il {max}.",
     "audience_other": "Altre lingue",

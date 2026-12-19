@@ -69,7 +69,7 @@ UI = {
     "request_note": "No payment now. We'll email you within 24 hours to get you started.",
     "policy": "Billed monthly, cancel any time in your account. Canceling stops the next payment; the month you've paid for runs to its end and isn't refunded.",
     "public_warning": "Your account must be public, not private. We can't grow a private account: keep it public for as long as your package runs.",
-    "country_notice": "Right now most followers come from countries where these languages are spoken, whatever location you enter.",
+    "country_notice": "Right now most followers speak the languages below, whatever location you enter.",
     "audience_title": "Where followers come from right now",
     "audience_note": "By the language of the people in our network. Every other language is under {max} each.",
     "audience_other": "Other languages",

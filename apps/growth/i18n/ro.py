@@ -67,7 +67,7 @@ UI = {
     "request_note": "Fără plată acum. Îți scriem în 24 de ore ca să pornim.",
     "policy": "Facturare lunară, anulezi oricând din contul tău. Anularea oprește plata următoare; luna deja plătită continuă până la final și nu se rambursează.",
     "public_warning": "Contul tău trebuie să fie public, nu privat. Nu putem crește un cont privat: păstrează-l public cât timp pachetul este activ.",
-    "country_notice": "În acest moment, cei mai mulți urmăritori vin din țări în care se vorbesc aceste limbi, indiferent de locația pe care o scrii.",
+    "country_notice": "În acest moment, cei mai mulți urmăritori vorbesc limbile de mai jos, indiferent de locația pe care o scrii.",
     "audience_title": "De unde vin urmăritorii acum",
     "audience_note": "După limba persoanelor din rețeaua noastră. Fiecare altă limbă este sub {max}.",
     "audience_other": "Alte limbi",

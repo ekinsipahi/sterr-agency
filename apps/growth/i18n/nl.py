@@ -72,7 +72,7 @@ UI = {
     "request_note": "Nu nog niet betalen. We mailen u binnen 24 uur om van start te gaan.",
     "policy": "Maandelijks gefactureerd, altijd opzegbaar in uw account. Opzeggen stopt de volgende betaling; de maand die u al betaald heeft loopt door tot het einde en wordt niet terugbetaald.",
     "public_warning": "Uw account moet openbaar zijn, niet privé. Een privéaccount kunnen we niet laten groeien: houd het openbaar zolang uw pakket loopt.",
-    "country_notice": "Op dit moment komen de meeste volgers uit landen waar deze talen worden gesproken, welke locatie u ook invult.",
+    "country_notice": "Op dit moment spreken de meeste volgers de talen hieronder, welke locatie u ook invult.",
     "audience_title": "Waar de volgers nu vandaan komen",
     "audience_note": "Op basis van de taal van de mensen in ons netwerk. Elke andere taal blijft onder {max}.",
     "audience_other": "Andere talen",

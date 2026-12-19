@@ -72,7 +72,7 @@ UI = {
     "request_note": "Jetzt keine Zahlung. Wir melden uns innerhalb von 24 Stunden per E-Mail, damit es losgehen kann.",
     "policy": "Monatliche Abrechnung, jederzeit in Ihrem Konto kündbar. Eine Kündigung stoppt die nächste Zahlung; der bezahlte Monat läuft bis zu seinem Ende und wird nicht erstattet.",
     "public_warning": "Ihr Konto muss öffentlich sein, nicht privat. Ein privates Konto können wir nicht wachsen lassen: Lassen Sie es öffentlich, solange Ihr Paket läuft.",
-    "country_notice": "Derzeit kommen die meisten Follower aus Ländern, in denen diese Sprachen gesprochen werden, egal welchen Ort Sie angeben.",
+    "country_notice": "Derzeit sprechen die meisten Follower die unten gezeigten Sprachen, egal welchen Ort Sie angeben.",
     "audience_title": "Woher die Follower derzeit kommen",
     "audience_note": "Nach der Sprache der Menschen in unserem Netzwerk. Jede weitere Sprache liegt unter {max}.",
     "audience_other": "Andere Sprachen",

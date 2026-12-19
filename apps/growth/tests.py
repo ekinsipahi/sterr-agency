@@ -245,6 +245,33 @@ class PageTests(TestCase):
         youtube = self.client.get("/en/youtube-subscribers/").content.decode().split('id="start"')[1].split("</form>")[0]
         self.assertNotIn("data-audience", youtube)
 
+    def test_chart_takes_its_numbers_from_linksterr_and_no_page_waits_for_them(self):
+        from django.core.cache import cache
+        from apps.growth import audience
+        forget = lambda: (cache.delete(audience.KEPT), cache.delete(audience.KEPT + "-asking"))
+        forget()
+        self.addCleanup(forget)
+        self.assertEqual(audience.shares(), audience.SNAPSHOT)                     # no token: the snapshot, nothing asked
+        report = {"languages": [{"code": "en", "name": "English", "pct": 40.0}, {"code": "pt-BR", "name": "Portuguese", "pct": 20.0},
+                                {"code": "pt", "name": "Portuguese", "pct": 5.0}, {"code": "es", "name": "Spanish", "pct": 10.0},
+                                {"code": "other", "name": "Other", "pct": 25.0}]}
+        with mock.patch("apps.growth.audience.linksterr.audience", return_value=report):
+            self.assertEqual(audience.refresh(), (("en", 40.0), ("pt", 25.0), ("es", 10.0)))   # pt-BR is Portuguese, "other" is no language
+        form = self.client.get(page_path("en", "main", "instagram")).content.decode().split('id="start"')[1].split("</form>")[0]
+        self.assertRegex(form, r"<span>English</span><b>40%</b>.*<span>Portuguese</span><b>25%</b>.*<span>Spanish</span><b>10%</b>.*<span>Other languages</span><b>25%</b>")
+        # An answer that can't be read, or that is no real mix, changes nothing: the last good numbers stay.
+        for bad in (None, {"languages": [{"code": "en", "name": "English", "pct": 3.0}]}, {"languages": []}):
+            with mock.patch("apps.growth.audience.linksterr.audience", return_value=bad):
+                self.assertIsNone(audience.refresh())
+        self.assertEqual(audience.shares()[0], ("en", 40.0))
+        # Nothing kept yet and a token: the page gets the snapshot at once, one request goes out behind it.
+        forget()
+        with override_settings(LINKSTERR_AGENCY_TOKEN="agency-test-token"), mock.patch("apps.growth.audience.threading.Thread") as thread:
+            self.assertEqual(audience.shares(), audience.SNAPSHOT)
+            audience.shares()
+        self.assertEqual(thread.call_count, 1)
+        thread.assert_called_with(target=audience.refresh, daemon=True)
+
     def test_order_form_keeps_the_chosen_package_in_sight(self):
         """The form names the chosen package, a price chip jumps straight to the form, and a page
         that comes back with errors can be taken to the first one."""

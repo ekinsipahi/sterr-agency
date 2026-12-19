@@ -67,7 +67,7 @@ UI = {
     "request_note": "İndi ödəniş yoxdur. Başlamaq üçün 24 saat ərzində sizə e-poçt yazacağıq.",
     "policy": "Aylıq ödəniş, hesabınızdan istənilən vaxt ləğv edə bilərsiniz. Ləğv növbəti ödənişi dayandırır; ödənilmiş ay sonuna qədər davam edir və geri qaytarılmır.",
     "public_warning": "Hesabınız gizli deyil, açıq olmalıdır. Gizli hesabı böyüdə bilmirik: paket davam etdiyi müddətdə hesabınızı açıq saxlayın.",
-    "country_notice": "Hazırda izləyicilərin çoxu, hansı məkanı yazmağınızdan asılı olmayaraq, bu dillərin danışıldığı ölkələrdən gəlir.",
+    "country_notice": "Hazırda izləyicilərin çoxu, hansı məkanı yazmağınızdan asılı olmayaraq, aşağıdakı dillərdə danışır.",
     "audience_title": "İzləyicilər hazırda haradan gəlir",
     "audience_note": "Şəbəkəmizdəki insanların dilinə görə. Digər dillərin hər birinin payı {max} həddindən azdır.",
     "audience_other": "Digər dillər",

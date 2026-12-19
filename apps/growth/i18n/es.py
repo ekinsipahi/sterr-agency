@@ -67,7 +67,7 @@ UI = {
     "request_note": "Sin pago ahora. Te escribimos en menos de 24 horas para ponerlo en marcha.",
     "policy": "Cobro mensual, cancela cuando quieras desde tu cuenta. Al cancelar se detiene el próximo pago; el mes que ya pagaste sigue hasta el final y no se reembolsa.",
     "public_warning": "Tu cuenta tiene que ser pública, no privada. No podemos hacer crecer una cuenta privada: mantenla pública mientras tu paquete esté activo.",
-    "country_notice": "Ahora mismo la mayoría de los seguidores llega de países donde se hablan estos idiomas, sea cual sea la ubicación que escribas.",
+    "country_notice": "Ahora mismo la mayoría de los seguidores habla los idiomas de abajo, sea cual sea la ubicación que escribas.",
     "audience_title": "De dónde vienen los seguidores ahora",
     "audience_note": "Según el idioma de las personas de nuestra red. Cada uno de los demás idiomas queda por debajo del {max}.",
     "audience_other": "Otros idiomas",

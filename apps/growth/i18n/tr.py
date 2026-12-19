@@ -72,7 +72,7 @@ UI = {
     "request_note": "Şimdi ödeme yok. Başlamanız için 24 saat içinde size e-posta göndereceğiz.",
     "policy": "Aylık faturalandırılır; hesabınızdan istediğiniz zaman iptal edebilirsiniz. İptal, bir sonraki ödemeyi durdurur; ödemesini yaptığınız ay sonuna kadar devam eder ve iade edilmez.",
     "public_warning": "Hesabınız gizli değil, herkese açık olmalı. Gizli hesabı büyütemeyiz: paketiniz sürdüğü sürece hesabınızı herkese açık tutun.",
-    "country_notice": "Şu anda takipçilerin çoğu, hangi konumu yazarsanız yazın, bu dillerin konuşulduğu ülkelerden geliyor.",
+    "country_notice": "Şu anda takipçilerin çoğu, hangi konumu yazarsanız yazın, aşağıdaki dilleri konuşuyor.",
     "audience_title": "Takipçiler şu anda nereden geliyor",
     "audience_note": "Ağımızdaki kişilerin diline göre. Diğer dillerin her biri {max} altında.",
     "audience_other": "Diğer diller",

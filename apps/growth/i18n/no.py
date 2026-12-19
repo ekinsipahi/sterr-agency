@@ -67,7 +67,7 @@ UI = {
     "request_note": "Ingen betaling nå. Vi sender deg en e-post innen 24 timer, så du kan komme i gang.",
     "policy": "Faktureres månedlig, si opp når du vil på kontoen din. En oppsigelse stopper neste betaling; måneden du allerede har betalt for, løper ut og refunderes ikke.",
     "public_warning": "Kontoen din må være offentlig, ikke privat. Vi kan ikke få en privat konto til å vokse: hold den offentlig så lenge pakken løper.",
-    "country_notice": "Akkurat nå kommer de fleste følgerne fra land der disse språkene snakkes, uansett hvilket sted du skriver inn.",
+    "country_notice": "Akkurat nå snakker de fleste følgerne språkene nedenfor, uansett hvilket sted du skriver inn.",
     "audience_title": "Hvor følgerne kommer fra akkurat nå",
     "audience_note": "Etter språket til personene i nettverket vårt. Alle andre språk er under {max} hver.",
     "audience_other": "Andre språk",

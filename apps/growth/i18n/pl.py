@@ -70,7 +70,7 @@ UI = {
     "request_note": "Teraz bez płatności. W ciągu 24 godzin napiszemy e-mail, żeby wszystko uruchomić.",
     "policy": "Płatność co miesiąc, anulujesz w dowolnym momencie na swoim koncie. Anulowanie zatrzymuje kolejną płatność; opłacony miesiąc trwa do końca i nie jest zwracany.",
     "public_warning": "Twoje konto musi być publiczne, a nie prywatne. Konta prywatnego nie da się rozwijać: zostaw je publiczne przez cały czas działania pakietu.",
-    "country_notice": "Obecnie większość obserwujących pochodzi z krajów, w których mówi się tymi językami, niezależnie od wpisanej lokalizacji.",
+    "country_notice": "Obecnie większość obserwujących mówi w językach poniżej, niezależnie od wpisanej lokalizacji.",
     "audience_title": "Skąd obecnie przychodzą obserwujący",
     "audience_note": "Według języka osób w naszej sieci. Każdy inny język to mniej niż {max}.",
     "audience_other": "Inne języki",

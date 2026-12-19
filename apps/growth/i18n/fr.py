@@ -67,7 +67,7 @@ UI = {
     "request_note": "Aucun paiement maintenant. Nous vous écrivons sous 24 heures pour lancer votre croissance.",
     "policy": "Facturé chaque mois, résiliable à tout moment depuis votre compte. La résiliation arrête le prochain paiement ; le mois déjà payé se poursuit jusqu'à son terme et n'est pas remboursé.",
     "public_warning": "Votre compte doit être public, pas privé. Nous ne pouvons pas faire grandir un compte privé : gardez-le public tant que votre pack est actif.",
-    "country_notice": "En ce moment, la plupart des abonnés viennent de pays où l'on parle ces langues, quelle que soit la localisation que vous indiquez.",
+    "country_notice": "En ce moment, la plupart des abonnés parlent les langues ci-dessous, quelle que soit la localisation que vous indiquez.",
     "audience_title": "D'où viennent les abonnés en ce moment",
     "audience_note": "Selon la langue des personnes de notre réseau. Chaque autre langue représente moins de {max}.",
     "audience_other": "Autres langues",
