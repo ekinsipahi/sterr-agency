@@ -22,7 +22,7 @@ def cluster(request, cluster):
     c = _cluster_or_404(cluster)
     return render(request, "seo/cluster.html", {
         "cluster": c,
-        "regions": cities_by_region(),
+        "hub": HUBS[c.slug],
         "packages": Package.objects.filter(is_active=True),
         "guides": [GUIDE_BY_SLUG[g] for g in c.related_guides],
         "other_clusters": [x for x in CLUSTERS if x != c],

@@ -1,6 +1,7 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "pseo_hub", "page_type": "pseo_hub", "service": "{{ cluster.slug }}"}{% endblock %}
 {% block meta %}{% with t=cluster.name|add:" | 81 İlde Hizmet — Sterr Agency" %}{% include "partials/meta.html" with title=t description=cluster.national_intro|truncatechars:158 %}{% endwith %}{% endblock %}
+{% block schema %}{% with faqs=hub.faqs %}{% include "partials/faq_schema.html" %}{% endwith %}{% endblock %}
 {% block content %}
 <section class="hero">
   <div class="container">
@@ -10,32 +11,36 @@
     <p class="lede reveal">{{ cluster.national_intro }}</p>
     <div class="btn-row mt-m reveal">
       <a class="btn btn--signal btn--lg" href="{% url 'leads:apply' %}">Başvuru yap {% include "partials/icons/arrow.svg" %}</a>
-      <a class="btn btn--ghost btn--lg" href="#iller">İlinizi seçin</a>
+      <a class="btn btn--ghost btn--lg" href="#paketler">Paketler ve fiyatlar</a>
     </div>
-  </div>
-</section>
-
-<section class="section section--line" id="iller">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">İl il {{ cluster.name|lower }}</p>
-      <h2 class="h2">İlinizi <span class="serif">seçin</span></h2>
-    </div>
-    {% for region, cities in regions %}
-    <div class="region reveal">
-      <h3>{{ region.name }} <small>{{ cities|length }} il</small></h3>
-      <div class="city-grid">{% for c in cities %}<a href="{% url 'seo:city' cluster.slug c.slug %}"><span>{{ c.name }}</span><span class="plate">{{ c.plate|stringformat:"02d" }}</span></a>{% endfor %}</div>
-    </div>
-    {% endfor %}
   </div>
 </section>
 
 <section class="section section--line">
   <div class="container">
+    <div class="section-head reveal"><p class="eyebrow">Neler dahil</p><h2 class="h2">Sizin için <span class="serif">yaptıklarımız</span></h2></div>
+    <div class="grid grid-3">{% for title, body in hub.cards %}<div class="card reveal"><span class="card__num">{{ forloop.counter|stringformat:"02d" }}</span><h3 class="h3">{{ title }}</h3><p>{{ body }}</p></div>{% endfor %}</div>
+  </div>
+</section>
+
+{% include "partials/hub_blocks.html" %}
+
+{% if hub.cities %}<section class="section section--line">
+  <div class="container">
+    <div class="section-head reveal"><p class="eyebrow">Şehirler</p><h2 class="h2">{{ hub.cities_title }}</h2></div>
+    <div class="grid grid-2">{% for slug, name, text in hub.cities %}<div class="card reveal"><h3 class="h3">{{ name }}</h3><p>{{ text }}</p><a class="card__foot link-arrow" href="{% url 'leads:apply' %}?il={{ slug }}">{{ name }} için başvuru yap {% include "partials/icons/arrow.svg" %}</a></div>{% endfor %}</div>
+    <p class="muted mt-m reveal">Başka bir şehirde misiniz? <a href="{% url 'seo:regions' %}">81 ilin tamamında çalışıyoruz</a>.</p>
+  </div>
+</section>{% endif %}
+
+<section class="section section--line" id="paketler">
+  <div class="container">
     <div class="section-head section-head--center reveal"><p class="eyebrow">Paketler</p><h2 class="h2">{{ cluster.name }} <span class="serif">fiyatları</span></h2></div>
     {% include "partials/packages.html" %}
   </div>
 </section>
+
+{% include "partials/hub_faq.html" %}
 
 <section class="section section--line">
   <div class="container grid grid-2">

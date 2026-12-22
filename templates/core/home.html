@@ -22,7 +22,7 @@
         <div class="hero__meta">
           <span>{% include "partials/icons/pin.svg" %} 81 ilde hizmet</span>
           <span>{% include "partials/icons/trend.svg" %} Aylık 38.499 ₺'den</span>
-          <span>{% include "partials/icons/clock.svg" %} 24 saatte dönüş</span>
+          <span>{% include "partials/icons/clock.svg" %} Her ay rapor</span>
         </div>
       </div>
     </div>
@@ -86,7 +86,7 @@
     </div>
     <div class="grid grid-3">
       {% for s in sectors %}
-      <a class="card reveal" href="{% url 'seo:sector' s.slug %}">
+      <a class="card reveal" href="{% url 'seo:sectors' %}#{{ s.slug }}">
         <span class="card__num">{{ forloop.counter|stringformat:"02d" }}</span>
         <h3 class="h3">{{ s.name }}</h3>
         <p>{{ s.headline }}</p>
@@ -128,9 +128,9 @@
 <section class="section section--line">
   <div class="container">
     <div class="section-head reveal">
-      <p class="eyebrow"><span class="num">07</span> Kanıtlar</p>
-      <h2 class="h2">Rakamlar <span class="serif">konuşsun.</span></h2>
-      <p class="lede">Gerçek işletmeler, gerçek sonuçlar.</p>
+      <p class="eyebrow"><span class="num">07</span> Çalışmalarımız</p>
+      <h2 class="h2">Açın, <span class="serif">kendiniz bakın.</span></h2>
+      <p class="lede">Kurduğumuz ve yönettiğimiz siteler yayında. Karar vermeden önce inceleyin, referanslarımıza sorun.</p>
     </div>
     <div class="grid grid-3">{% for case in cases %}{% include "partials/case_card.html" %}{% endfor %}</div>
     <div class="center mt-m"><a class="btn btn--ghost" href="{% url 'works:list' %}">Tüm çalışmalar {% include "partials/icons/arrow.svg" %}</a></div>

@@ -38,7 +38,7 @@ UI = {
         "{likes} likes: 2–3 per nieuwe volger",
         "{comments} reacties, geschreven door echte mensen",
         "Views op uw posts van dezelfde mensen",
-        "Verspreid over 30 dagen, uit de locatie die u kiest",
+        "Verspreid over 30 dagen",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": [

@@ -18,6 +18,7 @@ from apps.seo.sectors import SECTORS
 from apps.seo.services import CLUSTERS
 from apps.works.models import CaseStudy
 
+from . import google
 from .models import Package, SiteSettings, Testimonial
 
 HOME_FAQS = [
@@ -25,8 +26,16 @@ HOME_FAQS = [
     ("Nasıl faturalandırıyorsunuz?", "Aylık abonelik modeliyle çalışıyoruz. Ödeme her ayın başında, o ayın hizmeti başlamadan peşin alınır. Sonuçları her ay raporluyoruz."),
     ("Hangi şehirlerde hizmet veriyorsunuz?", "Türkiye'nin 81 ilinin tamamında. Strateji ve raporlama online yürür; içerik çekimi gerektiğinde ekibimiz bulunduğunuz yere gelir."),
     ("İçeriğimiz yok, yine de çalışabilir miyiz?", "Kesinlikle. Özel içerik ekibimiz çekim, kurgu ve metin üretimini üstlenir. Sizden yalnızca işinizi anlatmanızı isteriz."),
-    ("Neden bir başvuru formu var?", "Çünkü her işletmeyle çalışmıyoruz. Kapasitemizi, gerçekten büyümek isteyen ve sistemimizden fayda görecek işletmelere ayırıyoruz. Formu dolduran herkese 24 saat içinde dönüş yapıyoruz."),
+    ("Neden bir başvuru formu var?", "Çünkü her işletmeyle çalışmıyoruz. Kapasitemizi, gerçekten büyümek isteyen ve sistemimizden fayda görecek işletmelere ayırıyoruz. Formu dolduran herkese cevap veriyoruz, uygun olmadığımızda da."),
     ("Sonuçları nasıl takip edeceğim?", "Her ay; gelen talepleri, reklam harcamasını, müşteri başı maliyeti ve organik büyümeyi gösteren bir rapor alırsınız. Analytics ve reklam panellerine erişiminiz her zaman sizde kalır."),
+]
+
+PACKAGE_FAQS = [
+    HOME_FAQS[1],
+    ("Fiyatlara KDV dahil mi?", "Hayır. KDV, sayfada gördüğünüz fiyatların üzerine eklenir."),
+    ("Reklam bütçesi ne kadar olmalı?", "Sabit bir rakam yok. Bir müşteri size ne kazandırıyor ve ayda kaç yeni müşteri karşılayabilirsiniz? Bütçeyi bu iki cevaptan çıkarırız. Küçük başlayıp çalışan reklamı büyütmek, baştan yüksek bütçe harcamaktan iyidir."),
+    ("Sözleşme süresi ne kadar?", "Aylık abonelikle çalışıyoruz. İçeriğin ve reklamın yerine oturması için en az üç ay planlamanızı öneririz."),
+    ("Dijital pazarlama paketleri neden bu kadar farklı fiyatlarda?", "Aynı adla çok farklı işler satıldığı için. Yalnızca gönderi paylaşan bir paketle reklamı, çekimi, mesajları ve raporu üstlenen bir paketi fiyatına bakarak karşılaştıramazsınız. Teklif alırken içerik adedini, kanal sayısını ve raporda satışla ilgili bir rakam olup olmadığını sorun."),
 ]
 
 
@@ -48,7 +57,7 @@ def services(request):
 def packages(request):
     return render(request, "core/packages.html", {
         "packages": Package.objects.filter(is_active=True),
-        "faqs": HOME_FAQS[:3],
+        "faqs": PACKAGE_FAQS,
     })
 
 
@@ -140,13 +149,30 @@ def website_sitemap_urls():
     return [("/" + route, "0.9" if key != "ai" else "0.7", offers.alternates(key)) for route, code, key in offers.routes()]
 
 
-def _url(site, path, prio, alts=None):
-    links = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{site}{a}"/>' for c, a in alts or [])
-    return f"<url><loc>{site}{path}</loc><priority>{prio}</priority>{links}</url>"
+def _url(site, path, prio, alts=None, lastmod=""):
+    links = "".join(f'<xhtml:link rel="alternate" hreflang="{c}" href="{site}{a}"/>' for c, a in google.open_alternates(alts))
+    stamp = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
+    return f"<url><loc>{site}{path}</loc>{stamp}<priority>{prio}</priority>{links}</url>"
+
+
+# For a few weeks after the pages left Google (apps/core/google.py), one sitemap lists them with the date they
+# changed, so that Google recrawls them and sees the noindex sooner. Search Console reports them as
+# "submitted URL marked noindex": expected. Take this section out once they show as excluded (from 2027-02-01).
+REMOVED_SECTION = "removed-from-google"
+REMOVED_ON = "2026-12-22"
 
 
 def _sections():
-    """Sitemap sections, one file each, so Search Console reports them separately."""
+    """Sitemap sections, one file each, so Search Console reports them separately. The pages kept out of
+    Google are only in REMOVED_SECTION."""
+    sections = _all_sections()
+    out = {name: (lambda rows=rows: [row for row in rows() if not google.closed(row[0])]) for name, rows in sections.items()}
+    out[REMOVED_SECTION] = lambda: [(row[0], row[1], None, REMOVED_ON) for rows in sections.values()
+                                    for row in rows() if google.closed(row[0])]
+    return out
+
+
+def _all_sections():
     tr_alts = {intl_path("tr", key): intl_alternates(key) for key in INTL_PAGE_KEYS}
     growth = growth_sitemap_urls()
     return {
@@ -178,7 +204,7 @@ def sitemap_section(request, name):
     if rows is None:
         raise Http404
     site = settings.SITE_URL
-    body = "".join(_url(site, row[0], row[1], row[2]) for row in rows())
+    body = "".join(_url(site, row[0], row[1], row[2], row[3] if name == REMOVED_SECTION else "") for row in rows())
     xml = ('<?xml version="1.0" encoding="UTF-8"?>'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
            f"{body}</urlset>")

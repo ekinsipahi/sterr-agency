@@ -240,7 +240,7 @@ TIER_COPY = {
 CLOSING = {
     "dijital-pazarlama-ajansi": "{city} dijital pazarlama ajansları arasında karar verirken portföye, raporlama şeffaflığına ve müşteri getirme sistemine bakın. Dijital pazarlama ajansı fiyatları {loc} kapsamına göre değişir; biz her paketin içeriğini açıkça yazıyor ve her ay ne getirdiğimizi raporluyoruz.",
     "sosyal-medya-ajansi": "{city} sosyal medya ajansları çoğunlukla paylaşım adedi satar. Biz ise içerik, reklam ve mesaj yönetimini tek bir satış akışına bağlarız. Sosyal medya ajansı fiyatları {loc} kapsamına göre değişir; paketlerimizin neleri içerdiğini aşağıda açıkça görebilirsiniz.",
-    "sosyal-medya-yonetimi-ajansi": "{loc} sosyal medya yönetimi hizmeti alırken hesapların sizde kalmasına, içerik onay sürecine ve raporlamanın satış odaklı olmasına dikkat edin. Sosyal medya yönetimi ajansı olarak bu üçünü sözleşmemizde garanti altına alıyoruz.",
+    "sosyal-medya-yonetimi-ajansi": "{loc} sosyal medya yönetimi hizmeti alırken hesapların sizde kalmasına, içerik onay sürecine ve raporlamanın satış odaklı olmasına dikkat edin. Sosyal medya yönetimi ajansı olarak bu üçünü sözleşmemize yazıyoruz.",
     "dijital-pazarlama-uzmani": "{city} dijital pazarlama uzmanları arasında seçim yapmak yerine, farklı alanlarda uzmanlaşmış bir ekiple çalışın. Dijital pazarlama uzmanlığı gerektiren her işi — reklam, içerik, analiz — tek bir aylık bedelle yönetiyoruz.",
 }
 

@@ -18,12 +18,12 @@
   </div>
 </section>
 
-<section class="section section--line">
+{% if full %}<section class="section section--line">
   <div class="container">
     <div class="section-head reveal"><h2 class="h2">{{ ou.what_title.0 }}<span class="serif">{{ ou.what_title.1 }}</span></h2></div>
     <div class="grid grid-2">{% for t, x in ou.what %}<div class="card reveal"><span class="card__num">{{ forloop.counter|stringformat:"02d" }}</span><h3 class="h3">{{ t }}</h3><p>{{ x }}</p></div>{% endfor %}</div>
   </div>
-</section>
+</section>{% endif %}
 
 <section class="section section--line">
   <div class="container split">
@@ -40,14 +40,14 @@
   </div>
 </section>
 
-<section class="section section--line">
+{% if full or offer_key == "ai" %}<section class="section section--line">
   <div class="container split">
     <div class="reveal"><h2 class="h2">{{ ou.human_title.0 }}<span class="serif">{{ ou.human_title.1 }}</span></h2></div>
     <p class="lede reveal">{{ ou.human_text }}</p>
   </div>
-</section>
+</section>{% endif %}
 
-<section class="section section--line">
+{% if full %}<section class="section section--line">
   <div class="container">
     <div class="section-head reveal"><h2 class="h2">{{ ou.steps_title.0 }}<span class="serif">{{ ou.steps_title.1 }}</span></h2></div>
     <div class="steps">
@@ -56,7 +56,7 @@
       {% endfor %}
     </div>
   </div>
-</section>
+</section>{% endif %}
 
 <section class="section section--line" id="work">
   <div class="container">

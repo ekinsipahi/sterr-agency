@@ -1,6 +1,7 @@
 """English UI for the follower pages and the account area. {platform} becomes
 Instagram, TikTok or YouTube. UI is the source every other language mirrors key by key;
-YOUTUBE holds the strings that differ on YouTube (subscribers, a channel, the video link)."""
+YOUTUBE holds the strings that differ on YouTube (subscribers, a channel, the video link), TIKTOK the blocks
+that TikTok pages say in their own words."""
 
 UI = {
     # Hero and page chrome
@@ -37,7 +38,7 @@ UI = {
         "{likes} likes: 2–3 per new follower",
         "{comments} comments written by real people",
         "Views on your posts from the same people",
-        "Spread over 30 days, from the location you choose",
+        "Spread over 30 days",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Stronger promotion: more people see your profile"],
@@ -176,6 +177,19 @@ UI = {
     "reset_done": "Your password has been changed.",
 }
 
+# What TikTok pages say in their own words: the video is what counts there, not the profile. The Instagram
+# pages keep the general text, so the two "buy followers" pages don't repeat each other.
+TIKTOK = {
+    "packages_lead": "Three monthly packages. Each one brings people who follow you, watch your videos, leave likes and write comments, a few more every day for 30 days. Cancel whenever you like.",
+    "compare_title": ("A bot shop vs ", "an audience that watches."),
+    "engagement_title": ("Likes, views and comments are included. ", "Your new followers leave them."),
+    "engagement_text": "You can't buy them from us one by one, because on TikTok they only mean something together. A video with ten thousand likes and no watch time looks wrong to everyone, and to the algorithm first of all. In a package they come from the people who follow you: they watch, leave two or three likes and now and then write a line. One comment for about every ten new followers is normal.",
+    "instant_title": ("A thousand followers in a minute? ", "None of them is watching."),
+    "instant_text": "Think of the last time you followed someone. A video stopped you, you opened the profile, you watched two more. One person needs a few minutes for that, and a crowd needs weeks. An account that follows you seconds after a payment hasn't seen any of your videos, and it never will.",
+    "bots_title": ("What bots do ", "to your next video."),
+    "bots_text": "The first viewers decide how far a video goes. When part of your audience is bots, some of those first viewers don't exist: no watch time, no likes, and the video stops early, however good it is. Nobody sends you a warning. Your views just stay low, and because the weak videos remain on your profile, getting out of it takes months. TikTok also removes bot accounts in large numbers, so in the end the follower count goes as well.",
+}
+
 # What changes on YouTube. Everything not listed here is the same as in UI.
 YOUTUBE = {
     "nav_cta": "Get subscribers",
@@ -191,7 +205,7 @@ YOUTUBE = {
         "{likes} likes: 2–3 per new subscriber",
         "{comments} comments written by real people",
         "Views on your videos from the same people",
-        "Spread over 30 days, from the location you choose",
+        "Spread over 30 days",
     ],
     "plan_rising_extra": ["You choose which videos get the attention"],
     "plan_pro_extra": ["You choose which videos get the attention", "Priority placement and a direct WhatsApp line"],

@@ -35,7 +35,7 @@ UI = {
         "{likes} likes: 2–3 pr. ny følger",
         "{comments} kommentarer skrevet af rigtige mennesker",
         "Visninger af dine opslag fra de samme mennesker",
-        "Fordelt over 30 dage, fra det sted, du vælger",
+        "Fordelt over 30 dage",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Stærkere markedsføring: flere mennesker ser din profil"],

@@ -1,4 +1,4 @@
-<a class="case reveal" href="{{ case.get_absolute_url }}">
+<a class="case reveal" href="{% if case.has_story %}{{ case.get_absolute_url }}{% else %}{% url 'works:list' %}#{{ case.slug }}{% endif %}">
   <div class="case__media">
     {% if case.cover %}<img src="{{ case.cover.url }}" alt="{{ case.title }}" loading="lazy">{% elif case.video %}<video src="{{ case.video.url }}" muted playsinline preload="metadata"></video>{% endif %}
   </div>

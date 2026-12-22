@@ -1,0 +1,14 @@
+{# Every industry in full on the industries page: sectors, pains_title, system_title. The separate pages stay for old links. #}
+{% for s in sectors %}
+<section class="section section--line" id="{{ s.slug }}">
+  <div class="container">
+    <div class="split">
+      <div class="reveal"><p class="eyebrow">{{ s.name }}</p><h2 class="h2">{{ s.headline }}</h2><p class="lede mt-s">{{ s.lede }}</p></div>
+      <div class="reveal"><h3 class="h3">{{ pains_title }}</h3><ul class="check pains mt-s">{% for x in s.pains %}<li>{% include "partials/icons/x.svg" %}<span>{{ x }}</span></li>{% endfor %}</ul></div>
+    </div>
+    <h3 class="h3 mt-m reveal">{{ system_title }}</h3>
+    <div class="grid grid-2 mt-s">{% for t, b in s.system %}<div class="card reveal"><h4 class="h3">{{ t }}</h4><p>{{ b }}</p></div>{% endfor %}</div>
+    <div class="grid grid-2 mt-m reveal">{% for q, a in s.faqs %}<div><h3 class="h3">{{ q }}</h3><p class="muted mt-s">{{ a }}</p></div>{% endfor %}</div>
+  </div>
+</section>
+{% endfor %}

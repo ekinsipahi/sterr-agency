@@ -35,7 +35,7 @@ UI = {
         "{likes} like-uri: 2–3 de la fiecare urmăritor nou",
         "{comments} comentarii scrise de oameni reali",
         "Vizualizări la postări de la aceiași oameni",
-        "Pe parcursul a 30 de zile, din locația pe care o alegi",
+        "Pe parcursul a 30 de zile",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Promovare mai puternică: mai mulți oameni îți văd profilul"],

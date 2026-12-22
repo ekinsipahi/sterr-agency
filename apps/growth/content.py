@@ -107,8 +107,13 @@ def alternates(page, platform="instagram"):
 
 
 def lang_links(page, platform="instagram"):
+    """Language menu rows (Lang, url). A page whose subject moved into a fuller page of that language
+    (apps/core/google.py) is linked there."""
+    from apps.core.google import MERGED
+
     target = "main" if page.startswith("geo:") else page
-    return [(lang, page_path(lang.code, target if has_page(lang.code, target, platform) else "main", platform))
+    return [(lang, page_path(lang.code, MERGED.get((lang.code, platform), {}).get(target, target)
+                             if has_page(lang.code, target, platform) else "main", platform))
             for lang in LANGS if lang.code in CONTENT[platform]]
 
 
@@ -150,13 +155,16 @@ def followers_menu(code):
     for (YouTube outside English) gets one link to its English hub."""
     from django.urls import reverse
 
+    from apps.core.google import answered_by
+
     items = []
     for p in PLATFORMS:
         if code in CONTENT[p]:
             data = CONTENT[p][code]
             items.append((data["nav"], page_path(code, "main", p)))
             navs = data.get("navs", {})
-            items += [(navs[page], page_path(code, page, p)) for page in ("packages", "likes", "views", "comments")
+            # A subject Google gets on another page is linked there (TikTok views in English).
+            items += [(navs[page], page_path(code, answered_by(code, page, p), p)) for page in ("packages", "likes", "views", "comments")
                       if page in navs and has_page(code, page, p)]
         elif DEFAULT in CONTENT[p]:
             items.append((f"{PLATFORM_NAMES[p]} (EN)", page_path(DEFAULT, "main", p)))

@@ -29,7 +29,7 @@
 <section class="section--tight"><div class="container reveal"><img src="{{ case.cover.url }}" alt="{{ case.title }}" style="border-radius:var(--radius);border:1px solid var(--line)"></div></section>
 {% endif %}
 
-<section class="section">
+{% if case.has_story %}<section class="section">
   <div class="container split">
     <div class="reveal"><p class="eyebrow">Vaka</p><h2 class="h2">Sorun, çözüm, <span class="serif">sonuç.</span></h2></div>
     <div class="prose reveal">
@@ -38,7 +38,7 @@
       {% if case.result %}<h3>Sonuç</h3>{{ case.result|linebreaks }}{% endif %}
     </div>
   </div>
-</section>
+</section>{% endif %}
 
 {% if case.media.all %}
 <section class="section section--line">

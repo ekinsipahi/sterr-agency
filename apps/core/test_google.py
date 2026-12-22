@@ -1,0 +1,125 @@
+"""Which pages Google gets (apps/core/google.py): English and Turkish, one full page per question."""
+import re
+
+from django.core.cache import cache
+from django.test import TestCase
+from django.urls import reverse
+
+from apps.growth.constants import PACKAGE_PAGES
+from apps.growth.content import CONTENT, creator_path, page_path, routes
+from apps.growth.validate import fold
+from apps.intl import offers
+from apps.intl.content import SECTOR_KEYS
+from apps.intl.content import page_path as intl_path
+from apps.seo.cities import CITIES_ALPHA
+from apps.seo.sectors import SECTORS
+from apps.seo.services import CLUSTERS
+from apps.works.models import CaseStudy
+
+from . import google
+from .views import REMOVED_SECTION, _all_sections
+
+META = '<meta name="googlebot" content="noindex">'
+
+
+def merged_pages():
+    return [(code, platform, page, target) for (code, platform), pages in google.MERGED.items() for page, target in pages.items()]
+
+
+class KeptOutOfGoogle(TestCase):
+    def setUp(self):
+        cache.clear()       # the sitemaps are cached for an hour
+
+    def locs(self, section):
+        body = self.client.get(reverse("core:sitemap_section", args=[section])).content.decode()
+        return [re.sub(r"^https?://[^/]+", "", loc) for loc in re.findall(r"<loc>([^<]+)</loc>", body)]
+
+    def test_closed_pages_open_for_people_and_tell_only_googlebot(self):
+        paths = [page_path(code, page, platform) for code in ("de", "ru", "ar", "az") for page in ("main", "agency")
+                 for platform in ("instagram", "tiktok")]
+        paths += [page_path(code, page, platform) for code in ("en", "tr") for page in PACKAGE_PAGES
+                  for platform in ("instagram", "tiktok")]
+        paths += ["/" + route for route, code, page, platform in routes() if page.startswith("geo:")]
+        paths += [page_path(code, page, platform) for code, platform, page, _ in merged_pages()]
+        paths += [creator_path(code, page) for code in google.OPEN_LANGS for page in google.CREATORS_MERGED]
+        paths += [offers.path(code, key) for code in google.OPEN_LANGS for key in google.WEBSITE_MERGED]
+        paths += [reverse("seo:city", args=[c.slug, CITIES_ALPHA[0].slug]) for c in CLUSTERS] + [reverse("seo:regions")]
+        paths += [reverse("seo:sector", args=[s.slug]) for s in SECTORS] + [intl_path("en", f"sector:{key}") for key in SECTOR_KEYS]
+        for path in paths:
+            with self.subTest(path=path):
+                response = self.client.get(path)
+                self.assertEqual(response.status_code, 200)
+                self.assertContains(response, META, count=1)
+                self.assertEqual(response["X-Robots-Tag"], "googlebot: noindex")
+                self.assertContains(response, 'name="robots" content="index, follow')     # Bing and ChatGPT keep it
+
+    def test_every_page_in_the_regular_sitemaps_is_open_to_google(self):
+        """Includes the home page, the service pages and the pages that sold through Google. In its text, an open
+        page links only to open pages; the main follower pages add the packs and the countries for the others."""
+        seen, landing = set(), {page_path(code, "main", platform) for platform in CONTENT for code in CONTENT[platform]}
+        for name in _all_sections():
+            for path in self.locs(name):
+                seen.add(path)
+                with self.subTest(path=path):
+                    response = self.client.get(path)
+                    self.assertEqual(response.status_code, 200)
+                    self.assertNotContains(response, 'name="googlebot"')
+                    self.assertNotIn("X-Robots-Tag", response)
+                    html = response.content.decode()
+                    for alt in re.findall(r'<link rel="alternate" hreflang="[^"]+" href="https?://[^/]+([^"]+)"', html):
+                        self.assertFalse(google.closed(alt), alt)
+                    main = re.search(r"<main.*?</main>", html, re.S)[0]
+                    closed = {url for url in re.findall(r'href="(/[^"#?]*)', main) if google.closed(url)}
+                    if path in landing:
+                        closed = {url for url in closed if not self.is_pack_or_country(url)}
+                    self.assertEqual(closed - {reverse("seo:regions")}, set())
+        must = {"/", page_path("en", "main"), page_path("tr", "main"), page_path("en", "real", "instagram"),
+                page_path("en", "real", "tiktok")} | {reverse("seo:cluster", args=[c.slug]) for c in CLUSTERS}
+        self.assertEqual(must - seen, set())
+
+    def is_pack_or_country(self, url):
+        return any("/" + route == url and (page in PACKAGE_PAGES or page.startswith("geo:")) for route, _, page, _ in routes())
+
+    def test_the_removal_sitemap_lists_exactly_the_closed_pages(self):
+        everything = {row[0] for rows in _all_sections().values() for row in rows()}
+        removed = self.locs(REMOVED_SECTION)
+        self.assertEqual(set(removed), {path for path in everything if google.closed(path)})
+        bare = sum(not case.has_story for case in CaseStudy.objects.filter(is_published=True))
+        # languages, city pages and their list, packs (two of YouTube's), countries, merged follower pages, creators
+        # guides, lead generation, industries, portfolio pages without a story
+        self.assertEqual(len(removed), 904 + 324 + 1 + 22 + 10 + len(merged_pages()) + 4 + 2 + 12 + bare)
+        self.assertEqual(len(merged_pages()), 62)
+        self.assertIn(f"/sitemaps/{REMOVED_SECTION}.xml", self.client.get("/sitemap.xml").content.decode())
+
+    def test_a_merged_page_leaves_only_when_another_page_answers_its_searches(self):
+        """The page it moved into is open, and carries its searches: most words of its main phrases are there."""
+        for code, platform, page, target in merged_pages():
+            with self.subTest(code=code, platform=platform, page=page):
+                self.assertEqual(google.answered_by(code, target, platform), target)        # no chain
+                self.assertFalse(google.closed(page_path(code, target, platform)))
+                text = " " + re.sub(r"\W+", " ", fold(str({k: v for k, v in CONTENT[platform][code][target].items()}))) + " "
+                words = {w for phrase in CONTENT[platform][code]["keywords"][page] for w in re.findall(r"\w{4,}", fold(phrase))}
+                found = {w for w in words if " " + w[:max(4, len(w) - 2)] in text}
+                self.assertGreaterEqual(len(found) / len(words), 0.5, sorted(words - found))
+        for code in google.OPEN_LANGS:
+            for page in ("main", "packages", "likes", "comments", "guide_buy", "blog_views_money"):
+                for platform in ("instagram", "tiktok"):
+                    self.assertFalse(google.closed(page_path(code, page, platform)), (code, page, platform))
+
+    def test_a_portfolio_page_opens_once_its_story_is_written(self):
+        case = CaseStudy.objects.create(title="Klinik", slug="ornek-klinik", client="X", sector="Klinik", summary="Özet.")
+        path, listed = case.get_absolute_url(), reverse("works:list")
+        self.assertTrue(google.closed(path))
+        self.assertNotContains(self.client.get(path), "Sorun, çözüm")
+        self.assertContains(self.client.get(listed), 'id="ornek-klinik"')
+        self.assertNotContains(self.client.get(listed), f'href="{path}"')
+        case.challenge = "Hastalar siteyi bulamıyordu."
+        case.save()
+        self.assertFalse(google.closed(path))
+        self.assertContains(self.client.get(path), "Hastalar siteyi bulamıyordu.")
+        self.assertContains(self.client.get(listed), f'href="{path}"')
+
+    def test_google_may_crawl_the_closed_pages_to_see_the_noindex(self):
+        robots = self.client.get("/robots.txt").content.decode()
+        for rule in re.findall(r"^Disallow: *(\S+)", robots, re.M):
+            self.assertFalse(any(path.startswith(rule) for path in self.locs(REMOVED_SECTION)), rule)

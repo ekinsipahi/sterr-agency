@@ -38,7 +38,7 @@ UI = {
         "{likes} Likes: 2–3 pro neuem Follower",
         "{comments} Kommentare, geschrieben von echten Menschen",
         "Aufrufe Ihrer Beiträge von denselben Menschen",
-        "Verteilt über 30 Tage, aus dem Ort Ihrer Wahl",
+        "Verteilt über 30 Tage",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": [

@@ -15,6 +15,7 @@ from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 from django.utils import timezone
 
+from apps.core import google
 from apps.core.languages import LANGS
 
 from . import billing, linksterr
@@ -147,11 +148,22 @@ class PageTests(TestCase):
                 if page != "main":
                     self.assertIn(f'href="{page_path(code, "main", platform)}"', html)
 
-    def test_main_page_links_to_every_page(self):
+    def test_main_page_links_to_every_page_but_the_merged_ones(self):
+        """A page whose subject moved into a fuller one gets no link from a page Google gets (apps/core/google.py);
+        the packs keep theirs for visitors from Bing and ChatGPT. A language out of Google lists all its pages."""
         for platform in PLATFORMS:
             html = self.client.get(page_path("en", "main", platform)).content.decode()
             for page in pages_for(platform)[1:]:
-                self.assertIn(f'href="{page_path("en", page, platform)}"', html)
+                self.assertEqual(f'href="{page_path("en", page, platform)}"' in html, page not in google.MERGED["en", platform], (platform, page))
+        german = self.client.get(page_path("de", "main", "tiktok")).content.decode()
+        for page in pages_for("tiktok")[1:]:
+            self.assertIn(f'href="{page_path("de", page, "tiktok")}"', german)
+
+    def test_language_menu_leads_to_the_page_that_answers_now(self):
+        html = self.client.get(page_path("en", "pricing", "instagram")).content.decode()
+        self.assertIn(f'href="{page_path("tr", "packages", "instagram")}"', html)      # Turkish prices are on the packages page
+        self.assertNotIn(f'href="{page_path("tr", "pricing", "instagram")}"', html)
+        self.assertIn(f'href="{page_path("de", "pricing", "instagram")}"', html)
 
     def test_creators_hub_renders_and_links_both_platforms(self):
         from .content import CREATOR_PAGES, creator_path, creator_routes
@@ -159,7 +171,7 @@ class PageTests(TestCase):
         html = self.client.get(creator_path("en", "main")).content.decode()
         for platform in PLATFORMS:
             self.assertIn(f'href="{page_path("en", "main", platform)}#start"', html)
-            self.assertIn(f'href="{page_path("en", "agency", platform)}"', html)
+            self.assertIn(f'href="{page_path("en", google.answered_by("en", "agency", platform), platform)}"', html)
         self.assertIn(f'href="{creator_path("en", "main")}"', self.client.get(page_path("en", "main")).content.decode())
 
     def test_creators_hub_is_public_in_turkish_and_english_only(self):
@@ -176,7 +188,7 @@ class PageTests(TestCase):
             self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', html)), 3)   # tr, en, x-default
             self.assertNotIn('hreflang="de"', html)
         body = self.client.get("/sitemaps/creators.xml").content.decode()
-        self.assertEqual(body.count("<loc>"), 2 * len(CREATOR_PAGES))
+        self.assertEqual(body.count("<loc>"), 2 * (len(CREATOR_PAGES) - len(google.CREATORS_MERGED)))
         self.assertNotIn(creator_path("de", "main"), body)
         german = self.client.get(page_path("de", "main")).content.decode()
         self.assertNotIn(f'href="{creator_path("de", "main")}"', german)
@@ -190,13 +202,19 @@ class PageTests(TestCase):
         for section in ("instagram-followers", "tiktok-followers", "youtube-subscribers", "creators"):
             self.assertIn(f"/sitemaps/{section}.xml</loc>", index)
         youtube = self.client.get("/sitemaps/youtube-subscribers.xml").content.decode()
-        self.assertEqual(youtube.count("<url>"), 15)
-        self.assertEqual(len(re.findall(r"<loc>https?://[^/]+/en/", youtube)), 15)   # English only
+        gone = len(google.MERGED["en", "youtube"]) + 2                               # merged pages and the two pack pages
+        self.assertEqual(youtube.count("<url>"), 15 - gone)
+        self.assertEqual(len(re.findall(r"<loc>https?://[^/]+/en/", youtube)), 15 - gone)   # English only
         self.assertIn("/en/youtube-subscribers/</loc>", youtube)
         body = self.client.get("/sitemaps/tiktok-followers.xml").content.decode()
-        self.assertEqual(body.count("<url>"), len(CODES) * len(PAGES))
-        self.assertIn(page_path("tr", "pack_3k", "tiktok"), body)
-        self.assertIn(page_path("de", "views_reels", "tiktok"), body)
+        # English and Turkish, without the pack pages and the pages that moved into a fuller one: the rest is kept
+        # out of Google (apps/core/google.py)
+        merged = sum(len(google.MERGED[code, "tiktok"]) for code in google.OPEN_LANGS)
+        self.assertEqual(body.count("<url>"), 2 * (len(PAGES) - 5) - merged)    # five pack pages
+        self.assertNotIn(page_path("tr", "pack_3k", "tiktok"), body)
+        self.assertNotIn(page_path("de", "views_reels", "tiktok"), body)
+        self.assertNotIn(page_path("tr", "views_reels", "tiktok"), body)       # answered on the views page
+        self.assertIn(page_path("en", "views_reels", "tiktok"), body)
         self.assertIn('hreflang="x-default"', body)
         self.assertFalse(any("instagram" in loc for loc in re.findall(r"<loc>([^<]+)</loc>", body)))
         self.assertIn("Disallow: /account/", self.client.get("/robots.txt").content.decode())
@@ -1473,9 +1491,10 @@ class PromoTests(FreshCache, TestCase):
                 self.assertIn(promo.network(code)["people"], html)
                 self.assertIn("Sterr Technologies OÜ", html)
                 self.assertIn(promo.TRUSTPILOT_URL, html)
-                self.assertNotIn("noindex", html)
+                self.assertEqual('name="googlebot" content="noindex"' in html, google.closed(path))
+                self.assertEqual(html.count("noindex"), int(google.closed(path)))
                 self.assertNotRegex(html.lower(), r"linksterr|\{people\}|\{countries\}|\{as_of\}")
-                for code_alt, url in promo.alternates(platform):
+                for code_alt, url in google.open_alternates(promo.alternates(platform)):
                     self.assertIn(f'hreflang="{code_alt}" href="https://sterragency.com{url}"', html)
 
     def test_sitemap_nav_and_the_noindex_flag(self):
@@ -1495,10 +1514,12 @@ class PromoTests(FreshCache, TestCase):
             self.assertNotIn("/de/instagram-werbung/", [row[0] for row in growth_sitemap_urls()])
 
     def test_follower_pages_link_to_their_promotion_page(self):
-        for path, promo_url in (("/en/instagram-followers/", "/en/instagram-promotion/"), ("/tiktok-takipci/", "/tiktok-reklam/"),
-                                (page_path("de", "pricing", "instagram"), "/de/instagram-werbung/")):
+        """A card on the main pages, a small link on the others."""
+        for path, promo_url, kind in (("/en/instagram-followers/", "/en/instagram-promotion/", "card reveal"),
+                                      ("/tiktok-takipci/", "/tiktok-reklam/", "card reveal"),
+                                      (page_path("de", "pricing", "instagram"), "/de/instagram-werbung/", "chip")):
             with self.subTest(path=path):
-                self.assertIn(f'<a class="card reveal" href="{promo_url}">', self.client.get(path).content.decode())
+                self.assertIn(f'<a class="{kind}" href="{promo_url}">', self.client.get(path).content.decode())
         self.assertNotIn("-promotion/", self.client.get("/en/youtube-subscribers/").content.decode().split('class="grid grid-3 hub"')[1].split("</section>")[0])
 
     def test_an_invalid_order_shows_the_promotion_page_again(self):

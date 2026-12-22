@@ -11,12 +11,9 @@
   </div>
 </section>
 <section class="section--tight">
-  <div class="container grid grid-3">
-    {% for s in sectors %}
-    <a class="card reveal" href="{% url 'seo:sector' s.slug %}"><span class="card__num">{{ forloop.counter|stringformat:"02d" }}</span><h2 class="h3">{{ s.name }}</h2><p>{{ s.lede|truncatewords:24 }}</p><span class="card__foot link-arrow">İncele {% include "partials/icons/arrow.svg" %}</span></a>
-    {% endfor %}
-  </div>
+  <div class="container"><div class="chips reveal">{% for s in sectors %}<a class="chip" href="#{{ s.slug }}">{{ s.name }}</a>{% endfor %}</div></div>
 </section>
+{% include "partials/sector_sections.html" with pains_title="Tanıdık geldi mi?" system_title="Müşteriyi nasıl getiriyoruz?" %}
 {% include "partials/hub_blocks.html" %}
 {% include "partials/hub_faq.html" %}
 {% include "partials/cta.html" %}

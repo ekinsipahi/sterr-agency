@@ -35,7 +35,7 @@ UI = {
         "{likes} like: 2–3 per ogni nuovo follower",
         "{comments} commenti scritti da persone reali",
         "Visualizzazioni sui tuoi post dalle stesse persone",
-        "Distribuiti su 30 giorni, dal luogo che scegli tu",
+        "Distribuiti su 30 giorni",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Promozione più forte: più persone vedono il tuo profilo"],

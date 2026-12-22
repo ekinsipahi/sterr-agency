@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "basvuru", "page_type": "lead_form"}{% endblock %}
 {% load humanize %}
-{% block meta %}{% include "partials/meta.html" with title="Başvuru | Sterr Agency ile Çalışın" description="2 dakikalık başvuru formunu doldurun; işletmenizi inceleyip 24 saat içinde size özel bir yol haritasıyla dönüş yapalım. Paketler aylık 38.499 ₺'den." %}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title="Başvuru | Sterr Agency ile Çalışın" description="2 dakikalık başvuru formunu doldurun; işletmenizi inceleyip size özel bir yol haritasıyla dönelim. Paketler aylık 38.499 ₺'den." %}{% endblock %}
 {% block content %}
 <section class="page-hero" style="padding-bottom:0">
   <div class="container apply">
@@ -10,8 +10,8 @@
       <h1 class="h1">Birlikte <span class="serif">büyüyelim.</span></h1>
       <p class="lede">Her işletmeyle çalışmıyoruz. Kapasitemizi, gerçekten büyümek isteyen ve sistemimizden fayda görecek markalara ayırıyoruz. 2 dakikanızı alır.</p>
       <ul class="check mt-m">
-        <li>{% include "partials/icons/check.svg" %}<span>24 saat içinde dönüş</span></li>
-        <li>{% include "partials/icons/check.svg" %}<span>Ücretsiz ön analiz ve yol haritası</span></li>
+        <li>{% include "partials/icons/check.svg" %}<span>Başvuran herkese cevap veririz</span></li>
+        <li>{% include "partials/icons/check.svg" %}<span>Size özel ön analiz ve yol haritası</span></li>
         <li>{% include "partials/icons/check.svg" %}<span>Uygun değilsek bunu açıkça söyleriz</span></li>
       </ul>
       <p class="hint mt-m">Formla uğraşmak istemiyor musunuz? <a class="link-arrow" href="{{ whatsapp_url }}" target="_blank" rel="noopener">WhatsApp'tan yazın</a> ya da <a class="link-arrow" href="tel:{{ phone_tel }}">{{ whatsapp_display }}</a> numarasını arayın.</p>

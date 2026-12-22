@@ -1,25 +1,56 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "calismalar", "page_type": "case_list"}{% endblock %}
-{% block meta %}{% include "partials/meta.html" with title="Çalışmalarımız | Gerçek Sonuçlar, Gerçek Ciro — Sterr Agency" description="Büyüme grafikleri, reklam panelleri ve ciro kayıtları. Özel ders öğretmenlerinden e-ticarete, müşterilerimize getirdiğimiz sonuçlar." %}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title="Çalışmalarımız | Kurduğumuz ve Yönettiğimiz Siteler — Sterr Agency" description="Kurduğumuz ve yönettiğimiz siteler: 16 dilde bir diş turizmi platformu ve klinik siteleri. Hepsi yayında; açıp inceleyin, referanslarımıza sorun." %}{% endblock %}
 {% block content %}
 <section class="page-hero">
   <div class="container">
     <p class="eyebrow reveal">Çalışmalarımız</p>
-    <h1 class="h1 reveal" style="max-width:900px">Söz değil, <span class="serif">ekran görüntüsü.</span></h1>
-    <p class="lede reveal">Büyüme grafikleri, reklam panelleri ve ciro ekranları. Her çalışmada ne yaptığımızı ve ne getirdiğimizi gösteriyoruz.</p>
+    <h1 class="h1 reveal" style="max-width:900px">Söz değil, <span class="serif">yayındaki işler.</span></h1>
+    <p class="lede reveal">Bunlar kurduğumuz ve bugün de yönettiğimiz siteler. Açın, telefonunuzda gezin, formunu ve WhatsApp butonunu deneyin. İsterseniz referanslarımızla da görüşün: bizimle çalışmanın nasıl olduğunu onlardan dinleyin.</p>
+    <div class="btn-row mt-m reveal"><a class="btn btn--signal" href="{{ whatsapp_url }}" target="_blank" rel="noopener" data-loc="works_hero">{% include "partials/icons/whatsapp.svg" %} Referans isteyin</a><a class="btn btn--ghost" href="{{ company.google_profile }}" target="_blank" rel="noopener">Google yorumlarımızı okuyun</a></div>
   </div>
 </section>
+{% for case in cases %}
+<section class="section section--line" id="{{ case.slug }}">
+  <div class="container split">
+    <div class="case__media reveal" style="border-radius:var(--radius);border:1px solid var(--line)">
+      {% if case.cover %}<img src="{{ case.cover.url }}" alt="{{ case.title }}"{% if not forloop.first %} loading="lazy"{% endif %}>{% elif case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata"></video>{% endif %}
+    </div>
+    <div class="reveal">
+      <p class="eyebrow">{{ case.sector }}{% if case.city %} · {{ case.city }}{% endif %}</p>
+      <h2 class="h2">{{ case.title }}</h2>
+      <p class="lede mt-s">{{ case.summary }}</p>
+      {% if case.metrics.all %}<div class="case__metrics">{% for m in case.metrics.all|slice:":3" %}<div><b>{{ m.value }}</b><small>{{ m.label }}</small></div>{% endfor %}</div>{% endif %}
+      <div class="btn-row mt-m">
+        {% if case.has_story %}<a class="btn btn--signal" href="{{ case.get_absolute_url }}">Sorun, çözüm, sonuç {% include "partials/icons/arrow.svg" %}</a>{% endif %}
+        {% if case.website_url %}<a class="btn btn--ghost" href="{{ case.website_url }}" target="_blank" rel="noopener">Canlı siteyi gör {% include "partials/icons/arrow.svg" %}</a>{% endif %}
+      </div>
+    </div>
+  </div>
+</section>
+{% empty %}
 <section class="section--tight">
   <div class="container">
-    {% if cases %}
-    <div class="grid grid-3">{% for case in cases %}{% include "partials/case_card.html" %}{% endfor %}</div>
-    {% else %}
     <div class="card center reveal" style="padding:64px 24px">
-      <h2 class="h3">Vaka çalışmalarımızı müşteri onayıyla paylaşıyoruz.</h2>
-      <p style="max-width:560px;margin:10px auto 0">Ön görüşmede sektörünüze en yakın çalışmaların büyüme, reklam ve ciro ekranlarını canlı olarak gösteriyoruz.</p>
+      <h2 class="h3">Çalışmalarımızı müşteri onayıyla paylaşıyoruz.</h2>
+      <p style="max-width:560px;margin:10px auto 0">Sektörünüze en yakın örnekleri ön görüşmede gösteriyoruz.</p>
       <div class="btn-row mt-m" style="justify-content:center"><a class="btn btn--signal" href="{% url 'leads:apply' %}">Görüşme talep et {% include "partials/icons/arrow.svg" %}</a></div>
     </div>
-    {% endif %}
+  </div>
+</section>
+{% endfor %}
+<section class="section section--line">
+  <div class="container split">
+    <div class="reveal"><p class="eyebrow">Her sitede</p><h2 class="h2">Neleri <span class="serif">kuruyoruz?</span></h2></div>
+    <div class="reveal">
+      <ul class="check">
+        <li>{% include "partials/icons/check.svg" %}<span>Ziyaretçinin sorusundan başlayan sayfalar ve işletmenin kendi diliyle yazılmış metinler</span></li>
+        <li>{% include "partials/icons/check.svg" %}<span>Telefonda hızlı açılan tasarım; her sayfada form, arama ya da WhatsApp adımı</span></li>
+        <li>{% include "partials/icons/check.svg" %}<span>Yurt dışından müşteri bekleyen işletmeler için birden fazla dil</span></li>
+        <li>{% include "partials/icons/check.svg" %}<span>Talebin nereden geldiğini gösteren ölçüm ve yayından sonra devam eden bakım</span></li>
+      </ul>
+      <a class="link-arrow mt-m" href="{% url 'intl:offer_tr_main' %}">Web sitesi ve müşteri kazanımı paketleri {% include "partials/icons/arrow.svg" %}</a>
+    </div>
   </div>
 </section>
 {% include "partials/testimonials.html" %}

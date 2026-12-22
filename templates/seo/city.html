@@ -25,7 +25,7 @@
         <div class="hero__meta">
           <span>{% include "partials/icons/pin.svg" %} {{ page.ctx.loc }} ve 81 ilde</span>
           <span>{% include "partials/icons/trend.svg" %} Aylık 38.499 ₺'den</span>
-          <span>{% include "partials/icons/clock.svg" %} 24 saatte dönüş</span>
+          <span>{% include "partials/icons/clock.svg" %} Her ay rapor</span>
         </div>
       </div>
     </div>
@@ -103,7 +103,7 @@
         <p class="eyebrow">{{ city.region_obj.name }}</p>
         <div class="chips">
           {% for n in nearby %}<a class="chip" href="{% url 'seo:city' cluster.slug n.slug %}">{{ n.name }} {{ cluster.name|lower }}</a>{% endfor %}
-          <a class="chip chip--on" href="{% url 'seo:cluster' cluster.slug %}">Tüm iller →</a>
+          <a class="chip chip--on" href="{% url 'seo:regions' %}">Tüm iller →</a>
         </div>
       </div>
     </div>

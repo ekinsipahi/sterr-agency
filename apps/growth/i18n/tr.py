@@ -38,7 +38,7 @@ UI = {
         "{likes} beğeni: yeni takipçi başına 2–3",
         "Gerçek insanların yazdığı {comments} yorum",
         "Aynı insanlardan gönderilerinize izlenme",
-        "30 güne yayılır, seçtiğiniz konumdan",
+        "30 güne yayılır",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": [
@@ -177,4 +177,16 @@ UI = {
     "new_password": "Yeni şifre",
     "reset_save": "Yeni şifreyi kaydet",
     "reset_done": "Şifreniz değiştirildi.",
+}
+
+# What TikTok pages say in their own words (see en.py): the video is what counts there, not the profile.
+TIKTOK = {
+    "packages_lead": "Aylık üç paket. Her biri sizi takip eden, videolarınızı izleyen, beğenen ve yorum yazan insanlar getirir; 30 gün boyunca her gün birkaç kişi. İstediğiniz an iptal edersiniz.",
+    "compare_title": ("Bot satan site mi, ", "izleyen bir kitle mi?"),
+    "engagement_title": ("Beğeni, izlenme ve yorum pakette. ", "Yeni takipçilerinizden gelir."),
+    "engagement_text": "Bunları bizden tek tek alamazsınız, çünkü TikTok'ta ancak birlikte bir anlamları var. On bin beğenisi olup izlenme süresi olmayan bir video herkese tuhaf gelir, en başta da algoritmaya. Pakette hepsi sizi takip eden insanlardan gelir: izlerler, iki üç beğeni bırakırlar, arada bir satır yazarlar. Yaklaşık on yeni takipçiye bir yorum düşer.",
+    "instant_title": ("Bir dakikada bin takipçi mi? ", "Hiçbiri izlemiyor."),
+    "instant_text": "En son birini nasıl takip ettiğinizi düşünün. Bir video sizi durdurdu, profili açtınız, iki video daha izlediniz. Bir insan için bu birkaç dakika, bir kalabalık için haftalar demek. Ödemeden saniyeler sonra takip eden hesap videolarınızın hiçbirini görmemiştir, görmeyecek de.",
+    "bots_title": ("Botlar bir sonraki ", "videonuza ne yapar?"),
+    "bots_text": "Bir videonun nereye kadar gideceğine ilk izleyenler karar verir. Kitlenizin bir kısmı botsa o ilk izleyenlerin bir kısmı aslında yoktur: izlenme süresi yok, beğeni yok, video ne kadar iyi olsa da erken durur. Kimse sizi uyarmaz. İzlenmeler düşük kalır, zayıf videolar profilinizde durduğu için toparlanmak aylar alır. TikTok bot hesapları topluca sildiğinde takipçi sayısı da gider.",
 }

@@ -9,6 +9,7 @@ from django.urls import reverse
 from django.utils import translation
 from django.views.decorators.http import require_POST
 
+from apps.core.google import closed
 from apps.core.languages import DEFAULT, LANG_BY_CODE
 from apps.core.models import Testimonial
 from apps.dental.languages import page_path as dental_path
@@ -87,7 +88,8 @@ def _base_context(code, key, form=None):
             "dental": dental_path(code, "hub"),
             "website": _website(code),
             "clusters": [(data["clusters"][k], page_path(code, f"cluster:{k}")) for k in CLUSTER_KEYS],
-            "sector_list": [(data["sectors"][k], page_path(code, f"sector:{k}")) for k in SECTOR_KEYS],
+            # One page for all industries (apps/core/google.py): each is a section of it.
+            "sector_list": [(data["sectors"][k], f"{page_path(code, 'sectors')}#{data['sectors'][k]['slug']}") for k in SECTOR_KEYS],
             "guide_list": [(data["guides"][k], page_path(code, f"guide:{k}")) for k in GUIDE_KEYS],
         },
         "tiers": [(n, t, f, amount, key) for (n, t, f), amount, key in zip(ui["tiers"], price["tiers"], TIER_KEYS)],
@@ -107,14 +109,16 @@ def _render(request, code, key, form=None, status=200):
     if kind == "home":
         ctx.update(p=data["home"], faqs=data["home"]["faqs"], template="intl/home.html")
     elif kind == "cluster":
-        ctx.update(p=data["clusters"][slug], faqs=data["clusters"][slug]["faqs"], template="intl/cluster.html",
+        hub = fill(HUBS.get(code, {}).get(slug, {}), price=ctx["price"]["display"])
+        ctx.update(p=data["clusters"][slug], hub=hub, faqs=hub.get("faqs") or data["clusters"][slug]["faqs"], template="intl/cluster.html",
                    others=[(cl, url) for cl, url in ctx["urls"]["clusters"] if cl is not data["clusters"][slug]])
     elif kind == "sectors":
         hub = HUBS.get(code, {}).get("sectors", {})
-        ctx.update(p=data["sectors_index"], hub=hub, faqs=hub.get("faqs"), template="intl/sectors.html")
+        ctx.update(p=data["sectors_index"], hub=hub, faqs=hub.get("faqs"), template="intl/sectors.html",
+                   sectors=[data["sectors"][k] for k in SECTOR_KEYS])
     elif kind == "sector":
         ctx.update(p=data["sectors"][slug], faqs=data["sectors"][slug]["faqs"], template="intl/sector.html",
-                   others=[(s, url) for s, url in ctx["urls"]["sector_list"] if s is not data["sectors"][slug]])
+                   others=[(data["sectors"][k], page_path(code, f"sector:{k}")) for k in SECTOR_KEYS if k != slug])
     elif kind == "guides":
         hub = HUBS.get(code, {}).get("guides", {})
         ctx.update(p=data["guides_index"], hub=hub, faqs=hub.get("faqs"), template="intl/guides.html")
@@ -149,7 +153,9 @@ def offer(request, lang, key):
         "code": lang, "current_lang": LANG_BY_CODE[lang], "offer_key": key, "ou": ou, "p": p, "faqs": p["faqs"],
         "canonical_url": settings.SITE_URL + offers.path(lang, key),
         "alternates": offers.alternates(key), "lang_links": offers.lang_links(key),
-        "others": [{"url": offers.path(lang, k), "p": offers.page(lang, k, price)[1]} for k in offers.keys(lang) if k != key],
+        "full": key in ("main", "leads", "trades"),   # what we build and the steps; the cost and AI pages keep to their question
+        "others": [{"url": offers.path(lang, k), "p": offers.page(lang, k, price)[1]} for k in offers.keys(lang)
+                   if k != key and not closed(offers.path(lang, k))],
         "og_locale": LANG_BY_CODE[lang].og_locale,
         "money_plan": p.get("plan") or {},   # the plan whose price the currency switch changes (none on most pages)
     })

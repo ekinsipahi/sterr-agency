@@ -2,8 +2,10 @@ import re
 
 from django.test import TestCase
 from django.urls import reverse
+from django.utils.html import escape
 
 from .cities import CITIES
+from .hubs import HUBS
 from .services import CLUSTERS, city_page
 from .turkish import genitive, locative, slugify_tr
 
@@ -48,6 +50,42 @@ class ProgrammaticSeoTests(TestCase):
         resp = self.client.get("/sosyal-medya-ajansi/atlantis/")
         self.assertEqual(resp.status_code, 404)
 
-    def test_sitemap_lists_all_city_pages(self):
+    def test_sitemap_lists_the_service_page_and_no_city_page(self):
         body = self.client.get("/sitemaps/pages.xml").content.decode()
-        self.assertEqual(len(re.findall(r"<loc>[^<]*/dijital-pazarlama-ajansi/", body)), 82)  # hub + 81
+        self.assertEqual(len(re.findall(r"<loc>[^<]*/dijital-pazarlama-ajansi/", body)), 1)   # the hub; cities are kept out of Google
+
+
+class ServicePageTests(TestCase):
+    """The four Turkish service pages carry what the city pages said (apps/seo/hubs.py)."""
+
+    def test_each_service_page_has_its_own_text_and_questions(self):
+        texts = {}
+        for cl in CLUSTERS:
+            hub = HUBS[cl.slug]
+            html = self.client.get(reverse("seo:cluster", args=[cl.slug])).content.decode()
+            with self.subTest(cl.slug):
+                self.assertEqual(html.count('"@type":"FAQPage"'), 1)
+                self.assertGreaterEqual(len(hub["faqs"]), 3)
+                for question, answer in hub["faqs"]:
+                    self.assertIn(escape(question), html)
+                for _, name, _ in hub.get("cities", ()):
+                    self.assertIn(f"<h3 class=\"h3\">{name}</h3>", html)
+                self.assertNotRegex(str(hub).lower(), r"\bseo\b|garanti|ücretsiz|bedava|24 saat")
+            texts[cl.slug] = {text for _, text in hub["cards"]} | {b for kind, b in hub["blocks"] if kind == "p"}
+        for a in texts:
+            for b in texts:
+                self.assertTrue(a == b or not texts[a] & texts[b], (a, b))     # no paragraph on two service pages
+
+    def test_a_service_page_does_not_list_the_cities(self):
+        """81 links to city pages under one text is what made it a doorway."""
+        for cl in CLUSTERS:
+            html = self.client.get(reverse("seo:cluster", args=[cl.slug])).content.decode()
+            links = {c.slug for c in CITIES if reverse("seo:city", args=[cl.slug, c.slug]) in html}
+            self.assertEqual(links, set(), cl.slug)
+
+    def test_the_city_cards_prefill_the_form(self):
+        slugs = {c.slug for c in CITIES}
+        for cl in CLUSTERS:
+            for slug, _, _ in HUBS[cl.slug].get("cities", ()):
+                self.assertIn(slug, slugs)
+                self.assertContains(self.client.get(reverse("leads:apply"), {"il": slug}), "<form")

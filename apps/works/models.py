@@ -33,6 +33,11 @@ class CaseStudy(models.Model):
     def get_absolute_url(self):
         return reverse("works:detail", args=[self.slug])
 
+    @property
+    def has_story(self):
+        """Something beyond the card on the portfolio page (apps/core/google.py: Google gets the page only then)."""
+        return bool(self.challenge or self.approach or self.result)
+
 
 class CaseMetric(models.Model):
     case = models.ForeignKey(CaseStudy, related_name="metrics", on_delete=models.CASCADE)

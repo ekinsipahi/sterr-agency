@@ -35,7 +35,7 @@ UI = {
         "{likes} likes : 2 à 3 par nouvel abonné",
         "{comments} commentaires écrits par de vraies personnes",
         "Des vues sur vos publications, venant des mêmes personnes",
-        "Répartis sur 30 jours, depuis le lieu de votre choix",
+        "Répartis sur 30 jours",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Une promotion plus forte : plus de personnes voient votre profil"],

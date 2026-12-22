@@ -15,6 +15,7 @@ from django.utils.dateparse import parse_datetime
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_POST
 
+from apps.core.google import answered_by, closed
 from apps.core.languages import DEFAULT, LANG_BY_CODE, is_public
 from apps.leads.ga4 import hashed_user_data
 from apps.leads.views import _client_ip
@@ -23,7 +24,7 @@ from . import billing, evidence, linksterr, promo
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
                       PLATFORM_NAMES, PLATFORMS, alternates, creator_alternates, creator_lang_links, creator_path, lang_links,
                       page_path, ui_for)
-from .constants import TERMS_VERSION
+from .constants import PACKAGE_PAGES, TERMS_VERSION
 from .forms import OrderForm
 from . import plan
 from .models import AgencySubscription, Customer, Dispute, StripeEvent
@@ -75,6 +76,33 @@ def _platform(value):
     return value if value in PLATFORMS else "instagram"
 
 
+def _hub(code, platform, kind, gu, path, landing):
+    """The links under a follower page: (cards, lists by subject, chips). The pages people buy on (main, countries,
+    packs) also get cards and the packs and countries as chips; the others keep to their own subject and the lists.
+    A page Google gets lists only such pages (apps/core/google.py)."""
+    data = CONTENT[platform][code]
+    here_closed = closed(path)
+    shown = {k for k in PAGES if has_page(code, k, platform) and (here_closed or not closed(page_path(code, k, platform)))}
+
+    def link(k):
+        return {"key": k, "url": page_path(code, k, platform), "p": data[k], "here": k == kind}
+
+    cards = [link(k) for k in ("main", "real", "pricing", "packages", "likes") if k in shown and k != kind][:2 if kind == "main" else 3]
+    groups = []
+    for group, keys in GROUPS.items():
+        if group == "followers" and kind != "main":
+            keys = ("main",) + keys
+        items = [link(k) for k in keys if k in shown]
+        if items and "groups" in gu:
+            groups.append((gu["groups"][group], items))
+    chips = []
+    if landing or here_closed:
+        chips = [(data[k]["h1"][0].strip().rstrip("."), page_path(code, k, platform)) for k in PACKAGE_PAGES
+                 if has_page(code, k, platform) and k not in shown]
+        chips += [(v["place"], page_path(code, f"geo:{k}", platform)) for k, v in data.get("geo", {}).items()]
+    return cards, groups, chips
+
+
 def _context(request, code, page, platform="instagram", form=None):
     data = CONTENT[platform][code]
     gu = ui_for(code, platform)
@@ -85,6 +113,8 @@ def _context(request, code, page, platform="instagram", form=None):
     elif kind != "main":
         p = data[kind]
     other = [q for q in PLATFORMS if q != platform and code in CONTENT[q]]
+    landing = kind in ("main", "geo") or kind in PACKAGE_PAGES
+    cards, hub_groups, chips = _hub(code, platform, kind, gu, page_path(code, page, platform), landing)
     selected = (form.data.get("plan") if form is not None and form.is_bound else None) or request.GET.get("plan") or PAGE_PLAN.get(kind)
     ctx = shell(code)
     ctx.update({
@@ -98,9 +128,10 @@ def _context(request, code, page, platform="instagram", form=None):
         "lang_links": lang_links(page, platform),
         "alternates": alternates(page, platform),
         "canonical_url": settings.SITE_URL + page_path(code, page, platform),
-        "hub": [{"key": k, "url": page_path(code, k, platform), "p": data[k]} for k in ("main",) + GROUPS["followers"][:2] if k != kind],
-        "hub_groups": [(gu["groups"][g], items) for g, keys in GROUPS.items() if "groups" in gu and (items := [
-            {"url": page_path(code, k, platform), "p": data[k], "here": k == kind} for k in keys if has_page(code, k, platform)])],
+        "landing": landing,
+        "hub": cards,
+        "hub_groups": hub_groups,
+        "chips": chips,
         "other_platform": [{"name": PLATFORM_NAMES[q], "url": page_path(code, "main", q), "p": CONTENT[q][code]["main"],
                             "label": ui_for(code, q)["other_platform"]} for q in other],
         "creators_link": ({"url": creator_path(code, "main"), "p": CREATORS[code]["main"], "label": CREATORS[code]["nav"]}
@@ -108,11 +139,11 @@ def _context(request, code, page, platform="instagram", form=None):
         # The promotion page of this platform in this language: a link from every follower page.
         "promo_link": ({"url": promo.path(code, platform), "p": promo.page(code, platform)[1], "label": promo.PROMO[code][platform]["nav"]}
                        if promo.has(code, platform) else None),
+        # Said once, on the pages people buy on: every other page would repeat the same 250 words.
         "blocks": [(gu["engagement_title"], gu["engagement_text"]), (gu["instant_title"], gu["instant_text"]),
-                   (gu["bots_title"], gu["bots_text"])],
+                   (gu["bots_title"], gu["bots_text"])] if landing else [],
         "signed_in": gu["signed_in_as"].replace("{email}", request.user.email) if request.user.is_authenticated else "",
         "account_nav": ACCOUNT_NAV.get(code, ACCOUNT_NAV["en"]),
-        "geo_links": [(v["place"], page_path(code, f"geo:{k}", platform)) for k, v in data.get("geo", {}).items()],
         "is_guide": kind in GUIDES,
         "payments": billing.enabled(),
         "nav_cta_href": "#start",
@@ -168,11 +199,13 @@ def creators(request, lang, page):
         "alternates": creator_alternates(page),
         "canonical_url": settings.SITE_URL + creator_path(lang, page),
         "platform_links": [{"name": PLATFORM_NAMES[q], "label": ui_for(lang, q)["see_packages"], "url": page_path(lang, "main", q),
-                            "agency_url": page_path(lang, "agency", q), "agency": CONTENT[q][lang]["agency"]}
+                            "agency_url": page_path(lang, answered_by(lang, "agency", q), q),
+                            "agency": CONTENT[q][lang][answered_by(lang, "agency", q)]}
                            for q in PLATFORMS if lang in CONTENT[q]],
-        "hub": [{"url": creator_path(lang, k), "p": data[k]} for k in CREATOR_PAGES if k != page],
+        "hub": [{"url": creator_path(lang, k), "p": data[k]} for k in CREATOR_PAGES
+                if k != page and (closed(creator_path(lang, page)) or not closed(creator_path(lang, k)))],
         "blocks": [(gu["bots_title"], UI[lang]["bots_text"].replace(
-            "{platform}", " / ".join(PLATFORM_NAMES[q] for q in PLATFORMS if lang in CONTENT[q])))],
+            "{platform}", " / ".join(PLATFORM_NAMES[q] for q in PLATFORMS if lang in CONTENT[q])))] if page == "main" else [],
         "nav_cta_href": page_path(lang, "main", "instagram") + "#start" if lang in CONTENT["instagram"] else "#",
         "nav_cta_label": gu["nav_cta"],
     })

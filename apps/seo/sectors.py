@@ -48,7 +48,7 @@ SECTORS = [
         title="Matematik Öğretmenleri İçin Öğrenci Bulma Sistemi | Sterr",
         description="Matematik öğretmenleri için öğrenci getiren dijital pazarlama: YKS, LGS ve okul destek aramalarında görünür olun. Nitelikli veli, dolu takvim.",
         headline="Matematikte en iyisi olmak yetmez. Bulunmak gerekir.",
-        lede="Veliler \"matematik özel ders\" diye aradığında karşısına çıkan öğretmen kazanır. Sizi o aramaların en üstüne taşıyor, gelen talebi süzüp size ulaştırıyoruz.",
+        lede="Veliler \"matematik özel ders\" diye aradığında karşısına çıkan öğretmen kazanır. Sizi o aramalarda görünür kılıyor, gelen talebi süzüp size ulaştırıyoruz.",
         pains=(
             "Yoğun rekabet ve fiyat baskısı",
             "Deneyiminizi anlatacak bir vitrin olmaması",

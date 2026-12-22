@@ -35,7 +35,7 @@ UI = {
         "{likes} polubień: 2–3 na każdego nowego obserwującego",
         "{comments} komentarzy pisanych przez prawdziwych ludzi",
         "Wyświetlenia Twoich postów od tych samych osób",
-        "Rozłożone na 30 dni, z wybranej przez Ciebie lokalizacji",
+        "Rozłożone na 30 dni",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Mocniejsza promocja profilu: widzi go więcej osób"],

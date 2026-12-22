@@ -1,9 +1,11 @@
 """The website + customer acquisition offer (user decision, 2026-12-16): we build the website start to
 finish, bring visitors every month, set up a CRM, and refund the client if it brings no customers.
-Four pages per language, written by hand (not generated per city or keyword):
+Written by hand (not generated per city or keyword):
 
-    main   the offer itself (small business website design / web sitesi yaptırmak)
-    leads  lead generation website + client acquisition system + CRM
+    main   the offer itself (small business website design / web sitesi yaptırmak), with the lead generation
+           website, the client acquisition system and the CRM
+    leads  the same offer from the lead generation side; out of Google since 2026-12-22 (apps/core/google.py),
+           its text and keywords are on main
     cost   website design cost / web sitesi fiyatları
     ai     AI website builder or a team that brings customers
 

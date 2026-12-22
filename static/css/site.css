@@ -524,6 +524,7 @@ html[lang="ru"] .nav-drop summary { padding: 8px 6px; font-size: 13.5px; }
 .order__grid > * { min-width: 0; }
 .order__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
 @media (max-width: 900px) { .order__grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 480px) { .order .btn--lg { padding: 0 14px; font-size: 15px; } }
 /* Phones: the form comes right after the packages, the notes after it; only the chosen package is open. */
 @media (max-width: 900px) {
   .order__aside { order: 2; }

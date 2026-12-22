@@ -35,7 +35,7 @@ UI = {
         "{likes} bəyənmə: hər yeni izləyicidən 2–3",
         "{comments} real insanların yazdığı şərh",
         "Eyni insanlardan paylaşımlarınıza baxışlar",
-        "30 gün ərzində, seçdiyiniz məkandan",
+        "30 gün ərzində",
     ],
     "plan_starter_extra": [],
     "plan_rising_extra": ["Daha güclü tanıtım: profilinizi daha çox insan görür"],

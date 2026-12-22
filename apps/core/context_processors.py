@@ -9,6 +9,7 @@ from apps.intl.about import FOUNDER_INSTAGRAM
 from apps.intl.offers import path as offer_path
 from apps.intl.content import CLUSTER_KEYS, GUIDE_KEYS, SECTOR_KEYS, alternates, lang_links
 
+from . import google
 from .company import COMPANY
 from .models import SiteSettings
 
@@ -27,6 +28,7 @@ def site(request):
         "author": {"name": "Ekin Sipahi", "instagram": FOUNDER_INSTAGRAM, "url": f"https://www.instagram.com/{FOUNDER_INSTAGRAM}/"},
         "SITE_URL": settings.SITE_URL,
         "canonical_url": settings.SITE_URL + request.path,
+        "google_closed": google.closed(request.path),     # googlebot noindex (apps/core/google.py)
         "whatsapp_url": f"https://wa.me/{settings.WHATSAPP_NUMBER}?text={quote(WHATSAPP_TEXT)}",
         "whatsapp_display": settings.WHATSAPP_DISPLAY,
         "whatsapp_number": settings.WHATSAPP_NUMBER,

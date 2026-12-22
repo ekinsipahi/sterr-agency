@@ -16,19 +16,22 @@
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">{{ ui.eyebrow_services }}</p><h2 class="h2">{{ p.name }}</h2></div>
     <div class="grid grid-3">
-      {% for title, text in p.deliverables %}<div class="card reveal"><span class="card__num">{{ forloop.counter|stringformat:"02d" }}</span><h3 class="h3">{{ title }}</h3><p>{{ text }}</p></div>{% endfor %}
+      {% for title, text in hub.cards|default:p.deliverables %}<div class="card reveal"><span class="card__num">{{ forloop.counter|stringformat:"02d" }}</span><h3 class="h3">{{ title }}</h3><p>{{ text }}</p></div>{% endfor %}
     </div>
   </div>
 </section>
 
-<section class="section section--line">
+{% if hub.blocks %}{% include "partials/hub_blocks.html" %}{% else %}<section class="section section--line">
   <div class="container container--narrow">
     <h2 class="h2 reveal">{{ p.why_title }}</h2>
     <p class="lede reveal mt-s">{{ p.why_text }}</p>
   </div>
+</section>{% endif %}
+
+<section class="section--tight">
+  <div class="container"><p class="eyebrow">{{ ui.eyebrow_work }}</p><div class="chips reveal">{% for w in work %}<a class="chip" href="{{ w.url }}" target="_blank" rel="noopener" data-loc="intl_work">{{ w.name }}</a>{% endfor %}<a class="chip" href="{{ company.google_profile }}" target="_blank" rel="noopener">Google · {{ ui.eyebrow_reviews }}</a></div></div>
 </section>
 
-{% include "intl/_work.html" %}
 {% include "intl/_pricing.html" %}
 {% include "intl/_faq.html" %}
 
