@@ -561,7 +561,7 @@ DATA = {
         "lede": "We're an agency, so we sell growth as packages, not as loose numbers. Each Instagram package brings real people who follow you, like your posts, watch your Reels and comment, spread over 30 days.",
         "body": [
             ("h2", "Buy Instagram followers, likes & views together"),
-            ("p", "Most sites sell likes, views and followers one by one, each from a different pile of bots. We do the opposite: one package, one audience. The people who follow you are the same people who like, watch and comment. That's why you can buy Instagram likes and followers here only together."),
+            ("p", "Most sites sell likes, views and followers one by one, each from a different pile of bots. We sell them only as a combo: one package, one audience. The people who follow you are the same people who like, watch and comment. That's why you can buy Instagram likes and followers here only together."),
             ("h2", "Three Instagram packages, every 30 days"),
             ("ul", [
                 "Starter Creator, $79.99 a month: typically 1,000–4,000 new followers, 2,000–12,000 likes, 100–400 comments, plus views.",
@@ -906,7 +906,7 @@ DATA = {
             ("h2", "5. Check how you pay, and how you stop"),
             ("p", "Card, Apple Pay or Google Pay through a known processor. Avoid services that only take transfers. If it renews every month, you should be able to cancel it yourself, in your account, without writing to anyone."),
             ("h2", "What does it cost to buy Instagram likes?"),
-            ("p", "Bot likes cost a few dollars per thousand. Real people cost more, because someone has to bring them. Our packages start at $79.99 a month and typically bring 2,000–12,000 likes, together with the followers who leave them."),
+            ("p", "The cheap IG likes you see advertised cost a few dollars per thousand, and they are bots. Real people cost more, because someone has to bring them. Our packages start at $79.99 a month and typically bring 2,000–12,000 likes, together with the followers who leave them."),
             ("h2", "Can you still buy Instagram likes in 2026?"),
             ("p", "You can, and bot likes help less every year. Instagram looks at how long people stay on a post and whether they share it, save it or send it to a friend. A post with thousands of likes and none of that looks wrong, and fewer people get to see it. Likes from people who really looked still help, because the other signals come with them."),
             ("h2", "Is it against Instagram's rules?"),
@@ -914,7 +914,7 @@ DATA = {
             ("callout", "Our packages pass every check: real people, spread over 30 days, no password."),
         ],
         "faqs": [
-            ("Can you buy likes on Instagram?", "Yes, and many sites sell them, but most are bots that vanish and can hurt your reach. Ours come inside a package, from real people who follow you and like your posts: typically 2–3 likes per new follower."),
+            ("Can you buy likes on Instagram?", "Yes, and many sites sell insta likes, but most are bots that vanish and can hurt your reach. Ours come inside a package, from real people who follow you and like your posts: typically 2–3 likes per new follower."),
             ("What's a good first package?", "Starter Creator: $79.99 a month for real followers, likes and comments."),
             ("How do I know the likes are real?", "Look at who liked: real accounts have photos, posts and followers of their own."),
             ("How many likes should a post have?", "Compare with your own followers, not with other accounts. For most accounts it's normal when a few percent of the followers like a post. A much higher number with no comments or saves looks bought."),

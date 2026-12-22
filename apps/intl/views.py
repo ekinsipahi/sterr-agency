@@ -126,8 +126,9 @@ def _render(request, code, key, form=None, status=200):
         ctx.update(p=data["about"], a=data["about"], faqs=None, template="intl/about.html",
                    instagram=FOUNDER_INSTAGRAM, contact_label=ctx["ui"]["contact"], proof="intl/_work.html")
     else:
-        ctx.update(p=data["guides"][slug], faqs=data["guides"][slug]["faqs"], template="intl/guide.html",
-                   others=[(g, url) for g, url in ctx["urls"]["guide_list"] if g is not data["guides"][slug]][:3])
+        guide, more = data["guides"][slug], HUBS.get(code, {}).get(key, {})
+        ctx.update(p={**guide, "body": [*guide["body"], *more.get("blocks", ())]}, faqs=[*guide["faqs"], *more.get("faqs", ())],
+                   template="intl/guide.html", others=[(g, url) for g, url in ctx["urls"]["guide_list"] if g is not guide][:3])
     return render(request, ctx["template"], ctx, status=status)
 
 

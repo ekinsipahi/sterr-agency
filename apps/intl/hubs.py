@@ -5,6 +5,7 @@ shape in all 15 languages); only the public languages need it (English today).
 - The four service pages, by cluster key: what the service includes ("cards"), how we work ("blocks") and the
   questions. Each page answers its own search: what you get from an agency, from a social media agency, from
   someone who runs the accounts, and whether to hire a specialist. Never the same paragraph on two of them.
+- "guide:<key>": what a guide gets on top ("blocks" after its text, "faqs" after its questions).
 
 Blocks: ("h2" | "p", text) or ("ul", [items]). {price} is filled in by the view."""
 
@@ -185,6 +186,28 @@ HUBS = {
                 ("Can I talk to the specialists directly?", "Yes. You have one project lead, and when a question belongs to the person who runs your ads, that person joins the call."),
                 ("How soon can the work start?", "We look at your market and your competitors in the first week and build the campaigns in the weeks after it."),
                 ("Which tools do you use?", "Google Ads, Meta Business Suite, TikTok Ads Manager and GA4, all of them in your name."),
+            ),
+        },
+        "guide:dijital-pazarlama-ajansi-fiyatlari": {
+            "blocks": (
+                ("h2", "How do agencies charge? The four usual fee structures"),
+                ("ul", (
+                    "Monthly fee, also called a retainer: one price for the agreed work, every month. Easy to plan, as long as the work is written down.",
+                    "Project fee: a fixed price for one job, such as a website or a launch. Good for work with an end, weak for ads that need attention every week.",
+                    "A share of your ad spend: fair with an upper limit. Without one, the agency earns more by spending more of your money.",
+                    "Rate card: a price per post, per video or per hour. Easy to compare between agencies, but it says nothing about results.",
+                )),
+                ("p", "We charge a monthly fee. When you compare offers, put them all into the same form first: what you pay in a month, what you get for it, and what comes on top."),
+            ),
+        },
+        "guide:sosyal-medya-ajans-sozlesmesi": {
+            "faqs": (
+                ("Are a marketing agency's terms and conditions the same as the contract?", "No. Terms and conditions are the standard rules an agency uses for every client. The contract says what you get: scope, price, ownership and notice. Read both, and have the contract say which one counts when they differ."),
+            ),
+        },
+        "guide:dijital-pazarlama-uzmani-nedir": {
+            "faqs": (
+                ("Is a digital marketing expert the same as a specialist?", "In job ads the two words mean nearly the same. A specialist usually runs the channels every day; an expert has more years behind them and also decides the strategy. Ask what they achieved for a business like yours, not what the title says."),
             ),
         },
     },
