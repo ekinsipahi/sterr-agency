@@ -70,7 +70,7 @@ DATA = {
         ),
         "faqs": (
             ("¿Es lo mismo que promocionar una publicación?", "No. Al promocionar una publicación pagas a Instagram para mostrarla como anuncio. Nosotros mostramos todo tu perfil a los visitantes de nuestra propia red y les pedimos que te sigan; cada uno decide."),
-            ("¿Es seguro para mi cuenta?", "Sí. Nunca pedimos tu contraseña ni iniciamos sesión. En tu cuenta no corre nada: personas reales visitan tu perfil y deciden por sí mismas, a lo largo del mes."),
+            ("¿Es seguro para mi cuenta?", "Nunca pedimos tu contraseña ni iniciamos sesión. En tu cuenta no corre nada, ni bots ni herramientas automáticas: personas reales visitan tu perfil y deciden por sí mismas, a lo largo del mes."),
             ("¿Mi cuenta tiene que ser pública?", "Sí. En una cuenta privada, las personas nuevas no pueden ver tus publicaciones ni seguirte sin tu aprobación, así que la promoción no puede funcionar. Mantenla pública todo el mes."),
             ("¿Cuándo veré resultados?", "Las primeras personas suelen llegar en los primeros días y el paquete se reparte en 30 días. Miles en minutos, nunca: esa velocidad solo viene de los bots."),
             ("¿Puedo cancelar?", "Sí, cuando quieras desde tu cuenta. Cancelar detiene el siguiente pago; el mes pagado dura hasta el final. Cada entrega queda registrada, así que un mes empezado no se reembolsa."),

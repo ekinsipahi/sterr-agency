@@ -17,7 +17,7 @@ from apps.seo.services import CLUSTERS
 from apps.works.models import CaseStudy
 
 from . import google
-from .views import REMOVED_SECTION, _all_sections
+from .views import INDEXNOW_KEY, REMOVED_SECTION, _all_sections
 
 META = '<meta name="googlebot" content="noindex">'
 
@@ -120,6 +120,11 @@ class KeptOutOfGoogle(TestCase):
         self.assertFalse(google.closed(path))
         self.assertContains(self.client.get(path), "Hastalar siteyi bulamıyordu.")
         self.assertContains(self.client.get(listed), f'href="{path}"')
+
+    def test_the_indexnow_file_names_and_holds_the_key(self):
+        response = self.client.get(f"/{INDEXNOW_KEY}.txt")
+        self.assertEqual((response.status_code, response.content.decode()), (200, INDEXNOW_KEY))
+        self.assertRegex(INDEXNOW_KEY, r"^[0-9a-f]{32}$")
 
     def test_google_may_crawl_the_closed_pages_to_see_the_noindex(self):
         robots = self.client.get("/robots.txt").content.decode()

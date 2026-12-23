@@ -70,7 +70,7 @@ DATA = {
         ),
         "faqs": (
             ("Est-ce la même chose que booster une publication ?", "Non. Booster une publication, c'est payer Instagram pour l'afficher comme une annonce. Nous montrons tout votre profil aux visiteurs de notre propre réseau et leur demandons de s'abonner. C'est à chacun de décider."),
-            ("Est-ce sans risque pour mon compte ?", "Oui. Nous ne demandons jamais votre mot de passe et ne nous connectons jamais. Rien ne tourne sur votre compte : de vraies personnes visitent votre profil et décident elles-mêmes, au fil du mois."),
+            ("Est-ce sans risque pour mon compte ?", "Nous ne demandons jamais votre mot de passe et ne nous connectons jamais. Rien ne tourne sur votre compte, ni bot ni outil automatisé : de vraies personnes visitent votre profil et décident elles-mêmes, au fil du mois."),
             ("Mon compte doit-il être public ?", "Oui. Les nouveaux visiteurs ne voient pas les publications d'un compte privé et ne peuvent pas s'y abonner sans votre accord : la promotion ne peut donc pas fonctionner. Gardez-le public tout le mois."),
             ("Quand verrai-je des résultats ?", "Les premières personnes arrivent en général dès les premiers jours, et le pack est réparti sur 30 jours. Des milliers en quelques minutes, jamais : cette vitesse ne vient que des bots."),
             ("Puis-je résilier ?", "Oui, à tout moment depuis votre compte. La résiliation arrête le paiement suivant ; le mois payé va jusqu'à son terme. Chaque livraison est enregistrée : un mois commencé n'est donc pas remboursé."),

@@ -240,7 +240,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Det bedste sted at købe TikTok-følgere sender mennesker"),
-            ("p", "De fleste sider, der sælger TikTok-følgere, sælger bots: tusindvis på en time for nogle få dollars. Vil du købe TikTok-følgere online uden at skade din konto, er der kun én ting, der tæller: hvem der står bag hver følger. Vores platform til at købe TikTok-følgere sender rigtige mennesker og intet andet."),
+            ("p", "De fleste sider, der sælger TikTok-følgere, sælger bots: tusindvis på en time for nogle få dollars. Vil du købe TikTok-følgere online uden at skade din konto, er det vigtigste, hvem der står bag hver følger. Vores platform til at købe TikTok-følgere sender rigtige mennesker og intet andet."),
             ("h2", "Det giver én måned med Starter Creator"),
             ("ul", [
                 "Typisk 1.000–4.000 nye følgere.",
@@ -260,7 +260,7 @@ DATA = {
         ],
         "faqs": [
             ("Hvad sker der, hvis månedens vækstmål ikke nås?", "Væksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1.000 nye følgere på en måned, registrerer vi forskellen som vækst, vi har til gode at levere til dig. Antallet går ikke tabt: vi indhenter det i de følgende måneder ud over de måneders vækst, uden ekstra betaling."),
-            ("Er det sikkert at købe følgere på TikTok hos Sterr?", "Ja. Du deler aldrig din adgangskode, og hver følger er et rigtigt menneske, der har valgt at følge dig. Intet, vi gør, skaber de falske signaler, som TikTok straffer."),
+            ("Er det sikkert at købe følgere på TikTok hos Sterr?", "Du deler aldrig din adgangskode, og hver følger er et rigtigt menneske, der har valgt at følge dig. Vi arbejder uden bots og uden automatiske værktøjer. Hvordan en konto bliver vurderet, er altid TikToks egen beslutning."),
             ("Er følgerne ægte?", "Ja, hver eneste er et rigtigt menneske. Derfor er væksten fordelt over hele måneden i stedet for at lande på et minut."),
             ("Hvor mange følgere får jeg?", "Typisk 1.000–4.000 om måneden med Starter Creator, 2.000–8.000 med Rising Influencer og 4.000–16.000 med Pro Influencer, med 2–3 likes pr. ny følger og cirka én kommentar pr. 10. Rigtige mennesker bestemmer selv, så hver måned er lidt forskellig."),
             ("Skal I bruge min adgangskode?", "Aldrig. Dit brugernavn skal vi bruge, men adgangskoden til din TikTok-konto beholder du for dig selv. Hold kontoen offentlig, mens pakken kører."),
@@ -512,22 +512,22 @@ DATA = {
             ("callout", "Vil du have vækst, der er ægte? Vælg din pakke, og se den vokse dag for dag."),
         ],
         "faqs": [
-            ("Er drip feed-levering sikker?", "Kun hvis følgerne er ægte. En drip feed af bots er bare langsommere skade."),
+            ("Er drip feed-levering sikker?", "Med bots, nej: skaden kommer bare senere. Når rigtige mennesker følger dig, er det sikrere, at de kommer lidt efter lidt end alle på én gang."),
             ("Kan I levere hurtigere?", "Nej. Hurtigere ville betyde bots."),
             ("Hvornår ser jeg de første nye følgere?", "Typisk i løbet af de første dage efter betalingen."),
         ],
     },
     "guide_buy": {
         "title": "Kan man købe TikTok-følgere? Risici, lukning og alternativer",
-        "description": "Kan man købe TikTok-følgere, er det lovligt, kan kontoen blive lukket, er det det værd? Ærlige fordele og ulemper, og hvordan du får ægte følgere sikkert.",
+        "description": "Kan man købe TikTok-følgere, er det lovligt, kan kontoen blive lukket, er det det værd? Ærlige fordele og ulemper, og hvordan du får ægte følgere i stedet for bots.",
         "h1": ("Kan man købe TikTok-følgere? ", "Et ærligt svar."),
         "lede": "Ja, det kan man. Om du bør, afhænger helt af, hvem følgerne er. Her er risiciene, fordele og ulemper, og hvad du skal holde øje med.",
         "minutes": 5,
         "body": [
             ("h2", "Kan din konto blive lukket, hvis du køber TikTok-følgere?"),
-            ("p", "Hvis du køber bots, ja. TikToks regler forbyder falsk engagement, og konti, der bruger det, kan blive begrænset, miste rækkevidde eller ved gentagne tilfælde blive lukket. At rigtige mennesker følger dig, er ganske enkelt vækst, og ingen automatiske værktøjer rører din konto."),
+            ("p", "Hvis du køber bots, ja. TikToks regler forbyder falsk engagement, og konti, der bruger det, kan blive begrænset, miste rækkevidde eller ved gentagne tilfælde blive lukket. Følgerne fra os er rigtige mennesker, og vi arbejder helt uden bots og automatiske værktøjer. Det er dog altid TikTok, der træffer beslutningen om en konto."),
             ("h2", "Er det lovligt?"),
-            ("p", "I de fleste lande er det ikke ulovligt at købe følgere, men bots bryder TikToks vilkår og kan vildlede dine kunder. Det gør ægte følgere ikke."),
+            ("p", "I de fleste lande er det ikke ulovligt at købe følgere, men bots bryder TikToks vilkår og kan vildlede dine kunder. Vi sender rigtige mennesker til din profil, ikke falske konti. Reklamerer du med dine tal, så undersøg også, hvilke regler der gælder i dit land."),
             ("h2", "Fordele og ulemper"),
             ("ul", [
                 "Fordel: et større publikum får nye seere til at stole på dig hurtigere.",
@@ -545,7 +545,7 @@ DATA = {
         "faqs": [
             ("Hjælper det at købe følgere?", "Ægte følgere kan hjælpe: De får din konto til at virke troværdig, og nogle af dem ser dine videoer, liker og kommenterer. Bots ændrer kun et tal og koster dig visninger."),
             ("Kan jeg købe følgere til en privat konto?", "Gør kontoen offentlig, mens pakken kører. Rigtige mennesker kan ikke følge en privat konto uden din godkendelse."),
-            ("Vil folk opdage det?", "Ægte følgere, der kommer gradvist, ligner det, de er: ægte vækst."),
+            ("Vil folk opdage det?", "Bots kender man på mønstret: tusindvis af nye følgere på én nat og profiler uden videoer. Sådan ser det ikke ud med ægte følgere. De kommer gradvist, nogle ser med og kommenterer, og bag hver profil er der et menneske."),
         ],
     },
     "legit": {
@@ -568,10 +568,10 @@ DATA = {
             ("p", "Betalingerne behandles af Stripe, som håndterer kort, Apple Pay og Google Pay. Vi ser aldrig dine fulde kortoplysninger. Du kan opsige din månedlige pakke når som helst fra din konto."),
             ("h2", "Om anmeldelser"),
             ("p", "Vi offentliggør ingen opdigtede anmeldelser eller bedømmelser. Spørg os om hvad som helst på WhatsApp, før du starter, og bedøm så den første måned ud fra tallene på din konto."),
-            ("callout", "Sikker, troværdig, ægte: start med én måned, og døm selv."),
+            ("callout", "Ingen bots, kun rigtige mennesker: prøv en måned, og døm selv."),
         ],
         "faqs": [
-            ("Er det sikkert at bruge Sterr?", "Ja. Ingen adgangskode, ingen bots, og betalinger via Stripe."),
+            ("Er det sikkert at bruge Sterr?", "Vi bruger ikke bots, adgangskoden beholder du for dig selv, og betalingen går gennem Stripe."),
             ("Hvad er den bedste side at købe følgere på?", "Den, der sender rigtige mennesker og er ærlig om, hvor hurtigt ægte vækst går. Brug tjeklisten ovenfor på enhver side, også vores."),
             ("Kan jeg tale med nogen, før jeg bestiller?", "Ja, skriv til os på WhatsApp."),
         ],
@@ -620,7 +620,7 @@ DATA = {
             ]),
             ("p", "Leder du efter 5, 10, 25 eller 500 likes? Vi sælger ikke pakker med et lille antal: hver pakke bringer rigtige mennesker hele måneden, og vi beder dem om at like din nyeste video."),
             ("h2", "Rigtige mennesker, ægte konti, ægte likes"),
-            ("p", "Køb ægte TikTok-likes, der skaber engagement: organiske likes fra ægte konti, der ser ægte ud, fordi de er det. Høj kvalitet betyder et menneske, der har set dit opslag og trykket like, ikke et script. Likes fra rigtige mennesker er realistiske i antal og i rytme, så de aldrig ser købte ud."),
+            ("p", "Køb ægte TikTok-likes, der skaber engagement: organiske likes fra ægte konti, der ser ægte ud, fordi de er det. Høj kvalitet betyder et menneske, der har set dit opslag og trykket like, ikke et script. Likes fra rigtige mennesker er realistiske i antal og i rytme: de tikker ind lidt efter lidt, ikke alle på én gang."),
             ("h2", "Videolikes og likes på opslag efter opslag"),
             ("p", "Vi beder de besøgende om at se og like din nyeste video, så det er nye videoer, der får flest videolikes. Hvad de ellers liker, når de ser sig om på din profil, bestemmer de selv: ældre videoer eller dine fastgjorte videoer."),
             ("h2", "Målretning efter land"),
@@ -666,7 +666,7 @@ DATA = {
         "h1": ("TikTok-likes over tid. ", "Langsomt med vilje."),
         "lede": "Vi er ikke øjeblikkelige, og det er hele pointen. Køb TikTok-likes med gradvis levering: rigtige mennesker, der liker dine opslag dag for dag, fordelt over 30 dage.",
         "body": [
-            ("h2", "Hvorfor langsom levering er den sikre levering"),
+            ("h2", "Hvorfor langsom levering er sikrere"),
             ("p", "Et opslag, der springer fra 40 til 4.000 likes på ti minutter, ser ikke populært ud; det ser købt ud. TikTok ved, hvordan ægte opslag samler likes: nogle få i starten, flere efterhånden som folk opdager dem. Likes, der kommer langsomt fra rigtige mennesker, følger præcis den kurve."),
             ("h2", "Likes over tid, hver dag"),
             ("ul", [
@@ -675,7 +675,7 @@ DATA = {
                 "Dag 30: typisk 2.000–12.000 likes med Starter Creator, flere med større pakker.",
             ]),
             ("h2", "Likes, der ikke forsvinder"),
-            ("p", "Likes fra bots forsvinder, når TikTok fjerner falske konti. Likes fra rigtige mennesker forsvinder ikke i bølger, for der er intet at fjerne."),
+            ("p", "Likes fra bots forsvinder, når TikTok fjerner falske konti. Likes fra rigtige mennesker forsvinder ikke i bølger, for de kommer ikke fra den slags konti."),
             ("callout", "Vælg gradvise, ægte likes: start med en hvilken som helst influencerpakke."),
         ],
         "faqs": [
@@ -849,7 +849,7 @@ DATA = {
             ("h2", "Øjeblikkelige kommentarer og øjeblikkelige følgere"),
             ("p", "Køber du øjeblikkelige kommentarer, kommer de som korte, generiske fraser. Køber du øjeblikkelige følgere, ser de ikke, liker ikke og køber ikke. Begge dele gør tallene større og kontoen svagere."),
             ("h2", "Gradvis vækst fra rigtige mennesker"),
-            ("p", "Vi er et bureau, ikke en lyntjeneste. Vores pakker bringer rigtige mennesker hver dag, fordelt over 30 dage. Vi beder dem om at følge dig, se din nyeste video, like den og kommentere, og så er det op til den enkelte. Det går langsommere end hurtigt, og det er præcis derfor, det er sikkert."),
+            ("p", "Vi er et bureau, ikke en lyntjeneste. Vores pakker bringer rigtige mennesker hver dag, fordelt over 30 dage. Vi beder dem om at følge dig, se din nyeste video, like den og kommentere, og så er det op til den enkelte. Det tager længere tid end øjeblikkelig levering, men er den sikreste vej af de to."),
             ("callout", "Vælg gradvis, ægte vækst: Starter Creator, Rising Influencer eller Pro Influencer."),
         ],
         "faqs": [
@@ -929,7 +929,7 @@ DATA = {
             ("callout", "Ægte likes virker stadig i 2026: vælg en pakke."),
         ],
         "faqs": [
-            ("Er det imod TikToks regler?", "Falsk engagement er. At rigtige mennesker vælger at følge og like dig, er ganske enkelt vækst."),
+            ("Er det imod TikToks regler?", "Falsk engagement er forbudt, og TikTok sletter det. Hos os er der ingen bots: mennesker ser din profil og tager selv stilling. Hvordan et enkelt tilfælde skal vurderes, afgør TikTok."),
             ("Virker købte likes stadig næste år?", "Likes fra bots mister værdi år for år. Ægte likes gør ikke."),
         ],
     },
@@ -945,7 +945,7 @@ DATA = {
             ("h2", "Hastighed: intet offentligt tal"),
             ("p", "TikTok offentliggør ikke en daglig kommentargrænse. Kommenterer du meget hurtigt eller poster den samme tekst igen og igen, kan du få en action blocked i et stykke tid. Det er også sådan, TikTok opdager kommentarbots."),
             ("h2", "Hvad det betyder for købte kommentarer"),
-            ("p", "Bot-kommentarer rammer hele tiden de her grænser og mønstre, og derfor bliver de fjernet. Ægte kommentarer, skrevet én ad gangen af rigtige mennesker, gør ikke."),
+            ("p", "Bot-kommentarer rammer hele tiden de her grænser og mønstre, og derfor bliver de fjernet. Ægte kommentarer er skrevet af rigtige mennesker, i deres eget tempo og med deres egne ord."),
             ("callout", "Vil du have ægte kommentarer under dine opslag? Vælg en pakke."),
         ],
         "faqs": [

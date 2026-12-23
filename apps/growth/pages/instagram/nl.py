@@ -240,7 +240,7 @@ DATA = {
         ],
         "body": [
             ("h2", "De beste site om Instagram volgers te kopen stuurt mensen"),
-            ("p", "De meeste sites die Instagram volgers verkopen, verkopen bots: duizenden in een uur voor een paar dollar. Wilt u Instagram volgers online kopen zonder uw account te schaden, dan telt maar één ding: wie er achter elke volg zit. Ons platform stuurt echte mensen, en verder niets. Waar Instagram volgers kopen? Bij een website die dat eerlijk zegt."),
+            ("p", "De meeste sites die Instagram volgers verkopen, verkopen bots: duizenden in een uur voor een paar dollar. Wilt u Instagram volgers online kopen zonder uw account te schaden, dan telt vooral wie er achter elke volg zit. Ons platform stuurt echte mensen, en verder niets. Waar Instagram volgers kopen? Bij een website die dat eerlijk zegt."),
             ("h2", "Wat één maand Starter Creator oplevert"),
             ("ul", [
                 "Meestal 1.000–4.000 nieuwe volgers.",
@@ -260,7 +260,7 @@ DATA = {
         ],
         "faqs": [
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
-            ("Is het veilig om bij Sterr Instagram volgers te kopen?", "Ja. U deelt nooit uw wachtwoord, en elke volger is een echt mens die ervoor koos u te volgen. Niets wat we doen geeft de nepsignalen die Instagram bestraft."),
+            ("Is het veilig om bij Sterr Instagram volgers te kopen?", "De volgers die u via ons krijgt, zijn echte mensen. We gebruiken geen bots en geen automatische tools, en u deelt nooit uw wachtwoord. Hoe Instagram met een account omgaat, bepaalt Instagram altijd zelf."),
             ("Zijn de volgers echt?", "Ja, elke volger is een echt mens. Daarom is de groei over de maand verspreid in plaats van in één minuut binnen te komen."),
             ("Hoeveel volgers krijg ik?", "Meestal 1.000–4.000 per maand met Starter Creator, 2.000–8.000 met Rising Influencer en 4.000–16.000 met Pro Influencer, met 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Echte mensen beslissen zelf, dus elke maand is net iets anders."),
             ("Heeft u mijn wachtwoord nodig?", "Nooit. Van uw Instagram-account hebben we alleen de gebruikersnaam nodig. Houd het account openbaar zolang het pakket loopt."),
@@ -512,22 +512,22 @@ DATA = {
             ("callout", "Wilt u groei die echt is? Kies uw pakket en zie het dag na dag groeien."),
         ],
         "faqs": [
-            ("Is drip feed-levering veilig?", "Alleen als de volgers echt zijn. Een drip feed van bots is gewoon langzamere schade."),
+            ("Is drip feed-levering veilig?", "Met bots niet: dat is alleen langzamere schade. Bij echte mensen is een geleidelijke groei veiliger dan een plotselinge sprong."),
             ("Kunt u sneller leveren?", "Nee. Sneller zou bots betekenen."),
             ("Wanneer zie ik de eerste nieuwe volgers?", "Meestal in de eerste dagen na de betaling."),
         ],
     },
     "guide_buy": {
         "title": "Kun je Instagram volgers kopen? Risico's, bans en echte opties",
-        "description": "Kun je Instagram volgers kopen, is het legaal, krijg je een ban, is het de moeite waard? Eerlijke voor- en nadelen, en hoe u veilig echte volgers krijgt.",
+        "description": "Kun je Instagram volgers kopen, is het legaal, krijg je een ban, is het de moeite waard? Eerlijke voor- en nadelen, en hoe u echte volgers krijgt zonder bots.",
         "h1": ("Kun je Instagram volgers kopen? ", "Een eerlijk antwoord."),
-        "lede": "Ja, dat kan. Of het verstandig en veilig is, hangt helemaal af van wie die volgers zijn. Hier zijn de risico's, de voor- en nadelen en waar u op moet letten.",
+        "lede": "Ja, dat kan. Of het verstandig is, hangt helemaal af van wie die volgers zijn. Hier leest u hoe veilig het is, wat de risico's en de voor- en nadelen zijn en waar u op moet letten.",
         "minutes": 5,
         "body": [
             ("h2", "Kun je een ban krijgen voor gekochte Instagram volgers?"),
-            ("p", "Wie bots koopt wel. De regels van Instagram verbieden nepinteractie, en accounts die het gebruiken kunnen worden beperkt, bereik verliezen of bij herhaling worden uitgeschakeld. Echte mensen die u volgen, dat is gewoon groei, en er draait niets automatisch op uw account."),
+            ("p", "Wie bots koopt wel. De regels van Instagram verbieden nepinteractie, en accounts die er gebruik van maken, kunnen worden beperkt, bereik verliezen of bij herhaling worden uitgeschakeld. De volgers die wij brengen, zijn echte mensen, en bots of automatische tools gebruiken we niet. De beslissing over een account ligt altijd bij Instagram."),
             ("h2", "Is het legaal?"),
-            ("p", "In de meeste landen is volgers kopen niet illegaal, maar bots schenden de voorwaarden van Instagram en kunnen uw klanten misleiden. Echte volgers niet."),
+            ("p", "In de meeste landen is volgers kopen niet illegaal, maar bots schenden de voorwaarden van Instagram en kunnen uw klanten misleiden. Volgers die via ons komen, zijn echte mensen en geen nepaccounts. Adverteert u met uw volgersaantal, kijk dan ook naar de regels in uw eigen land."),
             ("h2", "Voor- en nadelen"),
             ("ul", [
                 "Voordeel: een groter publiek laat nieuwe bezoekers u sneller vertrouwen.",
@@ -545,7 +545,7 @@ DATA = {
         "faqs": [
             ("Helpt volgers kopen?", "Echte volgers kunnen helpen: ze laten uw account betrouwbaar overkomen, en sommigen liken en reageren. Bots veranderen alleen een getal, en kosten u bereik."),
             ("Kan ik volgers kopen voor een privéaccount?", "Zet het account op openbaar zolang het pakket loopt. Echte mensen kunnen een privéaccount niet volgen zonder uw goedkeuring."),
-            ("Zien mensen het?", "Echte volgers die geleidelijk binnenkomen, zien eruit als wat ze zijn: echte groei."),
+            ("Zien mensen het?", "Wat opvalt, is een volgersaantal dat van de ene op de andere dag omhoogschiet, of een lijst vol lege profielen. Bij echte volgers ziet u dat patroon niet: ze komen beetje bij beetje, laten soms een like of een reactie achter, en achter elk profiel zit een mens."),
         ],
     },
     "legit": {
@@ -568,10 +568,10 @@ DATA = {
             ("p", "Betalingen worden verwerkt door Stripe, voor kaart, Apple Pay en Google Pay. Uw volledige kaartgegevens zien wij nooit. U kunt uw maandpakket op elk moment opzeggen in uw account."),
             ("h2", "Over reviews en ervaringen"),
             ("p", "We publiceren geen verzonnen reviews of beoordelingen. Vraag ons via WhatsApp alles wat u wilt weten voordat u begint, en beoordeel de eerste maand op de cijfers in uw account."),
-            ("callout", "Veilig, betrouwbaar, echt: begin één maand en oordeel zelf."),
+            ("callout", "Echte mensen, geen bots: begin met één maand en oordeel zelf."),
         ],
         "faqs": [
-            ("Is Sterr veilig om te gebruiken?", "Ja. Geen wachtwoord, geen bots, en betalingen via Stripe."),
+            ("Is Sterr veilig om te gebruiken?", "U geeft ons nooit uw wachtwoord, we gebruiken geen bots en Stripe handelt de betaling af."),
             ("Wat is de beste site om volgers te kopen?", "De site die echte mensen stuurt en eerlijk is over hoe snel echte groei gaat. Gebruik de checklist hierboven bij elke site, ook bij de onze."),
             ("Kan ik iemand spreken voordat ik bestel?", "Ja, stuur ons een bericht via WhatsApp."),
         ],
@@ -620,7 +620,7 @@ DATA = {
             ]),
             ("p", "Zoekt u 5, 10, 25 of 500 likes? We verkopen geen pakketjes met een klein aantal: elk pakket brengt de hele maand lang echte mensen, en we vragen ze om uw nieuwste post te liken. De prijs is per maand, niet per like."),
             ("h2", "Echte mensen, echte accounts, authentieke likes"),
-            ("p", "Echte Instagram likes kopen die iets doen: authentieke, organische likes van echte accounts die echt lijken omdat ze dat zijn. Hoge kwaliteit betekent een mens die uw post zag en op like tikte, geen script. Echte Instagram likes zijn realistisch in aantal en ritme, dus ze zien er nooit gekocht uit."),
+            ("p", "Echte Instagram likes kopen die iets doen: authentieke, organische likes van echte accounts die echt lijken omdat ze dat zijn. Hoge kwaliteit betekent een mens die uw post zag en op like tikte, geen script. Echte Instagram likes zijn realistisch in aantal en ritme: ze komen één voor één binnen, niet allemaal in dezelfde minuut."),
             ("h2", "Video likes, likes op een post, highlight"),
             ("p", "We vragen bezoekers om uw nieuwste post te liken. Is dat een Reel, dan zijn het video likes; anders zijn het gewoon likes op een post. Wat ze verder nog bekijken, zoals een highlight, bepalen ze zelf."),
             ("h2", "Gericht per land"),
@@ -642,7 +642,7 @@ DATA = {
         "lede": "Maandelijks Instagram likes kopen op de manier van een bureau: uw pakket wordt elke maand verlengd, en wij blijven uw profiel aan echte mensen laten zien, met de vraag om uw nieuwste post te liken.",
         "body": [
             ("h2", "Auto likes, zonder de bots"),
-            ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste post willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische Instagram likes zonder nepsignalen."),
+            ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste post willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische Instagram likes zonder dat er een bot aan te pas komt."),
             ("h2", "Waarom een maandabonnement past"),
             ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe post online, dan vragen we ze om juist die te liken. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
             ("ul", [
@@ -666,7 +666,7 @@ DATA = {
         "h1": ("Instagram likes na verloop van tijd. ", "Bewust langzaam."),
         "lede": "We zijn niet direct, en daar gaat het juist om. Instagram likes met geleidelijke levering: echte mensen die uw posts dag na dag liken, verspreid over 30 dagen.",
         "body": [
-            ("h2", "Waarom langzame levering de veilige levering is"),
+            ("h2", "Waarom langzame levering veiliger is"),
             ("p", "Een post die in tien minuten van 40 naar 4.000 likes springt, ziet er niet populair uit maar gekocht. Instagram weet hoe echte posts likes verzamelen: eerst een paar, meer naarmate mensen ze ontdekken. Langzaam binnenkomende likes van echte mensen volgen precies die curve."),
             ("h2", "Likes na verloop van tijd, elke dag"),
             ("ul", [
@@ -675,7 +675,7 @@ DATA = {
                 "Dag 30: meestal 2.000–12.000 likes met Starter Creator, meer met grotere pakketten.",
             ]),
             ("h2", "No drop"),
-            ("p", "Botlikes verdwijnen als Instagram nepaccounts verwijdert. Likes van echte mensen vallen niet in golven weg, omdat er niets te verwijderen is. Dat is no drop zonder belofte, gewoon als gevolg."),
+            ("p", "Botlikes verdwijnen als Instagram nepaccounts verwijdert. Likes van echte mensen vallen niet in golven weg, omdat achter elke like een mens met een eigen account zit. Dat is no drop zonder belofte, gewoon als gevolg."),
             ("callout", "Kies geleidelijke, echte likes: begin met een van de influencerpakketten."),
         ],
         "faqs": [
@@ -743,7 +743,7 @@ DATA = {
                 "Rising Influencer en Pro Influencer brengen meer mensen en sterkere promotie.",
             ]),
             ("h2", "Goedkoop Instagram reel views kopen? Lees dit eerst"),
-            ("p", "Aanbiedingen om Instagram Reels views kopen voor een paar cent zijn bots. Zelfs de goedkoopste, in Nederland of elders, kosten u het enige wat telt: dat de Reel aan echte mensen wordt getoond."),
+            ("p", "Wie voor een paar cent Instagram Reels views kopen wil, krijgt bots. Zelfs de goedkoopste, in Nederland of elders, kosten u het enige wat telt: dat de Reel aan echte mensen wordt getoond."),
             ("h2", "Reels views uit Nederland"),
             ("p", "Wilt u Reels views uit Nederland of Nederlandse reel views uit de grote steden, of juist uit België? Noem het land of de stad, en we proberen het daar eerst. Zo kunt u Instagram views voor Reels kopen die van echte kijkers komen."),
             ("callout", "Laat uw Reels groeien met echte kijkers: kies een pakket."),
@@ -849,7 +849,7 @@ DATA = {
             ("h2", "Directe reacties en directe volgers"),
             ("p", "Wie Instagram reacties direct kopen wil, krijgt korte, generieke zinnetjes. Wie Instagram volgers direct kopen wil, krijgt volgers die niet kijken, liken of kopen. Allebei maken ze de getallen groter en het account zwakker."),
             ("h2", "Geleidelijke groei van echte mensen"),
-            ("p", "We zijn een bureau, geen instantdienst. Onze pakketten brengen elke dag echte mensen, verspreid over 30 dagen: we vragen of ze willen volgen, liken en reageren, en iedereen beslist zelf. Het is minder snel dan snel, en precies daarom is het veilig. Geleidelijk is de enige manier die echt is."),
+            ("p", "We zijn een bureau, geen instantdienst. Onze pakketten brengen elke dag echte mensen, verspreid over 30 dagen: we vragen of ze willen volgen, liken en reageren, en iedereen beslist zelf. Het gaat minder snel dan direct, maar van de twee is het de veiligere keuze. Geleidelijk is de enige manier die echt is."),
             ("callout", "Kies geleidelijke, echte groei: Starter Creator, Rising Influencer of Pro Influencer."),
         ],
         "faqs": [
@@ -929,7 +929,7 @@ DATA = {
             ("callout", "Echte likes werken ook in 2026: kies een pakket."),
         ],
         "faqs": [
-            ("Is het tegen de regels van Instagram?", "Nepinteractie wel. Echte mensen die ervoor kiezen u te volgen en te liken, dat is gewoon groei."),
+            ("Is het tegen de regels van Instagram?", "Nepinteractie wel, en Instagram verwijdert die ook. Wij gebruiken geen bots: echte mensen zien uw profiel en beslissen zelf. Hoe een afzonderlijk geval wordt beoordeeld, is aan Instagram."),
             ("Werken gekochte likes volgend jaar nog?", "Botlikes verliezen steeds meer waarde. Echte likes niet."),
         ],
     },
@@ -945,7 +945,7 @@ DATA = {
             ("h2", "Snelheid: geen gepubliceerd getal"),
             ("p", "Instagram publiceert geen dagelijkse reactielimiet. Heel snel reageren, of steeds dezelfde tekst plaatsen, kan u een tijdje een action blocked opleveren. Zo herkent Instagram ook reactiebots."),
             ("h2", "Wat dit betekent voor gekochte reacties"),
-            ("p", "Botreacties lopen voortdurend tegen deze limieten en patronen aan, en daarom worden ze verwijderd. Echte reacties, één voor één geschreven door echte mensen, niet."),
+            ("p", "Botreacties lopen voortdurend tegen deze limieten en patronen aan, en daarom worden ze verwijderd. Echte reacties, één voor één geschreven door echte mensen, laten dat patroon niet zien."),
             ("callout", "Wilt u echte reacties onder uw posts? Kies een pakket."),
         ],
         "faqs": [

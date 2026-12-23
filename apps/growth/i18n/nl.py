@@ -96,7 +96,7 @@ UI = {
     "instant_title": ("Direct betekent geen kwaliteit. ", "Direct betekent bots."),
     "instant_text": "Geen echt mens volgt een account een paar seconden na een betaling. Komen volgers direct binnen, dan zijn het bots. Onze groei is over de maand verspreid, omdat elke volger een echt mens is die uw profiel zag en ervoor koos u te volgen.",
     "bots_title": ("De verborgen straf ", "voor nepvolgers."),
-    "bots_text": "Bots kijken niet, liken niet en kopen niet. Elke bot verlaagt het deel van uw publiek dat reageert, en {platform} leest dat als content die niemand wil zien. Dat krijgt u niet te horen: uw posts bereiken gewoon stilletjes minder mensen. Botaccounts worden bovendien in golven verwijderd. Het aantal daalt, maar de schade aan de reputatie van uw account blijft. Alleen echte mensen kosten u dat nooit.",
+    "bots_text": "Bots kijken niet, liken niet en kopen niet. Elke bot verlaagt het deel van uw publiek dat reageert, en {platform} leest dat als content die niemand wil zien. Dat krijgt u niet te horen: uw posts bereiken gewoon stilletjes minder mensen. Botaccounts worden bovendien in golven verwijderd. Het aantal daalt, maar de schade aan de reputatie van uw account blijft. Daarom werken we alleen met echte mensen.",
     # Success page
     "success_title": "Betaling ontvangen. Uw groei is gestart.",
     "success_text": "Uw {package}-pakket voor @{handle} is actief. Vanaf nu laten we uw profiel aan echte mensen zien; uw nieuwe volgers en profielbezoeken ziet u in uw account. Een betaalbewijs is onderweg naar uw inbox.",

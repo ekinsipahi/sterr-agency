@@ -245,7 +245,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Bästa stället att köpa TikTok-följare skickar människor"),
-            ("p", "De flesta sajter som säljer TikTok-följare säljer bottar: tusentals på en timme för några dollar. Vill du köpa TikTok-följare online utan att skada ditt konto spelar bara en sak roll: vem som står bakom varje följning. Vår plattform för att köpa TikTok-följare skickar riktiga människor, och inget annat."),
+            ("p", "De flesta sajter som säljer TikTok-följare säljer bottar: tusentals på en timme för några dollar. Vill du köpa TikTok-följare online utan att skada ditt konto är det viktigaste vem som står bakom varje följning. Vår plattform för att köpa TikTok-följare skickar riktiga människor, och inget annat."),
             ("h2", "Det här ger en månad med Starter Creator"),
             ("ul", [
                 "Oftast 1 000–4 000 nya följare.",
@@ -265,7 +265,7 @@ DATA = {
         ],
         "faqs": [
             ("Vad händer om månadens tillväxtmål inte nås?", "Tillväxttakten kan variera från månad till månad. Om vi till exempel inte når målet på 1 000 nya följare under en månad, registrerar vi skillnaden som tillväxt att ta igen åt dig. Antalet går inte förlorat: vi tar igen det under kommande månader, utöver de månadernas tillväxt, utan extra kostnad."),
-            ("Är det säkert att köpa följare på TikTok från Sterr?", "Ja. Du delar aldrig ditt lösenord, och varje följare är en riktig människa som har valt att följa dig. Inget vi gör skapar de falska signaler som TikTok straffar."),
+            ("Är det säkert att köpa följare på TikTok från Sterr?", "Du delar aldrig ditt lösenord, och varje följare är en riktig människa som har valt att följa dig. Vi arbetar helt utan bottar och automatiska verktyg. TikTok har alltid sista ordet när det gäller ett konto."),
             ("Är följarna äkta?", "Ja, varenda en är en riktig människa. Därför sprids tillväxten ut över månaden i stället för att komma på en minut."),
             ("Hur många följare får jag?", "Oftast 1 000–4 000 i månaden med Starter Creator, 2 000–8 000 med Rising Influencer och 4 000–16 000 med Pro Influencer, med 2–3 likes per ny följare och ungefär en kommentar per 10. Riktiga människor bestämmer själva, så varje månad blir lite olika."),
             ("Behöver ni mitt lösenord?", "Aldrig. Vi ber om ditt användarnamn, inte om ditt lösenord. Håll kontot offentligt medan paketet löper."),
@@ -517,22 +517,22 @@ DATA = {
             ("callout", "Vill du ha tillväxt som är äkta? Välj ditt paket och se det byggas upp dag för dag."),
         ],
         "faqs": [
-            ("Är drip feed-leverans säker?", "Bara om följarna är äkta. En drip feed av bottar är bara en långsammare skada."),
+            ("Är drip feed-leverans säker?", "Med bottar, nej: skadan kommer bara senare. När riktiga människor följer dig är det säkrare att de kommer några i taget än alla på en gång."),
             ("Kan ni leverera snabbare?", "Nej. Snabbare skulle betyda bottar."),
             ("När ser jag de första nya följarna?", "Oftast under de första dagarna efter betalningen."),
         ],
     },
     "guide_buy": {
         "title": "Kan man köpa TikTok-följare? Risker, avstängning och alternativ",
-        "description": "Kan man köpa TikTok-följare, är det lagligt, kan kontot stängas av, är det värt det? Ärliga för- och nackdelar, och hur du får äkta följare säkert.",
+        "description": "Kan man köpa TikTok-följare, är det lagligt, kan kontot stängas av, är det värt det? Ärliga för- och nackdelar, och hur du får äkta följare i stället för bottar.",
         "h1": ("Kan man köpa TikTok-följare? ", "Ett ärligt svar."),
         "lede": "Ja, det kan man. Om du borde göra det beror helt på vilka följarna är. Här är riskerna, för- och nackdelarna och vad du ska hålla utkik efter.",
         "minutes": 5,
         "body": [
             ("h2", "Kan kontot stängas av om du köper TikTok-följare?"),
-            ("p", "Om du köper bottar, ja. TikToks regler förbjuder falskt engagemang, och konton som använder det kan begränsas, tappa räckvidd eller vid upprepade fall stängas av. Söker du \"ingen risk för avstängning\" är den egentliga frågan vem det är som följer dig. Att riktiga människor följer dig är helt enkelt tillväxt, och inget automatiserat rör ditt konto. Det är så vi ser på att växa utan att stängas av."),
+            ("p", "Om du köper bottar, ja. TikToks regler förbjuder falskt engagemang, och konton som använder det kan begränsas, tappa räckvidd eller vid upprepade fall stängas av. Söker du \"ingen risk för avstängning\" är den egentliga frågan vem det är som följer dig. Genom oss får du riktiga människor som följare, aldrig bottar, och inget automatiserat rör ditt konto. Vill du växa utan att stängas av är det ett bra första steg, även om det alltid är TikTok som avgör vad som händer med ett konto."),
             ("h2", "Är det lagligt?"),
-            ("p", "I de flesta länder är det inte olagligt att köpa följare, men bottar bryter mot TikToks villkor och kan vilseleda dina kunder. Det gör inte äkta följare."),
+            ("p", "I de flesta länder är det inte olagligt att köpa följare, men bottar bryter mot TikToks villkor och kan vilseleda dina kunder. Den som börjar följa dig via oss är en människa av kött och blod, inget falskt konto. Gör du reklam med dina siffror, ta då också reda på vilka regler som gäller där du bor."),
             ("h2", "För- och nackdelar"),
             ("ul", [
                 "Fördel: en större publik gör att nya tittare litar på dig snabbare.",
@@ -550,7 +550,7 @@ DATA = {
         "faqs": [
             ("Hjälper det att köpa följare?", "Äkta följare kan hjälpa: de får ditt konto att se pålitligt ut, och en del av dem tittar, gillar och kommenterar. Bottar ändrar bara en siffra och kostar dig visningar."),
             ("Kan jag köpa följare till ett privat konto?", "Gör kontot offentligt medan paketet löper. Riktiga människor kan inte följa ett privat konto utan ditt godkännande."),
-            ("Kommer folk att märka det?", "Äkta följare som kommer gradvis ser ut som det de är: verklig tillväxt."),
+            ("Kommer folk att märka det?", "Med bottar, ja: tusentals nya följare på en natt, profiler utan videor och knappt några visningar. Äkta följare ger en annan bild. De kommer gradvis, några av dem tittar och kommenterar, och varje profil tillhör en riktig människa."),
         ],
     },
     "legit": {
@@ -573,10 +573,10 @@ DATA = {
             ("p", "Betalningarna hanteras av Stripe, som tar emot kort, Apple Pay och Google Pay. Vi ser aldrig dina fullständiga kortuppgifter. Du kan säga upp ditt månadspaket när du vill från ditt konto."),
             ("h2", "Om omdömen"),
             ("p", "Vi publicerar inga påhittade omdömen eller betyg. Fråga oss vad du vill på WhatsApp innan du börjar, och bedöm sedan första månaden utifrån siffrorna i ditt konto."),
-            ("callout", "Säkert, pålitligt, äkta: börja med en månad och bedöm själv."),
+            ("callout", "Inga bottar, bara riktiga människor: prova en månad och bedöm själv."),
         ],
         "faqs": [
-            ("Är det säkert att använda Sterr?", "Ja. Inget lösenord, inga bottar, och betalningar via Stripe."),
+            ("Är det säkert att använda Sterr?", "Vi arbetar utan bottar, lösenordet behåller du för dig själv och betalningen går via Stripe."),
             ("Vilken är bästa sidan att köpa följare på?", "Den som skickar riktiga människor och är ärlig om hur snabbt äkta tillväxt går. Använd checklistan ovan på vilken sajt som helst, även vår."),
             ("Kan jag prata med någon innan jag beställer?", "Ja, skriv till oss på WhatsApp."),
         ],
@@ -625,7 +625,7 @@ DATA = {
             ]),
             ("p", "Letar du efter 5, 10, 25 eller 500 likes? Vi säljer inga paket med ett litet antal: varje paket ger riktiga människor hela månaden, och vi ber dem gilla din senaste video. Ett pris i månaden, inga tillägg."),
             ("h2", "Riktiga människor, riktiga konton, äkta likes"),
-            ("p", "Köpa äkta TikTok likes som engagerar: äkta, organiska likes från riktiga konton som ser äkta ut eftersom de är det. Hög kvalitet betyder en människa som såg ditt inlägg och tryckte på gilla, inte ett skript. Är dina TikTok likes äkta syns det: likes från riktiga människor är realistiska i antal och i rytm, så de ser aldrig köpta ut."),
+            ("p", "Köpa äkta TikTok likes som engagerar: äkta, organiska likes från riktiga konton som ser äkta ut eftersom de är det. Hög kvalitet betyder en människa som såg ditt inlägg och tryckte på gilla, inte ett skript. Är dina TikTok likes äkta syns det: likes från riktiga människor är realistiska i antal och i rytm, och de droppar in efter hand, inte alla på en gång."),
             ("h2", "Videolikes och likes på inlägg efter inlägg"),
             ("p", "Vi ber besökarna gilla din senaste video, så det är där de flesta videolikes hamnar. Vad de gillar utöver det väljer de själva, och den som stannar kvar på profilen ser också dina fästa videor."),
             ("h2", "Inriktning efter land"),
@@ -671,7 +671,7 @@ DATA = {
         "h1": ("TikTok likes över tid. ", "Långsamt med flit."),
         "lede": "Vi är inte direkta, och det är hela poängen. Köp TikTok likes med gradvis leverans: riktiga människor som gillar dina inlägg dag för dag, utspritt över 30 dagar.",
         "body": [
-            ("h2", "Varför långsam leverans är den säkra leveransen"),
+            ("h2", "Varför långsam leverans är säkrare"),
             ("p", "Ett inlägg som hoppar från 40 till 4 000 likes på tio minuter ser inte populärt ut; det ser köpt ut. TikTok vet hur äkta inlägg samlar likes: några i början, fler när människor upptäcker dem. Likes som kommer långsamt från riktiga människor följer precis den kurvan."),
             ("h2", "Likes över tid, varje dag"),
             ("ul", [
@@ -680,7 +680,7 @@ DATA = {
                 "Dag 30: oftast 2 000–12 000 likes med Starter Creator, fler med större paket.",
             ]),
             ("h2", "No drop"),
-            ("p", "Bottlikes försvinner när TikTok tar bort falska konton. Likes från riktiga människor försvinner inte i vågor, eftersom det inte finns något att ta bort. Det är den enda ärliga formen av no drop."),
+            ("p", "Bottlikes försvinner när TikTok tar bort falska konton. Likes från riktiga människor försvinner inte i vågor, eftersom de inte kommer från sådana konton. Det är den enda ärliga formen av no drop."),
             ("callout", "Välj gradvisa, äkta likes: börja med vilket influencerpaket som helst."),
         ],
         "faqs": [
@@ -854,7 +854,7 @@ DATA = {
             ("h2", "Direkta kommentarer och direkta följare"),
             ("p", "Väljer du att köpa TikTok-kommentarer direkt kommer de som korta, generiska fraser. Väljer du att köpa TikTok-följare direkt tittar de inte, gillar inte och köper inte. Båda gör siffrorna större och kontot svagare."),
             ("h2", "Gradvis tillväxt från riktiga människor"),
-            ("p", "Vi är en byrå, ingen direkttjänst. Våra paket ger riktiga människor varje dag, utspritt över 30 dagar: vi ber dem följa, titta, gilla och kommentera, och var och en bestämmer själv. Det går långsammare än snabbt, och det är precis därför det är säkert."),
+            ("p", "Vi är en byrå, ingen direkttjänst. Våra paket ger riktiga människor varje dag, utspritt över 30 dagar: vi ber dem följa, titta, gilla och kommentera, och var och en bestämmer själv. Det tar längre tid än hos en direkttjänst, men av de två är det den säkrare vägen."),
             ("callout", "Välj gradvis, äkta tillväxt: Starter Creator, Rising Influencer eller Pro Influencer."),
         ],
         "faqs": [
@@ -934,7 +934,7 @@ DATA = {
             ("callout", "Äkta likes fungerar fortfarande 2026: välj ett paket."),
         ],
         "faqs": [
-            ("Strider det mot TikToks regler?", "Falskt engagemang gör det. Att riktiga människor väljer att följa och gilla dig är helt enkelt tillväxt."),
+            ("Strider det mot TikToks regler?", "Falskt engagemang gör det, och därför raderar TikTok det. Hos oss finns inga bottar, bara människor som ser din profil och gör sitt eget val. Varje enskilt fall avgörs av TikTok."),
             ("Fungerar köpta likes fortfarande nästa år?", "Bottlikes fortsätter att tappa i värde. Äkta likes gör det inte."),
         ],
     },
@@ -950,7 +950,7 @@ DATA = {
             ("h2", "Takt: inget officiellt antal"),
             ("p", "TikTok publicerar ingen daglig kommentarsgräns. Att kommentera väldigt snabbt, eller att publicera samma text om och om igen, kan ge dig action blocked en tid. Det är också så TikTok upptäcker kommentarsbottar."),
             ("h2", "Vad det betyder för köpta kommentarer"),
-            ("p", "Bottkommentarer slår ständigt i de här gränserna och mönstren, och därför tas de bort. Äkta kommentarer, skrivna en och en av riktiga människor, gör inte det."),
+            ("p", "Bottkommentarer slår ständigt i de här gränserna och mönstren, och därför tas de bort. Äkta kommentarer skriver var och en själv, i sin egen takt och med egna ord."),
             ("callout", "Vill du ha äkta kommentarer under dina inlägg? Välj ett paket."),
         ],
         "faqs": [

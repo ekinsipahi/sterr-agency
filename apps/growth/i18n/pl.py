@@ -94,7 +94,7 @@ UI = {
     "instant_title": ("„Natychmiast” nie znaczy jakość. ", "Znaczy boty."),
     "instant_text": "Żadna prawdziwa osoba nie zaczyna obserwować konta kilka sekund po płatności. Jeśli obserwujący pojawiają się natychmiast, to są boty. Nasz wzrost rozkłada się na cały miesiąc, bo każdy obserwujący to prawdziwa osoba, która zobaczyła Twój profil i sama zdecydowała się Cię obserwować.",
     "bots_title": ("Ukryta kara ", "za fałszywych obserwujących."),
-    "bots_text": "Boty nie oglądają, nie lajkują i nic nie kupują. Każdy z nich obniża odsetek odbiorców, którzy reagują, a algorytm {platform} odczytuje to jako treści, których nikt nie chce. Nikt Cię o tym nie informuje: Twoje posty po prostu po cichu docierają do mniejszej liczby osób. Konta botów są usuwane falami, więc liczba spada, ale szkoda dla pozycji konta zostaje. Tylko prawdziwi ludzie nigdy nie narażą Cię na taki koszt.",
+    "bots_text": "Boty nie oglądają, nie lajkują i nic nie kupują. Każdy z nich obniża odsetek odbiorców, którzy reagują, a algorytm {platform} odczytuje to jako treści, których nikt nie chce. Nikt Cię o tym nie informuje: Twoje posty po prostu po cichu docierają do mniejszej liczby osób. Konta botów są usuwane falami, więc liczba spada, ale szkoda dla pozycji konta zostaje. Dlatego pracujemy wyłącznie z prawdziwymi ludźmi.",
     # Success page
     "success_title": "Płatność otrzymana. Wzrost ruszył.",
     "success_text": "Pakiet {package} dla @{handle} jest aktywny. Od teraz pokazujemy Twój profil prawdziwym ludziom; nowych obserwujących i wizyty na profilu zobaczysz na swoim koncie. Potwierdzenie płatności jest już w drodze na Twoją skrzynkę.",

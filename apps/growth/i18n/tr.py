@@ -96,7 +96,7 @@ UI = {
     "instant_title": ("Anında, kaliteli demek değildir. ", "Bot demektir."),
     "instant_text": "Hiçbir gerçek insan, bir ödemeden saniyeler sonra bir hesabı takip etmez. Takipçiler anında geliyorsa bunlar bottur. Bizim büyümemiz aya yayılır, çünkü her takipçi profilinizi gören ve sizi takip etmeyi seçen gerçek bir insandır.",
     "bots_title": ("Sahte takipçinin ", "gizli cezası."),
-    "bots_text": "Botlar izlemez, beğenmez, satın almaz. Her biri kitlenizin etkileşime giren kısmının oranını düşürür ve {platform} bunu kimsenin istemediği içerik olarak okur. Bunu size söylemez: gönderileriniz sessizce daha az kişiye ulaşır. Bot hesaplar dalgalar halinde silinir; sayı düşer ama hesabınızın itibarına verilen zarar kalır. Size bu bedeli hiç ödetmeyen tek takipçi gerçek insandır.",
+    "bots_text": "Botlar izlemez, beğenmez, satın almaz. Her biri kitlenizin etkileşime giren kısmının oranını düşürür ve {platform} bunu kimsenin istemediği içerik olarak okur. Bunu size söylemez: gönderileriniz sessizce daha az kişiye ulaşır. Bot hesaplar dalgalar halinde silinir; sayı düşer ama hesabınızın itibarına verilen zarar kalır. Bu yüzden yalnızca gerçek insanlarla çalışıyoruz.",
     # Success page
     "success_title": "Ödeme alındı. Büyümeniz başladı.",
     "success_text": "@{handle} için {package} paketiniz aktif. Profilinizi bugünden itibaren gerçek insanlara gösteriyoruz; yeni takipçilerinizi ve profil ziyaretlerinizi hesabınızda göreceksiniz. Makbuzunuz e-posta kutunuza gönderiliyor.",

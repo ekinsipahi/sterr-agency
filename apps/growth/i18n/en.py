@@ -94,7 +94,7 @@ UI = {
     "instant_title": ("Instant doesn't mean quality. ", "It means bots."),
     "instant_text": "No real person follows an account seconds after a payment. When followers land instantly, they are bots. Our growth is spread across the month because every follower is a real person who saw your profile and chose to follow you.",
     "bots_title": ("The hidden penalty ", "for fake followers."),
-    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your audience that engages, and {platform} reads that as content nobody wants. It doesn't tell you: your posts just reach fewer people, quietly. Bot accounts also get deleted in waves, so the number drops, but the damage to your account's standing stays. Real people are the only followers that never cost you that.",
+    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your audience that engages, and {platform} reads that as content nobody wants. It doesn't tell you: your posts just reach fewer people, quietly. Bot accounts also get deleted in waves, so the number drops, but the damage to your account's standing stays. That is why we work with real people only.",
     # Success page
     "success_title": "Payment received. Your growth has started.",
     "success_text": "Your {package} package for @{handle} is active. We're showing your profile to real people from now on; you'll see your new followers and profile visits in your account. A receipt is on its way to your inbox.",
@@ -227,7 +227,7 @@ YOUTUBE = {
     "engagement_text": "We don't sell views, likes or comments on their own. Views and likes with nobody behind them get filtered out by YouTube: you may not notice it, but YouTube already has its own picture of your channel, so don't add numbers that aren't real. In our packages we ask the same real people who subscribe to watch, like and comment: typically 2–3 likes for every new subscriber and about one comment for every 10. Views aren't counted in advance, because how much someone watches is up to them.",
     "instant_text": "No real person subscribes to a channel seconds after a payment. When subscribers land instantly, they are bots. Our growth is spread across the month because every subscriber is a real person who saw your channel and chose to subscribe.",
     "bots_title": ("The hidden penalty ", "for fake subscribers."),
-    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your subscribers who watch, and YouTube reads that as videos nobody wants. It doesn't tell you: your videos are just recommended less, quietly. YouTube also removes fake subscribers in sweeps, so the number drops, but the damage to your channel's standing stays. Real people are the only subscribers that never cost you that.",
+    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your subscribers who watch, and YouTube reads that as videos nobody wants. It doesn't tell you: your videos are just recommended less, quietly. YouTube also removes fake subscribers in sweeps, so the number drops, but the damage to your channel's standing stays. That is why we bring real people only.",
     "success_text": "Your {package} package for @{handle} is active. We're showing your channel to real people from now on; you'll see your new subscribers and channel visits in your account. A receipt is on its way to your inbox.",
     "acc_gained": "New subscribers",
     "acc_now": "Your channel now: {count} subscribers",

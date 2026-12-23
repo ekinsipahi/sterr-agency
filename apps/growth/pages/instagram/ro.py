@@ -241,7 +241,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Cel mai bun site de urmăritori Instagram trimite oameni"),
-            ("p", "Majoritatea site-urilor care vând urmăritori Instagram vând boți: mii într-o oră pentru câțiva dolari. Dacă vrei să cumperi urmăritori Instagram online fără să îți afectezi contul, contează un singur lucru: cine se află în spatele fiecărei urmăriri. Platforma noastră trimite oameni reali și nimic altceva. Ai căutat „cumpara urmaritori instagram” sau „cumpara followers instagram”? La noi, urmaritori instagram înseamnă oameni, nu conturi goale."),
+            ("p", "Majoritatea site-urilor care vând urmăritori Instagram vând boți: mii într-o oră pentru câțiva dolari. Dacă vrei să cumperi urmăritori Instagram online fără să îți afectezi contul, contează în primul rând cine se află în spatele fiecărei urmăriri. Platforma noastră trimite oameni reali și nimic altceva. Ai căutat „cumpara urmaritori instagram” sau „cumpara followers instagram”? La noi, urmaritori instagram înseamnă oameni, nu conturi goale."),
             ("h2", "Ce aduce o lună de Starter Creator"),
             ("ul", [
                 "De obicei 1.000–4.000 de urmăritori noi.",
@@ -261,7 +261,7 @@ DATA = {
         ],
         "faqs": [
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
-            ("Este sigur să cumpăr urmăritori Instagram de la Sterr?", "Da. Nu îți dai niciodată parola, iar fiecare urmăritor este un om real care a ales să te urmărească. Nimic din ce facem nu creează semnalele false pe care Instagram le penalizează."),
+            ("Este sigur să cumpăr urmăritori Instagram de la Sterr?", "Urmăritorii tăi noi sunt oameni reali. Nu folosim boți sau instrumente automate, iar parola nu ți-o cerem niciodată. Felul în care este tratat un cont îl hotărăște întotdeauna Instagram."),
             ("Urmăritorii sunt reali?", "Da, fiecare este un om real. De aceea creșterea se întinde pe toată luna, în loc să apară într-un minut."),
             ("Câți urmăritori primesc?", "De obicei 1.000–4.000 pe lună cu Starter Creator, 2.000–8.000 cu Rising Influencer și 4.000–16.000 cu Pro Influencer, cu 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Oamenii reali decid singuri, așa că fiecare lună e puțin diferită."),
             ("Aveți nevoie de parola mea?", "Niciodată. Ne trebuie numele tău de utilizator, nu parola de Instagram. Păstrează contul public cât timp pachetul este activ."),
@@ -514,22 +514,22 @@ DATA = {
         ],
         "faqs": [
             ("Cum să crești urmăritorii pe Instagram?", "Postează constant, ține profilul clar și ajunge la oameni reali interesați de subiectul tău. Dacă nu vrei să aștepți, pachetul Starter Creator aduce de obicei 1.000–4.000 de urmăritori reali pe lună, împărțiți pe 30 de zile, niciodată deodată."),
-            ("Este sigură livrarea drip feed?", "Doar dacă urmăritorii sunt reali. Un drip feed de boți înseamnă doar o pagubă mai lentă."),
+            ("Este sigură livrarea drip feed?", "Cu boți, nu: înseamnă doar o pagubă mai lentă. Cu oameni reali, o creștere treptată este mai sigură decât un salt brusc."),
             ("Puteți livra mai repede?", "Nu. Mai repede ar însemna boți."),
             ("Când văd primii urmăritori noi?", "De obicei în primele zile după plată."),
         ],
     },
     "guide_buy": {
         "title": "Merită să cumperi urmăritori Instagram? Riscuri, ban și opțiuni",
-        "description": "Poți cumpăra urmăritori Instagram? Este legal, poți lua ban, merită? Avantaje și dezavantaje spuse sincer și cum obții urmăritori reali în siguranță.",
+        "description": "Poți cumpăra urmăritori Instagram? Este legal, poți lua ban, merită? Avantaje și dezavantaje spuse sincer și cum obții urmăritori reali, fără boți.",
         "h1": ("Poți cumpăra urmăritori Instagram? ", "Un răspuns sincer."),
         "lede": "Da, poți. Dacă merită să cumperi urmăritori Instagram depinde în totalitate de cine sunt acei urmăritori. Iată riscurile, avantajele și dezavantajele și ce să verifici.",
         "minutes": 5,
         "body": [
             ("h2", "Poți lua ban dacă cumperi urmăritori Instagram?"),
-            ("p", "Dacă cumperi boți, da. Regulile Instagram interzic interacțiunea falsă, iar conturile care o folosesc pot fi limitate, pot pierde acoperire sau, în cazuri repetate, pot fi dezactivate. Oamenii reali care te urmăresc înseamnă pur și simplu creștere, iar nimic automatizat nu îți atinge contul. Asta e ideea când vrei să crești fără ban: oameni, nu scripturi."),
+            ("p", "Dacă cumperi boți, da. Regulile Instagram interzic interacțiunea falsă, iar conturile care o folosesc pot fi limitate, pot pierde acoperire sau, în cazuri repetate, pot fi dezactivate. Urmăritorii pe care îi aducem sunt oameni reali, iar noi nu folosim nici boți, nici instrumente automate. De aici pornește o creștere fără ban: oameni, nu scripturi. Decizia despre fiecare cont o ia însă Instagram."),
             ("h2", "Este legal?"),
-            ("p", "În majoritatea țărilor, cumpărarea de urmăritori nu este ilegală, dar boții încalcă termenii Instagram și îți pot induce clienții în eroare. Urmăritorii reali, nu."),
+            ("p", "În majoritatea țărilor, cumpărarea de urmăritori nu este ilegală, dar boții încalcă termenii Instagram și îți pot induce clienții în eroare. Urmăritorii noștri sunt oameni reali, nu conturi false. Dacă îți folosești cifrele în reclame, verifică și regulile din țara ta."),
             ("h2", "Avantaje și dezavantaje"),
             ("ul", [
                 "Avantaj: un public mai mare îi face pe vizitatorii noi să aibă încredere mai repede.",
@@ -547,7 +547,7 @@ DATA = {
         "faqs": [
             ("Ajută să cumperi urmăritori?", "Cei reali pot ajuta: îți fac contul să pară de încredere, iar unii dau like și comentează. Boții schimbă doar un număr și te costă acoperire."),
             ("Pot cumpăra urmăritori pentru un cont privat?", "Fă contul public cât timp pachetul este activ. Oamenii reali nu pot urmări un cont privat fără aprobarea ta."),
-            ("Își vor da seama oamenii?", "Urmăritorii reali care vin treptat arată exact ce sunt: creștere reală."),
+            ("Își vor da seama oamenii?", "Atrag atenția cifrele care cresc brusc peste noapte și urmăritorii fără poze sau postări. Urmăritorii reali nu lasă astfel de urme: vin treptat, unii dau like și comentează, iar în spatele fiecărui profil se află un om."),
         ],
     },
     "legit": {
@@ -570,10 +570,10 @@ DATA = {
             ("p", "Plățile sunt procesate de Stripe, care gestionează cardul, Apple Pay și Google Pay. Nu vedem niciodată datele complete ale cardului tău. Pachetul lunar îl poți anula oricând din contul tău."),
             ("h2", "Despre recenzii"),
             ("p", "Nu publicăm recenzii sau note inventate. Întreabă-ne orice pe WhatsApp înainte să începi, apoi judecă prima lună după cifrele din contul tău."),
-            ("callout", "Sigur, de încredere, real: începe cu o lună și judecă singur rezultatele."),
+            ("callout", "Oameni reali, fără boți: începe cu o lună și judecă singur rezultatele."),
         ],
         "faqs": [
-            ("Este Sterr sigur?", "Da. Fără parolă, fără boți și plăți prin Stripe."),
+            ("Este Sterr sigur?", "Nu ne dai niciodată parola, nu folosim boți, iar plata trece prin Stripe."),
             ("Care este cel mai bun site de cumpărat urmăritori?", "Cel care trimite oameni reali și este sincer despre cât de repede vine creșterea reală. Folosește lista de mai sus pentru orice site, inclusiv al nostru."),
             ("Pot vorbi cu cineva înainte să comand?", "Da, scrie-ne pe WhatsApp."),
         ],
@@ -622,7 +622,7 @@ DATA = {
             ]),
             ("p", "Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem pachete cu o cantitate mică: fiecare pachet aduce oameni reali toată luna, iar noi îi rugăm să dea like la cea mai nouă postare a ta."),
             ("h2", "Oameni reali, conturi reale, like-uri autentice"),
-            ("p", "Like-uri Instagram reale, care vin cu interacțiune: like-uri autentice și organice de la conturi reale, care par reale pentru că sunt. De calitate înseamnă un om care ți-a văzut postarea și a apăsat like, nu un script. Like-urile lăsate de oameni reali sunt realiste ca număr și ca ritm, așa că nu par niciodată cumpărate."),
+            ("p", "Like-uri Instagram reale, care vin cu interacțiune: like-uri autentice și organice de la conturi reale, care par reale pentru că sunt. De calitate înseamnă un om care ți-a văzut postarea și a apăsat like, nu un script. Like-urile lăsate de oameni reali sunt realiste ca număr și ca ritm: vin pe rând, nu toate în același minut."),
             ("h2", "Like-uri la video, like-uri la postări, highlight"),
             ("p", "Îi rugăm pe vizitatori să dea like la cea mai nouă postare a ta: dacă e un Reel, like-ul ajunge la acel Reel. În rest, fie că e vorba de like-uri la postări mai vechi, fie de o privire la highlight-uri, ei decid."),
             ("h2", "Țintire după țară"),
@@ -668,7 +668,7 @@ DATA = {
         "h1": ("Like-uri Instagram în timp. ", "Încet, intenționat."),
         "lede": "Nu suntem instant, și tocmai asta e ideea. Like-uri Instagram cu livrare treptată: oameni reali care îți apreciază postările zi de zi, pe parcursul a 30 de zile.",
         "body": [
-            ("h2", "De ce livrarea lentă este livrarea sigură"),
+            ("h2", "De ce livrarea lentă este mai sigură"),
             ("p", "O postare care sare de la 40 la 4.000 de like-uri în zece minute nu pare populară; pare cumpărată. Instagram știe cum adună like-uri postările reale: puține la început, mai multe pe măsură ce oamenii le descoperă. Like-urile venite încet, de la oameni reali, urmează exact această curbă."),
             ("h2", "Like-uri în timp, în fiecare zi"),
             ("ul", [
@@ -677,7 +677,7 @@ DATA = {
                 "Ziua 30: de obicei 2.000–12.000 de like-uri cu Starter Creator, mai multe cu pachetele mari.",
             ]),
             ("h2", "Like-uri care nu scad"),
-            ("p", "Like-urile de la boți dispar când Instagram elimină conturile false. Like-urile de la oameni reali nu scad în valuri, pentru că nu ai ce elimina."),
+            ("p", "Like-urile de la boți dispar când Instagram elimină conturile false. Like-urile de la oameni reali nu scad în valuri, pentru că în spatele fiecăruia se află un om cu propriul cont."),
             ("callout", "Alege like-uri reale, venite treptat: începe cu oricare pachet pentru influenceri."),
         ],
         "faqs": [
@@ -851,7 +851,7 @@ DATA = {
             ("h2", "Comentarii instant și urmăritori instant"),
             ("p", "Dacă iei comentarii Instagram instant, vin ca fraze scurte și generice. Dacă iei urmăritori Instagram instant, nu se uită, nu dau like și nu cumpără. Amândouă fac cifrele mai mari și contul mai slab."),
             ("h2", "Creștere treptată de la oameni reali"),
-            ("p", "Suntem o agenție, nu un serviciu instant. Pachetele noastre aduc oameni reali în fiecare zi, pe parcursul a 30 de zile: îi rugăm să te urmărească, să dea like și să comenteze, iar fiecare decide singur. Merge mai încet decât „rapid”, și tocmai de aceea e sigur."),
+            ("p", "Suntem o agenție, nu un serviciu instant. Pachetele noastre aduc oameni reali în fiecare zi, pe parcursul a 30 de zile: îi rugăm să te urmărească, să dea like și să comenteze, iar fiecare decide singur. Merge mai încet decât „instant”, dar dintre cele două este varianta mai sigură."),
             ("callout", "Alege o creștere reală, venită treptat: Starter Creator, Rising Influencer sau Pro Influencer."),
         ],
         "faqs": [
@@ -874,7 +874,7 @@ DATA = {
             ("h2", "3. Nu îți da niciodată parola"),
             ("p", "Un serviciu legit îți cere numele de utilizator, dar niciodată acces la cont."),
             ("h2", "4. Caută urmăritori în pachet"),
-            ("p", "Like-urile care vin fără urmăritori nu se potrivesc cu contul tău. Alegi un pachet în care aceiași oameni te urmăresc, dau like și comentează."),
+            ("p", "Like-urile care vin fără urmăritori nu se potrivesc cu contul tău. Alege un pachet în care aceiași oameni te urmăresc, dau like și comentează."),
             ("h2", "5. Verifică cum plătești"),
             ("p", "Card, Apple Pay sau Google Pay, printr-un procesator cunoscut. Evită serviciile care acceptă doar transferuri."),
             ("callout", "Pachetele noastre trec toate verificările: oameni reali, pe parcursul a 30 de zile, fără parolă."),
@@ -931,7 +931,7 @@ DATA = {
             ("callout", "Like-urile reale funcționează și în 2026: alege un pachet."),
         ],
         "faqs": [
-            ("Este împotriva regulilor Instagram?", "Interacțiunea falsă, da. Oamenii reali care aleg să te urmărească și să îți dea like înseamnă pur și simplu creștere."),
+            ("Este împotriva regulilor Instagram?", "Interacțiunea falsă, da, iar Instagram o elimină. Noi nu folosim boți: oameni reali îți văd profilul și decid singuri. Cum este judecat un caz anume ține de Instagram."),
             ("Vor mai funcționa like-urile cumpărate și anul viitor?", "Like-urile de la boți pierd mereu din valoare. Cele reale, nu."),
         ],
     },
@@ -947,7 +947,7 @@ DATA = {
             ("h2", "Viteză: niciun număr oficial"),
             ("p", "Instagram nu publică o limită de comentarii zilnică. Dacă comentezi foarte repede sau postezi același text iar și iar, poți primi o acțiune blocată („action blocked”) pentru o vreme. Tot așa recunoaște Instagram și boții de comentarii."),
             ("h2", "Ce înseamnă asta pentru comentariile cumpărate"),
-            ("p", "Comentariile de la boți lovesc constant aceste limite și tipare, de aceea sunt șterse. Comentariile reale, scrise unul câte unul de oameni reali, nu."),
+            ("p", "Comentariile de la boți lovesc constant aceste limite și tipare, de aceea sunt șterse. Comentariile reale, scrise unul câte unul de oameni reali, nu urmează acest tipar."),
             ("callout", "Vrei comentarii reale sub postările tale? Alege un pachet."),
         ],
         "faqs": [

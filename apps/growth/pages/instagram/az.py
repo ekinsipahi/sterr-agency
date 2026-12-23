@@ -243,7 +243,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Instagram izləyici almaq üçün ən yaxşı sayt insan göndərir"),
-            ("p", "Instagram izləyici satan saytların çoxu bot satır: bir neçə dollara bir saatda minlərlə. Hesabınıza zərər vermədən onlayn Instagram izləyici almaq istəyirsinizsə, yalnız bir şey önəmlidir: hər izləmənin arxasında kimin olduğu. Instagram izləyici satın almaq üçün platformamız yalnız real insanlar göndərir, başqa heç nə."),
+            ("p", "Instagram izləyici satan saytların çoxu bot satır: bir neçə dollara bir saatda minlərlə. Hesabınıza zərər vermədən onlayn Instagram izləyici almaq istəyirsinizsə, ən önəmlisi hər izləmənin arxasında kimin olduğudur. Instagram izləyici satın almaq üçün platformamız yalnız real insanlar göndərir, başqa heç nə."),
             ("h2", "Starter Creator ilə bir ay nə gətirir?"),
             ("ul", [
                 "Adətən 1.000–4.000 yeni izləyici.",
@@ -263,7 +263,7 @@ DATA = {
         ],
         "faqs": [
             ("Aylıq artım hədəfinə çatmasaq, nə baş verir?", "Artımın tempi aydan aya dəyişə bilər. Məsələn, bir ayda 1.000 yeni izləyici hədəfinə çatmasaq, aradakı fərqi sizin üçün növbəti aylara keçirilən artım kimi qeydə alırıq. Bu say itmir: sonrakı aylarda həmin ayların artımına əlavə olaraq tamamlanır. Bunun üçün əlavə ödəniş etmirsiniz."),
-            ("Sterr-dən Instagram izləyici almaq təhlükəsizdirmi?", "Bəli. Şifrənizi heç vaxt paylaşmırsınız və hər izləyici sizi izləməyi özü seçən real insandır. Etdiyimiz heç nə Instagram-ın cəzalandırdığı saxta siqnallar yaratmır."),
+            ("Sterr-dən Instagram izləyici almaq təhlükəsizdirmi?", "Sizi izləyənlər real insanlardır: nə botdan, nə də avtomatik alətlərdən istifadə edirik, şifrənizi də heç vaxt istəmirik. Instagram-ın hansı hesaba necə yanaşacağı isə həmişə onun öz qərarıdır."),
             ("İzləyicilər realdırmı?", "Bəli, hər biri real insandır. Böyümənin bir dəqiqəyə yox, bütün aya yayılmasının səbəbi də budur."),
             ("Neçə izləyici alıram?", "Adətən Starter Creator ilə ayda 1.000–4.000, Rising Influencer ilə 2.000–8.000, Pro Influencer ilə 4.000–16.000; hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh. Real insanlar özləri qərar verir, ona görə hər ay bir az fərqli olur."),
             ("Şifrəm lazımdır?", "Heç vaxt. Bizə Instagram istifadəçi adınız lazımdır, şifrəniz yox. Paket davam edərkən hesabınızı açıq saxlayın."),
@@ -516,22 +516,22 @@ DATA = {
         ],
         "faqs": [
             ("Instagram izləyici artırmaq üçün nə etməli?", "Müntəzəm paylaşım edin, profili aydın saxlayın və mövzunuzla maraqlanan real insanlara çatın. Gözləmək istəmirsinizsə, Starter Creator paketi adətən ayda 1000–4000 real izləyici gətirir, hamısı birdən yox, 30 günə yayılaraq."),
-            ("Drip feed çatdırılma təhlükəsizdirmi?", "Yalnız izləyicilər realdırsa. Botların drip feed ilə gəlməsi sadəcə daha yavaş zərərdir."),
+            ("Drip feed çatdırılma təhlükəsizdirmi?", "Botlarla yox: bu, sadəcə daha yavaş zərərdir. Real insanlarda isə tədrici artım qəfil sıçrayışdan daha təhlükəsizdir."),
             ("Daha tez çatdıra bilərsiniz?", "Xeyr. Daha tez olsa, bot deməkdir."),
             ("İlk yeni izləyiciləri nə vaxt görəcəyəm?", "Adətən ödənişdən sonrakı ilk günlərdə."),
         ],
     },
     "guide_buy": {
         "title": "Instagram izləyici almaq olarmı? Risklər, ban və reallıq",
-        "description": "Instagram izləyici almaq olarmı, qanunidirmi, ban ola bilərsinizmi, dəyərmi? Müsbət və mənfi tərəflər, real izləyiciləri təhlükəsiz necə almaq olar.",
+        "description": "Instagram izləyici almaq olarmı, qanunidirmi, ban ola bilərsinizmi, dəyərmi? Müsbət və mənfi tərəflər, real izləyiciləri botsuz necə almaq olar.",
         "h1": ("Instagram izləyici almaq olarmı? ", "Səmimi cavab."),
         "lede": "Bəli, olar. Almağa dəyib-dəyməməsi isə tamamilə o izləyicilərin kim olmasından asılıdır. Risklər, müsbət və mənfi tərəflər və nəyə diqqət etməli olduğunuz.",
         "minutes": 5,
         "body": [
             ("h2", "İzləyici almaq təhlükəsizdirmi, ban ola bilərsinizmi?"),
-            ("p", "Bot alsanız, ola bilərsiniz. Instagram qaydaları saxta aktivliyi qadağan edir; bundan istifadə edən hesablar məhdudlaşdırıla, əhatəsini itirə və ya təkrarlanan hallarda bağlana bilər. Real insanların sizi izləməsi isə sadəcə böyümədir və hesabınıza heç bir avtomatik alət toxunmur. Ban olmadan böyümə deyəndə biz bunu nəzərdə tuturuq."),
+            ("p", "Bot alsanız, ola bilərsiniz. Instagram qaydaları saxta aktivliyi qadağan edir; bundan istifadə edən hesablar məhdudlaşdırıla, əhatəsini itirə və ya təkrarlanan hallarda bağlana bilər. Bizim gətirdiyimiz izləyicilər real insanlardır, nə bot, nə də avtomatik alət işlədirik. Ban olmadan böyümə buradan başlayır, amma hər hesab barədə qərarı yenə Instagram özü verir."),
             ("h2", "Qanunidirmi?"),
-            ("p", "Əksər ölkələrdə izləyici almaq qanunsuz deyil, amma botlar Instagram-ın istifadə şərtlərini pozur və müştərilərinizi çaşdıra bilər. Real izləyicilər bunu etmir. Yəni izləyici almaq təhlükəsizdirmi sualının cavabı izləyicinin kim olmasındadır."),
+            ("p", "Əksər ölkələrdə izləyici almaq qanunsuz deyil, amma botlar Instagram-ın istifadə şərtlərini pozur və müştərilərinizi çaşdıra bilər. Bizdən gələnlər isə saxta hesab yox, real insanlardır. Rəqəmlərinizi reklamda göstərirsinizsə, öz ölkənizin qaydalarına da baxın."),
             ("h2", "Müsbət və mənfi tərəflər"),
             ("ul", [
                 "Müsbət: böyük auditoriya yeni ziyarətçilərin sizə daha tez güvənməsinə kömək edir.",
@@ -549,7 +549,7 @@ DATA = {
         "faqs": [
             ("İzləyici almaq kömək edirmi?", "Real olanlar kömək edə bilər: hesabınızı daha etibarlı göstərir, bəziləri də paylaşımlarınızı bəyənir və şərh yazır. Botlar isə yalnız rəqəmi dəyişir və sizə əhatə itkisi gətirir."),
             ("Gizli hesab üçün izləyici ala bilərəmmi?", "Paket davam edərkən hesabınızı açıq edin. Real insanlar sizin təsdiqiniz olmadan gizli hesabı izləyə bilməz."),
-            ("İnsanlar bilə bilərmi?", "Tədricən gələn real izləyicilər olduqları kimi görünür: real böyümə."),
+            ("İnsanlar bilə bilərmi?", "Söhbət botlardan gedirsə, bəli: bir gecədə sıçrayan say, şəkli və paylaşımı olmayan profillər onları ələ verir. Real izləyicilər belə iz qoymur: az-az gəlirlər, bir qismi bəyənir və şərh yazır, hər profilin arxasında bir insan var."),
         ],
     },
     "legit": {
@@ -572,10 +572,10 @@ DATA = {
             ("p", "Ödənişləri kart, Apple Pay və Google Pay qəbul edən Stripe emal edir. Kartınızın tam məlumatlarını heç vaxt görmürük. Aylıq paketinizi istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
             ("h2", "Rəylər haqqında"),
             ("p", "Uydurma rəy və ya reytinq dərc etmirik. Başlamazdan əvvəl WhatsApp-dan bizə istənilən sualı verin, sonra ilk ayı hesabınızdakı rəqəmlərə görə qiymətləndirin."),
-            ("callout", "Təhlükəsiz, etibarlı, real: bir ayla başlayın və özünüz qərar verin."),
+            ("callout", "Real izləyicilər, sıfır bot: bir ayla başlayın və özünüz qərar verin."),
         ],
         "faqs": [
-            ("Sterr-dən istifadə təhlükəsizdirmi?", "Bəli. Şifrə yox, bot yox, ödənişlər Stripe vasitəsilə."),
+            ("Sterr-dən istifadə təhlükəsizdirmi?", "Şifrənizi bizə heç vaxt vermirsiniz, botdan istifadə etmirik, ödənişi isə Stripe qəbul edir."),
             ("İzləyici almaq üçün ən yaxşı sayt hansıdır?", "Real insan göndərən və real böyümənin nə qədər çəkdiyi barədə dürüst olan. Yuxarıdakı yoxlama siyahısını bizimki də daxil olmaqla istənilən sayta tətbiq edin."),
             ("Sifarişdən əvvəl kiminləsə danışa bilərəmmi?", "Bəli, bizə WhatsApp-dan yazın."),
         ],
@@ -624,7 +624,7 @@ DATA = {
             ]),
             ("p", "5, 10, 25 və ya 500 bəyənmə axtarırsınız? Kiçik say paketləri satmırıq: hər paket bütün ay boyu real insanlar gətirir, biz də onlardan son paylaşımınızı bəyənmələrini xahiş edirik."),
             ("h2", "Real insanlar, real hesablar, həqiqi bəyənmələr"),
-            ("p", "Aktivlik yaradan real Instagram bəyənmələri: real hesablardan gələn, həqiqi və orqanik, real olduqları üçün real görünən bəyənmələr. Keyfiyyətli bəyənmə skript deyil, paylaşımınızı görüb bəyən düyməsinə toxunan insandır. Real insanların qoyduğu Instagram bəyənmələri sayca da, ritmcə də təbiidir, ona görə heç vaxt alınmış kimi görünmür."),
+            ("p", "Aktivlik yaradan real Instagram bəyənmələri: real hesablardan gələn, həqiqi və orqanik, real olduqları üçün real görünən bəyənmələr. Keyfiyyətli bəyənmə skript deyil, paylaşımınızı görüb bəyən düyməsinə toxunan insandır. Real insanların qoyduğu Instagram bəyənmələri bir anda yox, bir-bir gəlir və hər birinin arxasında öz hesabı olan bir insan var."),
             ("h2", "Video bəyənmələri, paylaşıma bəyənmə, highlight"),
             ("p", "Ziyarətçilərdən son paylaşımınızı bəyənmələrini xahiş edirik; bu paylaşım Reels-dirsə, video bəyənmələri ona gəlir. Müntəzəm paylaşın ki, bəyənmələr bir yox, bir neçə paylaşıma bölünsün. Başqa nəyi bəyənəcəyinə hər kəs özü qərar verir, profilinizi gəzənlər isə highlight örtüklərinizi də görür."),
             ("h2", "Ölkəyə görə hədəfləmə"),
@@ -670,7 +670,7 @@ DATA = {
         "h1": ("Zamanla gələn Instagram bəyənmələri. ", "Qəsdən yavaş."),
         "lede": "Biz ani deyilik və məqsəd də budur. Tədrici çatdırılma ilə Instagram bəyənmə alın: real insanlar paylaşımlarınızı gün-gün bəyənir, 30 günə yayılmış şəkildə.",
         "body": [
-            ("h2", "Niyə yavaş çatdırılma təhlükəsiz çatdırılmadır?"),
+            ("h2", "Niyə yavaş çatdırılma daha təhlükəsizdir?"),
             ("p", "On dəqiqəyə 40-dan 4.000 bəyənməyə sıçrayan paylaşım populyar görünmür; alınmış görünür. Instagram real paylaşımların bəyənməni necə topladığını bilir: əvvəlcə bir neçə, insanlar kəşf etdikcə daha çox. Real insanlardan gələn yavaş bəyənmələr məhz bu əyrini izləyir."),
             ("h2", "Zamanla, hər gün bəyənmə"),
             ("ul", [
@@ -678,8 +678,8 @@ DATA = {
                 "1–2-ci həftələr: yeni izləyicilər gəldikcə bəyənmələr hər gün artır.",
                 "30-cu gün: Starter Creator ilə adətən 2.000–12.000 bəyənmə, böyük paketlərlə daha çox.",
             ]),
-            ("h2", "Bəyənmələr düşmür"),
-            ("p", "Instagram saxta hesabları silən zaman bot bəyənmələri yox olur. Real insanlardan gələn bəyənmələr dalğa-dalğa düşmür, çünki silinəcək heç nə yoxdur."),
+            ("h2", "Düşməyən bəyənmələr"),
+            ("p", "Instagram saxta hesabları silən zaman bot bəyənmələri yox olur. Real insanlardan gələn bəyənmələr dalğa-dalğa düşmür, çünki onların arxasında real hesablar var."),
             ("callout", "Tədrici, real bəyənmələr seçin: istənilən influenser paketi ilə başlayın."),
         ],
         "faqs": [
@@ -853,7 +853,7 @@ DATA = {
             ("h2", "Ani şərhlər və ani izləyicilər"),
             ("p", "Ani Instagram şərhi alsanız, qısa, şablon ifadələr kimi gəlir. Ani Instagram izləyici alsanız, onlar baxmır, bəyənmir, alış etmir. Hər ikisi rəqəmləri böyüdür, hesabı isə zəiflədir."),
             ("h2", "Real insanlardan tədrici böyümə"),
-            ("p", "Biz ani xidmət deyil, agentliyik. Paketlərimiz 30 günə yayılmış şəkildə hər gün real insanlar gətirir. Onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik, qərarı isə hər kəs özü, öz tempində verir. Bu, sürətlidən yavaşdır və məhz buna görə təhlükəsizdir."),
+            ("p", "Biz ani xidmət deyil, agentliyik. Paketlərimiz 30 günə yayılmış şəkildə hər gün real insanlar gətirir. Onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik, qərarı isə hər kəs özü, öz tempində verir. Bu, ani çatdırılmadan yavaşdır, amma ikisindən daha təhlükəsizi budur."),
             ("callout", "Tədrici, real böyümə seçin: Starter Creator, Rising Influencer və ya Pro Influencer."),
         ],
         "faqs": [
@@ -933,7 +933,7 @@ DATA = {
             ("callout", "2026-da real bəyənmələr hələ də işləyir: paket seçin."),
         ],
         "faqs": [
-            ("Bu, Instagram qaydalarına ziddir?", "Saxta aktivlik ziddir. Real insanların sizi izləməyi və bəyənməyi seçməsi sadəcə böyümədir."),
+            ("Bu, Instagram qaydalarına ziddir?", "Saxta aktivlik ziddir və Instagram onu silir. Biz botdan istifadə etmirik: profilinizi real insanlar görür və qərarı özləri verir. Ayrı-ayrı halları necə qiymətləndirmək isə Instagram-ın işidir."),
             ("Alınmış bəyənmələr gələn il də işləyəcək?", "Bot bəyənmələri dəyərini itirməyə davam edir. Real olanlar yox."),
         ],
     },
@@ -949,7 +949,7 @@ DATA = {
             ("h2", "Sürət: açıqlanmış rəqəm yoxdur"),
             ("p", "Instagram gündəlik şərh limitini açıqlamır. Çox tez şərh yazmaq və ya eyni mətni təkrar-təkrar paylaşmaq bir müddətlik əməliyyat bloku (action block) ilə nəticələnə bilər. Instagram şərh botlarını da belə tanıyır."),
             ("h2", "Bu, alınmış şərhlər üçün nə deməkdir?"),
-            ("p", "Bot şərhləri bu limitlərə və nümunələrə daim ilişir, silinmələrinin səbəbi də budur. Real insanların bir-bir yazdığı real şərhlər isə şərh limiti ilə problem yaşamır."),
+            ("p", "Bot şərhləri bu limitlərə və nümunələrə daim ilişir, silinmələrinin səbəbi də budur. Real insanların bir-bir yazdığı real şərhlər isə bu nümunəyə uyğun gəlmir."),
             ("callout", "Paylaşımlarınızın altında real şərhlər istəyirsiniz? Paket seçin."),
         ],
         "faqs": [

@@ -91,7 +91,7 @@ UI = {
     "instant_title": ("Umiddelbart betyr ikke kvalitet. ", "Det betyr bots."),
     "instant_text": "Ingen ekte mennesker følger en konto sekunder etter en betaling. Kommer følgerne umiddelbart, er de bots. Veksten vår er spredt utover måneden fordi hver følger er et ekte menneske som har sett profilen din og valgt å følge deg.",
     "bots_title": ("Den skjulte straffen ", "for falske følgere."),
-    "bots_text": "Bots ser ikke, liker ikke og kjøper ikke. Hver eneste en drar ned andelen av publikummet ditt som engasjerer seg, og {platform} leser det som innhold ingen vil ha. Du får ingen beskjed: innleggene dine når bare færre mennesker, i det stille. Bot-kontoer blir også slettet i bølger, så tallet faller, men skaden på kontoens anseelse blir værende. Ekte mennesker er de eneste følgerne som aldri koster deg det.",
+    "bots_text": "Bots ser ikke, liker ikke og kjøper ikke. Hver eneste en drar ned andelen av publikummet ditt som engasjerer seg, og {platform} leser det som innhold ingen vil ha. Du får ingen beskjed: innleggene dine når bare færre mennesker, i det stille. Bot-kontoer blir også slettet i bølger, så tallet faller, men skaden på kontoens anseelse blir værende. Derfor jobber vi bare med ekte mennesker.",
     # Success page
     "success_title": "Betalingen er mottatt. Veksten din er i gang.",
     "success_text": "Pakken {package} for @{handle} er aktiv. Fra nå av viser vi profilen din for ekte mennesker, og du ser nye følgere og profilbesøk på kontoen din. En kvittering er på vei til innboksen din.",

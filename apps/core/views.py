@@ -95,6 +95,15 @@ def robots_txt(request):
     return HttpResponse("\n".join(lines) + "\n", content_type="text/plain")
 
 
+# We tell Bing about changed pages ourselves (IndexNow; ChatGPT search and Copilot read Bing's index). The file
+# /<key>.txt shows that the list comes from this site. Not a secret: everybody may open the file.
+INDEXNOW_KEY = "87cdf42e749d18f68ea44fc1681126b9"
+
+
+def indexnow_key(request):
+    return HttpResponse(INDEXNOW_KEY, content_type="text/plain")
+
+
 def sitemap_urls():
     """(path, priority) pairs for every indexable page."""
     urls = [(reverse("core:home"), "1.0")]

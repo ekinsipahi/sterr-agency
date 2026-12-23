@@ -248,7 +248,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Il miglior sito per comprare follower TikTok ti porta persone"),
-            ("p", "La maggior parte dei siti che vendono follower TikTok vende bot: migliaia in un'ora per pochi dollari. Se vuoi comprare follower TikTok online senza danneggiare il tuo account, conta una cosa sola: chi c'è dietro ogni follow. La nostra piattaforma per comprare follower TikTok mostra il tuo profilo a visitatori reali della nostra rete e chiede loro di seguirti; ognuno decide per sé."),
+            ("p", "La maggior parte dei siti che vendono follower TikTok vende bot: migliaia in un'ora per pochi dollari. Se vuoi comprare follower TikTok online senza danneggiare il tuo account, conta prima di tutto chi c'è dietro ogni follow. La nostra piattaforma per comprare follower TikTok mostra il tuo profilo a visitatori reali della nostra rete e chiede loro di seguirti; ognuno decide per sé."),
             ("h2", "Cosa porta un mese di Starter Creator"),
             ("ul", [
                 "Di solito 1.000–4.000 nuovi follower.",
@@ -268,7 +268,7 @@ DATA = {
         ],
         "faqs": [
             ("Cosa succede se non si raggiunge l’obiettivo di crescita mensile?", "Il ritmo di crescita può variare da un mese all’altro. Ad esempio, se non raggiungiamo l’obiettivo di 1.000 nuovi follower in un mese, registriamo la differenza come crescita da recuperare per te. Quel numero non va perso: lo recuperiamo nei mesi successivi, in aggiunta alla crescita di quei mesi, senza costi aggiuntivi."),
-            ("È sicuro acquistare follower TikTok da Sterr?", "Sì. Non condividi mai la tua password e ogni follower è una persona reale che ha scelto di seguirti. Niente di ciò che facciamo crea i segnali falsi che TikTok penalizza."),
+            ("È sicuro acquistare follower TikTok da Sterr?", "Non condividi mai la tua password e ogni follower è una persona reale che ha scelto di seguirti. Lavoriamo senza bot e senza automatismi. L'ultima parola su un account spetta sempre a TikTok."),
             ("I follower sono reali?", "Sì, ognuno è una persona reale. Per questo la crescita si distribuisce lungo il mese invece di arrivare in un minuto."),
             ("Quanti follower ricevo?", "Di solito 1.000–4.000 al mese con Starter Creator, 2.000–8.000 con Rising Influencer e 4.000–16.000 con Pro Influencer, con 2–3 like per ogni nuovo follower e circa un commento ogni 10. Le persone reali decidono da sole, quindi ogni mese è un po' diverso."),
             ("Vi serve la mia password?", "Mai. Ti chiediamo il nome utente, non la password. Tieni il profilo pubblico finché il pacchetto è attivo."),
@@ -520,22 +520,22 @@ DATA = {
             ("callout", "Vuoi una crescita reale? Scegli il tuo pacchetto e guardala costruirsi giorno dopo giorno."),
         ],
         "faqs": [
-            ("La consegna drip feed è sicura?", "Solo se i follower sono reali. Un drip feed di bot è solo un danno più lento."),
+            ("La consegna drip feed è sicura?", "Se sono bot, no: il danno arriva solo più lentamente. Quando a seguirti sono persone reali, distribuire gli arrivi è più sicuro che riceverli tutti insieme."),
             ("Potete andare più in fretta?", "No. Più in fretta vorrebbe dire bot."),
             ("Quando vedrò i primi nuovi follower?", "Di solito nei primi giorni dopo il pagamento."),
         ],
     },
     "guide_buy": {
         "title": "Conviene comprare follower TikTok? La risposta onesta (2026)",
-        "description": "Comprare follower TikTok: è legale, rischi il ban, conviene davvero? Pro e contro senza giri di parole, e il modo sicuro per avere follower reali.",
+        "description": "Comprare follower TikTok: è legale, rischi il ban, conviene davvero? Pro e contro senza giri di parole, e come avere follower reali al posto dei bot.",
         "h1": ("Si possono comprare follower TikTok? ", "Una risposta onesta."),
         "lede": "Sì, si può. Se convenga dipende interamente da chi sono quei follower. Ecco i rischi, i pro e contro e cosa controllare.",
         "minutes": 5,
         "body": [
             ("h2", "Comprare follower TikTok può portare a un ban?"),
-            ("p", "Comprare bot sì. Le regole di TikTok vietano le interazioni false, e gli account che le usano possono essere limitati, perdere copertura o, nei casi ripetuti, essere bannati. Chi si preoccupa del ban, in fondo, vuole sapere chi lo seguirà. Persone reali che ti seguono sono semplicemente crescita, e nessuno strumento automatico tocca il tuo account."),
+            ("p", "Comprare bot sì. Le regole di TikTok vietano le interazioni false, e gli account che le usano possono essere limitati, perdere copertura o, nei casi ripetuti, essere bannati. Chi si preoccupa del ban, in fondo, vuole sapere chi lo seguirà. Con noi sono persone reali: niente bot, e nessuno strumento automatico tocca il tuo account. Su ogni singolo account, poi, decide sempre TikTok."),
             ("h2", "È legale?"),
-            ("p", "Nella maggior parte dei paesi comprare follower non è illegale, ma i bot violano i termini di TikTok e possono ingannare i tuoi clienti. I follower reali no."),
+            ("p", "Nella maggior parte dei paesi comprare follower non è illegale, ma i bot violano i termini di TikTok e possono ingannare i tuoi clienti. I follower che arrivano tramite noi sono persone in carne e ossa, non account falsi. E se i tuoi numeri fanno parte della tua pubblicità, informati anche sulle regole in vigore dove vivi."),
             ("h2", "Pro e contro"),
             ("ul", [
                 "Pro: un pubblico più ampio fa sì che chi guarda per la prima volta si fidi prima.",
@@ -553,7 +553,7 @@ DATA = {
         "faqs": [
             ("Comprare follower aiuta?", "Quelli reali possono aiutare: rendono il tuo account più credibile, e alcuni guardano i tuoi video, mettono like e commentano. I bot cambiano solo un numero, e ti costano visualizzazioni."),
             ("Posso comprare follower per un profilo privato?", "Rendi il profilo pubblico finché il pacchetto è attivo. Le persone reali non possono seguire un profilo privato senza la tua approvazione."),
-            ("Se ne accorgerà qualcuno?", "I follower reali che arrivano gradualmente sembrano ciò che sono: una crescita reale."),
+            ("Se ne accorgerà qualcuno?", "Con i bot sì: il numero sale di colpo e le visualizzazioni non stanno al passo. I follower reali non fanno questo effetto: arrivano poco per volta, alcuni guardano i tuoi video e commentano, e ogni profilo appartiene a una persona."),
         ],
     },
     "legit": {
@@ -576,10 +576,10 @@ DATA = {
             ("p", "I pagamenti sono gestiti da Stripe, che si occupa di carta, Apple Pay e Google Pay. Non vediamo mai i dati completi della tua carta. Puoi disdire il pacchetto mensile quando vuoi dal tuo account."),
             ("h2", "Sulle recensioni"),
             ("p", "Non pubblichiamo recensioni o valutazioni inventate. Chiedici qualsiasi cosa su WhatsApp prima di iniziare, poi giudica il primo mese dai numeri nel tuo account."),
-            ("callout", "Sicuro, di fiducia, reale: prova un mese e giudica tu."),
+            ("callout", "Niente bot, solo persone reali: inizia con un mese e poi giudica tu."),
         ],
         "faqs": [
-            ("Sterr è sicuro da usare?", "Sì. Nessuna password, niente bot, e pagamenti tramite Stripe."),
+            ("Sterr è sicuro da usare?", "Lavoriamo senza bot, la password resta solo tua e il pagamento passa da Stripe."),
             ("Qual è il miglior sito per comprare follower?", "Quello che porta persone reali ed è onesto su quanto è veloce una crescita reale. Usa la checklist qui sopra su qualsiasi sito, compreso il nostro."),
             ("Posso parlare con qualcuno prima di ordinare?", "Sì, scrivici su WhatsApp."),
         ],
@@ -628,7 +628,7 @@ DATA = {
             ]),
             ("p", "Cerchi 5, 10, 25 o 500 like? Non vendiamo pacchetti in piccole quantità: ogni pacchetto porta persone reali per tutto il mese, e a loro chiediamo di mettere like al tuo ultimo video."),
             ("h2", "Persone reali, account reali, like autentici"),
-            ("p", "Comprare like TikTok reali che portano interazione: like autentici e organici da account reali, che sembrano reali perché lo sono. Alta qualità significa una persona che ha visto il tuo post e ha toccato il cuore, non uno script. I like TikTok reali sono realistici nel numero e nel ritmo, quindi non sembrano mai comprati."),
+            ("p", "Comprare like TikTok reali che portano interazione: like autentici e organici da account reali, che sembrano reali perché lo sono. Alta qualità significa una persona che ha visto il tuo post e ha toccato il cuore, non uno script. I like TikTok reali sono realistici nel numero e nel ritmo: arrivano a poco a poco, mai tutti insieme."),
             ("h2", "Like ai video e like ai post, uno dopo l'altro"),
             ("p", "Ai visitatori chiediamo di mettere like al tuo ultimo video. Che cos'altro fare sul tuo profilo lo decidono loro: possono lasciare like ai video precedenti e like ai post, uno dopo l'altro, o guardare i tuoi video fissati."),
             ("h2", "Target per paese"),
@@ -674,7 +674,7 @@ DATA = {
         "h1": ("Like TikTok nel tempo. ", "Lenti di proposito."),
         "lede": "Non siamo istantanei, ed è proprio questo il punto. Compra like TikTok con consegna graduale: persone reali che mettono like ai tuoi post giorno dopo giorno, nell'arco di 30 giorni.",
         "body": [
-            ("h2", "Perché la consegna lenta è quella sicura"),
+            ("h2", "Perché la consegna lenta è più sicura"),
             ("p", "Un post che passa da 40 a 4.000 like in dieci minuti non sembra popolare: sembra comprato. TikTok sa come i post reali raccolgono like: pochi all'inizio, di più man mano che le persone li scoprono. I like lenti da persone reali seguono esattamente quella curva."),
             ("h2", "Like nel tempo, ogni giorno"),
             ("ul", [
@@ -683,7 +683,7 @@ DATA = {
                 "Giorno 30: di solito 2.000–12.000 like con Starter Creator, di più con i pacchetti più grandi.",
             ]),
             ("h2", "Like che non calano"),
-            ("p", "I like dei bot spariscono quando TikTok rimuove gli account falsi. I like di persone reali non calano a ondate, perché non c'è niente da rimuovere."),
+            ("p", "I like dei bot spariscono quando TikTok rimuove gli account falsi. I like di persone reali non calano a ondate, perché non arrivano da account di quel tipo."),
             ("callout", "Scegli like graduali e reali: inizia con qualsiasi pacchetto influencer."),
         ],
         "faqs": [
@@ -857,7 +857,7 @@ DATA = {
             ("h2", "Commenti istantanei e follower istantanei"),
             ("p", "Se vuoi comprare commenti TikTok istantanei, sappi che arrivano come frasi brevi e generiche. Se scegli di comprare follower TikTok istantanei, non guardano, non mettono like e non comprano. Entrambi fanno crescere i numeri e indeboliscono l'account."),
             ("h2", "Crescita graduale da persone reali"),
-            ("p", "Siamo un'agenzia, non un servizio istantaneo. I nostri pacchetti portano persone reali ogni giorno, nell'arco di 30 giorni: chiediamo loro di seguirti, guardare il tuo ultimo video, mettere like e commentare, poi ognuno sceglie se farlo. È più lento del veloce, ed è proprio per questo che è sicuro."),
+            ("p", "Siamo un'agenzia, non un servizio istantaneo. I nostri pacchetti portano persone reali ogni giorno, nell'arco di 30 giorni: chiediamo loro di seguirti, guardare il tuo ultimo video, mettere like e commentare, poi ognuno sceglie se farlo. Ci vuole più tempo rispetto all'istantaneo, ma delle due è la strada più sicura."),
             ("callout", "Scegli una crescita graduale e reale: Starter Creator, Rising Influencer o Pro Influencer."),
         ],
         "faqs": [
@@ -867,7 +867,7 @@ DATA = {
         ],
     },
     "blog_choose_likes": {
-        "title": "Come comprare like su TikTok senza rischi: cosa controllare",
+        "title": "Come comprare like su TikTok senza bot: cosa controllare",
         "description": "Vuoi comprare like su TikTok? Prima controlla questi segnali: bot, richiesta di password, like in pochi minuti. Come scegliere un pacchetto di like da persone reali.",
         "h1": ("Come si comprano i like su TikTok? ", "E come scegliere un pacchetto."),
         "lede": "Comprare like è facile. Scegliere un pacchetto di like che non danneggi il tuo account richiede qualche controllo. Eccoli.",
@@ -937,7 +937,7 @@ DATA = {
             ("callout", "I like reali funzionano ancora nel 2026: scegli un pacchetto."),
         ],
         "faqs": [
-            ("È contro le regole di TikTok?", "Le interazioni false sì. Persone reali che scelgono di seguirti e di mettere like sono semplicemente crescita."),
+            ("È contro le regole di TikTok?", "Le interazioni false sì: TikTok le elimina. Da noi nessun bot: sono persone reali che guardano il tuo profilo e scelgono cosa fare. Ogni singolo caso lo valuta TikTok."),
             ("I like comprati funzioneranno ancora l'anno prossimo?", "I like dei bot continuano a perdere valore. Quelli reali no."),
         ],
     },
@@ -953,7 +953,7 @@ DATA = {
             ("h2", "Velocità: nessun numero ufficiale"),
             ("p", "TikTok non pubblica un limite di commenti giornaliero. Commentare molto in fretta, o pubblicare lo stesso testo più e più volte, può farti ricevere un action block per un po'. È anche così che TikTok riconosce i bot dei commenti."),
             ("h2", "Cosa significa per i commenti comprati"),
-            ("p", "I commenti dei bot si scontrano di continuo con questi limiti e schemi, ed è per questo che vengono rimossi. I commenti reali, scritti uno per uno da persone reali, no."),
+            ("p", "I commenti dei bot si scontrano di continuo con questi limiti e schemi, ed è per questo che vengono rimossi. I commenti reali ognuno li scrive da sé, con i propri tempi e le proprie parole."),
             ("callout", "Vuoi commenti reali sotto i tuoi post? Scegli un pacchetto."),
         ],
         "faqs": [

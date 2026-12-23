@@ -332,7 +332,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Najlepsza strona do kupienia obserwujących wysyła ludzi"),
-            ("p", "Większość stron, które sprzedają obserwujących na TikToku, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, liczy się tylko jedno: kto stoi za każdym obserwowaniem. Nasza platforma wysyła prawdziwych ludzi. Żadnych fałszywych followersów, nic poza tym."),
+            ("p", "Większość stron, które sprzedają obserwujących na TikToku, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, sprawdź najpierw, kto stoi za każdym nowym obserwującym. Nasza platforma wysyła prawdziwych ludzi. Żadnych fałszywych followersów, nic poza tym."),
             ("h2", "Co daje jeden miesiąc pakietu Starter Creator"),
             ("ul", [
                 "Zwykle 1000–4000 nowych obserwujących.",
@@ -352,7 +352,7 @@ DATA = {
         ],
         "faqs": [
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
-            ("Czy kupowanie obserwujących w Sterr jest bezpieczne?", "Tak. Nigdy nie podajesz hasła, a każdy obserwujący to prawdziwa osoba, która sama zdecydowała się Cię obserwować. Nie tworzymy żadnych fałszywych sygnałów, za które karze TikTok."),
+            ("Czy kupowanie obserwujących w Sterr jest bezpieczne?", "Nigdy nie podajesz hasła, a każdy obserwujący to prawdziwa osoba, która sama zdecydowała się Cię obserwować. Działamy bez botów i bez automatów. Ocena konta to zawsze decyzja TikToka."),
             ("Czy obserwujący na TikToku od Sterr są prawdziwi?", "Tak, każdy z nich to prawdziwa osoba. Dlatego wzrost rozkłada się na cały miesiąc, a nie pojawia się w minutę."),
             ("Ilu obserwujących dostanę?", "Zwykle 1000–4000 miesięcznie ze Starter Creator, 2000–8000 z Rising Influencer i 4000–16 000 z Pro Influencer, do tego 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Prawdziwi ludzie decydują sami, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy potrzebujecie mojego hasła?", "Nigdy. Prosimy o nazwę użytkownika, nie o hasło. Dopóki pakiet działa, konto musi być publiczne."),
@@ -604,22 +604,22 @@ DATA = {
             ("callout", "Chcesz wzrostu, który jest prawdziwy? Wybierz pakiet i patrz, jak rośnie dzień po dniu."),
         ],
         "faqs": [
-            ("Czy dostawa drip feed jest bezpieczna?", "Tylko jeśli obserwujący są prawdziwi. Drip feed z botów to po prostu wolniejsza szkoda."),
+            ("Czy dostawa drip feed jest bezpieczna?", "Jeśli to boty, nie: szkoda po prostu przychodzi później. Gdy obserwują Cię prawdziwi ludzie, bezpieczniej jest, gdy przychodzą po trochu, niż gdy pojawiają się wszyscy naraz."),
             ("Czy możecie dostarczyć szybciej?", "Nie. Szybciej znaczyłoby boty."),
             ("Kiedy zobaczę pierwszych nowych obserwujących?", "Zwykle w pierwszych dniach po płatności."),
         ],
     },
     "guide_buy": {
         "title": "Czy można kupić obserwujących na TikToku? Ryzyko i bany",
-        "description": "Czy można kupić obserwujących na TikToku, czy to legalne, czy grozi ban, czy warto? Szczere zalety i wady oraz jak bezpiecznie zdobyć prawdziwych.",
+        "description": "Czy można kupić obserwujących na TikToku, czy to legalne, czy grozi ban, czy warto? Szczere zalety i wady oraz jak zdobyć prawdziwych obserwujących zamiast botów.",
         "h1": ("Czy można kupić obserwujących na TikToku? ", "Szczera odpowiedź."),
         "lede": "Tak, można. Czy warto kupować obserwujących, zależy wyłącznie od tego, kim są. Oto ryzyka, zalety i wady oraz to, na co zwracać uwagę.",
         "minutes": 5,
         "body": [
             ("h2", "Czy za kupionych obserwujących na TikToku grozi ban?"),
-            ("p", "Za boty tak. Zasady TikToka zakazują fałszywego zaangażowania, a konta, które z niego korzystają, mogą zostać ograniczone, stracić zasięg, a przy powtarzających się przypadkach zostać zbanowane. Kto pyta, jak rosnąć bez ryzyka bana, w gruncie rzeczy pyta o to, kto go obserwuje. Prawdziwi ludzie, którzy Cię obserwują, to po prostu wzrost, a Twojego konta nie dotyka żaden automat."),
+            ("p", "Za boty tak. Zasady TikToka zakazują fałszywego zaangażowania, a konta, które z niego korzystają, mogą zostać ograniczone, stracić zasięg, a przy powtarzających się przypadkach zostać zbanowane. Kto pyta, jak rosnąć bez ryzyka bana, w gruncie rzeczy pyta o to, kto go obserwuje. Obserwujący, których zyskujesz z nami, to prawdziwi ludzie; nie stosujemy botów ani innych automatów. O każdym koncie decyduje jednak zawsze sam TikTok."),
             ("h2", "Czy to legalne?"),
-            ("p", "W większości krajów kupowanie obserwujących nie jest nielegalne, ale boty łamią regulamin TikToka i mogą wprowadzać klientów w błąd. Prawdziwi obserwujący nie."),
+            ("p", "W większości krajów kupowanie obserwujących nie jest nielegalne, ale boty łamią regulamin TikToka i mogą wprowadzać klientów w błąd. U nas za każdym obserwującym stoi prawdziwa osoba, a nie fałszywe konto. Reklamujesz się liczbą obserwujących? Sprawdź też, jakie przepisy obowiązują w Twoim kraju."),
             ("h2", "Zalety i wady"),
             ("ul", [
                 "Zaleta: większa publiczność sprawia, że nowi widzowie szybciej Ci ufają.",
@@ -637,7 +637,7 @@ DATA = {
         "faqs": [
             ("Czy kupowanie obserwujących pomaga?", "Prawdziwi mogą pomóc: konto wygląda wiarygodnie, a część z nich ogląda, lajkuje i komentuje Twoje filmy. Boty zmieniają tylko liczbę i zabierają wyświetlenia."),
             ("Czy mogę kupić obserwujących na prywatne konto?", "Dopóki pakiet działa, ustaw konto jako publiczne. Prawdziwi ludzie nie mogą obserwować prywatnego konta bez Twojej zgody."),
-            ("Czy ludzie się zorientują?", "Prawdziwi obserwujący, którzy przybywają stopniowo, wyglądają na to, czym są: na prawdziwy wzrost."),
+            ("Czy ludzie się zorientują?", "Boty łatwo poznać: tysiące nowych obserwujących w jedną noc i profile bez filmów. Z prawdziwymi ludźmi jest inaczej: przychodzą stopniowo, część z nich ogląda i komentuje, a każdy profil należy do konkretnej osoby."),
         ],
     },
     "legit": {
@@ -660,10 +660,10 @@ DATA = {
             ("p", "Płatności obsługuje Stripe: karta, Apple Pay i Google Pay. Nigdy nie widzimy pełnych danych Twojej karty. Miesięczny pakiet możesz anulować w dowolnym momencie na swoim koncie."),
             ("h2", "Opinie i oceny"),
             ("p", "Nie publikujemy zmyślonych opinii ani ocen. Zanim zaczniesz, zapytaj nas o wszystko na WhatsAppie, a pierwszy miesiąc oceń po liczbach na swoim koncie."),
-            ("callout", "Bezpiecznie, uczciwie, naprawdę: zacznij od jednego miesiąca i oceń samodzielnie."),
+            ("callout", "Bez botów, z prawdziwymi ludźmi: wypróbuj jeden miesiąc i oceń samodzielnie."),
         ],
         "faqs": [
-            ("Czy Sterr jest wiarygodny i bezpieczny?", "Tak. Bez hasła, bez botów, płatności przez Stripe."),
+            ("Czy Sterr jest wiarygodny i bezpieczny?", "Nie korzystamy z botów, hasło zostaje u Ciebie, a płatności przyjmuje Stripe."),
             ("Jaka jest najlepsza strona do kupienia obserwujących?", "Taka, która wysyła prawdziwych ludzi i uczciwie mówi, jak szybki jest prawdziwy wzrost. Użyj powyższej listy przy każdej stronie, także naszej."),
             ("Czy mogę porozmawiać z kimś przed zamówieniem?", "Tak, napisz do nas na WhatsAppie."),
         ],
@@ -712,7 +712,7 @@ DATA = {
             ]),
             ("p", "Szukasz 5, 10, 25 albo 500 polubień? Małe paczki to nie nasz model: każdy pakiet przez cały miesiąc sprowadza prawdziwych ludzi, których prosimy o polubienie najnowszego filmu. Cena zależy od pakietu, a nie od liczby lajków."),
             ("h2", "Prawdziwi ludzie, prawdziwe konta, autentyczne polubienia"),
-            ("p", "Prawdziwe polubienia na TikToku to autentyczne, organiczne polubienia od prawdziwych kont, które wyglądają na prawdziwe, bo takie są. Wysokiej jakości znaczy: osoba, która zobaczyła Twój post i kliknęła serce, a nie skrypt. Polubienia od prawdziwych ludzi są realistyczne w liczbie i w rytmie, więc nigdy nie wyglądają na kupione. Każde jest premium w jedynym znaczeniu, które się liczy."),
+            ("p", "Prawdziwe polubienia na TikToku to autentyczne, organiczne polubienia od prawdziwych kont, które wyglądają na prawdziwe, bo takie są. Wysokiej jakości znaczy: osoba, która zobaczyła Twój post i kliknęła serce, a nie skrypt. Polubienia od prawdziwych ludzi są realistyczne w liczbie i w rytmie: spływają po trochu, a nie wszystkie naraz. Każde jest premium w jedynym znaczeniu, które się liczy."),
             ("h2", "Polubienia pod filmami i polubienia pod postem za postem"),
             ("p", "Prosimy odwiedzających, żeby polubili Twój najnowszy film, więc to tam trafia najwięcej polubień. Co polubią poza tym, zależy od nich. Przypięte filmy to pierwsze, co widzi nowa osoba na Twoim profilu."),
             ("h2", "Targetowanie według kraju"),
@@ -758,7 +758,7 @@ DATA = {
         "h1": ("Polubienia na TikToku z czasem. ", "Powoli, celowo."),
         "lede": "Nie działamy „natychmiast” i właśnie o to chodzi. Polubienia na TikToku ze stopniową dostawą: prawdziwi ludzie lajkują Twoje posty dzień po dniu, przez 30 dni.",
         "body": [
-            ("h2", "Dlaczego powolna dostawa to bezpieczna dostawa"),
+            ("h2", "Dlaczego powolna dostawa jest bezpieczniejsza"),
             ("p", "Post, który w dziesięć minut skacze z 40 do 4000 polubień, nie wygląda na popularny; wygląda na kupiony. TikTok wie, jak prawdziwe posty zbierają polubienia: najpierw kilka, potem więcej, w miarę jak ludzie je odkrywają. Polubienia od prawdziwych ludzi, które przychodzą powoli, idą dokładnie tą krzywą. Tak działa stopniowa dostawa."),
             ("h2", "Polubienia z czasem, każdego dnia"),
             ("ul", [
@@ -767,7 +767,7 @@ DATA = {
                 "Dzień 30: zwykle 2000–12 000 polubień ze Starter Creator, więcej z większymi pakietami.",
             ]),
             ("h2", "Bez spadków"),
-            ("p", "Polubienia od botów znikają, gdy TikTok usuwa fałszywe konta. Polubienia od prawdziwych ludzi nie spadają falami, bo nie ma czego usuwać."),
+            ("p", "Polubienia od botów znikają, gdy TikTok usuwa fałszywe konta. Polubienia od prawdziwych ludzi nie spadają falami, bo nie pochodzą z takich kont."),
             ("callout", "Wybierz stopniowe, prawdziwe polubienia: zacznij od dowolnego pakietu dla influencerów."),
         ],
         "faqs": [
@@ -941,7 +941,7 @@ DATA = {
             ("h2", "Natychmiastowe komentarze i natychmiastowi obserwujący"),
             ("p", "Natychmiastowe komentarze przychodzą jako krótkie, ogólnikowe zwroty. Natychmiastowi obserwujący nie oglądają, nie lajkują i nic nie kupują. Jedno i drugie powiększa liczby, a osłabia konto."),
             ("h2", "Stopniowy wzrost od prawdziwych ludzi"),
-            ("p", "Jesteśmy agencją, nie usługą „natychmiast”. Nasze pakiety sprowadzają prawdziwych ludzi codziennie, przez 30 dni. Prosimy ich, żeby Cię zaobserwowali, obejrzeli najnowszy film, polubili go i skomentowali, a każdy decyduje sam. To wolniej niż szybko i właśnie dlatego bezpiecznie."),
+            ("p", "Jesteśmy agencją, nie usługą „natychmiast”. Nasze pakiety sprowadzają prawdziwych ludzi codziennie, przez 30 dni. Prosimy ich, żeby Cię zaobserwowali, obejrzeli najnowszy film, polubili go i skomentowali, a każdy decyduje sam. Trwa to dłużej niż natychmiastowa dostawa, ale spośród tych dwóch rozwiązań jest bezpieczniejsze."),
             ("callout", "Wybierz stopniowy, prawdziwy wzrost: Starter Creator, Rising Influencer lub Pro Influencer."),
         ],
         "faqs": [
@@ -1021,7 +1021,7 @@ DATA = {
             ("callout", "Prawdziwe polubienia działają także w 2026: wybierz pakiet."),
         ],
         "faqs": [
-            ("Czy to łamie zasady TikToka?", "Fałszywe zaangażowanie tak. Prawdziwi ludzie, którzy sami decydują się Cię obserwować i lajkować, to po prostu wzrost."),
+            ("Czy to łamie zasady TikToka?", "Fałszywe zaangażowanie tak, dlatego TikTok je usuwa. U nas nie ma botów, są ludzie, którzy widzą Twój profil i sami podejmują decyzję. Ocena konkretnego przypadku należy do TikToka."),
             ("Czy kupione polubienia będą działać w przyszłym roku?", "Polubienia od botów ciągle tracą na wartości. Prawdziwe nie."),
         ],
     },
@@ -1037,7 +1037,7 @@ DATA = {
             ("h2", "Tempo: brak oficjalnej liczby"),
             ("p", "TikTok nie podaje dziennego limitu komentarzy. Bardzo szybkie komentowanie albo wklejanie w kółko tego samego tekstu może na jakiś czas skończyć się blokadą działań. Właśnie tak TikTok wyłapuje boty komentujące."),
             ("h2", "Co to oznacza dla kupionych komentarzy"),
-            ("p", "Komentarze od botów ciągle uderzają w te limity i wzorce, dlatego są usuwane. Prawdziwe komentarze, pisane jeden po drugim przez prawdziwych ludzi, nie."),
+            ("p", "Komentarze od botów ciągle uderzają w te limity i wzorce, dlatego są usuwane. Prawdziwe komentarze każdy pisze sam, we własnym tempie i własnymi słowami."),
             ("callout", "Chcesz prawdziwych komentarzy pod swoimi postami? Wybierz pakiet."),
         ],
         "faqs": [

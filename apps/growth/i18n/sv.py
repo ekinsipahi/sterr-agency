@@ -91,7 +91,7 @@ UI = {
     "instant_title": ("Direkt betyder inte kvalitet. ", "Det betyder bottar."),
     "instant_text": "Ingen riktig människa följer ett konto sekunder efter en betalning. När följare dyker upp direkt är det bottar. Vår tillväxt sprids ut över månaden eftersom varje följare är en riktig människa som har sett din profil och valt att följa dig.",
     "bots_title": ("Det dolda straffet ", "för falska följare."),
-    "bots_text": "Bottar tittar inte, gillar inte och köper inte. Varje bott drar ner andelen av din publik som engagerar sig, och {platform} tolkar det som innehåll som ingen vill ha. Du får ingen varning: dina inlägg når bara färre människor, i tysthet. Bottkonton raderas dessutom i vågor, så siffran sjunker, men skadan på kontots ställning består. Riktiga människor är de enda följare som aldrig kostar dig det.",
+    "bots_text": "Bottar tittar inte, gillar inte och köper inte. Varje bott drar ner andelen av din publik som engagerar sig, och {platform} tolkar det som innehåll som ingen vill ha. Du får ingen varning: dina inlägg når bara färre människor, i tysthet. Bottkonton raderas dessutom i vågor, så siffran sjunker, men skadan på kontots ställning består. Därför arbetar vi bara med riktiga människor.",
     # Success page
     "success_title": "Betalningen är mottagen. Din tillväxt har börjat.",
     "success_text": "Ditt paket {package} för @{handle} är aktivt. Från och med nu visar vi din profil för riktiga människor, och du ser dina nya följare och profilbesök i ditt konto. Ett kvitto är på väg till din inkorg.",

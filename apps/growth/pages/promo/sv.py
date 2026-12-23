@@ -67,7 +67,7 @@ DATA = {
         ),
         "faqs": (
             ("Är det samma sak som att marknadsföra ett inlägg?", "Nej. När du marknadsför ett inlägg betalar du Instagram för att visa det som en annons. Vi visar hela din profil för besökarna i vårt eget nätverk och ber dem följa dig; valet är deras."),
-            ("Är det säkert för mitt konto?", "Ja. Vi frågar aldrig efter lösenordet och loggar aldrig in. Inget körs på ditt konto: riktiga människor besöker profilen och bestämmer själva, utspritt över månaden."),
+            ("Är det säkert för mitt konto?", "Vi frågar aldrig efter lösenordet och loggar aldrig in. Inget körs på ditt konto, vare sig bottar eller andra automatiska verktyg: riktiga människor besöker profilen och bestämmer själva, utspritt över månaden."),
             ("Måste kontot vara offentligt?", "Ja. Nya människor ser inte inläggen på ett privat konto och kan inte följa det utan ditt godkännande, så marknadsföringen kan inte fungera. Håll det offentligt hela månaden."),
             ("När ser jag resultat?", "De första människorna kommer oftast de första dagarna, och paketet är utspritt över 30 dagar. Tusentals på några minuter händer aldrig: den farten kommer bara från bottar."),
             ("Kan jag avsluta?", "Ja, när som helst i ditt konto. Att avsluta stoppar nästa betalning; den betalda månaden löper till sitt slut. Varje leverans loggas, så en påbörjad månad återbetalas inte."),

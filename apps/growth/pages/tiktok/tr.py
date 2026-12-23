@@ -215,7 +215,7 @@ DATA = {
         ],
         "faqs": [
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
-            ("Sterr'den TikTok takipçi satın almak güvenli mi?", "Evet. TikTok sahte etkileşime karşı işlem yapar: arkasında kimse olmayan takiplere ve beğenilere. Bizden gelen insanlar gerçekten var, yani ortada bulunacak sahte bir şey yok. Hesabınıza hiç giriş yapmadığımız için erişim de yalnızca sizde kalır."),
+            ("Sterr'den TikTok takipçi satın almak güvenli mi?", "TikTok sahte etkileşime karşı işlem yapar: arkasında kimse olmayan takiplere ve beğenilere. Bizden gelen takipçiler gerçek insanlardır; bot ve otomatik araç kullanmıyoruz. Hesabınıza hiç giriş yapmadığımız için erişim de yalnızca sizde kalır. Bir hesapla ilgili son söz TikTok'undur."),
             ("Takipçiler gerçek mi?", "Evet. Sizi takip eden birinin profilini açıp bakabilirsiniz: arkasında bir insan vardır; farklı hesapları takip eder, çoğu zaman bir fotoğrafı ya da birkaç videosu olur. İlk dakikada kimsenin gelmemesinin nedeni de budur."),
             ("Kaç takipçi kazanırım?", "Starter Creator'da genellikle ayda 1.000–4.000, Rising Influencer'da 2.000–8.000, Pro Influencer'da 4.000–16.000. Bunlar sabit adet değil aralıktır, çünkü her kişi tek başına karar verir. Aynı ay iyi giden bir video sizi aralığın üst ucuna yaklaştırır."),
             ("Şifremi istiyor musunuz?", "Hayır, isteyen kimseye de vermeyin. Hesap gizli olmadığı sürece kullanıcı adınız yeter."),
@@ -479,22 +479,22 @@ DATA = {
             ("callout", "Gerçek bir büyüme mi istiyorsunuz? Paketinizi seçin ve gün gün büyümesini izleyin."),
         ],
         "faqs": [
-            ("Drip feed teslimat güvenli mi?", "Sadece takipçiler gerçekse. Botların drip feed ile gelmesi, yalnızca daha yavaş bir zarardır."),
+            ("Drip feed teslimat güvenli mi?", "Gelenler botsa hayır, zarar sadece gecikir. Takipçiler gerçek insansa azar azar gelmeleri, hepsinin birden gelmesinden daha güvenlidir."),
             ("Daha hızlı teslim edebilir misiniz?", "Hayır. Daha hızlısı bot demek olurdu."),
             ("İlk yeni takipçileri ne zaman görürüm?", "Genellikle ödemeden sonraki ilk günlerde."),
         ],
     },
     "guide_buy": {
         "title": "TikTok Takipçi Satın Alınır mı? Riskler, Ban ve Gerçekler",
-        "description": "TikTok takipçi satın alınır mı, yasal mı, ban yer misiniz, değer mi? Dürüst artılar ve eksiler; gerçek takipçiyi güvenle nasıl kazanacağınız.",
+        "description": "TikTok takipçi satın alınır mı, yasal mı, ban yer misiniz, değer mi? Dürüst artılar ve eksiler; bot yerine gerçek takipçiyi nasıl kazanacağınız.",
         "h1": ("TikTok takipçi satın alınır mı? ", "Dürüst bir cevap."),
         "lede": "Evet, alınır. Almalı mısınız, tamamen o takipçilerin kim olduğuna bağlı. İşte riskler, artılar ve eksiler, ve nelere dikkat etmeniz gerektiği.",
         "minutes": 5,
         "body": [
             ("h2", "TikTok takipçi alınca ban yer misiniz?"),
-            ("p", "Bot alırsanız yiyebilirsiniz. TikTok kuralları sahte etkileşimi yasaklar; bunu kullanan hesaplar kısıtlanabilir, erişim kaybedebilir ya da tekrarlanan durumlarda banlanabilir. Gerçek insanların sizi takip etmesi ise sadece büyümedir; hesabınıza da hiçbir otomatik araç dokunmaz."),
+            ("p", "Bot alırsanız yiyebilirsiniz. TikTok kuralları sahte etkileşimi yasaklar; bunu kullanan hesaplar kısıtlanabilir, erişim kaybedebilir ya da tekrarlanan durumlarda banlanabilir. Bizim getirdiklerimiz gerçek insanlar; bot ve otomatik araç kullanmıyoruz. Yine de her hesap hakkındaki kararı TikTok kendisi verir."),
             ("h2", "Takipçi satın almak güvenli mi?"),
-            ("p", "Üç şey doğruysa güvenlidir: şifrenizi kimseye vermezsiniz, hesabınıza hiçbir otomatik araç dokunmaz ve takipçiler sizi takip etmeyi kendisi seçen gerçek insanlardır. Paketlerimiz böyle çalışır. Giriş yapmanızı isteyen ya da bir saatte binlerce takipçi gönderen hiçbir şey güvenli değildir."),
+            ("p", "Üç şeye bakın: şifrenizi kimseye vermezsiniz, hesabınıza hiçbir otomatik araç dokunmaz ve takipçiler kararını kendisi veren gerçek insanlardır. Paketlerimiz böyle çalışır; TikTok'un bir hesabı nasıl değerlendireceği ise kendi kararıdır. Giriş yapmanızı isteyen ya da bir saatte binlerce takipçi gönderen hiçbir şey güvenli değildir."),
             ("p", "Anında teslimat bu yüzden en riskli seçenektir. Anında TikTok takipçi ve beğeni yalnızca otomatik hesaplardan gelebilir; TikTok o hesapları sildiğinde sayı düşer, izlenmeniz de onunla birlikte."),
             ("h2", "Sterr güvenilir mi?"),
             ("p", "Bizi de herhangi bir siteyi kontrol ettiğiniz gibi kontrol edin. Sterr'i Estonya'da kayıtlı bir şirket işletir; adı, sicil kodu ve adresi her sayfanın altındaki linkte. Kendi adımızla çalışırız. Ödemeyi Stripe alır, kart bilgileriniz bize ulaşmaz. Sipariş vermeden önce WhatsApp'tan istediğinizi sorabilirsiniz."),
@@ -510,9 +510,9 @@ DATA = {
             ("h2", "TikTok takipçi satın almak işe yarar mı?"),
             ("p", "Ne beklediğinize bağlı. Botlar sayıyı büyütür, geri kalan her şeyi kötüleştirir: her yeni videonun ilk izleyicilerinin bir kısmı kendi takipçilerinizdir ve botlar izlemez. Gerçek takipçiler izleyebilir, beğenebilir, yorum yapabilir; böyle erken bir tepki videonun şansını artırır."),
             ("h2", "Takipçi satın aldığınız anlaşılır mı?"),
-            ("p", "Botlarda evet, hem de çabuk. İşaretleri okumak kolaydır: bir gecede sıçrayan sayı, videosu ya da fotoğrafı olmayan takipçiler, birkaç düzine izlenmenin yanında binlerce takipçi. Takipçi listenizi açan herkes bunu görür, bir içerik üreticisine ödeme yapmadan önce hesabı inceleyen markalar da. Gerçek takipçilerde fark edilecek bir şey yoktur: azar azar gelirler, izlerler ve diğer takipçileriniz gibi görünürler."),
+            ("p", "Botlarda evet, hem de çabuk. İşaretleri okumak kolaydır: bir gecede sıçrayan sayı, videosu ya da fotoğrafı olmayan takipçiler, birkaç düzine izlenmenin yanında binlerce takipçi. Takipçi listenizi açan herkes bunu görür, bir içerik üreticisine ödeme yapmadan önce hesabı inceleyen markalar da. Gerçek takipçiler bu işaretleri bırakmaz: azar azar gelirler, bir kısmı izler ve yorum yapar, her profilin arkasında bir insan vardır."),
             ("h2", "Yasal mı?"),
-            ("p", "Çoğu ülkede bunu yasaklayan bir kanun yok, ama botlar TikTok'un kullanım koşullarını çiğner. Ticari hesapta iş büyüyebilir: ABD'de 2024'te çıkan bir kural, olduğundan etkili görünmek için sahte takipçi almayı yasaklıyor. Gerçek takipçiler sahte olmadığı için bunların hiçbiri onları ilgilendirmez."),
+            ("p", "Çoğu ülkede bunu yasaklayan bir kanun yok, ama botlar TikTok'un kullanım koşullarını çiğner. Ticari hesapta iş büyüyebilir: ABD'de 2024'te çıkan bir kural, olduğundan etkili görünmek için sahte takipçi almayı yasaklıyor. Bizim getirdiğimiz takipçiler sahte hesap değil, gerçek insanlardır. Sayılarınız reklamınızın bir parçasıysa yaşadığınız ülkenin kurallarına da bakın."),
             ("h2", "Artılar ve eksiler"),
             ("ul", [
                 "Artı: daha büyük bir kitle, yeni izleyicilerin size daha hızlı güvenmesini sağlar.",
@@ -530,7 +530,7 @@ DATA = {
         "faqs": [
             ("Takipçi satın almak işe yarar mı?", "Gerçek olanlar yarayabilir: hesabınızın güvenilir görünmesini sağlar, bir kısmı da videolarınızı izler, beğenir ve yorum yapar. Botlar sadece bir sayıyı değiştirir ve size izlenme kaybettirir."),
             ("Gizli hesap için takipçi satın alabilir miyim?", "Paket sürerken hesabınızı herkese açık yapın. Gerçek insanlar, siz onaylamadan gizli bir hesabı takip edemez."),
-            ("İnsanlar anlar mı?", "Kademeli gelen gerçek takipçiler oldukları gibi görünür: gerçek büyüme."),
+            ("İnsanlar anlar mı?", "Botlar kendini belli eder: bir gecede binlerce takipçi, tek bir videosu olmayan hesaplar. Gerçek takipçilerde görüntü başkadır: kademeli gelirler, bir kısmı izler ve yorum yazar, her profilin arkasında bir insan vardır."),
         ],
     },
     "legit": {
@@ -553,10 +553,10 @@ DATA = {
             ("p", "Ödemeler, kart, Apple Pay ve Google Pay'i işleyen Stripe tarafından alınır. Kart bilgilerinizin tamamını asla görmeyiz. Aylık paketinizi hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
             ("h2", "Yorumlar hakkında"),
             ("p", "Uydurma yorum ya da puan yayınlamıyoruz. Başlamadan önce bize WhatsApp'tan her şeyi sorun; ardından ilk ayı hesabınızdaki rakamlara bakarak değerlendirin."),
-            ("callout", "Güvenli, güvenilir, gerçek: bir ay başlayın ve kararı kendiniz verin."),
+            ("callout", "Bot yok, gerçek insanlar var: bir ayla başlayın ve kararı kendiniz verin."),
         ],
         "faqs": [
-            ("Sterr'i kullanmak güvenli mi?", "Evet. Şifre yok, bot yok, ödemeler Stripe üzerinden."),
+            ("Sterr'i kullanmak güvenli mi?", "Bot kullanmıyoruz, şifreniz sizde kalır, ödemeyi Stripe alır."),
             ("Takipçi satın almak için en iyi site hangisi?", "Gerçek insan gönderen ve gerçek büyümenin ne kadar hızlı olduğu konusunda dürüst olan. Yukarıdaki kontrol listesini, bizimki dahil her sitede uygulayın."),
             ("Başlamadan önce biriyle konuşabilir miyim?", "Evet, bize WhatsApp'tan yazın."),
         ],
@@ -614,7 +614,7 @@ DATA = {
                 "Ne kadar sürede gelecek? Saniyeler içinde gelen beğeni insan beğenisi değildir.",
                 "Ne istiyor? TikTok hesabınız için kullanıcı adından fazlasını, mesela şifrenizi isteyen hizmetten uzak durun.",
             ]),
-            ("p", "TikTok beğeni hâlâ satın alınır mı diye soranlara: alınır, ama kurallara aykırı olan sahte etkileşimdir ve bot beğenileri her yıl daha az işe yarıyor. Bizde beğeniler botlardan değil, gerçek insanlardan gelir."),
+            ("p", "TikTok beğeni hâlâ satın alınır mı diye soranlara: alınır. TikTok sahte etkileşime izin vermez, bot beğenileri de her yıl daha az işe yarıyor. Bizde beğeniler gerçek insanlardan gelir, bot kullanmıyoruz."),
             ("h2", "Video beğenisi ve sabitlenmiş videolar"),
             ("p", "En iyi üç videonuzu üste sabitleyin, profilinizde ilk onlar görülür. Hangi videoyu beğeneceğine her ziyaretçi kendisi karar verir. Bir video çok beğenilip sonraki sessiz kalabilir. Takipçiler bu farkı azaltır, çünkü videolarınızı yabancılardan daha sık görürler."),
             ("h2", "Aylık ve otomatik TikTok beğeni"),
@@ -663,7 +663,7 @@ DATA = {
         "h1": ("Zamanla gelen TikTok beğeni. ", "Bilerek yavaş."),
         "lede": "Anında değiliz, mesele de bu. Kademeli teslimatlı TikTok beğeni satın alın: gönderilerinizi gün gün beğenen, 30 güne yayılan gerçek insanlar.",
         "body": [
-            ("h2", "Yavaş teslimat neden güvenli teslimattır?"),
+            ("h2", "Yavaş teslimat neden daha güvenli teslimattır?"),
             ("p", "On dakikada 40'tan 4.000 beğeniye fırlayan bir gönderi popüler görünmez; satın alınmış görünür. TikTok gerçek gönderilerin nasıl beğeni topladığını bilir: önce birkaç tane, insanlar keşfettikçe daha fazla. Gerçek insanlardan gelen yavaş beğeniler tam olarak bu eğriyi izler."),
             ("h2", "Zamanla, her gün beğeni"),
             ("ul", [
@@ -672,7 +672,7 @@ DATA = {
                 "30. gün: Starter Creator ile genellikle 2.000–12.000 beğeni, büyük paketlerle daha fazla.",
             ]),
             ("h2", "Düşmeyen beğeni"),
-            ("p", "Bot beğenileri, TikTok sahte hesapları sildiğinde kaybolur. Gerçek insanlardan gelen beğeniler dalgalar halinde düşmez, çünkü silinecek bir şey yoktur. Kademeli teslimat ancak böyle anlam taşır."),
+            ("p", "Bot beğenileri, TikTok sahte hesapları sildiğinde kaybolur. Gerçek insanlardan gelen beğeniler dalgalar halinde düşmez, çünkü böyle hesaplardan gelmezler. Kademeli teslimat ancak böyle anlam taşır."),
             ("callout", "Kademeli, gerçek beğeniyi seçin: herhangi bir influencer paketiyle başlayın."),
         ],
         "faqs": [
@@ -863,7 +863,7 @@ DATA = {
             ("h2", "Anında yorum ve anında takipçi"),
             ("p", "Anında TikTok yorum satın alırsanız kısa, kalıp cümleler gelir. Anında TikTok takipçi satın alırsanız izlemezler, beğenmezler, satın almazlar. İkisi de rakamları büyütür, hesabı zayıflatır. Anında TikTok beğeni satın al teklifleri de aynı şekilde çalışır."),
             ("h2", "Gerçek insanlardan kademeli büyüme"),
-            ("p", "Biz bir ajansız, anında teslimat yapan bir site değil. Paketlerimiz her gün gerçek insanlar getirir, 30 güne yayılır: onlardan takip etmelerini, izlemelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz, kararı kendileri veriyor. Hızlıdan yavaştır; güvenli olmasının sebebi de tam olarak bu."),
+            ("p", "Biz bir ajansız, anında teslimat yapan bir site değil. Paketlerimiz her gün gerçek insanlar getirir, 30 güne yayılır: onlardan takip etmelerini, izlemelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz, kararı kendileri veriyor. Anında teslimattan yavaştır, ama ikisinden daha güvenli olanı budur."),
             ("callout", "Kademeli, gerçek büyümeyi seçin: Starter Creator, Rising Influencer ya da Pro Influencer."),
         ],
         "faqs": [
@@ -956,7 +956,7 @@ DATA = {
             ("callout", "Gerçek beğeniler 2026'da hâlâ işe yarar: bir paket seçin."),
         ],
         "faqs": [
-            ("TikTok kurallarına aykırı mı?", "Sahte etkileşim aykırıdır. Gerçek insanların sizi takip etmeyi ve beğenmeyi seçmesi ise sadece büyümedir."),
+            ("TikTok kurallarına aykırı mı?", "Sahte etkileşim aykırıdır, TikTok da onu siler. Biz bot kullanmıyoruz: gerçek insanlar profilinizi görür ve kararını verir. Tek tek durumları nasıl değerlendireceği TikTok'a kalmıştır."),
             ("Satın alınan beğeniler gelecek yıl da işe yarar mı?", "Bot beğenileri değer kaybetmeye devam ediyor. Gerçek olanlar etmiyor."),
         ],
     },
@@ -972,7 +972,7 @@ DATA = {
             ("h2", "Hız: açıklanmış bir sayı yok"),
             ("p", "TikTok günlük bir yorum limiti açıklamaz. Çok hızlı yorum yapmak ya da aynı metni tekrar tekrar göndermek bir süreliğine işlem engeli almanıza yol açabilir. TikTok yorum botlarını da böyle fark eder."),
             ("h2", "Satın alınan yorumlar için bu ne demek?"),
-            ("p", "Bot yorumları bu limitlere ve kalıplara sürekli takılır; silinmelerinin sebebi de bu. Gerçek insanların tek tek yazdığı gerçek yorumlar takılmaz."),
+            ("p", "Bot yorumları bu limitlere ve kalıplara sürekli takılır; silinmelerinin sebebi de bu. Gerçek yorumu ise herkes kendisi yazar: kendi zamanında, kendi sözleriyle."),
             ("callout", "Gönderilerinizin altında gerçek yorumlar mı istiyorsunuz? Bir paket seçin."),
         ],
         "faqs": [

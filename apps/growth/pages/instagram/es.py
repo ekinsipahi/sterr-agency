@@ -351,7 +351,7 @@ DATA = {
         ],
         "body": [
             ("h2", "La mejor página para comprar seguidores envía personas"),
-            ("p", "La mayoría de webs que venden seguidores de Instagram venden bots: miles en una hora por unos pocos dólares. Si quieres comprar seguidores Instagram online sin dañar tu cuenta, solo importa una cosa: quién hay detrás de cada follow. Nuestra plataforma para comprar seguidores muestra tu perfil a visitantes reales de nuestra propia red y les pide que te sigan; cada uno decide."),
+            ("p", "La mayoría de webs que venden seguidores de Instagram venden bots: miles en una hora por unos pocos dólares. Si quieres comprar seguidores Instagram online sin dañar tu cuenta, lo que más importa es quién hay detrás de cada follow. Nuestra plataforma para comprar seguidores muestra tu perfil a visitantes reales de nuestra propia red y les pide que te sigan; cada uno decide."),
             ("h2", "Lo que trae un mes de Starter Creator"),
             ("ul", [
                 "Normalmente 1.000–4.000 seguidores nuevos.",
@@ -371,7 +371,7 @@ DATA = {
         ],
         "faqs": [
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
-            ("¿Es seguro comprar seguidores en Instagram con Sterr?", "Sí. Nunca compartes tu contraseña y cada seguidor es una persona real que decidió seguirte. Nada de lo que hacemos crea las señales falsas que Instagram penaliza."),
+            ("¿Es seguro comprar seguidores en Instagram con Sterr?", "Quienes te siguen son personas reales: no usamos bots ni herramientas automáticas, y nunca compartes tu contraseña. Cómo se trata cada cuenta, eso lo decide siempre Instagram."),
             ("¿Los seguidores son reales?", "Sí, cada uno es una persona real. Por eso el crecimiento se reparte a lo largo del mes en lugar de llegar en un minuto."),
             ("¿Cuántos seguidores recibo?", "Normalmente 1.000–4.000 al mes con Starter Creator, 2.000–8.000 con Rising Influencer y 4.000–16.000 con Pro Influencer, con 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10. Las personas reales deciden por sí mismas, así que cada mes es un poco distinto."),
             ("¿Hace falta mi contraseña?", "Nunca. Te pedimos tu usuario, no tu contraseña. Mantén la cuenta pública mientras el paquete esté activo."),
@@ -624,22 +624,22 @@ DATA = {
         ],
         "faqs": [
             ("¿Cómo ganar seguidores en Instagram?", "Publica con constancia, mantén el perfil claro y llega a personas reales interesadas en tu tema. Si no quieres esperar, el paquete Starter Creator trae normalmente 1.000–4.000 seguidores reales al mes, repartidos en 30 días, nunca de golpe."),
-            ("¿Es segura la entrega por goteo?", "Solo si los seguidores son reales. Un goteo de bots es solo un daño más lento."),
+            ("¿Es segura la entrega por goteo?", "Con bots, no: solo es un daño más lento. Con personas reales, una llegada gradual es más segura que un pico repentino."),
             ("¿Podéis ir más rápido?", "No. Más rápido significaría bots."),
             ("¿Cuándo veré los primeros seguidores nuevos?", "Normalmente en los primeros días tras el pago."),
         ],
     },
     "guide_buy": {
         "title": "¿Se pueden comprar seguidores en Instagram? Riesgos y baneos",
-        "description": "¿Se pueden comprar seguidores en Instagram, es legal, te pueden banear, vale la pena? Ventajas y desventajas honestas y cómo tener seguidores reales de forma segura.",
+        "description": "¿Se pueden comprar seguidores en Instagram, es legal, te pueden banear, vale la pena? Ventajas y desventajas honestas y cómo tener seguidores reales sin bots.",
         "h1": ("¿Se pueden comprar seguidores en Instagram? ", "Una respuesta honesta."),
-        "lede": "Sí, se puede. Si es seguro comprar seguidores depende por completo de quiénes son esos seguidores. Aquí tienes los riesgos, las ventajas y desventajas y en qué fijarte.",
+        "lede": "Sí, se puede. Que te convenga depende por completo de quiénes son esos seguidores. Aquí verás si es seguro comprar seguidores, qué riesgos hay, qué ventajas y desventajas tiene y en qué fijarte.",
         "minutes": 5,
         "body": [
             ("h2", "¿Te pueden banear por comprar seguidores en Instagram?"),
-            ("p", "Comprar bots, sí puede. Las normas de Instagram prohíben la interacción falsa, y las cuentas que la usan pueden ser limitadas, perder alcance o, si se repite, ser desactivadas. Detrás de la pregunta por el riesgo de baneo suele haber otra: quién te va a seguir. Que personas reales te sigan es simplemente crecimiento, y ninguna herramienta automática toca tu cuenta. A eso nos referimos con crecer sin que te baneen."),
+            ("p", "Si compras bots, sí. Las normas de Instagram prohíben la interacción falsa, y las cuentas que la usan pueden ser limitadas, perder alcance o, si se repite, ser desactivadas. Detrás de la pregunta por el riesgo de baneo suele haber otra: quién te va a seguir. Los seguidores que traemos son personas reales, sin bots ni programas automáticos de por medio. Crecer sin que te baneen empieza por ahí, aunque la decisión sobre una cuenta siempre es de Instagram."),
             ("h2", "¿Es legal?"),
-            ("p", "En la mayoría de países comprar seguidores no es ilegal, pero los bots incumplen las condiciones de Instagram y pueden engañar a tus clientes. Los seguidores reales, no."),
+            ("p", "En la mayoría de países comprar seguidores no es ilegal, pero los bots incumplen las condiciones de Instagram y pueden engañar a tus clientes. Con nosotros te siguen personas reales, no cuentas falsas. Si usas tus cifras en tu publicidad, consulta también las normas de tu país."),
             ("h2", "Ventajas y desventajas"),
             ("ul", [
                 "Ventaja: un público más grande hace que quien te descubre confíe antes en ti.",
@@ -657,7 +657,7 @@ DATA = {
         "faqs": [
             ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, y algunos dan like y comentan. Los bots solo cambian un número y te cuestan alcance."),
             ("¿Puedo comprar seguidores para una cuenta privada?", "Haz pública la cuenta mientras el paquete esté activo. Las personas reales no pueden seguir una cuenta privada sin tu aprobación."),
-            ("¿Se va a notar?", "Seguidores reales que llegan poco a poco parecen lo que son: crecimiento real."),
+            ("¿Se va a notar?", "Lo que se nota son las cifras que saltan de la noche a la mañana y los perfiles vacíos. Los seguidores reales no dejan ese rastro: llegan poco a poco, algunos dan like y comentan, y detrás de cada perfil hay una persona."),
         ],
     },
     "legit": {
@@ -680,10 +680,10 @@ DATA = {
             ("p", "Los pagos los procesa Stripe, que gestiona tarjeta, Apple Pay y Google Pay. Nunca vemos los datos completos de tu tarjeta. Puedes cancelar tu paquete mensual cuando quieras desde tu cuenta."),
             ("h2", "Sobre las opiniones"),
             ("p", "No publicamos opiniones ni valoraciones inventadas. Pregúntanos lo que quieras por WhatsApp antes de empezar y luego juzga el primer mes por las cifras de tu cuenta."),
-            ("callout", "Seguro, de confianza, real: empieza un mes y juzga por tu cuenta."),
+            ("callout", "Personas reales, sin bots: empieza con un mes y juzga por tu cuenta."),
         ],
         "faqs": [
-            ("¿Es seguro usar Sterr?", "Sí. Sin contraseña, sin bots y con pagos a través de Stripe."),
+            ("¿Es seguro usar Sterr?", "Nunca nos das tu contraseña, no usamos bots y del pago se encarga Stripe."),
             ("¿Cuál es la mejor página para comprar seguidores?", "La que envía personas reales y es honesta sobre el ritmo real del crecimiento. Usa la lista de arriba con cualquier web, incluida la nuestra."),
             ("¿Puedo hablar con alguien antes de empezar?", "Sí, escríbenos por WhatsApp."),
         ],
@@ -732,7 +732,7 @@ DATA = {
             ]),
             ("p", "¿Buscas 5, 10, 25 o 500 likes? No vendemos packs de una pequeña cantidad: cada paquete trae personas reales durante todo el mes, y les pedimos que den like a tu última publicación."),
             ("h2", "Personas reales, cuentas reales, likes auténticos"),
-            ("p", "Comprar likes reales de Instagram que interactúan: likes auténticos y orgánicos de cuentas reales que parecen reales porque lo son. Alta calidad significa una persona que vio tu publicación y tocó like, no un script. Los likes Instagram reales que deja la gente son realistas en cantidad y en ritmo, así que nunca parecen comprados."),
+            ("p", "Comprar likes reales de Instagram que interactúan: likes auténticos y orgánicos de cuentas reales que parecen reales porque lo son. Alta calidad significa una persona que vio tu publicación y tocó like, no un script. Los likes Instagram reales que deja la gente son realistas en cantidad y en ritmo: llegan uno a uno, no todos en el mismo minuto."),
             ("h2", "Likes en vídeos, likes en publicaciones, destacadas"),
             ("p", "A los visitantes les pedimos que den like a tu última publicación; si es un Reel, el like es para ese Reel. Qué más hacen en tu perfil lo deciden ellos: pueden dejar likes en vídeos anteriores y likes en publicaciones, una tras otra, o abrir tus historias destacadas."),
             ("h2", "Segmentación por país"),
@@ -778,7 +778,7 @@ DATA = {
         "h1": ("Likes de Instagram con el tiempo. ", "Despacio, a propósito."),
         "lede": "No somos instantáneos, y esa es la idea. Compra likes de Instagram con entrega gradual: personas reales que dan like a tus publicaciones día a día, repartidas en 30 días.",
         "body": [
-            ("h2", "Por qué la entrega lenta es la entrega segura"),
+            ("h2", "Por qué la entrega lenta es más segura"),
             ("p", "Una publicación que salta de 40 a 4.000 likes en diez minutos no parece popular; parece comprada. Instagram sabe cómo reúnen likes las publicaciones reales: pocos al principio, más a medida que la gente las descubre. Los likes que llegan despacio, de personas reales, siguen exactamente esa curva."),
             ("h2", "Likes con el tiempo, cada día"),
             ("ul", [
@@ -787,7 +787,7 @@ DATA = {
                 "Día 30: normalmente 2.000–12.000 likes con Starter Creator, más con los paquetes mayores.",
             ]),
             ("h2", "No drop: likes que no bajan"),
-            ("p", "Los likes de bots desaparecen cuando Instagram elimina cuentas falsas. Los likes de personas reales no bajan en oleadas, porque no hay nada que eliminar."),
+            ("p", "Los likes de bots desaparecen cuando Instagram elimina cuentas falsas. Los likes de personas reales no bajan en oleadas, porque detrás de cada like hay una persona con su propia cuenta."),
             ("callout", "Elige likes graduales y reales: empieza con cualquier paquete para influencers."),
         ],
         "faqs": [
@@ -961,7 +961,7 @@ DATA = {
             ("h2", "Comentarios instantáneos y seguidores instantáneos"),
             ("p", "Si vas a comprar comentarios de Instagram instantáneos, llegan como frases cortas y genéricas. Si vas a comprar seguidores de Instagram instantáneos, no miran, no dan like ni compran. Las dos cosas hacen las cifras más grandes y la cuenta más débil."),
             ("h2", "Crecimiento gradual con personas reales"),
-            ("p", "Somos una agencia, no un servicio instantáneo. Nuestros paquetes traen personas reales cada día, repartidas en 30 días: les pedimos que te sigan, den like y comenten, y cada una decide. Es más lento que lo rápido, y justo por eso es seguro."),
+            ("p", "Somos una agencia, no un servicio instantáneo. Nuestros paquetes traen personas reales cada día, repartidas en 30 días: les pedimos que te sigan, den like y comenten, y cada una decide. Es más lento que lo instantáneo, pero es la más segura de las dos opciones."),
             ("callout", "Elige un crecimiento gradual y real: Starter Creator, Rising Influencer o Pro Influencer."),
         ],
         "faqs": [
@@ -1042,7 +1042,7 @@ DATA = {
             ("callout", "Los likes reales siguen funcionando en 2026: elige un paquete."),
         ],
         "faqs": [
-            ("¿Va contra las normas de Instagram?", "La interacción falsa, sí. Que personas reales decidan seguirte y darte like es simplemente crecimiento."),
+            ("¿Va contra las normas de Instagram?", "La interacción falsa, sí, e Instagram la elimina. No usamos bots: personas reales ven tu perfil y deciden. Valorar cada caso le corresponde a Instagram."),
             ("¿Los likes comprados seguirán funcionando el año que viene?", "Los likes de bots pierden valor cada año. Los reales, no."),
         ],
     },
@@ -1058,7 +1058,7 @@ DATA = {
             ("h2", "Ritmo: no hay una cifra publicada"),
             ("p", "Instagram no publica un límite de comentarios diario. Comentar muy rápido, o publicar el mismo texto una y otra vez, puede provocarte un bloqueo de acciones durante un tiempo. También es así como Instagram detecta los bots de comentarios."),
             ("h2", "Qué significa esto para los comentarios comprados"),
-            ("p", "Los comentarios de bots chocan constantemente con estos límites y patrones, y por eso se eliminan. Los comentarios reales, escritos uno a uno por personas reales, no."),
+            ("p", "Los comentarios de bots chocan constantemente con estos límites y patrones, y por eso se eliminan. Los comentarios reales, escritos uno a uno por personas reales, no siguen ese patrón."),
             ("callout", "¿Quieres comentarios reales bajo tus publicaciones? Elige un paquete."),
         ],
         "faqs": [

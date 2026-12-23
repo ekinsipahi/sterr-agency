@@ -72,7 +72,7 @@ DATA = {
         ),
         "faqs": (
             ("Bu, gönderiyi öne çıkarmakla aynı şey mi?", "Hayır. Gönderiyi öne çıkardığınızda Instagram'a bir gönderiyi reklam olarak göstermesi için ödeme yaparsınız. Biz bütün profilinizi kendi ağımızın ziyaretçilerine gösterip sizi takip etmelerini rica ediyoruz; takip edip etmemek onlara kalır."),
-            ("Hesabım için güvenli mi?", "Evet. Şifrenizi istemiyor, hesabınıza giriş yapmıyoruz. Hesabınızda çalışan bir araç da yoktur: ay boyunca gerçek insanlar profilinizi ziyaret eder ve ne yapacaklarına kendileri karar verir."),
+            ("Hesabım için güvenli mi?", "Şifrenizi istemiyor, hesabınıza giriş yapmıyoruz. Hesabınızda çalışan bir bot ya da otomatik araç da yoktur: ay boyunca gerçek insanlar profilinizi ziyaret eder ve ne yapacaklarına kendileri karar verir."),
             ("Hesabımın herkese açık olması gerekiyor mu?", "Evet. Yeni insanlar gizli bir hesabın gönderilerini göremez, siz onaylamadan takip de edemez; bu yüzden tanıtım çalışmaz. Hesabınızı ay boyunca herkese açık tutun."),
             ("Sonuçları ne zaman görürüm?", "İlk kişiler genelde ilk günlerde gelir, paket 30 güne yayılır. Dakikalar içinde binlerce takipçi asla olmaz: o hız yalnızca botlardan gelir."),
             ("İptal edebilir miyim?", "Evet, hesabınızdan istediğiniz zaman. İptal bir sonraki ödemeyi durdurur; ödediğiniz ay sonuna kadar sürer. Her teslimat kayıt altında olduğu için başlamış bir ayın iadesi yapılmaz."),

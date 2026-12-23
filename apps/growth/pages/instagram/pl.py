@@ -333,7 +333,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Najlepsza strona do kupienia obserwujących wysyła ludzi"),
-            ("p", "Większość stron, które sprzedają obserwujących na Instagramie, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, liczy się tylko jedno: kto stoi za każdym obserwowaniem. Nasza platforma wysyła prawdziwych ludzi. Żadnych fałszywych followersów, nic poza tym."),
+            ("p", "Większość stron, które sprzedają obserwujących na Instagramie, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, najważniejsze jest to, kto stoi za każdym obserwowaniem. Nasza platforma wysyła prawdziwych ludzi. Żadnych fałszywych followersów, nic poza tym."),
             ("h2", "Co daje jeden miesiąc pakietu Starter Creator"),
             ("ul", [
                 "Zwykle 1000–4000 nowych obserwujących.",
@@ -353,7 +353,7 @@ DATA = {
         ],
         "faqs": [
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
-            ("Czy kupowanie obserwujących w Sterr jest bezpieczne?", "Tak. Nigdy nie podajesz hasła, a każdy obserwujący to prawdziwa osoba, która sama zdecydowała się Cię obserwować. Nie tworzymy żadnych fałszywych sygnałów, za które karze Instagram."),
+            ("Czy kupowanie obserwujących w Sterr jest bezpieczne?", "Twoi nowi obserwujący to prawdziwi ludzie. Nie używamy botów ani automatycznych narzędzi, a Ty nigdy nie podajesz hasła. O tym, jak traktować dane konto, Instagram zawsze decyduje sam."),
             ("Czy obserwujący na Instagramie od Sterr są prawdziwi?", "Tak, każdy z nich to prawdziwa osoba. Dlatego wzrost rozkłada się na cały miesiąc, a nie pojawia się w minutę."),
             ("Ilu obserwujących dostanę?", "Zwykle 1000–4000 miesięcznie ze Starter Creator, 2000–8000 z Rising Influencer i 4000–16 000 z Pro Influencer, do tego 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Prawdziwi ludzie decydują sami, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy potrzebujecie mojego hasła?", "Nigdy. Prosimy o nazwę użytkownika, nie o hasło. Dopóki pakiet działa, konto musi być publiczne."),
@@ -606,22 +606,22 @@ DATA = {
         ],
         "faqs": [
             ("Jak zdobyć obserwujących na Instagramie?", "Publikuj regularnie, dbaj o jasny profil i docieraj do prawdziwych ludzi zainteresowanych twoim tematem. Jeśli nie chcesz czekać, pakiet Starter Creator daje zwykle 1000–4000 prawdziwych obserwujących miesięcznie, rozłożonych na 30 dni, nigdy naraz."),
-            ("Czy dostawa drip feed jest bezpieczna?", "Tylko jeśli obserwujący są prawdziwi. Drip feed z botów to po prostu wolniejsza szkoda."),
+            ("Czy dostawa drip feed jest bezpieczna?", "Z botami nie: to tylko wolniejsza szkoda. Przy prawdziwych ludziach stopniowy przyrost jest bezpieczniejszy niż nagły skok."),
             ("Czy możecie dostarczyć szybciej?", "Nie. Szybciej znaczyłoby boty."),
             ("Kiedy zobaczę pierwszych nowych obserwujących?", "Zwykle w pierwszych dniach po płatności."),
         ],
     },
     "guide_buy": {
         "title": "Czy można kupić obserwujących na Instagramie? Ryzyko i bany",
-        "description": "Czy można kupić obserwujących na Instagramie, czy to legalne, czy grozi ban, czy warto? Szczere zalety i wady oraz jak bezpiecznie zdobyć prawdziwych.",
+        "description": "Czy można kupić obserwujących na Instagramie, czy to legalne, czy grozi ban, czy warto? Szczere zalety i wady oraz jak zdobyć prawdziwych obserwujących bez botów.",
         "h1": ("Czy można kupić obserwujących na Instagramie? ", "Szczera odpowiedź."),
         "lede": "Tak, można. Czy warto kupować obserwujących, zależy wyłącznie od tego, kim są. Oto ryzyka, zalety i wady oraz to, na co zwracać uwagę.",
         "minutes": 5,
         "body": [
             ("h2", "Czy za kupionych obserwujących grozi ban?"),
-            ("p", "Za boty tak. Zasady Instagrama zakazują fałszywego zaangażowania, a konta, które z niego korzystają, mogą zostać ograniczone, stracić zasięg, a przy powtarzających się przypadkach zostać wyłączone. Kto pyta, jak rosnąć bez ryzyka bana, w gruncie rzeczy pyta o to, kto go obserwuje. Prawdziwi ludzie, którzy Cię obserwują, to po prostu wzrost, a Twojego konta nie dotyka żaden automat."),
+            ("p", "Za boty tak. Zasady Instagrama zakazują fałszywego zaangażowania, a konta, które z niego korzystają, mogą zostać ograniczone, stracić zasięg, a przy powtarzających się przypadkach zostać wyłączone. Kto pyta, jak rosnąć bez ryzyka bana, w gruncie rzeczy pyta o to, kto go obserwuje. U nas są to prawdziwi ludzie, a botów ani automatycznych narzędzi nie używamy. Ostateczna decyzja w sprawie konta należy jednak zawsze do Instagrama."),
             ("h2", "Czy to legalne?"),
-            ("p", "W większości krajów kupowanie obserwujących nie jest nielegalne, ale boty łamią regulamin Instagrama i mogą wprowadzać klientów w błąd. Prawdziwi obserwujący nie."),
+            ("p", "W większości krajów kupowanie obserwujących nie jest nielegalne, ale boty łamią regulamin Instagrama i mogą wprowadzać klientów w błąd. Obserwujący, których sprowadzamy, to prawdziwi ludzie, a nie fałszywe konta. Jeśli powołujesz się w reklamie na swoje liczby, sprawdź też przepisy w swoim kraju."),
             ("h2", "Zalety i wady"),
             ("ul", [
                 "Zaleta: większa publiczność sprawia, że nowi odwiedzający szybciej Ci ufają.",
@@ -639,7 +639,7 @@ DATA = {
         "faqs": [
             ("Czy kupowanie obserwujących pomaga?", "Prawdziwi mogą pomóc: konto wygląda wiarygodnie, a część z nich lajkuje i komentuje. Boty zmieniają tylko liczbę i zabierają zasięg."),
             ("Czy mogę kupić obserwujących na prywatne konto?", "Dopóki pakiet działa, ustaw konto jako publiczne. Prawdziwi ludzie nie mogą obserwować prywatnego konta bez Twojej zgody."),
-            ("Czy ludzie się zorientują?", "Prawdziwi obserwujący, którzy przybywają stopniowo, wyglądają na to, czym są: na prawdziwy wzrost."),
+            ("Czy ludzie się zorientują?", "W oczy rzuca się liczba obserwujących, która skacze w jedną noc, i profile bez zdjęć i postów. Prawdziwi obserwujący nie zostawiają takich śladów: przybywa ich po trochu, część lajkuje i komentuje, a za każdym profilem stoi człowiek."),
         ],
     },
     "legit": {
@@ -662,10 +662,10 @@ DATA = {
             ("p", "Płatności obsługuje Stripe: karta, Apple Pay i Google Pay. Nigdy nie widzimy pełnych danych Twojej karty. Miesięczny pakiet możesz anulować w dowolnym momencie na swoim koncie."),
             ("h2", "Opinie i oceny"),
             ("p", "Nie publikujemy zmyślonych opinii ani ocen. Zanim zaczniesz, zapytaj nas o wszystko na WhatsAppie, a pierwszy miesiąc oceń po liczbach na swoim koncie."),
-            ("callout", "Bezpiecznie, uczciwie, naprawdę: zacznij od jednego miesiąca i oceń samodzielnie."),
+            ("callout", "Prawdziwi ludzie, żadnych botów: zacznij od jednego miesiąca i oceń samodzielnie."),
         ],
         "faqs": [
-            ("Czy Sterr jest wiarygodny i bezpieczny?", "Tak. Bez hasła, bez botów, płatności przez Stripe."),
+            ("Czy Sterr jest wiarygodny i bezpieczny?", "Nigdy nie podajesz nam hasła, nie używamy botów, a płatność obsługuje Stripe."),
             ("Jaka jest najlepsza strona do kupienia obserwujących?", "Taka, która wysyła prawdziwych ludzi i uczciwie mówi, jak szybki jest prawdziwy wzrost. Użyj powyższej listy przy każdej stronie, także naszej."),
             ("Czy mogę porozmawiać z kimś przed zamówieniem?", "Tak, napisz do nas na WhatsAppie."),
         ],
@@ -714,7 +714,7 @@ DATA = {
             ]),
             ("p", "Szukasz 5, 10, 25 albo 500 polubień? Małe paczki to nie nasz model: każdy pakiet przez cały miesiąc sprowadza prawdziwych ludzi, których prosimy o polubienie najnowszego posta. Cena zależy od pakietu, a nie od liczby lajków."),
             ("h2", "Prawdziwi ludzie, prawdziwe konta, autentyczne polubienia"),
-            ("p", "Prawdziwe polubienia na Instagramie to autentyczne, organiczne polubienia od prawdziwych kont, które wyglądają na prawdziwe, bo takie są. Wysokiej jakości znaczy: osoba, która zobaczyła Twój post i kliknęła serce, a nie skrypt. Polubienia od prawdziwych ludzi są realistyczne w liczbie i w rytmie, więc nigdy nie wyglądają na kupione. Każde jest premium w jedynym znaczeniu, które się liczy."),
+            ("p", "Prawdziwe polubienia na Instagramie to autentyczne, organiczne polubienia od prawdziwych kont, które wyglądają na prawdziwe, bo takie są. Wysokiej jakości znaczy: osoba, która zobaczyła Twój post i kliknęła serce, a nie skrypt. Polubienia od prawdziwych ludzi są realistyczne w liczbie i w rytmie: pojawiają się jedno po drugim, a nie wszystkie w tej samej minucie. Każde jest premium w jedynym znaczeniu, które się liczy."),
             ("h2", "Polubienia pod filmami, polubienia pod postem, wyróżnione relacje"),
             ("p", "Prosimy odwiedzających, żeby polubili Twój najnowszy post. Jeśli to rolka, polubienia zbiera film, a jeśli zdjęcie, pojawiają się pod postem. Co polubią poza tym, zależy od nich, a kto zostanie na Twoim profilu dłużej, może zajrzeć też do wyróżnionych relacji."),
             ("h2", "Targetowanie według kraju"),
@@ -760,7 +760,7 @@ DATA = {
         "h1": ("Polubienia na Instagramie z czasem. ", "Powoli, celowo."),
         "lede": "Nie działamy „natychmiast” i właśnie o to chodzi. Polubienia na Instagramie ze stopniową dostawą: prawdziwi ludzie lajkują Twoje posty dzień po dniu, przez 30 dni.",
         "body": [
-            ("h2", "Dlaczego powolna dostawa to bezpieczna dostawa"),
+            ("h2", "Dlaczego powolna dostawa jest bezpieczniejsza"),
             ("p", "Post, który w dziesięć minut skacze z 40 do 4000 polubień, nie wygląda na popularny; wygląda na kupiony. Instagram wie, jak prawdziwe posty zbierają polubienia: najpierw kilka, potem więcej, w miarę jak ludzie je odkrywają. Polubienia od prawdziwych ludzi, które przychodzą powoli, idą dokładnie tą krzywą. Tak działa stopniowa dostawa."),
             ("h2", "Polubienia z czasem, każdego dnia"),
             ("ul", [
@@ -769,7 +769,7 @@ DATA = {
                 "Dzień 30: zwykle 2000–12 000 polubień ze Starter Creator, więcej z większymi pakietami.",
             ]),
             ("h2", "Bez spadków"),
-            ("p", "Polubienia od botów znikają, gdy Instagram usuwa fałszywe konta. Polubienia od prawdziwych ludzi nie spadają falami, bo nie ma czego usuwać."),
+            ("p", "Polubienia od botów znikają, gdy Instagram usuwa fałszywe konta. Polubienia od prawdziwych ludzi nie spadają falami, bo za każdym stoi człowiek z własnym kontem."),
             ("callout", "Wybierz stopniowe, prawdziwe polubienia: zacznij od dowolnego pakietu dla influencerów."),
         ],
         "faqs": [
@@ -943,7 +943,7 @@ DATA = {
             ("h2", "Natychmiastowe komentarze i natychmiastowi obserwujący"),
             ("p", "Natychmiastowe komentarze przychodzą jako krótkie, ogólnikowe zwroty. Natychmiastowi obserwujący nie oglądają, nie lajkują i nic nie kupują. Jedno i drugie powiększa liczby, a osłabia konto."),
             ("h2", "Stopniowy wzrost od prawdziwych ludzi"),
-            ("p", "Jesteśmy agencją, nie usługą „natychmiast”. Nasze pakiety sprowadzają prawdziwych ludzi codziennie, przez 30 dni. Prosimy ich o obserwację, polubienie i komentarz, a każdy decyduje sam. To wolniej niż szybko i właśnie dlatego bezpiecznie."),
+            ("p", "Jesteśmy agencją, nie usługą „natychmiast”. Nasze pakiety sprowadzają prawdziwych ludzi codziennie, przez 30 dni. Prosimy ich o obserwację, polubienie i komentarz, a każdy decyduje sam. To wolniej niż „natychmiast”, ale z tych dwóch dróg ta jest bezpieczniejsza."),
             ("callout", "Wybierz stopniowy, prawdziwy wzrost: Starter Creator, Rising Influencer lub Pro Influencer."),
         ],
         "faqs": [
@@ -1023,7 +1023,7 @@ DATA = {
             ("callout", "Prawdziwe polubienia działają także w 2026: wybierz pakiet."),
         ],
         "faqs": [
-            ("Czy to łamie zasady Instagrama?", "Fałszywe zaangażowanie tak. Prawdziwi ludzie, którzy sami decydują się Cię obserwować i lajkować, to po prostu wzrost."),
+            ("Czy to łamie zasady Instagrama?", "Fałszywe zaangażowanie tak, a Instagram je usuwa. My nie używamy botów: prawdziwi ludzie widzą Twój profil i sami decydują. Jak ocenić pojedynczy przypadek, rozstrzyga już Instagram."),
             ("Czy kupione polubienia będą działać w przyszłym roku?", "Polubienia od botów ciągle tracą na wartości. Prawdziwe nie."),
         ],
     },
@@ -1039,7 +1039,7 @@ DATA = {
             ("h2", "Tempo: brak oficjalnej liczby"),
             ("p", "Instagram nie podaje dziennego limitu komentarzy. Bardzo szybkie komentowanie albo wklejanie w kółko tego samego tekstu może na jakiś czas skończyć się blokadą działań. Właśnie tak Instagram wyłapuje boty komentujące."),
             ("h2", "Co to oznacza dla kupionych komentarzy"),
-            ("p", "Komentarze od botów ciągle uderzają w te limity i wzorce, dlatego są usuwane. Prawdziwe komentarze, pisane jeden po drugim przez prawdziwych ludzi, nie."),
+            ("p", "Komentarze od botów ciągle uderzają w te limity i wzorce, dlatego są usuwane. Prawdziwe komentarze, pisane jeden po drugim przez prawdziwych ludzi, nie układają się w taki wzorzec."),
             ("callout", "Chcesz prawdziwych komentarzy pod swoimi postami? Wybierz pakiet."),
         ],
         "faqs": [

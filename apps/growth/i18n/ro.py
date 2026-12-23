@@ -91,7 +91,7 @@ UI = {
     "instant_title": ("Instant nu înseamnă calitate. ", "Înseamnă boți."),
     "instant_text": "Niciun om real nu urmărește un cont la câteva secunde după o plată. Când urmăritorii apar instant, sunt boți. Creșterea noastră se întinde pe toată luna, pentru că fiecare urmăritor este un om real care ți-a văzut profilul și a ales să te urmărească.",
     "bots_title": ("Penalizarea ascunsă ", "a urmăritorilor falși."),
-    "bots_text": "Boții nu se uită, nu apreciază și nu cumpără. Fiecare boț scade procentul din publicul tău care interacționează, iar {platform} citește asta ca pe un conținut pe care nu îl vrea nimeni. Nu te anunță: postările tale ajung pur și simplu la mai puțini oameni, pe tăcute. Conturile de boți sunt șterse în valuri, așa că numărul scade, dar paguba făcută reputației contului rămâne. Oamenii reali sunt singurii urmăritori care nu te costă asta.",
+    "bots_text": "Boții nu se uită, nu apreciază și nu cumpără. Fiecare boț scade procentul din publicul tău care interacționează, iar {platform} citește asta ca pe un conținut pe care nu îl vrea nimeni. Nu te anunță: postările tale ajung pur și simplu la mai puțini oameni, pe tăcute. Conturile de boți sunt șterse în valuri, așa că numărul scade, dar paguba făcută reputației contului rămâne. De aceea lucrăm doar cu oameni reali.",
     # Success page
     "success_title": "Plata a fost primită. Creșterea a început.",
     "success_text": "Pachetul {package} pentru @{handle} este activ. De acum arătăm profilul tău unor oameni reali; urmăritorii noi și vizitele pe profil le vezi în contul tău. Chitanța este pe drum spre e-mailul tău.",

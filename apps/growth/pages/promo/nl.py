@@ -72,7 +72,7 @@ DATA = {
         ),
         "faqs": (
             ("Is dit hetzelfde als een bericht promoten?", "Nee. Bij promoten betaal je Instagram om één bericht als advertentie te tonen. Wij laten je hele profiel zien aan de bezoekers van ons eigen netwerk en vragen of ze je willen volgen; de keuze is aan hen."),
-            ("Is het veilig voor mijn account?", "Ja. We vragen nooit om je wachtwoord en loggen nooit in. Op je account draait niets: echte mensen bezoeken je profiel en beslissen zelf, verspreid over de maand."),
+            ("Is het veilig voor mijn account?", "We vragen nooit om je wachtwoord en loggen nooit in. Op je account draait niets, ook geen bot of geautomatiseerde tool: echte mensen bezoeken je profiel en beslissen zelf, verspreid over de maand."),
             ("Moet mijn account openbaar zijn?", "Ja. Nieuwe mensen zien de berichten van een privéaccount niet en kunnen het alleen met jouw goedkeuring volgen, dus dan werkt de promotie niet. Houd het de hele maand openbaar."),
             ("Wanneer zie ik resultaat?", "De eerste mensen komen meestal in de eerste dagen, het pakket is verspreid over 30 dagen. Duizenden in een paar minuten gebeurt nooit: die snelheid komt alleen van bots."),
             ("Kan ik opzeggen?", "Ja, op elk moment in je account. Opzeggen stopt de volgende betaling; de betaalde maand loopt tot het einde. Elke levering wordt vastgelegd, dus een begonnen maand wordt niet terugbetaald."),

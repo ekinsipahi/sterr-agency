@@ -69,7 +69,7 @@ DATA = {
         ),
         "faqs": (
             ("È come mettere in evidenza un post?", "No. Mettendo in evidenza un post paghi Instagram per mostrarlo come annuncio. Noi mostriamo tutto il tuo profilo ai visitatori della nostra rete e chiediamo loro di seguirti; ognuno decide per sé."),
-            ("È sicuro per il mio account?", "Sì. Non chiediamo mai la password e non accediamo mai. Sul tuo account non gira nulla: persone reali visitano il profilo e decidono da sole, nel corso del mese."),
+            ("È sicuro per il mio account?", "Non chiediamo mai la password e non accediamo mai. Sul tuo account non gira nulla, né bot né strumenti automatici: persone reali visitano il profilo e decidono da sole, nel corso del mese."),
             ("L'account deve essere pubblico?", "Sì. Se è privato, chi non ti segue ancora non può vedere i tuoi post né seguirti senza la tua approvazione, quindi la promozione non può funzionare. Tienilo pubblico per tutto il mese."),
             ("Quando vedo i risultati?", "Le prime persone arrivano di solito nei primi giorni e il pacchetto è distribuito su 30 giorni. Migliaia in pochi minuti non succede mai: quella velocità arriva solo dai bot."),
             ("Posso annullare?", "Sì, in qualsiasi momento dal tuo account. L'annullamento ferma il pagamento successivo; il mese pagato arriva fino alla fine. Ogni consegna viene registrata, quindi un mese iniziato non viene rimborsato."),

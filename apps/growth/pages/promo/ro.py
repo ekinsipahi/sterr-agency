@@ -68,7 +68,7 @@ DATA = {
         ),
         "faqs": (
             ("E același lucru cu promovarea unei postări?", "Nu. Când promovezi o postare, plătești Instagram ca s-o arate ca reclamă. Noi arătăm tot profilul tău vizitatorilor rețelei noastre și îi rugăm să te urmărească. Fiecare decide singur."),
-            ("E sigur pentru contul meu?", "Da. Nu cerem niciodată parola și nu ne conectăm. Pe contul tău nu rulează nimic: oameni reali îți vizitează profilul și decid singuri, de-a lungul lunii."),
+            ("E sigur pentru contul meu?", "Nu cerem niciodată parola și nu ne conectăm. Pe contul tău nu rulează nimic, nici boți, nici automatizări: oameni reali îți vizitează profilul și decid singuri, de-a lungul lunii."),
             ("Contul trebuie să fie public?", "Da. Vizitatorii noi nu văd postările unui cont privat și nu îl pot urmări fără aprobarea ta, deci promovarea nu poate funcționa. Ține-l public toată luna."),
             ("Când văd rezultate?", "Primii oameni vin de obicei în primele zile, iar pachetul e împărțit pe 30 de zile. Mii în câteva minute nu se întâmplă niciodată: viteza asta vine doar de la boți."),
             ("Pot anula?", "Da, oricând din contul tău. Anularea oprește plata următoare; luna plătită merge până la capăt. Fiecare livrare este înregistrată, așa că o lună începută nu se rambursează."),

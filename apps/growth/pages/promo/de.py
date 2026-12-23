@@ -72,7 +72,7 @@ DATA = {
         ),
         "faqs": (
             ("Ist das dasselbe wie einen Beitrag hervorheben?", "Nein. Beim Hervorheben zahlen Sie Instagram dafür, einen Beitrag als Anzeige zu zeigen. Wir zeigen Ihr ganzes Profil den Besuchern unseres eigenen Netzwerks und bitten sie, Ihnen zu folgen. Jeder entscheidet selbst."),
-            ("Ist das sicher für mein Konto?", "Ja. Wir fragen nie nach Ihrem Passwort und melden uns nie an. Auf Ihrem Konto läuft nichts: Echte Menschen besuchen Ihr Profil und entscheiden selbst, über den Monat verteilt."),
+            ("Ist das sicher für mein Konto?", "Wir fragen nie nach Ihrem Passwort und melden uns nie an. Auf Ihrem Konto läuft nichts, weder ein Bot noch ein automatisches Tool: Echte Menschen besuchen Ihr Profil und entscheiden selbst, über den Monat verteilt."),
             ("Muss mein Konto öffentlich sein?", "Ja. Wer Ihnen noch nicht folgt, sieht die Beiträge eines privaten Kontos nicht und kann ihm nur mit Ihrer Zustimmung folgen, also kann die Promotion nicht wirken. Lassen Sie es den ganzen Monat öffentlich."),
             ("Wann sehe ich Ergebnisse?", "Die ersten Menschen kommen meist in den ersten Tagen, das Paket verteilt sich auf 30 Tage. Tausende in Minuten gibt es nie: Dieses Tempo kommt nur von Bots."),
             ("Kann ich kündigen?", "Ja, jederzeit in Ihrem Konto. Die Kündigung stoppt die nächste Zahlung; der bezahlte Monat läuft bis zum Ende. Jede Auslieferung wird protokolliert, daher wird ein begonnener Monat nicht erstattet."),

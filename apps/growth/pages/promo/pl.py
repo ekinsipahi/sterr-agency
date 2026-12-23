@@ -68,7 +68,7 @@ DATA = {
         ),
         "faqs": (
             ("Czy to to samo co promowanie posta?", "Nie. Promując post, płacisz Instagramowi za pokazanie jednego posta jako reklamy. My pokazujemy cały twój profil odwiedzającym naszą własną sieć i prosimy, żeby cię zaobserwowali, a decyzję każdy podejmuje sam."),
-            ("Czy to bezpieczne dla mojego konta?", "Tak. Nigdy nie prosimy o hasło i nigdy się nie logujemy. Na twoim koncie nie działa żaden automat: prawdziwi ludzie odwiedzają profil stopniowo, przez cały miesiąc, i sami decydują, co zrobić."),
+            ("Czy to bezpieczne dla mojego konta?", "Nigdy nie prosimy o hasło i nigdy się nie logujemy. Na twoim koncie nie działają żadne boty ani automaty: prawdziwi ludzie odwiedzają profil stopniowo, przez cały miesiąc, i sami decydują, co zrobić."),
             ("Czy konto musi być publiczne?", "Tak. Nowe osoby nie widzą postów na koncie prywatnym i nie mogą go obserwować bez twojej zgody, więc promocja nie zadziała. Zostaw je publiczne przez cały miesiąc."),
             ("Kiedy zobaczę efekty?", "Pierwsze osoby zwykle przychodzą w pierwszych dniach, a pakiet rozkłada się na 30 dni. Tysiące w kilka minut nigdy się nie zdarzają: takie tempo dają tylko boty."),
             ("Czy mogę anulować?", "Tak, w dowolnym momencie na swoim koncie. Anulowanie zatrzymuje kolejną płatność; opłacony miesiąc trwa do końca. Każda dostawa jest zapisywana, więc rozpoczęty miesiąc nie podlega zwrotowi."),

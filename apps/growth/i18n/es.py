@@ -91,7 +91,7 @@ UI = {
     "instant_title": ("Instantáneo no significa calidad. ", "Significa bots."),
     "instant_text": "Ninguna persona real sigue una cuenta segundos después de un pago. Cuando los seguidores llegan al instante, son bots. Nuestro crecimiento se reparte a lo largo del mes porque cada seguidor es una persona real que vio tu perfil y decidió seguirte.",
     "bots_title": ("La penalización oculta ", "de los seguidores falsos."),
-    "bots_text": "Los bots no miran, no dan like ni compran. Cada uno hunde la parte de tu público que interactúa, y eso {platform} lo interpreta como contenido que nadie quiere. No te avisa: tus publicaciones simplemente llegan a menos gente, en silencio. Además, las cuentas bot se eliminan en oleadas, así que el número baja, pero el daño a la reputación de tu cuenta se queda. Las personas reales son los únicos seguidores que nunca te cuestan eso.",
+    "bots_text": "Los bots no miran, no dan like ni compran. Cada uno hunde la parte de tu público que interactúa, y eso {platform} lo interpreta como contenido que nadie quiere. No te avisa: tus publicaciones simplemente llegan a menos gente, en silencio. Además, las cuentas bot se eliminan en oleadas, así que el número baja, pero el daño a la reputación de tu cuenta se queda. Por eso trabajamos solo con personas reales.",
     # Success page
     "success_title": "Pago recibido. Tu crecimiento ha empezado.",
     "success_text": "Tu paquete {package} para @{handle} está activo. Desde ahora mostramos tu perfil a personas reales; verás tus nuevos seguidores y las visitas a tu perfil en tu cuenta. El recibo va de camino a tu bandeja de entrada.",

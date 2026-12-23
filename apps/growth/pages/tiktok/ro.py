@@ -242,7 +242,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Cel mai bun site de urmăritori TikTok trimite oameni"),
-            ("p", "Majoritatea site-urilor care vând urmăritori TikTok vând boți: mii într-o oră pentru câțiva dolari. Dacă vrei să cumperi urmăritori TikTok online fără să îți afectezi contul, contează un singur lucru: cine se află în spatele fiecărei urmăriri. Platforma noastră trimite oameni reali și nimic altceva. Ai căutat „cumpara urmaritori tiktok” sau „cumpara followers tiktok”? La noi, urmaritori tiktok înseamnă oameni, nu conturi goale."),
+            ("p", "Majoritatea site-urilor care vând urmăritori TikTok vând boți: mii într-o oră pentru câțiva dolari. Dacă vrei să cumperi urmăritori TikTok online fără să îți afectezi contul, contează în primul rând cine se află în spatele fiecărei urmăriri. Platforma noastră trimite oameni reali și nimic altceva. Ai căutat „cumpara urmaritori tiktok” sau „cumpara followers tiktok”? La noi, urmaritori tiktok înseamnă oameni, nu conturi goale."),
             ("h2", "Ce aduce o lună de Starter Creator"),
             ("ul", [
                 "De obicei 1.000–4.000 de urmăritori noi.",
@@ -262,7 +262,7 @@ DATA = {
         ],
         "faqs": [
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
-            ("Este sigur să cumpăr urmăritori TikTok de la Sterr?", "Da. Nu îți dai niciodată parola, iar fiecare urmăritor este un om real care a ales să te urmărească. Nimic din ce facem nu creează semnalele false pe care TikTok le penalizează."),
+            ("Este sigur să cumpăr urmăritori TikTok de la Sterr?", "Nu îți dai niciodată parola, iar fiecare urmăritor este un om real care a ales să te urmărească. Lucrăm fără boți și fără automatizări. Decizia despre orice cont îi aparține întotdeauna platformei TikTok."),
             ("Urmăritorii sunt reali?", "Da, fiecare este un om real. De aceea creșterea se întinde pe toată luna, în loc să apară într-un minut."),
             ("Câți urmăritori primesc?", "De obicei 1.000–4.000 pe lună cu Starter Creator, 2.000–8.000 cu Rising Influencer și 4.000–16.000 cu Pro Influencer, cu 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Oamenii reali decid singuri, așa că fiecare lună e puțin diferită."),
             ("Aveți nevoie de parola mea?", "Niciodată. Ne trebuie numele tău de utilizator, nu parola de TikTok. Păstrează contul public cât timp pachetul este activ."),
@@ -514,22 +514,22 @@ DATA = {
             ("callout", "Vrei o creștere reală? Alege-ți pachetul și urmărește cum se construiește zi de zi."),
         ],
         "faqs": [
-            ("Este sigură livrarea drip feed?", "Doar dacă urmăritorii sunt reali. Un drip feed de boți înseamnă doar o pagubă mai lentă."),
+            ("Este sigură livrarea drip feed?", "Dacă sunt boți, nu: paguba vine doar mai târziu. Când te urmăresc oameni reali, e mai sigur să vină puțin câte puțin decât toți deodată."),
             ("Puteți livra mai repede?", "Nu. Mai repede ar însemna boți."),
             ("Când văd primii urmăritori noi?", "De obicei în primele zile după plată."),
         ],
     },
     "guide_buy": {
         "title": "Merită să cumperi urmăritori TikTok? Riscuri, ban și opțiuni",
-        "description": "Poți cumpăra urmăritori TikTok? Este legal, poți lua ban, merită? Avantaje și dezavantaje spuse sincer și cum obții urmăritori reali în siguranță.",
+        "description": "Poți cumpăra urmăritori TikTok? Este legal, poți lua ban, merită? Avantaje și dezavantaje spuse sincer și cum obții urmăritori reali în loc de boți.",
         "h1": ("Poți cumpăra urmăritori TikTok? ", "Un răspuns sincer."),
         "lede": "Da, poți. Dacă merită să cumperi urmăritori TikTok depinde în totalitate de cine sunt acei urmăritori. Iată riscurile, avantajele și dezavantajele și ce să verifici.",
         "minutes": 5,
         "body": [
             ("h2", "Poți lua ban dacă cumperi urmăritori TikTok?"),
-            ("p", "Dacă cumperi boți, da. Regulile TikTok interzic interacțiunea falsă, iar conturile care o folosesc pot fi limitate, pot pierde acoperire sau, în cazuri repetate, pot primi ban. Oamenii reali care te urmăresc înseamnă pur și simplu creștere, iar nimic automatizat nu îți atinge contul. Asta e ideea când vrei să crești fără ban: oameni, nu scripturi."),
+            ("p", "Dacă cumperi boți, da. Regulile TikTok interzic interacțiunea falsă, iar conturile care o folosesc pot fi limitate, pot pierde acoperire sau, în cazuri repetate, pot primi ban. Dacă vrei să crești fără ban, începe cu oameni, nu cu scripturi. Cei pe care îi aducem noi sunt oameni reali; cu boți și automatizări nu lucrăm. Ultimul cuvânt în privința unui cont îl are totuși TikTok."),
             ("h2", "Este legal?"),
-            ("p", "În majoritatea țărilor, cumpărarea de urmăritori nu este ilegală, dar boții încalcă termenii TikTok și îți pot induce clienții în eroare. Urmăritorii reali, nu."),
+            ("p", "În majoritatea țărilor, cumpărarea de urmăritori nu este ilegală, dar boții încalcă termenii TikTok și îți pot induce clienții în eroare. La noi, în spatele fiecărui urmăritor se află un om real, nu un cont fals. Îți faci reclamă cu numărul de urmăritori? Uită-te și la legile din țara în care locuiești."),
             ("h2", "Avantaje și dezavantaje"),
             ("ul", [
                 "Avantaj: un public mai mare îi face pe cei care te descoperă să aibă încredere mai repede.",
@@ -547,7 +547,7 @@ DATA = {
         "faqs": [
             ("Ajută să cumperi urmăritori?", "Cei reali pot ajuta: îți fac contul să pară de încredere, iar unii îți privesc videoclipurile, dau like și comentează. Boții schimbă doar un număr și te costă vizualizări."),
             ("Pot cumpăra urmăritori pentru un cont privat?", "Fă contul public cât timp pachetul este activ. Oamenii reali nu pot urmări un cont privat fără aprobarea ta."),
-            ("Își vor da seama oamenii?", "Urmăritorii reali care vin treptat arată exact ce sunt: creștere reală."),
+            ("Își vor da seama oamenii?", "Boții se recunosc ușor: mii de urmăritori noi într-o singură noapte și profiluri fără niciun videoclip. Cu oamenii reali e altfel: vin pe rând, unii se uită și comentează, iar fiecare profil este al unei persoane reale."),
         ],
     },
     "legit": {
@@ -570,10 +570,10 @@ DATA = {
             ("p", "Plățile sunt procesate de Stripe, care gestionează cardul, Apple Pay și Google Pay. Nu vedem niciodată datele complete ale cardului tău. Pachetul lunar îl poți anula oricând din contul tău."),
             ("h2", "Despre recenzii"),
             ("p", "Nu publicăm recenzii sau note inventate. Întreabă-ne orice pe WhatsApp înainte să începi, apoi judecă prima lună după cifrele din contul tău."),
-            ("callout", "Sigur, de încredere, real: începe cu o lună și judecă singur rezultatele."),
+            ("callout", "Fără boți, doar oameni reali: încearcă o lună și judecă singur rezultatele."),
         ],
         "faqs": [
-            ("Este Sterr sigur?", "Da. Fără parolă, fără boți și plăți prin Stripe."),
+            ("Este Sterr sigur?", "Parola rămâne la tine, boți nu folosim, iar de plăți se ocupă Stripe."),
             ("Care este cel mai bun site de cumpărat urmăritori?", "Cel care trimite oameni reali și este sincer despre cât de repede vine creșterea reală. Folosește lista de mai sus pentru orice site, inclusiv al nostru."),
             ("Pot vorbi cu cineva înainte să comand?", "Da, scrie-ne pe WhatsApp."),
         ],
@@ -622,7 +622,7 @@ DATA = {
             ]),
             ("p", "Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem pachete cu o cantitate mică: fiecare pachet aduce oameni reali toată luna, iar noi îi rugăm să dea like la cel mai nou videoclip al tău."),
             ("h2", "Oameni reali, conturi reale, like-uri autentice"),
-            ("p", "Like-uri TikTok reale, care vin cu interacțiune: like-uri autentice și organice de la conturi reale, care par reale pentru că sunt. De calitate înseamnă un om care ți-a văzut postarea și a apăsat like, nu un script. Like-urile lăsate de oameni reali sunt realiste ca număr și ca ritm, așa că nu par niciodată cumpărate."),
+            ("p", "Like-uri TikTok reale, care vin cu interacțiune: like-uri autentice și organice de la conturi reale, care par reale pentru că sunt. De calitate înseamnă un om care ți-a văzut postarea și a apăsat like, nu un script. Like-urile lăsate de oameni reali sunt realiste ca număr și ca ritm: se adună treptat, nu apar toate deodată."),
             ("h2", "Like-uri la video și like-uri la postări, una după alta"),
             ("p", "Îi rugăm pe vizitatori să dea like la cel mai nou videoclip al tău, așa că cele mai multe like-uri ajung la videoclipurile noi. În rest, fie că e vorba de like-uri la postări mai vechi, fie de o privire la videoclipurile fixate, ei decid."),
             ("h2", "Țintire după țară"),
@@ -668,7 +668,7 @@ DATA = {
         "h1": ("Like-uri TikTok în timp. ", "Încet, intenționat."),
         "lede": "Nu suntem instant, și tocmai asta e ideea. Like-uri TikTok cu livrare treptată: oameni reali care îți apreciază postările zi de zi, pe parcursul a 30 de zile.",
         "body": [
-            ("h2", "De ce livrarea lentă este livrarea sigură"),
+            ("h2", "De ce livrarea lentă este mai sigură"),
             ("p", "O postare care sare de la 40 la 4.000 de like-uri în zece minute nu pare populară; pare cumpărată. TikTok știe cum adună like-uri postările reale: puține la început, mai multe pe măsură ce oamenii le descoperă. Like-urile venite încet, de la oameni reali, urmează exact această curbă."),
             ("h2", "Like-uri în timp, în fiecare zi"),
             ("ul", [
@@ -677,7 +677,7 @@ DATA = {
                 "Ziua 30: de obicei 2.000–12.000 de like-uri cu Starter Creator, mai multe cu pachetele mari.",
             ]),
             ("h2", "Like-uri care nu scad"),
-            ("p", "Like-urile de la boți dispar când TikTok elimină conturile false. Like-urile de la oameni reali nu scad în valuri, pentru că nu ai ce elimina."),
+            ("p", "Like-urile de la boți dispar când TikTok elimină conturile false. Like-urile de la oameni reali nu scad în valuri, pentru că nu vin de la astfel de conturi."),
             ("callout", "Alege like-uri reale, venite treptat: începe cu oricare pachet pentru influenceri."),
         ],
         "faqs": [
@@ -851,7 +851,7 @@ DATA = {
             ("h2", "Comentarii instant și urmăritori instant"),
             ("p", "Dacă iei comentarii TikTok instant, vin ca fraze scurte și generice. Dacă iei urmăritori TikTok instant, nu se uită, nu dau like și nu cumpără. Amândouă fac cifrele mai mari și contul mai slab."),
             ("h2", "Creștere treptată de la oameni reali"),
-            ("p", "Suntem o agenție, nu un serviciu instant. Pachetele noastre aduc oameni reali în fiecare zi, pe parcursul a 30 de zile: îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău, să îi dea like și să comenteze, iar fiecare decide singur. Merge mai încet decât „rapid”, și tocmai de aceea e sigur."),
+            ("p", "Suntem o agenție, nu un serviciu instant. Pachetele noastre aduc oameni reali în fiecare zi, pe parcursul a 30 de zile: îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău, să îi dea like și să comenteze, iar fiecare decide singur. Durează mai mult decât livrarea instant, însă e calea mai sigură dintre cele două."),
             ("callout", "Alege o creștere reală, venită treptat: Starter Creator, Rising Influencer sau Pro Influencer."),
         ],
         "faqs": [
@@ -874,7 +874,7 @@ DATA = {
             ("h2", "3. Nu îți da niciodată parola"),
             ("p", "Un serviciu legit îți cere numele de utilizator, dar niciodată acces la cont."),
             ("h2", "4. Caută urmăritori în pachet"),
-            ("p", "Like-urile care vin fără urmăritori nu se potrivesc cu contul tău. Alegi un pachet în care aceiași oameni te urmăresc, dau like și comentează."),
+            ("p", "Like-urile care vin fără urmăritori nu se potrivesc cu contul tău. Alege un pachet în care aceiași oameni te urmăresc, dau like și comentează."),
             ("h2", "5. Verifică cum plătești"),
             ("p", "Card, Apple Pay sau Google Pay, printr-un procesator cunoscut. Evită serviciile care acceptă doar transferuri."),
             ("callout", "Pachetele noastre trec toate verificările: oameni reali, pe parcursul a 30 de zile, fără parolă."),
@@ -931,7 +931,7 @@ DATA = {
             ("callout", "Like-urile reale funcționează și în 2026: alege un pachet."),
         ],
         "faqs": [
-            ("Este împotriva regulilor TikTok?", "Interacțiunea falsă, da. Oamenii reali care aleg să te urmărească și să îți dea like înseamnă pur și simplu creștere."),
+            ("Este împotriva regulilor TikTok?", "Interacțiunea falsă, da, și de aceea TikTok o șterge. La noi nu sunt boți, ci oameni care îți văd profilul și hotărăsc singuri. Fiecare caz în parte îl evaluează TikTok."),
             ("Vor mai funcționa like-urile cumpărate și anul viitor?", "Like-urile de la boți pierd mereu din valoare. Cele reale, nu."),
         ],
     },
@@ -947,7 +947,7 @@ DATA = {
             ("h2", "Viteză: niciun număr oficial"),
             ("p", "TikTok nu publică o limită de comentarii zilnică. Dacă comentezi foarte repede sau postezi același text iar și iar, poți primi o acțiune blocată („action blocked”) pentru o vreme. Tot așa recunoaște TikTok și boții de comentarii."),
             ("h2", "Ce înseamnă asta pentru comentariile cumpărate"),
-            ("p", "Comentariile de la boți lovesc constant aceste limite și tipare, de aceea sunt șterse. Comentariile reale, scrise unul câte unul de oameni reali, nu."),
+            ("p", "Comentariile de la boți lovesc constant aceste limite și tipare, de aceea sunt șterse. Comentariile reale le scrie fiecare singur, în ritmul lui și cu propriile cuvinte."),
             ("callout", "Vrei comentarii reale sub postările tale? Alege un pachet."),
         ],
         "faqs": [

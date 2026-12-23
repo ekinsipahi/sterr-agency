@@ -73,7 +73,7 @@ DATA = {
         ),
         "faqs": (
             ("Is this the same as boosting a post?", "No. Boosting a post pays Instagram to show one post as an ad. We show your whole profile to the visitors of our own network and ask them to follow you. Each one decides."),
-            ("Is it safe for my account?", "Yes. We never ask for your password and never log in. Nothing runs on your account: real people visit your profile and choose what to do, gradually over the month."),
+            ("Is it safe for my account?", "We never ask for your password and never log in. Nothing runs on your account, no bots and no automated tools: real people visit your profile and choose what to do, gradually over the month."),
             ("Does my account have to be public?", "Yes. New people can't see a private account's posts, and they can't follow it without your approval, so the promotion can't work. Keep it public for the whole month."),
             ("How fast will I see results?", "The first people usually arrive in the first days, and the package is spread over 30 days. It's never thousands in minutes: that speed only comes from bots."),
             ("Can I cancel?", "Yes, any time in your account. Canceling stops the next payment; the month you've paid for runs to its end. Every delivery is logged, so a month that has started isn't refunded."),

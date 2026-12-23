@@ -250,7 +250,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Le meilleur site pour acheter des abonnés TikTok envoie des personnes"),
-            ("p", "La plupart des sites qui vendent des abonnés TikTok vendent des bots : des milliers en une heure pour quelques dollars. Si vous voulez acheter des abonnés TikTok en ligne sans abîmer votre compte, une seule chose compte : qui se cache derrière chaque nouvel abonné. Notre plateforme pour acheter des abonnés TikTok envoie de vraies personnes, et rien d'autre."),
+            ("p", "La plupart des sites qui vendent des abonnés TikTok vendent des bots : des milliers en une heure pour quelques dollars. Si vous voulez acheter des abonnés TikTok en ligne sans abîmer votre compte, regardez d'abord qui se cache derrière chaque nouvel abonné. Notre plateforme pour acheter des abonnés TikTok envoie de vraies personnes, et rien d'autre."),
             ("h2", "Ce qu'apporte un mois de Starter Creator"),
             ("ul", [
                 "En général 1 000 à 4 000 nouveaux abonnés.",
@@ -270,7 +270,7 @@ DATA = {
         ],
         "faqs": [
             ("Que se passe-t-il si l’objectif de croissance mensuel n’est pas atteint ?", "Le rythme de croissance peut varier d’un mois à l’autre. Par exemple, si nous n’atteignons pas l’objectif de 1 000 nouveaux abonnés sur un mois, nous enregistrons la différence comme une croissance à compléter pour vous. Ce nombre n’est pas perdu : nous le rattrapons les mois suivants, en plus de la croissance de ces mois, sans frais supplémentaires."),
-            ("L'achat d'abonnés TikTok chez Sterr est-il sans risque ?", "Oui. Vous ne partagez jamais votre mot de passe, et chaque abonné est une vraie personne qui a choisi de vous suivre. Rien de ce que nous faisons ne crée les faux signaux que TikTok pénalise."),
+            ("L'achat d'abonnés TikTok chez Sterr est-il sans risque ?", "Vous ne partagez jamais votre mot de passe, et chaque abonné est une vraie personne qui a choisi de vous suivre. Nous travaillons sans bots ni outils automatisés. Pour chaque compte, le dernier mot revient à TikTok."),
             ("Les abonnés sont-ils réels ?", "Oui, chacun est une vraie personne. C'est pour cela que la croissance s'étale sur le mois au lieu d'arriver en une minute."),
             ("Combien d'abonnés vais-je recevoir ?", "En général 1 000 à 4 000 par mois avec Starter Creator, 2 000 à 8 000 avec Rising Influencer et 4 000 à 16 000 avec Pro Influencer, avec 2 à 3 likes par nouvel abonné et environ un commentaire pour 10. De vraies personnes décident par elles-mêmes, donc chaque mois est un peu différent."),
             ("Avez-vous besoin de mon mot de passe ?", "Jamais. Il nous faut votre nom d'utilisateur, pas votre mot de passe TikTok. Gardez le compte public tant que le pack est actif."),
@@ -522,7 +522,7 @@ DATA = {
             ("callout", "Vous voulez une croissance bien réelle ? Choisissez votre pack et regardez-la se construire jour après jour."),
         ],
         "faqs": [
-            ("La livraison en drip feed est-elle sans risque ?", "Seulement si les abonnés sont réels. Un drip feed de bots, ce sont juste des dégâts plus lents."),
+            ("La livraison en drip feed est-elle sans risque ?", "Pas avec des bots : les dégâts mettent simplement plus de temps à arriver. Quand de vraies personnes s'abonnent, étaler les arrivées est plus sûr que tout recevoir d'un coup."),
             ("Pouvez-vous aller plus vite ?", "Non. Plus vite, ce seraient des bots."),
             ("Quand verrai-je les premiers nouveaux abonnés ?", "Généralement dans les premiers jours après le paiement."),
         ],
@@ -535,9 +535,9 @@ DATA = {
         "minutes": 5,
         "body": [
             ("h2", "Acheter des abonnés peut-il faire bannir votre compte TikTok ?"),
-            ("p", "Acheter des bots, oui. Les règles de TikTok interdisent l'engagement factice, et les comptes qui y ont recours peuvent être limités, perdre de la portée ou, en cas de récidive, être bannis. De vraies personnes qui vous suivent, c'est simplement de la croissance, et rien d'automatisé ne touche à votre compte. Voilà l'idée pour grandir sans se faire bannir : des personnes, pas des scripts."),
+            ("p", "Acheter des bots, oui. Les règles de TikTok interdisent l'engagement factice, et les comptes qui y ont recours peuvent être limités, perdre de la portée ou, en cas de récidive, être bannis. Chez nous, ce sont de vraies personnes qui vous suivent, jamais des bots, et aucun outil automatisé ne touche à votre compte. C'est le point de départ pour grandir sans se faire bannir : des personnes, pas des scripts. La décision, elle, revient toujours à TikTok, au cas par cas."),
             ("h2", "Est-ce légal ?"),
-            ("p", "Dans la plupart des pays, acheter des abonnés n'est pas illégal, mais les bots enfreignent les conditions de TikTok et peuvent tromper vos clients. De vrais abonnés, non."),
+            ("p", "Dans la plupart des pays, acheter des abonnés n'est pas illégal, mais les bots enfreignent les conditions de TikTok et peuvent tromper vos clients. Les abonnés que nous apportons sont des personnes réelles, et non de faux comptes. Si vos chiffres font partie de votre publicité, renseignez-vous aussi sur les règles en vigueur là où vous vivez."),
             ("h2", "Avantages et inconvénients"),
             ("ul", [
                 "Avantage : un public plus large met les nouveaux spectateurs en confiance plus vite.",
@@ -555,7 +555,7 @@ DATA = {
         "faqs": [
             ("Acheter des abonnés, est-ce que ça aide ?", "Les vrais peuvent aider : ils rendent votre compte crédible, et certains regardent, aiment et commentent vos vidéos. Les bots ne changent qu'un chiffre, et vous coûtent des vues."),
             ("Puis-je acheter des abonnés pour un compte privé ?", "Passez le compte en public tant que le pack est actif. De vraies personnes ne peuvent pas suivre un compte privé sans votre accord."),
-            ("Les gens vont-ils s'en rendre compte ?", "De vrais abonnés qui arrivent progressivement ressemblent à ce qu'ils sont : une vraie croissance."),
+            ("Les gens vont-ils s'en rendre compte ?", "Avec des bots, oui : le compteur bondit en une nuit et les vues ne suivent pas. De vrais abonnés ne renvoient pas cette image : ils arrivent progressivement, certains regardent et commentent vos vidéos, et chaque profil est celui d'une vraie personne."),
         ],
     },
     "legit": {
@@ -578,10 +578,10 @@ DATA = {
             ("p", "Les paiements sont traités par Stripe, qui gère la carte, Apple Pay et Google Pay. Nous ne voyons jamais vos coordonnées bancaires complètes. Vous pouvez résilier votre pack mensuel à tout moment depuis votre compte."),
             ("h2", "À propos des avis"),
             ("p", "Nous ne publions ni faux avis ni fausses notes. Posez-nous toutes vos questions sur WhatsApp avant de commencer, puis jugez le premier mois sur les chiffres de votre compte."),
-            ("callout", "Sûr, de confiance, réel : essayez un mois et jugez par vous-même."),
+            ("callout", "Pas de bots, de vraies personnes : commencez par un mois et faites-vous votre propre opinion."),
         ],
         "faqs": [
-            ("Sterr est-il sûr ?", "Oui. Pas de mot de passe, pas de bots, et des paiements via Stripe."),
+            ("Sterr est-il sûr ?", "Nous travaillons sans bots, votre mot de passe reste entre vos mains et le paiement passe par Stripe."),
             ("Quel est le meilleur site pour acheter des abonnés ?", "Celui qui envoie de vraies personnes et qui est honnête sur la vitesse d'une vraie croissance. Appliquez la liste ci-dessus à n'importe quel site, y compris le nôtre."),
             ("Puis-je parler à quelqu'un avant de commander ?", "Oui, écrivez-nous sur WhatsApp."),
         ],
@@ -630,7 +630,7 @@ DATA = {
             ]),
             ("p", "Vous cherchez 5, 10, 25 ou 500 likes ? Nous ne vendons pas de packs en petite quantité : chaque pack vous amène de vraies personnes tout au long du mois, et nous leur demandons d'aimer votre dernière vidéo."),
             ("h2", "Vraies personnes, vrais comptes, likes authentiques"),
-            ("p", "Acheter de vrais likes TikTok qui engagent : des likes authentiques et organiques, venant de vrais comptes qui ont l'air vrais parce qu'ils le sont. De qualité, cela veut dire une personne qui a vu votre publication et appuyé sur j'aime, pas un script. Les vrais likes TikTok laissés par de vraies personnes sont réalistes en nombre comme en rythme : ils n'ont jamais l'air achetés, et les comptes qui ont l'air vrais le sont vraiment."),
+            ("p", "Acheter de vrais likes TikTok qui engagent : des likes authentiques et organiques, venant de vrais comptes qui ont l'air vrais parce qu'ils le sont. De qualité, cela veut dire une personne qui a vu votre publication et appuyé sur j'aime, pas un script. Les vrais likes TikTok laissés par de vraies personnes sont réalistes en nombre comme en rythme : ils arrivent au fur et à mesure, jamais tous d'un coup, et les comptes qui ont l'air vrais le sont vraiment."),
             ("h2", "Likes sur les vidéos et likes sur les publications"),
             ("p", "Nous demandons aux visiteurs d'aimer votre dernière vidéo : c'est donc sur les plus récentes qu'arrivent la plupart des likes. Pour le reste, likes sur les publications plus anciennes ou coup d'œil à vos vidéos épinglées, ce sont eux qui décident."),
             ("h2", "Ciblage par pays"),
@@ -676,7 +676,7 @@ DATA = {
         "h1": ("Des likes TikTok au fil du temps. ", "Lents, et c'est voulu."),
         "lede": "Nous ne sommes pas instantanés, et c'est tout l'intérêt. Des likes TikTok avec livraison progressive : de vraies personnes aiment vos publications jour après jour, sur 30 jours.",
         "body": [
-            ("h2", "Pourquoi la livraison lente est la livraison sûre"),
+            ("h2", "Pourquoi la livraison lente est plus sûre"),
             ("p", "Une publication qui passe de 40 à 4 000 likes en dix minutes n'a pas l'air populaire : elle a l'air achetée. TikTok sait comment de vraies publications gagnent des likes : quelques-uns au début, puis davantage à mesure que les gens les découvrent. Des likes lents venant de vraies personnes suivent exactement cette courbe."),
             ("h2", "Des likes au fil du temps, chaque jour"),
             ("ul", [
@@ -685,7 +685,7 @@ DATA = {
                 "Jour 30 : en général 2 000 à 12 000 likes avec Starter Creator, plus avec les packs plus grands.",
             ]),
             ("h2", "Sans chute"),
-            ("p", "Les likes de bots disparaissent quand TikTok supprime les faux comptes. Les likes de vraies personnes ne chutent pas par vagues, parce qu'il n'y a rien à supprimer."),
+            ("p", "Les likes de bots disparaissent quand TikTok supprime les faux comptes. Les likes de vraies personnes ne chutent pas par vagues, car ils ne viennent pas de ce genre de comptes."),
             ("callout", "Choisissez des likes progressifs et réels : commencez avec n'importe quel pack influenceur."),
         ],
         "faqs": [
@@ -859,7 +859,7 @@ DATA = {
             ("h2", "Commentaires instantanés et abonnés instantanés"),
             ("p", "Les commentaires TikTok instantanés arrivent sous forme de phrases courtes et génériques. Les abonnés TikTok instantanés ne regardent pas, n'aiment pas, n'achètent pas. Les deux gonflent les chiffres et affaiblissent le compte."),
             ("h2", "Une croissance progressive de vraies personnes"),
-            ("p", "Nous sommes une agence, pas un service instantané. Nos packs amènent de vraies personnes chaque jour, sur 30 jours : nous leur demandons de vous suivre, de regarder votre dernière vidéo, de l'aimer et de la commenter, et chacune décide librement. C'est moins vite que l'instantané, et c'est exactement pour cela que c'est sûr."),
+            ("p", "Nous sommes une agence, pas un service instantané. Nos packs amènent de vraies personnes chaque jour, sur 30 jours : nous leur demandons de vous suivre, de regarder votre dernière vidéo, de l'aimer et de la commenter, et chacune décide librement. Cela prend plus de temps que l'instantané, mais des deux, c'est l'option la plus sûre."),
             ("callout", "Choisissez une croissance progressive et réelle : Starter Creator, Rising Influencer ou Pro Influencer."),
         ],
         "faqs": [
@@ -939,7 +939,7 @@ DATA = {
             ("callout", "Les vrais likes fonctionnent encore en 2026 : choisissez un pack."),
         ],
         "faqs": [
-            ("Est-ce contraire aux règles de TikTok ?", "L'engagement factice, oui. De vraies personnes qui choisissent de vous suivre et d'aimer vos vidéos, c'est simplement de la croissance."),
+            ("Est-ce contraire aux règles de TikTok ?", "L'engagement factice, oui : TikTok le supprime. Chez nous, aucun bot, seulement de vraies personnes qui ouvrent votre profil et font leur choix. Pour chaque cas précis, c'est à TikTok d'en juger."),
             ("Les likes achetés marcheront-ils encore l'an prochain ?", "Les likes de bots perdent de la valeur chaque année. Les vrais, non."),
         ],
     },
@@ -955,7 +955,7 @@ DATA = {
             ("h2", "Vitesse : aucun chiffre officiel"),
             ("p", "TikTok ne publie pas de limite de commentaires par jour. Commenter très vite, ou publier le même texte encore et encore, peut vous valoir une action bloquée pendant un moment. C'est aussi comme cela que TikTok repère les bots à commentaires."),
             ("h2", "Ce que cela signifie pour les commentaires achetés"),
-            ("p", "Les commentaires de bots se heurtent sans cesse à ces limites et à ces schémas, c'est pourquoi ils sont supprimés. Les vrais commentaires, écrits un par un par de vraies personnes, non."),
+            ("p", "Les commentaires de bots se heurtent sans cesse à ces limites et à ces schémas, c'est pourquoi ils sont supprimés. Les vrais commentaires, chacun les écrit lui-même, à son rythme et avec ses propres mots."),
             ("callout", "Vous voulez de vrais commentaires sous vos publications ? Choisissez un pack."),
         ],
         "faqs": [

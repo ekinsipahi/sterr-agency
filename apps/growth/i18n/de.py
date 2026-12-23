@@ -96,7 +96,7 @@ UI = {
     "instant_title": ("Sofort heißt nicht Qualität. ", "Sofort heißt Bots."),
     "instant_text": "Kein echter Mensch folgt einem Konto Sekunden nach einer Zahlung. Wenn Follower sofort da sind, sind es Bots. Unser Wachstum verteilt sich über den Monat, weil jeder Follower ein echter Mensch ist, der Ihr Profil gesehen und sich fürs Folgen entschieden hat.",
     "bots_title": ("Die versteckte Strafe ", "für Fake-Follower."),
-    "bots_text": "Bots schauen nicht, liken nicht und kaufen nicht. Jeder einzelne senkt den Anteil Ihres Publikums, der interagiert, und {platform} liest das als Inhalt, den niemand sehen will. Es sagt Ihnen das nicht: Ihre Beiträge erreichen einfach leise weniger Menschen. Bot-Konten werden außerdem in Wellen gelöscht. Die Zahl sinkt, aber der Schaden für den Stand Ihres Kontos bleibt. Nur echte Menschen kosten Sie das nie.",
+    "bots_text": "Bots schauen nicht, liken nicht und kaufen nicht. Jeder einzelne senkt den Anteil Ihres Publikums, der interagiert, und {platform} liest das als Inhalt, den niemand sehen will. Es sagt Ihnen das nicht: Ihre Beiträge erreichen einfach leise weniger Menschen. Bot-Konten werden außerdem in Wellen gelöscht. Die Zahl sinkt, aber der Schaden für den Stand Ihres Kontos bleibt. Deshalb arbeiten wir nur mit echten Menschen.",
     # Success page
     "success_title": "Zahlung erhalten. Ihr Wachstum hat begonnen.",
     "success_text": "Ihr {package}-Paket für @{handle} ist aktiv. Ab jetzt zeigen wir Ihr Profil echten Menschen; Ihre neuen Follower und Profilbesuche sehen Sie in Ihrem Konto. Eine Quittung ist auf dem Weg in Ihr Postfach.",

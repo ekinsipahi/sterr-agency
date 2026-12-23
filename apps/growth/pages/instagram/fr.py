@@ -250,7 +250,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Le meilleur site pour acheter des abonnés Instagram envoie des personnes"),
-            ("p", "La plupart des sites qui vendent des abonnés Instagram vendent des bots : des milliers en une heure pour quelques dollars. Si vous voulez acheter des abonnés Instagram en ligne sans abîmer votre compte, une seule chose compte : qui se cache derrière chaque nouvel abonné. Notre plateforme pour acheter des abonnés Instagram envoie de vraies personnes, et rien d'autre."),
+            ("p", "La plupart des sites qui vendent des abonnés Instagram vendent des bots : des milliers en une heure pour quelques dollars. Si vous voulez acheter des abonnés Instagram en ligne sans abîmer votre compte, regardez d'abord qui se cache derrière chaque nouvel abonné. Notre plateforme pour acheter des abonnés Instagram envoie de vraies personnes, et rien d'autre."),
             ("h2", "Ce qu'apporte un mois de Starter Creator"),
             ("ul", [
                 "En général 1 000 à 4 000 nouveaux abonnés.",
@@ -270,7 +270,7 @@ DATA = {
         ],
         "faqs": [
             ("Que se passe-t-il si l’objectif de croissance mensuel n’est pas atteint ?", "Le rythme de croissance peut varier d’un mois à l’autre. Par exemple, si nous n’atteignons pas l’objectif de 1 000 nouveaux abonnés sur un mois, nous enregistrons la différence comme une croissance à compléter pour vous. Ce nombre n’est pas perdu : nous le rattrapons les mois suivants, en plus de la croissance de ces mois, sans frais supplémentaires."),
-            ("L'achat d'abonnés Instagram chez Sterr est-il sans risque ?", "Oui. Vous ne partagez jamais votre mot de passe, et chaque abonné est une vraie personne qui a choisi de vous suivre. Rien de ce que nous faisons ne crée les faux signaux qu'Instagram pénalise."),
+            ("L'achat d'abonnés Instagram chez Sterr est-il sans risque ?", "Les personnes qui vous suivent grâce à nous sont bien réelles : nous n'utilisons ni bots ni outils automatisés, et vous ne partagez jamais votre mot de passe. La façon dont un compte est traité, en revanche, dépend toujours d'Instagram."),
             ("Les abonnés sont-ils réels ?", "Oui, chacun est une vraie personne. C'est pour cela que la croissance s'étale sur le mois au lieu d'arriver en une minute."),
             ("Combien d'abonnés vais-je recevoir ?", "En général 1 000 à 4 000 par mois avec Starter Creator, 2 000 à 8 000 avec Rising Influencer et 4 000 à 16 000 avec Pro Influencer, avec 2 à 3 likes par nouvel abonné et environ un commentaire pour 10. De vraies personnes décident par elles-mêmes, donc chaque mois est un peu différent."),
             ("Avez-vous besoin de mon mot de passe ?", "Jamais. Il nous faut votre nom d'utilisateur, pas votre mot de passe Instagram. Gardez le compte public tant que le pack est actif."),
@@ -523,7 +523,7 @@ DATA = {
         ],
         "faqs": [
             ("Comment gagner des abonnés Instagram ?", "Publier régulièrement, garder un profil clair et toucher de vraies personnes intéressées par votre sujet. Si vous ne voulez pas attendre, le pack Starter Creator apporte en général 1 000 à 4 000 vrais abonnés par mois, répartis sur 30 jours, jamais d'un coup."),
-            ("La livraison en drip feed est-elle sans risque ?", "Seulement si les abonnés sont réels. Un drip feed de bots, ce sont juste des dégâts plus lents."),
+            ("La livraison en drip feed est-elle sans risque ?", "Avec des bots, non : ce sont juste des dégâts plus lents. Avec de vraies personnes, une arrivée progressive est plus sûre qu'un pic soudain."),
             ("Pouvez-vous aller plus vite ?", "Non. Plus vite, ce seraient des bots."),
             ("Quand verrai-je les premiers nouveaux abonnés ?", "Généralement dans les premiers jours après le paiement."),
         ],
@@ -536,9 +536,9 @@ DATA = {
         "minutes": 5,
         "body": [
             ("h2", "Acheter des abonnés peut-il faire bannir votre compte Instagram ?"),
-            ("p", "Acheter des bots, oui. Les règles d'Instagram interdisent l'engagement factice, et les comptes qui y ont recours peuvent être limités, perdre de la portée ou, en cas de récidive, être désactivés. De vraies personnes qui vous suivent, c'est simplement de la croissance, et rien d'automatisé ne touche à votre compte. Voilà l'idée pour grandir sans se faire bannir : des personnes, pas des scripts."),
+            ("p", "Acheter des bots, oui. Les règles d'Instagram interdisent l'engagement factice, et les comptes qui y ont recours peuvent être limités, perdre de la portée ou, en cas de récidive, être désactivés. Les abonnés que nous amenons sont de vraies personnes, et nous n'utilisons aucun bot ni aucun outil automatisé. Pour grandir sans se faire bannir, tout commence là : avec des personnes, pas avec des scripts. Cela dit, toute décision concernant un compte appartient à Instagram."),
             ("h2", "Est-ce légal ?"),
-            ("p", "Dans la plupart des pays, acheter des abonnés n'est pas illégal, mais les bots enfreignent les conditions d'Instagram et peuvent tromper vos clients. De vrais abonnés, non."),
+            ("p", "Dans la plupart des pays, acheter des abonnés n'est pas illégal, mais les bots enfreignent les conditions d'Instagram et peuvent tromper vos clients. Nous vous amenons de vraies personnes, pas de faux comptes. Si vous faites de la publicité avec vos chiffres, vérifiez aussi les règles de votre pays."),
             ("h2", "Avantages et inconvénients"),
             ("ul", [
                 "Avantage : un public plus large met les nouveaux visiteurs en confiance plus vite.",
@@ -556,7 +556,7 @@ DATA = {
         "faqs": [
             ("Acheter des abonnés, est-ce que ça aide ?", "Les vrais peuvent aider : ils rendent votre compte crédible, et certains aiment et commentent vos publications. Les bots ne changent qu'un chiffre, et vous coûtent de la portée."),
             ("Puis-je acheter des abonnés pour un compte privé ?", "Passez le compte en public tant que le pack est actif. De vraies personnes ne peuvent pas suivre un compte privé sans votre accord."),
-            ("Les gens vont-ils s'en rendre compte ?", "De vrais abonnés qui arrivent progressivement ressemblent à ce qu'ils sont : une vraie croissance."),
+            ("Les gens vont-ils s'en rendre compte ?", "Ce qu'on remarque, c'est un chiffre qui bondit en une nuit et des profils vides. De vrais abonnés ne laissent pas ce genre de traces : ils arrivent peu à peu, certains aiment et commentent, et il y a une personne derrière chaque profil."),
         ],
     },
     "legit": {
@@ -579,10 +579,10 @@ DATA = {
             ("p", "Les paiements sont traités par Stripe, qui gère la carte, Apple Pay et Google Pay. Nous ne voyons jamais vos coordonnées bancaires complètes. Vous pouvez résilier votre pack mensuel à tout moment depuis votre compte."),
             ("h2", "À propos des avis"),
             ("p", "Nous ne publions ni faux avis ni fausses notes. Posez-nous toutes vos questions sur WhatsApp avant de commencer, puis jugez le premier mois sur les chiffres de votre compte."),
-            ("callout", "Sûr, de confiance, réel : essayez un mois et jugez par vous-même."),
+            ("callout", "De vraies personnes, aucun bot : essayez un mois et jugez par vous-même."),
         ],
         "faqs": [
-            ("Sterr est-il sûr ?", "Oui. Pas de mot de passe, pas de bots, et des paiements via Stripe."),
+            ("Sterr est-il sûr ?", "Vous ne nous donnez jamais votre mot de passe, nous n'utilisons pas de bots et c'est Stripe qui gère le paiement."),
             ("Quel est le meilleur site pour acheter des abonnés ?", "Celui qui envoie de vraies personnes et qui est honnête sur la vitesse d'une vraie croissance. Appliquez la liste ci-dessus à n'importe quel site, y compris le nôtre."),
             ("Puis-je parler à quelqu'un avant de commander ?", "Oui, écrivez-nous sur WhatsApp."),
         ],
@@ -631,7 +631,7 @@ DATA = {
             ]),
             ("p", "Vous cherchez 5, 10, 25 ou 500 likes ? Nous ne vendons pas de packs en petite quantité : chaque pack vous amène de vraies personnes tout au long du mois, et nous leur demandons d'aimer votre dernière publication."),
             ("h2", "Vraies personnes, vrais comptes, likes authentiques"),
-            ("p", "Acheter de vrais likes Instagram qui engagent : des likes authentiques et organiques, venant de vrais comptes qui ont l'air vrais parce qu'ils le sont. De qualité, cela veut dire une personne qui a vu votre publication et appuyé sur j'aime, pas un script. Les vrais likes Instagram laissés par de vraies personnes sont réalistes en nombre comme en rythme : ils n'ont jamais l'air achetés, et les comptes qui ont l'air vrais le sont vraiment."),
+            ("p", "Acheter de vrais likes Instagram qui engagent : des likes authentiques et organiques, venant de vrais comptes qui ont l'air vrais parce qu'ils le sont. De qualité, cela veut dire une personne qui a vu votre publication et appuyé sur j'aime, pas un script. Les vrais likes Instagram laissés par de vraies personnes sont réalistes en nombre comme en rythme : ils arrivent un par un, pas tous dans la même minute, et les comptes qui ont l'air vrais le sont vraiment."),
             ("h2", "Likes sur les vidéos, likes sur les publications, stories à la une"),
             ("p", "Nous demandons aux visiteurs d'aimer votre dernière publication : si c'est un Reel, c'est lui qui reçoit le like. Pour le reste, likes sur les publications plus anciennes ou coup d'œil à vos stories à la une, ce sont eux qui décident."),
             ("h2", "Ciblage par pays"),
@@ -677,7 +677,7 @@ DATA = {
         "h1": ("Des likes Instagram au fil du temps. ", "Lents, et c'est voulu."),
         "lede": "Nous ne sommes pas instantanés, et c'est tout l'intérêt. Des likes Instagram avec livraison progressive : de vraies personnes aiment vos publications jour après jour, sur 30 jours.",
         "body": [
-            ("h2", "Pourquoi la livraison lente est la livraison sûre"),
+            ("h2", "Pourquoi la livraison lente est plus sûre"),
             ("p", "Une publication qui passe de 40 à 4 000 likes en dix minutes n'a pas l'air populaire : elle a l'air achetée. Instagram sait comment de vraies publications gagnent des likes : quelques-uns au début, puis davantage à mesure que les gens les découvrent. Des likes lents venant de vraies personnes suivent exactement cette courbe."),
             ("h2", "Des likes au fil du temps, chaque jour"),
             ("ul", [
@@ -686,7 +686,7 @@ DATA = {
                 "Jour 30 : en général 2 000 à 12 000 likes avec Starter Creator, plus avec les packs plus grands.",
             ]),
             ("h2", "Sans chute"),
-            ("p", "Les likes de bots disparaissent quand Instagram supprime les faux comptes. Les likes de vraies personnes ne chutent pas par vagues, parce qu'il n'y a rien à supprimer."),
+            ("p", "Les likes de bots disparaissent quand Instagram supprime les faux comptes. Les likes de vraies personnes ne chutent pas par vagues, parce que derrière chaque like, il y a une personne avec son propre compte."),
             ("callout", "Choisissez des likes progressifs et réels : commencez avec n'importe quel pack influenceur."),
         ],
         "faqs": [
@@ -860,7 +860,7 @@ DATA = {
             ("h2", "Commentaires instantanés et abonnés instantanés"),
             ("p", "Les commentaires Instagram instantanés arrivent sous forme de phrases courtes et génériques. Les abonnés Instagram instantanés ne regardent pas, n'aiment pas, n'achètent pas. Les deux gonflent les chiffres et affaiblissent le compte."),
             ("h2", "Une croissance progressive de vraies personnes"),
-            ("p", "Nous sommes une agence, pas un service instantané. Nos packs amènent de vraies personnes chaque jour, sur 30 jours : nous leur demandons de vous suivre, d'aimer et de commenter, et chacune décide librement. C'est moins vite que l'instantané, et c'est exactement pour cela que c'est sûr."),
+            ("p", "Nous sommes une agence, pas un service instantané. Nos packs amènent de vraies personnes chaque jour, sur 30 jours : nous leur demandons de vous suivre, d'aimer et de commenter, et chacune décide librement. C'est plus lent que l'instantané, et c'est aussi la plus sûre des deux options."),
             ("callout", "Choisissez une croissance progressive et réelle : Starter Creator, Rising Influencer ou Pro Influencer."),
         ],
         "faqs": [
@@ -940,7 +940,7 @@ DATA = {
             ("callout", "Les vrais likes fonctionnent encore en 2026 : choisissez un pack."),
         ],
         "faqs": [
-            ("Est-ce contraire aux règles d'Instagram ?", "L'engagement factice, oui. De vraies personnes qui choisissent de vous suivre et d'aimer vos publications, c'est simplement de la croissance."),
+            ("Est-ce contraire aux règles d'Instagram ?", "L'engagement factice, oui, et Instagram le supprime. Nous n'utilisons pas de bots : de vraies personnes voient votre profil et décident. L'appréciation de chaque cas revient à Instagram."),
             ("Les likes achetés marcheront-ils encore l'an prochain ?", "Les likes de bots perdent de la valeur chaque année. Les vrais, non."),
         ],
     },
@@ -956,7 +956,7 @@ DATA = {
             ("h2", "Vitesse : aucun chiffre officiel"),
             ("p", "Instagram ne publie pas de limite de commentaires par jour. Commenter très vite, ou publier le même texte encore et encore, peut vous valoir une action bloquée pendant un moment. C'est aussi comme cela qu'Instagram repère les bots à commentaires."),
             ("h2", "Ce que cela signifie pour les commentaires achetés"),
-            ("p", "Les commentaires de bots se heurtent sans cesse à ces limites et à ces schémas, c'est pourquoi ils sont supprimés. Les vrais commentaires, écrits un par un par de vraies personnes, non."),
+            ("p", "Les commentaires de bots se heurtent sans cesse à ces limites et à ces schémas, c'est pourquoi ils sont supprimés. Les vrais commentaires, écrits un par un par de vraies personnes, ne suivent pas ce schéma."),
             ("callout", "Vous voulez de vrais commentaires sous vos publications ? Choisissez un pack."),
         ],
         "faqs": [

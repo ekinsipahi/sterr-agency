@@ -246,7 +246,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Det beste stedet å kjøpe Instagram-følgere sender mennesker"),
-            ("p", "De fleste sider som selger Instagram-følgere, selger bots: tusenvis på en time for noen få dollar. Vil du kjøpe Instagram-følgere på nett uten å skade kontoen din, er det bare én ting som teller: hvem som står bak hver følger. Vår plattform for å kjøpe Instagram-følgere sender ekte mennesker, og ingenting annet."),
+            ("p", "De fleste sider som selger Instagram-følgere, selger bots: tusenvis på en time for noen få dollar. Vil du kjøpe Instagram-følgere på nett uten å skade kontoen din, er det viktigste hvem som står bak hver følger. Vår plattform for å kjøpe Instagram-følgere sender ekte mennesker, og ingenting annet."),
             ("h2", "Dette gir én måned med Starter Creator"),
             ("ul", [
                 "Vanligvis 1000–4000 nye følgere.",
@@ -266,7 +266,7 @@ DATA = {
         ],
         "faqs": [
             ("Hva skjer hvis månedens vekstmål ikke nås?", "Veksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1 000 nye følgere i en måned, registrerer vi forskjellen som vekst vi skal ta igjen for deg. Antallet går ikke tapt: vi tar det igjen i de neste månedene, i tillegg til veksten i disse månedene, uten ekstra kostnad."),
-            ("Er det trygt å bestille Instagram-følgere fra Sterr?", "Ja. Du deler aldri passordet ditt, og hver følger er et ekte menneske som har valgt å følge deg. Ingenting vi gjør, skaper de falske signalene Instagram straffer."),
+            ("Er det trygt å bestille Instagram-følgere fra Sterr?", "De nye følgerne dine er ekte mennesker, vi bruker verken bots eller automatiske verktøy, og du deler aldri passordet ditt. Hvordan Instagram behandler en konto, bestemmer Instagram alltid selv."),
             ("Er følgerne ekte?", "Ja, hver eneste en er et ekte menneske. Derfor er veksten fordelt over måneden i stedet for å komme på ett minutt."),
             ("Hvor mange følgere får jeg?", "Vanligvis 1000–4000 i måneden med Starter Creator, 2000–8000 med Rising Influencer og 4000–16 000 med Pro Influencer, med 2–3 likes per ny følger og omtrent én kommentar per 10. Ekte mennesker bestemmer selv, så hver måned blir litt forskjellig."),
             ("Trenger dere passordet mitt?", "Aldri. Vi trenger brukernavnet ditt, men passordet til Instagram-kontoen din beholder du for deg selv. Hold kontoen offentlig mens pakken løper."),
@@ -518,22 +518,22 @@ DATA = {
             ("callout", "Vil du ha vekst som er ekte? Velg pakken din og se den bygge seg opp dag for dag."),
         ],
         "faqs": [
-            ("Er drip feed-levering trygt?", "Bare hvis følgerne er ekte. Drip feed med bots er bare langsommere skade."),
+            ("Er drip feed-levering trygt?", "Ikke med bots: det er bare langsommere skade. Med ekte mennesker er en gradvis økning tryggere enn et plutselig hopp."),
             ("Kan dere levere raskere?", "Nei. Raskere ville betydd bots."),
             ("Når ser jeg de første nye følgerne?", "Som regel i løpet av de første dagene etter betaling."),
         ],
     },
     "guide_buy": {
         "title": "Kan man kjøpe Instagram-følgere? Risiko, utestengelse og ekte valg",
-        "description": "Kan man kjøpe Instagram-følgere, er det lovlig, kan du bli utestengt, er det verdt det? Ærlige fordeler og ulemper, og hvordan du får ekte følgere trygt.",
+        "description": "Kan man kjøpe Instagram-følgere, er det lovlig, kan du bli utestengt, er det verdt det? Ærlige fordeler og ulemper, og hvordan du får ekte følgere uten bots.",
         "h1": ("Kan man kjøpe Instagram-følgere? ", "Et ærlig svar."),
         "lede": "Ja, det kan du. Om du bør, avhenger helt av hvem følgerne er. Her er risikoene, fordelene og ulempene, og hva du bør se etter.",
         "minutes": 5,
         "body": [
             ("h2", "Kan du bli utestengt for å kjøpe Instagram-følgere?"),
-            ("p", "Kjøper du bots, kan det skje. Instagrams regler forbyr falskt engasjement, og kontoer som bruker det, kan bli begrenset, miste rekkevidde eller ved gjentatte tilfeller bli deaktivert. Vil du vokse uten å bli utestengt, bør du holde deg unna bots. At ekte mennesker følger deg, er rett og slett vekst, og ingen automatiske verktøy rører kontoen din."),
+            ("p", "Kjøper du bots, kan det skje. Instagrams regler forbyr falskt engasjement, og kontoer som bruker det, kan bli begrenset, miste rekkevidde eller ved gjentatte tilfeller bli deaktivert. Vil du vokse uten å bli utestengt, bør du holde deg unna bots. Hos oss er følgerne ekte mennesker, og vi bruker ingen bots eller automatiske verktøy. Avgjørelsen om en konto er likevel alltid Instagrams egen."),
             ("h2", "Er det lovlig?"),
-            ("p", "I de fleste land er det ikke ulovlig å kjøpe følgere, men bots bryter Instagrams vilkår og kan villede kundene dine. Ekte følgere gjør ikke det."),
+            ("p", "I de fleste land er det ikke ulovlig å kjøpe følgere, men bots bryter Instagrams vilkår og kan villede kundene dine. Følgerne du får gjennom oss, er ekte mennesker, ikke falske kontoer. Bruker du tallene dine i markedsføring, bør du også sjekke reglene i ditt eget land."),
             ("h2", "Fordeler og ulemper"),
             ("ul", [
                 "Fordel: et større publikum gjør at nye besøkende stoler på deg raskere.",
@@ -551,7 +551,7 @@ DATA = {
         "faqs": [
             ("Hjelper det å kjøpe følgere?", "Ekte følgere kan hjelpe: de får kontoen din til å virke troverdig, og noen av dem liker og kommenterer. Bots endrer bare et tall, og koster deg rekkevidde."),
             ("Kan jeg kjøpe følgere til en privat konto?", "Gjør kontoen offentlig mens pakken løper. Ekte mennesker kan ikke følge en privat konto uten at du godkjenner dem."),
-            ("Vil folk merke det?", "Ekte følgere som kommer gradvis, ser ut som det de er: ekte vekst."),
+            ("Vil folk merke det?", "Det folk legger merke til, er et følgertall som skyter i været over natten, og følgere uten bilder og innlegg. Ekte følgere etterlater seg ikke slike spor: de kommer litt etter litt, noen liker og kommenterer, og det er et menneske bak hver profil."),
         ],
     },
     "legit": {
@@ -574,10 +574,10 @@ DATA = {
             ("p", "Betalinger behandles av Stripe, som håndterer kort, Apple Pay og Google Pay. Vi ser aldri de fullstendige kortopplysningene dine. Du kan si opp den månedlige pakken din når du vil fra kontoen din."),
             ("h2", "Om anmeldelser"),
             ("p", "Vi publiserer ikke oppdiktede anmeldelser eller vurderinger. Spør oss om hva som helst på WhatsApp før du starter, og døm deretter den første måneden ut fra tallene på kontoen din."),
-            ("callout", "Trygt, pålitelig, ekte: start én måned og døm selv."),
+            ("callout", "Ekte mennesker, ingen bots: start med én måned og døm selv."),
         ],
         "faqs": [
-            ("Er Sterr trygt å bruke?", "Ja. Uten passord, ingen bots, og betalinger via Stripe."),
+            ("Er Sterr trygt å bruke?", "Du gir oss aldri passordet ditt, vi bruker ingen bots, og Stripe tar seg av betalingen."),
             ("Hva er den beste siden for å kjøpe følgere?", "Den som sender ekte mennesker og er ærlig om hvor raskt ekte vekst går. Bruk sjekklisten over på alle sider, også vår."),
             ("Kan jeg snakke med noen før jeg bestiller?", "Ja, skriv til oss på WhatsApp."),
         ],
@@ -626,7 +626,7 @@ DATA = {
             ]),
             ("p", "Leter du etter 5, 10, 25 eller 500 likes? Vi selger ikke pakker med et lite antall: hver pakke bringer ekte mennesker hele måneden, og vi ber dem om å like det nyeste innlegget ditt. Prisen er den samme månedsprisen, uansett hvor mange innlegg du har."),
             ("h2", "Ekte mennesker, ekte kontoer, ekte likes"),
-            ("p", "Kjøpe ekte Instagram-likes som engasjerer: organiske likes fra ekte kontoer som ser ekte ut fordi de er det. Høy kvalitet betyr et menneske som så innlegget ditt og trykket like, ikke et skript. Ekte Instagram-likes er realistiske i antall og i rytme, så de ser aldri kjøpte ut."),
+            ("p", "Kjøpe ekte Instagram-likes som engasjerer: organiske likes fra ekte kontoer som ser ekte ut fordi de er det. Høy kvalitet betyr et menneske som så innlegget ditt og trykket like, ikke et skript. Ekte Instagram-likes er realistiske i antall og i rytme: de kommer én etter én, ikke alle i samme minutt."),
             ("h2", "Likes på video, likes på innlegg, høydepunkter"),
             ("p", "Vi ber de besøkende om å like det nyeste innlegget ditt. Er det en Reel, er det den som får likes. Hva de ellers liker når de ser seg rundt på profilen din, bestemmer de selv: andre Reels, eldre innlegg eller høydepunktene dine."),
             ("h2", "Målretting per land"),
@@ -672,7 +672,7 @@ DATA = {
         "h1": ("Instagram-likes over tid. ", "Sakte med vilje."),
         "lede": "Vi er ikke umiddelbare, og det er hele poenget. Kjøp Instagram-likes med gradvis levering: ekte mennesker som liker innleggene dine dag for dag, fordelt over 30 dager.",
         "body": [
-            ("h2", "Hvorfor langsom levering er den trygge leveringen"),
+            ("h2", "Hvorfor langsom levering er tryggere"),
             ("p", "Et innlegg som hopper fra 40 til 4000 likes på ti minutter, ser ikke populært ut; det ser kjøpt ut. Instagram vet hvordan ekte innlegg samler likes: noen få først, flere etter hvert som folk oppdager dem. Likes som kommer sakte fra ekte mennesker, følger nøyaktig den kurven."),
             ("h2", "Likes over tid, hver dag"),
             ("ul", [
@@ -681,7 +681,7 @@ DATA = {
                 "Dag 30: vanligvis 2000–12 000 likes med Starter Creator, flere med større pakker.",
             ]),
             ("h2", "No drop"),
-            ("p", "Bot-likes forsvinner når Instagram fjerner falske kontoer. Likes fra ekte mennesker faller ikke fra i bølger, fordi det ikke finnes noe å fjerne."),
+            ("p", "Bot-likes forsvinner når Instagram fjerner falske kontoer. Likes fra ekte mennesker faller ikke fra i bølger, fordi det står et menneske med egen konto bak hver like."),
             ("callout", "Velg gradvise, ekte likes: start med hvilken som helst influencerpakke."),
         ],
         "faqs": [
@@ -855,7 +855,7 @@ DATA = {
             ("h2", "Umiddelbare kommentarer og umiddelbare følgere"),
             ("p", "Velger du å kjøpe Instagram-kommentarer umiddelbart, kommer de som korte, generiske fraser. Velger du å kjøpe Instagram-følgere umiddelbart, ser de ikke, liker ikke og kjøper ikke. Begge deler gjør tallene større og kontoen svakere."),
             ("h2", "Gradvis vekst fra ekte mennesker"),
-            ("p", "Vi er et byrå, ikke en lyntjeneste. Pakkene våre gir ekte mennesker hver dag, fordelt over 30 dager. Vi ber dem om å følge deg, like og kommentere, og så bestemmer hver og en selv. Det går saktere enn raskt, og det er nettopp derfor det er trygt."),
+            ("p", "Vi er et byrå, ikke en lyntjeneste. Pakkene våre gir ekte mennesker hver dag, fordelt over 30 dager. Vi ber dem om å følge deg, like og kommentere, og så bestemmer hver og en selv. Det går saktere enn hos en lyntjeneste, men det er den tryggeste løsningen av de to."),
             ("callout", "Velg gradvis, ekte vekst: Starter Creator, Rising Influencer eller Pro Influencer."),
         ],
         "faqs": [
@@ -935,7 +935,7 @@ DATA = {
             ("callout", "Ekte likes virker fortsatt i 2026: velg en pakke."),
         ],
         "faqs": [
-            ("Er det mot Instagrams regler?", "Falskt engasjement er det. Ekte mennesker som velger å følge og like deg, er rett og slett vekst."),
+            ("Er det mot Instagrams regler?", "Falskt engasjement er mot reglene, og Instagram fjerner det. Vi bruker ikke bots: ekte mennesker ser profilen din og bestemmer selv. Hvordan Instagram vurderer det enkelte tilfellet, er opp til Instagram."),
             ("Vil kjøpte likes fortsatt virke neste år?", "Bot-likes fortsetter å miste verdi. Ekte likes gjør ikke det."),
         ],
     },
@@ -951,7 +951,7 @@ DATA = {
             ("h2", "Tempo: ikke noe offentlig tall"),
             ("p", "Instagram publiserer ingen daglig kommentargrense. Kommenterer du veldig raskt, eller poster den samme teksten om og om igjen, kan du få action blocked en stund. Det er også slik Instagram avslører kommentarbots."),
             ("h2", "Hva dette betyr for kjøpte kommentarer"),
-            ("p", "Bot-kommentarer treffer disse grensene og mønstrene hele tiden, og derfor blir de fjernet. Ekte kommentarer, skrevet én etter én av ekte mennesker, gjør ikke det."),
+            ("p", "Bot-kommentarer treffer disse grensene og mønstrene hele tiden, og derfor blir de fjernet. Ekte kommentarer, skrevet én etter én av ekte mennesker, følger ikke det mønsteret."),
             ("callout", "Vil du ha ekte kommentarer under innleggene dine? Velg en pakke."),
         ],
         "faqs": [

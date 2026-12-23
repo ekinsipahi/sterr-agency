@@ -176,7 +176,7 @@ DATA = {
         ],
         "body": [
             ("h2", "En iyi takipçi satın alma sitesi insan gönderir"),
-            ("p", "Instagram takipçi satan sitelerin çoğu bot satar: birkaç dolara bir saatte binlerce takipçi. Hesabınıza zarar vermeden online Instagram takipçi satın almak istiyorsanız önemli olan tek bir şey var: her takibin arkasında kimin olduğu. Bir Instagram takipçi satın alma sitesi olarak biz yalnızca gerçek insanlar gönderiyoruz; başka hiçbir şey değil."),
+            ("p", "Instagram takipçi satan sitelerin çoğu bot satar: birkaç dolara bir saatte binlerce takipçi. Hesabınıza zarar vermeden online Instagram takipçi satın almak istiyorsanız önce şuna bakın: her takibin arkasında kim var? Bir Instagram takipçi satın alma sitesi olarak biz yalnızca gerçek insanlar gönderiyoruz; başka hiçbir şey değil."),
             ("h2", "Starter Creator ile bir ayda neler gelir?"),
             ("ul", [
                 "Genellikle 1.000–4.000 yeni takipçi.",
@@ -217,7 +217,7 @@ DATA = {
         ],
         "faqs": [
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
-            ("Sterr'den Instagram takipçi satın almak güvenli mi?", "Evet. Şifrenizi hiç paylaşmazsınız ve her takipçi sizi takip etmeyi kendisi seçen gerçek bir insandır. Yaptığımız hiçbir şey Instagram'ın cezalandırdığı sahte sinyalleri üretmez."),
+            ("Sterr'den Instagram takipçi satın almak güvenli mi?", "Sizi takip edenler gerçek insanlar; bot ve otomatik araç kullanmıyoruz, şifrenizi de istemiyoruz. Instagram'ın bir hesaba nasıl davranacağı ise her zaman kendi kararıdır."),
             ("Takipçiler gerçek mi?", "Evet, her biri gerçek bir insan. Büyümenin bir dakikada değil, ay boyunca gelmesinin sebebi de bu."),
             ("Kaç takipçi kazanırım?", "Genellikle ayda Starter Creator ile 1.000–4.000, Rising Influencer ile 2.000–8.000, Pro Influencer ile 4.000–16.000; her yeni takipçi için 2–3 beğeni ve yaklaşık her 10 takipçiden bir yorum. Gerçek insanlar kendileri karar verir, bu yüzden her ay biraz farklıdır."),
             ("Şifremi istiyor musunuz?", "Asla. Hesabınızla ilgili tek istediğimiz kullanıcı adınız. Paket sürerken hesabınızı herkese açık tutun."),
@@ -471,27 +471,27 @@ DATA = {
         ],
         "faqs": [
             ("Instagram takipçi nasıl artırılır?", "Düzenli paylaşım, net bir profil ve konunuzla ilgilenen gerçek insanlara ulaşmak. Beklemek istemiyorsanız Starter Creator paketi tipik bir ayda 1.000–4.000 gerçek takipçi getirir; hepsi birden değil, 30 güne yayılarak."),
-            ("Drip feed teslimat güvenli mi?", "Sadece takipçiler gerçekse. Botların drip feed ile gelmesi, yalnızca daha yavaş bir zarardır."),
+            ("Drip feed teslimat güvenli mi?", "Botlarla değil: zarar yalnızca daha yavaş gelir. Gerçek insanlarda ise kademeli artış, ani bir sıçramadan daha güvenlidir."),
             ("Daha hızlı teslim edebilir misiniz?", "Hayır. Daha hızlısı bot demek olurdu."),
             ("İlk yeni takipçileri ne zaman görürüm?", "Genellikle ödemeden sonraki ilk günlerde."),
         ],
     },
     "guide_buy": {
         "title": "Instagram Takipçi Satın Alınır mı? Riskler, Ban ve Gerçekler",
-        "description": "Instagram takipçi satın alınır mı, yasal mı, ban yer misiniz, değer mi? Dürüst artılar ve eksiler; gerçek takipçiyi güvenle nasıl kazanacağınız.",
+        "description": "Instagram takipçi satın alınır mı, yasal mı, ban yer misiniz, değer mi? Dürüst artılar ve eksiler; gerçek takipçiyi bot olmadan nasıl kazanacağınız.",
         "h1": ("Instagram takipçi satın alınır mı? ", "Dürüst bir cevap."),
         "lede": "Evet, alınır. Almalı mısınız, tamamen o takipçilerin kim olduğuna bağlı. İşte riskler, artılar ve eksiler, ve nelere dikkat etmeniz gerektiği.",
         "minutes": 5,
         "body": [
             ("h2", "Takipçi satın almak güvenli mi, hesap ban yer mi?"),
-            ("p", "Bot satın alırsanız yiyebilirsiniz. Instagram otomatik hesaplardan gelen takip ve beğenileri siler; bunları kullanmaya devam eden hesap erişimini ya da bazı özelliklerini kaybedebilir. Hesabın kapatılması son adımdır ve tekrarlanan durumlarda gelir. Gerçek insanların sizi takip etmesi ise büyümedir; hesabınıza da hiçbir otomatik araç dokunmaz."),
+            ("p", "Bot satın alırsanız yiyebilirsiniz. Instagram otomatik hesaplardan gelen takip ve beğenileri siler; bunları kullanmaya devam eden hesap erişimini ya da bazı özelliklerini kaybedebilir. Hesabın kapatılması son adımdır ve tekrarlanan durumlarda gelir. Bizim getirdiğimiz takipçiler gerçek insanlardır; bot ve otomatik araç kullanmıyoruz. Bir hesapla ilgili son kararı yine Instagram verir."),
             ("h2", "Anında takipçi, beğeni ve izlenme güvenli mi?"),
             ("p", "Hayır. Anında teslimatın tek yolu otomatik hesaplardır, çünkü hiçbir gerçek topluluk dakikalar içinde binlerce kez beğenmez. Anında Instagram beğeni ya da anında izlenme sayıyı bir akşam büyütür. Sonraki haftalarda o hesaplar silinir, sayı düşer ve yeni gönderileriniz daha az kişiye gösterilir."),
-            ("p", "Daha önce aldıysanız her şey bitmiş değil. Almayı bırakın, düzenli paylaşmaya devam edin; gerçek insanlar geldikçe tablo zamanla düzelir. Kademeli büyüme hızlı değildir, güvenli olmasının sebebi de budur."),
+            ("p", "Daha önce aldıysanız her şey bitmiş değil. Almayı bırakın, düzenli paylaşmaya devam edin; gerçek insanlar geldikçe tablo zamanla düzelir. Kademeli büyüme hızlı değildir, ama anında teslimattan daha güvenli yol odur."),
             ("h2", "Yasal mı?"),
-            ("p", "Çoğu ülkede bunu yasaklayan bir kanun yok; botların çiğnediği şey Instagram'ın kullanım koşullarıdır. İş ticarete gelince değişir. ABD'de 2024'te çıkan bir kural, bir işletmeyi ya da içerik üreticisini olduğundan etkili göstermek için sahte takipçi almayı yasaklıyor; pek çok ülkede de bu yanıltıcı reklam sayılıyor. Gerçek takipçide böyle bir soru doğmaz, çünkü sahte olan bir şey yoktur."),
+            ("p", "Çoğu ülkede bunu yasaklayan bir kanun yok. Instagram'ın kullanım koşulları ayrı bir konudur; Instagram'ın karşı çıktığı şey sahte etkileşimdir. İş ticarete gelince değişir. ABD'de 2024'te çıkan bir kural, bir işletmeyi ya da içerik üreticisini olduğundan etkili göstermek için sahte takipçi almayı yasaklıyor; pek çok ülkede de bu yanıltıcı reklam sayılıyor. Bizim getirdiğimiz takipçiler sahte hesap değil, gerçek insanlardır. Rakamlarınızı reklamda kullanıyorsanız kendi ülkenizin kurallarına da bakın."),
             ("h2", "Takipçi satın aldığım belli olur mu?"),
-            ("p", "Belli eden şey sayı değil, düzendir: bir gecede sıçrayan takipçi, fotoğrafı ve gönderisi olmayan profiller, büyük bir kitlenin yanında birkaç beğeni. Gerçek insanlar azar azar gelir, beğenir ve yorum yapar. Diğer takipçilerinizden ayırt edilmezler, çünkü onlardan farkları yoktur."),
+            ("p", "Belli eden şey sayı değil, düzendir: bir gecede sıçrayan takipçi, fotoğrafı ve gönderisi olmayan profiller, büyük bir kitlenin yanında birkaç beğeni. Gerçek insanlar azar azar gelir, beğenir ve yorum yapar. Böyle bir iz bırakmazlar; her profilin arkasında bir insan vardır."),
             ("h2", "Fiyatı ne söyler, takipçiler düşer mi?"),
             ("p", "Fiyat, ne aldığınızı söyler. $5 karşılığında 10.000 takipçi bottur ve Instagram onları dalgalar halinde siler. Gerçek insanlar bizde aylık $79.99'dan başlar: genellikle 1.000–4.000 takipçi, beğeni ve yorumlarıyla birlikte. Onlar silinmez; her hesapta olduğu gibi zamanla birkaçı takipten çıkabilir."),
             ("h2", "Sterr güvenilir mi? Güvenilir takipçi sitesi nasıl anlaşılır?"),
@@ -541,10 +541,10 @@ DATA = {
             ("p", "Ödemeler, kart, Apple Pay ve Google Pay'i işleyen Stripe tarafından alınır. Kart bilgilerinizin tamamını asla görmeyiz. Aylık paketinizi hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
             ("h2", "Yorumlar hakkında"),
             ("p", "Uydurma yorum ya da puan yayınlamıyoruz. Başlamadan önce bize WhatsApp'tan her şeyi sorun; ardından ilk ayı hesabınızdaki rakamlara bakarak değerlendirin."),
-            ("callout", "Güvenli, güvenilir, gerçek: bir ay başlayın ve kararı kendiniz verin."),
+            ("callout", "Gerçek insanlar, sıfır bot: bir ayla başlayın ve kararı kendiniz verin."),
         ],
         "faqs": [
-            ("Sterr'i kullanmak güvenli mi?", "Evet. Şifre yok, bot yok, ödemeler Stripe üzerinden."),
+            ("Sterr'i kullanmak güvenli mi?", "Şifrenizi bize hiç vermezsiniz, bot kullanmıyoruz, ödemeyi de Stripe alır."),
             ("Takipçi satın almak için en iyi site hangisi?", "Gerçek insan gönderen ve gerçek büyümenin ne kadar hızlı olduğu konusunda dürüst olan. Yukarıdaki kontrol listesini, bizimki dahil her sitede uygulayın."),
             ("Başlamadan önce biriyle konuşabilir miyim?", "Evet, bize WhatsApp'tan yazın."),
         ],
@@ -628,7 +628,7 @@ DATA = {
             ("Premium beğeni var mı?", "Premium sözünün önemli olan tek bir anlamı var: beğeninin arkasında gerçek bir insan olması. Getirdiğimiz her beğeni böyledir. Daha fazlasını isteyenler için Pro Influencer'da öncelikli yerleşim de var."),
             ("Instagram beğeni satın almak için en iyi site hangisi?", "Gerçek insan gönderen, şifrenizi asla istemeyen ve dakikalar içinde binlerce beğeni vaat etmeyen site."),
             ("Gizli hesap için Instagram beğeni satın alabilir miyim?", "Hayır. Gizli bir hesabın gönderilerini yalnızca onayladığınız takipçiler görür; yeni insanlar onları ne görebilir ne beğenebilir. Paket sürerken hesabınızı herkese açın."),
-            ("Beğeni satın almak Instagram kurallarına aykırı mı?", "Sahte etkileşim aykırıdır ve Instagram onu siler: beğeniler kaybolur, hesap erişim kaybedebilir. Bizde beğeniler botlardan değil, gerçek insanlardan gelir."),
+            ("Beğeni satın almak Instagram kurallarına aykırı mı?", "Instagram sahte saydığı etkileşimi siler: beğeniler kaybolur, hesap erişim kaybedebilir. Bizde beğeniler gerçek insanlardan gelir, bot kullanmıyoruz. Kuralları Instagram koyar, her durumda kararı da o verir."),
             ("Bir gönderide kaç beğeni olmalı?", "Başka hesaplarla değil, kendi takipçi sayınızla karşılaştırın. Çoğu hesapta takipçilerin yüzde birkaçının beğenmesi normaldir. Yorum ve kaydetme olmadan çok daha yüksek bir sayı, satın alınmış görünür."),
         ],
     },
@@ -663,7 +663,7 @@ DATA = {
         "h1": ("Zamanla gelen Instagram beğeni. ", "Bilerek yavaş."),
         "lede": "Anında değiliz, mesele de bu. Kademeli teslimatlı Instagram beğeni satın alın: gönderilerinizi gün gün beğenen, 30 güne yayılan gerçek insanlar.",
         "body": [
-            ("h2", "Yavaş teslimat neden güvenli teslimattır?"),
+            ("h2", "Yavaş teslimat neden daha güvenli teslimattır?"),
             ("p", "On dakikada 40'tan 4.000 beğeniye fırlayan bir gönderi popüler görünmez; satın alınmış görünür. Instagram gerçek gönderilerin nasıl beğeni topladığını bilir: önce birkaç tane, insanlar keşfettikçe daha fazla. Gerçek insanlardan gelen yavaş beğeniler tam olarak bu eğriyi izler."),
             ("h2", "Zamanla, her gün beğeni"),
             ("ul", [
@@ -672,7 +672,7 @@ DATA = {
                 "30. gün: Starter Creator ile genellikle 2.000–12.000 beğeni, büyük paketlerle daha fazla.",
             ]),
             ("h2", "Düşmeyen beğeni"),
-            ("p", "Bot beğenileri, Instagram sahte hesapları sildiğinde kaybolur. Gerçek insanlardan gelen beğeniler dalgalar halinde düşmez, çünkü silinecek bir şey yoktur. Kademeli teslimat ancak böyle anlam taşır."),
+            ("p", "Bot beğenileri, Instagram sahte hesapları sildiğinde kaybolur. Gerçek insanlardan gelen beğeniler dalgalar halinde düşmez, çünkü her birinin arkasında kendi hesabı olan bir insan vardır. Kademeli teslimat ancak böyle anlam taşır."),
             ("callout", "Kademeli, gerçek beğeniyi seçin: herhangi bir influencer paketiyle başlayın."),
         ],
         "faqs": [
@@ -871,7 +871,7 @@ DATA = {
             ("h2", "Anında yorum ve anında takipçi"),
             ("p", "Anında Instagram yorum satın alırsanız kısa, kalıp cümleler gelir. Anında Instagram takipçi satın alırsanız izlemezler, beğenmezler, satın almazlar. İkisi de rakamları büyütür, hesabı zayıflatır. Anında Instagram beğeni satın al teklifleri de aynı şekilde çalışır."),
             ("h2", "Gerçek insanlardan kademeli büyüme"),
-            ("p", "Biz bir ajansız, anında teslimat yapan bir site değil. Paketlerimiz her gün gerçek insanlar getirir, 30 güne yayılır: onlardan takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz, kararı kendileri veriyor. Hızlıdan yavaştır; güvenli olmasının sebebi de tam olarak bu."),
+            ("p", "Biz bir ajansız, anında teslimat yapan bir site değil. Paketlerimiz her gün gerçek insanlar getirir, 30 güne yayılır: onlardan takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz, kararı kendileri veriyor. Anında teslimattan yavaştır, ama ikisinden daha güvenli olanı budur."),
             ("callout", "Kademeli, gerçek büyümeyi seçin: Starter Creator, Rising Influencer ya da Pro Influencer."),
         ],
         "faqs": [
@@ -902,7 +902,7 @@ DATA = {
             ("h2", "2026'da Instagram beğeni hâlâ satın alınır mı?"),
             ("p", "Alınır, ama bot beğenileri her yıl daha az işe yarıyor. Instagram insanların bir gönderide ne kadar kaldığına, onu kaydedip kaydetmediğine ya da bir arkadaşına gönderip göndermediğine bakar. Binlerce beğenisi olup bunların hiçbiri olmayan bir gönderi ona tuhaf gelir ve daha az kişiye ulaşır. Gerçekten bakan insanların beğenisi hâlâ işe yarar, çünkü diğer sinyaller de ancak onlardan gelebilir."),
             ("h2", "Instagram kurallarına aykırı mı?"),
-            ("p", "Sahte etkileşim aykırıdır ve Instagram onu siler: beğeniler kaybolur, hesap erişim kaybedebilir. Bizde beğeniler botlardan değil, gerçek insanlardan gelir."),
+            ("p", "Instagram, sahte olduğuna karar verdiği etkileşimi siler; beğeniler kaybolur, hesap erişim kaybedebilir. Bizim getirdiğimiz beğenilerin arkasında bot değil, insan vardır. Yine de kurallar Instagram'ındır, karar da onun."),
             ("callout", "Paketlerimiz her kontrolden geçer: gerçek insanlar, 30 güne yayılır, şifre yok."),
         ],
         "faqs": [
@@ -966,7 +966,7 @@ DATA = {
             ("callout", "Gerçek beğeniler 2026'da hâlâ işe yarar: bir paket seçin."),
         ],
         "faqs": [
-            ("Instagram kurallarına aykırı mı?", "Sahte etkileşim aykırıdır. Gerçek insanların sizi takip etmeyi ve beğenmeyi seçmesi ise sadece büyümedir."),
+            ("Instagram kurallarına aykırı mı?", "Sahte etkileşim aykırıdır, Instagram da onu siler. Biz bot kullanmıyoruz: gerçek insanlar profilinizi görür ve kararını verir. Tek tek durumları nasıl değerlendireceği Instagram'a kalmıştır."),
             ("Satın alınan beğeniler gelecek yıl da işe yarar mı?", "Bot beğenileri değer kaybetmeye devam ediyor. Gerçek olanlar etmiyor."),
         ],
     },
@@ -982,7 +982,7 @@ DATA = {
             ("h2", "Hız: açıklanmış bir sayı yok"),
             ("p", "Instagram günlük bir yorum limiti açıklamaz. Çok hızlı yorum yapmak ya da aynı metni tekrar tekrar göndermek bir süreliğine işlem engeli almanıza yol açabilir. Instagram yorum botlarını da böyle fark eder."),
             ("h2", "Satın alınan yorumlar için bu ne demek?"),
-            ("p", "Bot yorumları bu limitlere ve kalıplara sürekli takılır; silinmelerinin sebebi de bu. Gerçek insanların tek tek yazdığı gerçek yorumlar takılmaz."),
+            ("p", "Bot yorumları bu limitlere ve kalıplara sürekli takılır; silinmelerinin sebebi de bu. Gerçek insanların tek tek yazdığı gerçek yorumlarda bu kalıp görülmez."),
             ("callout", "Gönderilerinizin altında gerçek yorumlar mı istiyorsunuz? Bir paket seçin."),
         ],
         "faqs": [
