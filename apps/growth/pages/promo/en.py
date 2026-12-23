@@ -26,12 +26,10 @@ DATA = {
             ("It renews by itself", "Every month", "If you don't cancel, the next month starts automatically. Every delivery is logged, so a month that has started isn't refunded."),
         ),
         "who_title": ("Who's behind ", "this page."),
-        "who_text": "Sterr Agency is a growth agency run by Sterr Technologies OÜ, a company registered in Estonia. This page and the packages on it are published by the company itself.",
+        "who_text": "Sterr Agency is a growth agency run by a company registered in Estonia; the company details are linked at the bottom of every page. This page and the packages on it are published by the agency itself.",
         "who_rows": (
-            ("Publisher", "Sterr Technologies OÜ"),
+            ("Publisher", "Sterr Agency"),
             ("Founded", "2026"),
-            ("Registry", "Estonian Business Register · 17591465"),
-            ("Address", "Tornimäe tn 5, 10145 Tallinn, Estonia"),
             ("Payments", "Stripe, monthly subscription"),
         ),
         "trustpilot": "Read our reviews on Trustpilot",
@@ -79,7 +77,7 @@ DATA = {
             ("Does my account have to be public?", "Yes. A private account can't be followed or liked by people who don't know you yet, so the promotion can't work. Keep it public for the whole month."),
             ("How fast will I see results?", "The first people usually arrive in the first days, and the package is spread over 30 days. It's never thousands in minutes: that speed only comes from bots."),
             ("Can I cancel?", "Yes, any time in your account. Canceling stops the next payment; the month you've paid for runs to its end. Every delivery is logged, so a month that has started isn't refunded."),
-            ("What should I check on Instagram promotion sites?", "Who is behind the site (a company you can look up), whether they ask for your password (they shouldn't) and whether they promise thousands in minutes (that's bots). This page is published by Sterr Technologies OÜ, registry code 17591465."),
+            ("What should I check on Instagram promotion sites?", "Who is behind the site (a company you can look up), whether they ask for your password (they shouldn't) and whether they promise thousands in minutes (that's bots). This page is published by Sterr Agency; the company behind it is linked at the bottom of the page."),
         ),
     },
     "tiktok": {

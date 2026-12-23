@@ -26,12 +26,10 @@ DATA = {
             ("Verlängert sich von selbst", "Jeden Monat", "Wenn Sie nicht kündigen, beginnt der nächste Monat automatisch. Jede Auslieferung wird protokolliert, daher wird ein begonnener Monat nicht erstattet."),
         ),
         "who_title": ("Wer hinter ", "dieser Seite steht."),
-        "who_text": "Sterr Agency ist eine Wachstumsagentur der Sterr Technologies OÜ, einer in Estland eingetragenen Gesellschaft. Diese Seite und die Pakete darauf veröffentlicht das Unternehmen selbst.",
+        "who_text": "Sterr Agency ist eine Wachstumsagentur, hinter der eine in Estland eingetragene Gesellschaft steht; die Unternehmensangaben sind unten auf jeder Seite verlinkt. Diese Seite und die Pakete darauf veröffentlicht die Agentur selbst.",
         "who_rows": (
-            ("Herausgeber", "Sterr Technologies OÜ"),
+            ("Herausgeber", "Sterr Agency"),
             ("Gegründet", "2026"),
-            ("Register", "Estnisches Handelsregister · 17591465"),
-            ("Adresse", "Tornimäe tn 5, 10145 Tallinn, Estland"),
             ("Zahlung", "Stripe, monatliches Abo"),
         ),
         "trustpilot": "Unsere Bewertungen auf Trustpilot lesen",
@@ -78,7 +76,7 @@ DATA = {
             ("Muss mein Konto öffentlich sein?", "Ja. Einem privaten Konto können Menschen, die Sie noch nicht kennen, weder folgen noch etwas liken, also kann die Promotion nicht wirken. Lassen Sie es den ganzen Monat öffentlich."),
             ("Wann sehe ich Ergebnisse?", "Die ersten Menschen kommen meist in den ersten Tagen, das Paket verteilt sich auf 30 Tage. Tausende in Minuten gibt es nie: Dieses Tempo kommt nur von Bots."),
             ("Kann ich kündigen?", "Ja, jederzeit in Ihrem Konto. Die Kündigung stoppt die nächste Zahlung; der bezahlte Monat läuft bis zum Ende. Jede Auslieferung wird protokolliert, daher wird ein begonnener Monat nicht erstattet."),
-            ("Worauf sollte ich bei Anbietern achten?", "Wer hinter der Seite steht (ein Unternehmen, das Sie nachschlagen können), ob nach Ihrem Passwort gefragt wird (das sollte nie passieren) und ob Tausende in Minuten versprochen werden (das sind Bots). Diese Seite veröffentlicht die Sterr Technologies OÜ, Registernummer 17591465."),
+            ("Worauf sollte ich bei Anbietern achten?", "Wer hinter der Seite steht (ein Unternehmen, das Sie nachschlagen können), ob nach Ihrem Passwort gefragt wird (das sollte nie passieren) und ob Tausende in Minuten versprochen werden (das sind Bots). Diese Seite veröffentlicht Sterr Agency; die Angaben zum Unternehmen sind unten auf der Seite verlinkt."),
         ),
     },
     "tiktok": {

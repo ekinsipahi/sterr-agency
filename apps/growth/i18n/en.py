@@ -45,7 +45,7 @@ UI = {
     "plan_pro_extra": ["Our strongest promotion: the most people see your profile", "Priority placement and a direct WhatsApp line"],
     "plan_followers": "{followers} followers / month",
     "per_month": "/ month",
-    "popular": "Most popular",
+    "popular": "Recommended",
     "from_price": "from {price} / month",
     "estimate_note": "Typical monthly numbers, not a fixed count: every follower is a real person who chooses to follow, so every month is a little different.",
     # Order form
@@ -94,10 +94,10 @@ UI = {
     "instant_title": ("Instant doesn't mean quality. ", "It means bots."),
     "instant_text": "No real person follows an account seconds after a payment. When followers land instantly, they are bots. Our growth is spread across the month because every follower is a real person who saw your profile and chose to follow you.",
     "bots_title": ("The hidden penalty ", "for fake followers."),
-    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your audience that engages, and {platform} reads that as content nobody wants. It doesn't tell you: your posts just reach fewer people, quietly. Bot accounts also get deleted in waves, so the number drops, but the damage to your account's standing stays. Climbing back out can take months, sometimes years. Real people are the only followers that never cost you that.",
+    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your audience that engages, and {platform} reads that as content nobody wants. It doesn't tell you: your posts just reach fewer people, quietly. Bot accounts also get deleted in waves, so the number drops, but the damage to your account's standing stays. Real people are the only followers that never cost you that.",
     # Success page
     "success_title": "Payment received. Your growth has started.",
-    "success_text": "Your {package} package for @{handle} is active. Real people start discovering your profile now; you'll see your followers, likes and comments in your account. A receipt is on its way to your inbox.",
+    "success_text": "Your {package} package for @{handle} is active. Real people start discovering your profile now; you'll see your new followers and profile visits in your account. A receipt is on its way to your inbox.",
     "pending_title": "Thanks, we've got your request.",
     "pending_text": "Your request for the {package} package for @{handle} is in. We'll email you to get you started. You can follow it in your account.",
     "to_account": "Go to my account",
@@ -126,7 +126,7 @@ UI = {
     "acc_no_data": "Your first numbers appear here within a few days.",
     "acc_visits": "Profile visits",
     "acc_countries": "Visits by country:",
-    "acc_count_note": "These numbers come from our delivery system: new followers are the real people we brought who followed you, counted from their visits to your profile; profile visits are the people who opened your profile from our network. Your account's own total also changes with your other growth and with unfollows.",
+    "acc_count_note": "These numbers come from our delivery system: new followers are the real people we brought who followed you, estimated from their visits to your profile; profile visits are the people who opened your profile from our network. Your account's own total also changes with your other growth and with unfollows.",
     "acc_projection": "Next 30 days at today's pace: on average about {count} new followers ({low}–{high}). An estimate, not a promise.",
     "acc_proof": 'Followers who shared their username',
     "acc_proof_note": '{count} of the people we sent typed their {platform} username after following you. We checked that each account exists and belongs to a real person; you can find them in your followers list. Names we could not verify are left out.',
@@ -187,7 +187,7 @@ TIKTOK = {
     "instant_title": ("A thousand followers in a minute? ", "None of them is watching."),
     "instant_text": "Think of the last time you followed someone. A video stopped you, you opened the profile, you watched two more. One person needs a few minutes for that, and a crowd needs weeks. An account that follows you seconds after a payment hasn't seen any of your videos, and it never will.",
     "bots_title": ("What bots do ", "to your next video."),
-    "bots_text": "The first viewers decide how far a video goes. When part of your audience is bots, some of those first viewers don't exist: no watch time, no likes, and the video stops early, however good it is. Nobody sends you a warning. Your views just stay low, and because the weak videos remain on your profile, getting out of it takes months. TikTok also removes bot accounts in large numbers, so in the end the follower count goes as well.",
+    "bots_text": "The first viewers decide how far a video goes. When part of your audience is bots, some of those first viewers don't exist: no watch time, no likes, and the video stops early, however good it is. Nobody sends you a warning. Your views just stay low, and the weak videos remain on your profile. TikTok also removes bot accounts in large numbers, so in the end the follower count goes as well.",
 }
 
 # What changes on YouTube. Everything not listed here is the same as in UI.
@@ -227,7 +227,7 @@ YOUTUBE = {
     "engagement_text": "We don't sell views, likes or comments on their own. Anything that doesn't happen naturally gets filtered out by YouTube: you may not notice it, but YouTube has already put a value on your channel, so don't create a value that isn't real. In our packages, views, likes and comments come from the real people who subscribe: typically 2–3 likes for every new subscriber and about one comment for every 10. Views aren't counted in advance, because real people watch what interests them.",
     "instant_text": "No real person subscribes to a channel seconds after a payment. When subscribers land instantly, they are bots. Our growth is spread across the month because every subscriber is a real person who saw your channel and chose to subscribe.",
     "bots_title": ("The hidden penalty ", "for fake subscribers."),
-    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your subscribers who watch, and YouTube reads that as videos nobody wants. It doesn't tell you: your videos are just recommended less, quietly. YouTube also removes fake subscribers in sweeps, so the number drops, but the damage to your channel's standing stays. Climbing back out can take months, sometimes years. Real people are the only subscribers that never cost you that.",
+    "bots_text": "Bots don't watch, like or buy. Every one of them drags down the share of your subscribers who watch, and YouTube reads that as videos nobody wants. It doesn't tell you: your videos are just recommended less, quietly. YouTube also removes fake subscribers in sweeps, so the number drops, but the damage to your channel's standing stays. Real people are the only subscribers that never cost you that.",
     "success_text": "Your {package} package for @{handle} is active. Real people start discovering your channel now; you'll see your new subscribers and channel visits in your account. A receipt is on its way to your inbox.",
     "acc_gained": "New subscribers",
     "acc_now": "Your channel now: {count} subscribers",
@@ -236,6 +236,6 @@ YOUTUBE = {
     "acc_sum_now": "Your subscribers now",
     "acc_chart": "New subscribers per day",
     "acc_visits": "Channel visits",
-    "acc_count_note": "These numbers come from our delivery system: new subscribers are the real people we brought who subscribed, counted from their visits to your channel; channel visits are the people who opened your channel from our network. Your channel's own total also changes with your other growth and with people who unsubscribe.",
+    "acc_count_note": "These numbers come from our delivery system: new subscribers are the real people we brought who subscribed, estimated from their visits to your channel; channel visits are the people who opened your channel from our network. Your channel's own total also changes with your other growth and with people who unsubscribe.",
     "acc_projection": "Next 30 days at today's pace: on average about {count} new subscribers ({low}–{high}). An estimate, not a promise.",
 }

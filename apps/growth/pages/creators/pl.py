@@ -97,7 +97,7 @@ DATA = {
                 "Brak wglądu w to, co dzieje się z Twoim kontem.",
             ]),
             ("h2", "Dlaczego wzrost na botach to najgorsza z nich"),
-            ("p", "Boty przynoszą ukrytą karę algorytmu: Twoje posty po cichu docierają do mniejszej liczby osób, a wyjście z tego może zająć miesiące, czasem lata. Agencja, która rozwija konto botami, kosztuje Cię znacznie więcej niż jej opłata."),
+            ("p", "Boty przynoszą ukrytą karę algorytmu: Twoje posty po cichu docierają do mniejszej liczby osób. Agencja, która rozwija konto botami, kosztuje Cię znacznie więcej niż jej opłata."),
         ],
         "faqs": [
             ("Co zrobić z zaległymi płatnościami?", "Poproś o pisemne zestawienie należności, zachowaj każdą wiadomość, a jeśli pieniądze dalej nie trafiają, skorzystaj z porady prawnej w swoim kraju."),

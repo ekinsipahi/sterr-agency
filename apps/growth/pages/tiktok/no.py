@@ -385,7 +385,7 @@ DATA = {
             ("p", "Vi selger ikke en fast pakke med 3000, fordi ekte mennesker selv bestemmer om de vil følge. Vi selger vekst som byråpakker: profilen din vises for ekte mennesker hver dag, og de som liker den, følger deg og legger igjen 2–3 likes hver, med omtrent én kommentar per 10. Med Rising Influencer når du som regel 3000 i løpet av én til to måneder."),
             ("ul", [
                 "Første måned: vanligvis 2000–8000 nye følgere.",
-                "Senest i andre måned: 3000 for nesten alle kontoer.",
+                "I det tempoet tar 3000 høyst to måneder.",
                 "Hele veien: 2–3 likes per ny følger og én kommentar per 10.",
             ]),
             ("h2", "Hvorfor 3000 på én dag ville vært bots"),
@@ -441,7 +441,7 @@ DATA = {
         ],
         "faqs": [
             ("Er 10k TikTok-følgere på én dag mulig?", "Bare med bots. Ekte mennesker kommer hver dag; med Pro Influencer tar 10 000 TikTok-følgere som regel én til tre måneder."),
-            ("Hva koster det å komme til 10k?", "Pro Influencer koster $279.99 i måneden. De fleste kontoer når 10k i løpet av én til tre måneder, og du kan si opp når du vil fra kontoen din."),
+            ("Hva koster det å komme til 10k?", "Pro Influencer koster $279.99 i måneden. Med 4000–16 000 nye følgere i måneden tar 10k omtrent én til tre måneder, og du kan si opp når du vil fra kontoen din."),
             ("Hva om jeg vil ha mer enn 10k?", "La pakken løpe videre: ekte vekst stopper ikke ved et rundt tall."),
         ],
     },
@@ -539,7 +539,7 @@ DATA = {
             ("ul", [
                 "Fordel: et større publikum gjør at nye seere stoler på deg raskere.",
                 "Fordel: ekte følgere ser, liker, kommenterer og kjøper.",
-                "Ulempe: bots skjuler en straff det kan ta måneder eller år å komme seg ut av.",
+                "Ulempe: bots senker engasjementet ditt, og færre ser innholdet ditt.",
                 "Ulempe: billige pakker forsvinner ofte i løpet av uker.",
             ]),
             ("h2", "Er det verdt det?"),

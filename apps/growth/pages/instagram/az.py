@@ -381,7 +381,7 @@ DATA = {
             ("p", "Sabit 3.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profiliniz hər gün real insanlara göstərilir, bəyənənlər sizi izləyir, hər biri 2–3 bəyənmə qoyur, təxminən hər 10 nəfərdən biri şərh yazır. Rising Influencer ilə 3.000-ə adətən bir-iki ay ərzində çatırsınız."),
             ("ul", [
                 "Birinci ay: adətən 2.000–8.000 yeni izləyici.",
-                "Ən gec ikinci ay: demək olar ki, hər hesab üçün 3.000.",
+                "Bu tempdə 3.000 ən çoxu iki ay çəkir.",
                 "Bütün müddət ərzində: yeni izləyici başına 2–3 bəyənmə və hər 10 izləyicidən bir şərh.",
             ]),
             ("h2", "Niyə bir günə 3.000 bot olardı?"),
@@ -437,7 +437,7 @@ DATA = {
         ],
         "faqs": [
             ("Bir günə 10k Instagram izləyici mümkündürmü?", "Yalnız botlarla. Real insanlar hər gün gəlir; Pro Influencer ilə 10.000 Instagram izləyici adətən bir-üç ay çəkir."),
-            ("10k-ya çatmaq nəyə başa gəlir?", "Pro Influencer ayda $279.99-dır. Hesabların çoxu 10k-ya bir-üç ay ərzində çatır və istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
+            ("10k-ya çatmaq nəyə başa gəlir?", "Pro Influencer ayda $279.99-dır. Ayda 4.000–16.000 yeni izləyici ilə 10k təxminən bir-üç ay çəkir və istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
             ("10k-dan çox istəsəm?", "Paketi davam etdirin: real böyümə yuvarlaq rəqəmdə dayanmır."),
         ],
     },
@@ -536,7 +536,7 @@ DATA = {
             ("ul", [
                 "Müsbət: böyük auditoriya yeni ziyarətçilərin sizə daha tez güvənməsinə kömək edir.",
                 "Müsbət: real izləyicilər bəyənir, şərh yazır və alış edir.",
-                "Mənfi: botlar çıxması aylar və ya illər çəkə bilən gizli cəza gətirir.",
+                "Mənfi: botlar cəlbetmə göstəricinizi aşağı salır və məzmununuzu daha az insan görür.",
                 "Mənfi: ucuz paketlər çox vaxt bir neçə həftəyə yox olur.",
             ]),
             ("h2", "Dəyərmi?"),

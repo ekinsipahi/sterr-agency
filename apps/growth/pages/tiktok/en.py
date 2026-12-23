@@ -224,7 +224,7 @@ DATA = {
             ("How many followers do I get?", "On Starter Creator usually 1,000–4,000 a month, on Rising Influencer 2,000–8,000 and on Pro Influencer 4,000–16,000. These are ranges, not fixed amounts, because each person decides alone. A good video in the same month pushes you towards the upper end."),
             ("Do you need my password?", "No, and don't give it to anyone who asks. Your username is enough, as long as the account isn't private."),
             ("Can I buy followers for TikTok Shop?", "Yes. A shop needs buyers more than it needs a number, so TikTok Shop followers should be real people who can order from you. Name the country you sell to and we try there first; the people who follow can watch your product videos and buy. If you joined TikTok Shop as a creator, TikTok sets a follower minimum that depends on your country; only real followers keep you above it."),
-            ("How do I tell a good website from a bot shop?", "By what it asks and what it promises. A website that wants your password or promises a number by tonight sells bots. A good one says who the followers are, how many weeks it takes and which company takes your money. Ours is Sterr Technologies OÜ, registered in Estonia."),
+            ("How do I tell a good website from a bot shop?", "By what it asks and what it promises. A website that wants your password or promises a number by tonight sells bots. A good one says who the followers are, how many weeks it takes and which company takes your money. Ours is registered in Estonia, and its details are linked at the bottom of every page."),
             ("Can you deliver faster?", "A bigger package brings more people per day. Faster than real people would mean bots."),
             ("How many followers do you need to go live on TikTok?", "For most accounts 1,000, and you have to be at least 18; the number can differ by region. Real followers get you there and are also the ones who see that you have started. A LIVE opened with bots has nobody in the room."),
         ],
@@ -349,7 +349,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 3,000, because real people decide for themselves whether to follow. We sell growth as agency packages: your profile is shown to real people every day, and those who like it follow you, each leaving 2–3 likes, with about one comment for every 10. With Rising Influencer you usually reach 3,000 within one to two months."),
             ("ul", [
                 "Month one: typically 2,000–8,000 new followers.",
-                "Month two at the latest: 3,000 for almost every account.",
+                "At that pace, 3,000 takes two months at most.",
                 "All along: 2–3 likes per new follower and a comment for every 10.",
             ]),
             ("h2", "Why 3,000 in a day would be bots"),
@@ -405,7 +405,7 @@ DATA = {
         ],
         "faqs": [
             ("Are 10k TikTok followers in a day possible?", "Only with bots. Real people arrive every day; with Pro Influencer 10,000 TikTok followers usually take one to three months."),
-            ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. Most accounts reach 10k within one to three months, and you can cancel any time from your account."),
+            ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. At its range of 4,000–16,000 new followers a month, 10k takes about one to three months, and you can cancel any time from your account."),
             ("What if I want more than 10k?", "Keep the package running: real growth doesn't stop at a round number."),
         ],
     },
@@ -508,7 +508,7 @@ DATA = {
             ("h2", "Is it safe to buy TikTok followers?"),
             ("p", "It is safe when three things are true: you never give anyone your password, nothing automated touches your account, and the followers are real people who chose to follow you. That is how our packages work. Anything that asks you to log in, or delivers thousands in an hour, is not safe."),
             ("h2", "Is Sterr legit? Check us like any other site"),
-            ("p", "Sterr is run by Sterr Technologies OÜ, a company registered in Estonia. The registry code and the address are at the bottom of every page. We work under our own name, Stripe takes the payments so your card details never reach us, and you can ask us anything on WhatsApp before you order. Whichever site you are looking at, a legitimate one passes this list:"),
+            ("p", "Sterr is run by a company registered in Estonia. Its name, registry code and address are linked at the bottom of every page. We work under our own name, Stripe takes the payments so your card details never reach us, and you can ask us anything on WhatsApp before you order. Whichever site you are looking at, a legitimate one passes this list:"),
             ("ul", [
                 "It names the company behind it, with an address you can look up.",
                 "It never asks for your password.",
@@ -527,7 +527,7 @@ DATA = {
             ("ul", [
                 "Pro: a bigger audience makes new viewers trust you faster.",
                 "Pro: real followers watch, like, comment and buy.",
-                "Con: bots hide a penalty that can take months or years to climb out of.",
+                "Con: bots lower your engagement, and fewer people see your content.",
                 "Con: cheap packages often vanish within weeks.",
             ]),
             ("h2", "Is it worth it?"),
@@ -625,7 +625,7 @@ DATA = {
             ("callout", "Real TikTok likes come with the audience: every package from $79.99 a month includes them."),
         ],
         "faqs": [
-            ("Is Sterr legit for TikTok likes?", "Yes. Behind the site is Sterr Technologies OÜ, a registered company in Estonia. Stripe handles the payment and we never see your login. You won't find made-up reviews here either; tell us your username on WhatsApp and we'll say what an account like yours can expect."),
+            ("Is Sterr legit for TikTok likes?", "Yes. Behind the site is a company registered in Estonia; its details are linked at the bottom of every page. Stripe handles the payment and we never see your login. You won't find made-up reviews here either; tell us your username on WhatsApp and we'll say what an account like yours can expect."),
             ("Can I buy TikTok likes for one video?", "No, because nobody can tell a real person which video to like. Pin the one that matters most to you: pinned videos are seen first."),
             ("What's the best website to buy TikTok likes?", "One that can tell you who presses the button. If a website shows nothing but a price per thousand, software presses it."),
             ("Can I buy TikTok likes for a private account?", "No. New people can't open a private profile, so they can't like anything on it. Keep it public for as long as the package runs."),

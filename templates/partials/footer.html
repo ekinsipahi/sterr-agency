@@ -47,8 +47,9 @@
       </div>
     </div>
     <div class="footer__legal">
-      <span>© {% now "Y" %} {{ company.legal_name }} · Sicil kodu {{ company.registry_code }} · {{ company.address }}</span>
+      <span>© {% now "Y" %} Sterr Agency</span>
       <span class="btn-row" style="gap:18px">
+        <a href="{{ company_page.url }}">{{ company_page.label }}</a>
         <a href="{% url 'core:privacy' %}">Gizlilik</a>
         <a href="{% url 'core:kvkk' %}">KVKK</a>
         <a href="{% url 'core:cookies' %}">Çerezler</a>

@@ -207,7 +207,7 @@ DATA = {
             ("ul", [
                 "Kullanıcı adınızı ve en çok istediğiniz ülkeyi ya da şehri girin. Hesabınızı herkese açık tutun.",
                 "Bir paket seçin ve kart, Apple Pay ya da Google Pay ile aylık ödeyin.",
-                "Takipçilerinizi, beğenilerinizi ve yorumlarınızı hesabınızdan izleyin.",
+                "Yeni takipçilerinizi ve profil ziyaretlerinizi hesabınızdan izleyin.",
                 "Hesabınızdan istediğiniz zaman iptal edin.",
             ]),
             ("h2", "Türk takipçi, Arap takipçi ya da başka bir ülkeden takipçi"),
@@ -336,7 +336,7 @@ DATA = {
             ("p", "Sabit bir 3.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profiliniz her gün gerçek insanlara gösterilir, beğenenler sizi takip eder, her biri 2–3 beğeni bırakır ve yaklaşık her 10 kişiden biri yorum yapar. Rising Influencer ile 3.000 takipçiye genellikle bir ila iki ay içinde ulaşırsınız."),
             ("ul", [
                 "Birinci ay: genellikle 2.000–8.000 yeni takipçi.",
-                "En geç ikinci ay: neredeyse her hesap için 3.000.",
+                "Bu tempoda 3.000 en fazla iki ay sürer.",
                 "Baştan sona: yeni takipçi başına 2–3 beğeni ve her 10 takipçiden bir yorum.",
             ]),
             ("h2", "Bir günde 3.000 takipçi neden bot olur?"),
@@ -392,7 +392,7 @@ DATA = {
         ],
         "faqs": [
             ("Bir günde 10k Instagram takipçi mümkün mü?", "Sadece botlarla. Gerçek insanlar her gün gelir; Pro Influencer ile 10.000 Instagram takipçi genellikle bir ila üç ay sürer."),
-            ("10 bin takipçiye ulaşmanın maliyeti ne?", "Pro Influencer aylık $279.99. Çoğu hesap 10k'ya bir ila üç ayda ulaşır ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
+            ("10 bin takipçiye ulaşmanın maliyeti ne?", "Pro Influencer aylık $279.99. Ayda 4.000–16.000 yeni takipçiyle 10k yaklaşık bir ila üç ay sürer ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
             ("10k'dan fazlasını istersem?", "Paketi sürdürün: gerçek büyüme yuvarlak bir sayıda durmaz."),
         ],
     },
@@ -495,7 +495,7 @@ DATA = {
             ("h2", "Fiyatı ne söyler, takipçiler düşer mi?"),
             ("p", "Fiyat, ne aldığınızı söyler. $5 karşılığında 10.000 takipçi bottur ve Instagram onları dalgalar halinde siler. Gerçek insanlar bizde aylık $79.99'dan başlar: genellikle 1.000–4.000 takipçi, beğeni ve yorumlarıyla birlikte. Onlar silinmez; her hesapta olduğu gibi zamanla birkaçı takipten çıkabilir."),
             ("h2", "Sterr güvenilir mi? Güvenilir takipçi sitesi nasıl anlaşılır?"),
-            ("p", "Ödemeden önce yorumlara bakmak akıllıca; bizi de herkesi kontrol ettiğiniz gibi kontrol edin. Site, Estonya ticaret siciline 17591465 numarasıyla kayıtlı Sterr Technologies OÜ'ye ait. Ödemeyi Stripe alır, kart bilgilerinizin tamamını biz görmeyiz, iptali de kendi hesabınızdan yaparsınız. Uydurma yorum yayınlamıyoruz; hakkımızda yazılanlar bizim değiştiremeyeceğimiz yerlerde, Google'da ve Trustpilot'ta duruyor."),
+            ("p", "Ödemeden önce yorumlara bakmak akıllıca; bizi de herkesi kontrol ettiğiniz gibi kontrol edin. Siteyi Estonya'da kayıtlı bir şirket işletiyor; adı, sicil numarası ve adresi her sayfanın altındaki linkte. Ödemeyi Stripe alır, kart bilgilerinizin tamamını biz görmeyiz, iptali de kendi hesabınızdan yaparsınız. Uydurma yorum yayınlamıyoruz; hakkımızda yazılanlar bizim değiştiremeyeceğimiz yerlerde, Google'da ve Trustpilot'ta duruyor."),
             ("p", "Güvenilir takipçi sitesi ararken beş soru yeter:"),
             ("ul", [
                 "Şifrenizi istiyor mu? Güvenli bir hizmete kullanıcı adınız yeter.",

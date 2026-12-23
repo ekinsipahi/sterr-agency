@@ -97,7 +97,7 @@ DATA = {
                 "Du har ingen mulighet til å se hva som skjer med kontoen din.",
             ]),
             ("h2", "Hvorfor vekst med bots er det verste"),
-            ("p", "Bots fører med seg en skjult algoritmestraff: innleggene dine når stille og rolig færre mennesker, og å komme seg ut av det kan ta måneder, noen ganger år. Et byrå som får deg til å vokse med bots, koster deg langt mer enn honoraret sitt."),
+            ("p", "Bots fører med seg en skjult algoritmestraff: innleggene dine når stille og rolig færre mennesker. Et byrå som får deg til å vokse med bots, koster deg langt mer enn honoraret sitt."),
         ],
         "faqs": [
             ("Hva gjør jeg med ubetalte honorarer?", "Be om en skriftlig oversikt over hva du har til gode, ta vare på alle meldinger, og hvis pengene fortsatt uteblir, søk juridisk rådgivning i landet ditt."),

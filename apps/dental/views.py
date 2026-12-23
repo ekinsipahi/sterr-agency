@@ -9,6 +9,7 @@ from django.utils import translation
 from django.views.decorators.http import require_POST
 
 from apps.core.models import Testimonial
+from apps.intl.content import company_page
 from apps.intl.content import is_active as agency_active
 from apps.intl.content import page_path as agency_path
 from apps.leads.ga4 import hashed_user_data
@@ -55,6 +56,7 @@ def _context(request, code, page, form=None):
         "crumb_home": ("Sterr Agency", agency_path(code if agency_active(code) else DEFAULT, "home")),
         "crumbs": [(ui["nav_home"], page_path(code, "hub")), (ui["nav_partners"], None)] if page == "partners" else None,
         "canonical_url": settings.SITE_URL + path,
+        "company_page": company_page(code),
         "og_locale": LANG_BY_CODE[code].og_locale,
         "whatsapp_url": f"https://wa.me/{settings.WHATSAPP_NUMBER}?text={quote(ui['wa_text'])}",
         "testimonials": Testimonial.objects.filter(is_published=True)[:6],

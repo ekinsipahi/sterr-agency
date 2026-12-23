@@ -20,7 +20,7 @@ from apps.leads.ga4 import hashed_user_data
 from apps.leads.views import _client_ip
 
 from .about import FOUNDER_INSTAGRAM
-from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, fill, is_active,
+from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, company_page, fill, is_active,
                       lang_links, page_path, resolve)
 from .checkout import TIER_KEYS, enabled as checkout_enabled
 from .forms import IntlLeadForm
@@ -80,6 +80,7 @@ def _base_context(code, key, form=None):
         "lang_links": lang_links(key),
         "alternates": alternates(key),
         "canonical_url": settings.SITE_URL + path,
+        "company_page": company_page(code),
         "og_locale": LANG_BY_CODE[code].og_locale,
         "whatsapp_url": f"https://wa.me/{settings.WHATSAPP_NUMBER}?text={quote(ui['wa_text'])}",
         "urls": {

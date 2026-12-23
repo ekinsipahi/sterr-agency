@@ -255,7 +255,7 @@ DATA = {
         ],
         "faqs": [
             ("Are 10k YouTube subscribers in a day possible?", "Only with bots. Real people arrive every day; with Pro Influencer 10,000 YouTube subscribers usually take one to three months."),
-            ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. Most channels reach 10k within one to three months, and you can cancel any time from your account."),
+            ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. At its range of 4,000–16,000 new subscribers a month, 10k takes about one to three months, and you can cancel any time from your account."),
             ("What if I want more than 10k?", "Keep the package running: real growth doesn't stop at a round number."),
         ],
     },

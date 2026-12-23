@@ -98,7 +98,7 @@ DATA = {
                 "Nu ai cum să vezi ce se întâmplă cu contul tău.",
             ]),
             ("h2", "De ce creșterea cu boți este cel mai grav semnal"),
-            ("p", "Boții aduc o penalizare ascunsă a algoritmului: postările tale ajung pe tăcute la mai puțini oameni, iar ieșirea poate dura luni, uneori ani. O agenție care te crește cu boți te costă mult mai mult decât taxa ei."),
+            ("p", "Boții aduc o penalizare ascunsă a algoritmului: postările tale ajung pe tăcute la mai puțini oameni. O agenție care te crește cu boți te costă mult mai mult decât taxa ei."),
         ],
         "faqs": [
             ("Ce fac dacă am bani neplătiți?", "Cere o situație scrisă cu ce ți se datorează, păstrează fiecare mesaj și, dacă banii tot nu vin, cere sfatul unui avocat din țara ta."),

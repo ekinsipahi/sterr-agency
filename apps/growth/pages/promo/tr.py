@@ -26,12 +26,10 @@ DATA = {
             ("Kendiliğinden yenilenir", "Her ay", "İptal etmezseniz sonraki ay otomatik başlar. Her gönderim kayıt altında olduğu için başlamış bir ayın iadesi yapılmaz."),
         ),
         "who_title": ("Bu sayfanın ", "arkasında kim var?"),
-        "who_text": "Sterr Agency, Estonya'da kayıtlı Sterr Technologies OÜ'nün işlettiği bir büyüme ajansıdır. Bu sayfayı ve üzerindeki paketleri şirketin kendisi yayınlar.",
+        "who_text": "Sterr Agency, Estonya'da kayıtlı bir şirketin işlettiği büyüme ajansıdır; şirket bilgilerinin linki her sayfanın altındadır. Bu sayfayı ve üzerindeki paketleri ajansın kendisi yayınlar.",
         "who_rows": (
-            ("Yayıncı", "Sterr Technologies OÜ"),
+            ("Yayıncı", "Sterr Agency"),
             ("Kuruluş", "2026"),
-            ("Sicil", "Estonya Ticaret Sicili · 17591465"),
-            ("Adres", "Tornimäe tn 5, 10145 Tallinn, Estonya"),
             ("Ödeme", "Stripe, aylık abonelik"),
         ),
         "trustpilot": "Trustpilot'taki yorumlarımızı okuyun",
@@ -78,7 +76,7 @@ DATA = {
             ("Hesabımın herkese açık olması gerekiyor mu?", "Evet. Gizli bir hesabı sizi henüz tanımayan insanlar takip edemez, beğenemez; tanıtım çalışmaz. Hesabınızı ay boyunca herkese açık tutun."),
             ("Sonuçları ne zaman görürüm?", "İlk kişiler genelde ilk günlerde gelir, paket 30 güne yayılır. Dakikalar içinde binlerce takipçi asla olmaz: o hız yalnızca botlardan gelir."),
             ("İptal edebilir miyim?", "Evet, hesabınızdan istediğiniz zaman. İptal bir sonraki ödemeyi durdurur; ödediğiniz ay sonuna kadar sürer. Her gönderim kayıt altında olduğu için başlamış bir ayın iadesi yapılmaz."),
-            ("Tanıtım yapan siteleri nasıl seçmeliyim?", "Sitenin arkasında kimin olduğuna (sorgulayabileceğiniz bir şirket), şifrenizi isteyip istemediğine (istememeli) ve dakikalar içinde binlerce takipçi vaat edip etmediğine (bu bottur) bakın. Bu sayfanın yayıncısı Sterr Technologies OÜ, sicil numarası 17591465."),
+            ("Tanıtım yapan siteleri nasıl seçmeliyim?", "Sitenin arkasında kimin olduğuna (sorgulayabileceğiniz bir şirket), şifrenizi isteyip istemediğine (istememeli) ve dakikalar içinde binlerce takipçi vaat edip etmediğine (bu bottur) bakın. Bu sayfanın yayıncısı Sterr Agency; arkasındaki şirketin bilgileri sayfanın altındaki linkte."),
         ),
     },
     "tiktok": {

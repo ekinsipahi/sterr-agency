@@ -219,7 +219,7 @@ DATA = {
             ("Takipçiler gerçek mi?", "Evet. Sizi takip eden birinin profilini açıp bakabilirsiniz: bir fotoğrafı, beğendiği videolar, takip ettiği arkadaşları vardır. İlk dakikada kimsenin gelmemesinin nedeni de budur."),
             ("Kaç takipçi kazanırım?", "Starter Creator'da genellikle ayda 1.000–4.000, Rising Influencer'da 2.000–8.000, Pro Influencer'da 4.000–16.000. Bunlar sabit adet değil aralıktır, çünkü her kişi tek başına karar verir. Aynı ay iyi giden bir video sizi aralığın üst ucuna yaklaştırır."),
             ("Şifremi istiyor musunuz?", "Hayır, isteyen kimseye de vermeyin. Hesap gizli olmadığı sürece kullanıcı adınız yeter."),
-            ("İyi bir siteyi bot satan siteden nasıl ayırırım?", "Ne istediğine ve ne vaat ettiğine bakın. Şifrenizi isteyen ya da akşama kadar sayı vaat eden site bot satar. İyi site takipçilerin kim olduğunu, işin kaç hafta süreceğini ve paranızı hangi şirketin aldığını yazar. Bizimki Estonya'da kayıtlı Sterr Technologies OÜ."),
+            ("İyi bir siteyi bot satan siteden nasıl ayırırım?", "Ne istediğine ve ne vaat ettiğine bakın. Şifrenizi isteyen ya da akşama kadar sayı vaat eden site bot satar. İyi site takipçilerin kim olduğunu, işin kaç hafta süreceğini ve paranızı hangi şirketin aldığını yazar. Bizimki Estonya'da kayıtlı; bilgileri her sayfanın altındaki linkte."),
             ("TikTok'ta canlı yayın açmak için kaç takipçi gerekir?", "Çoğu hesapta 1.000 takipçi ve 18 yaş. Sayı bölgeye göre değişebilir. Gerçek takipçiler sizi bu sınıra taşır ve yayına girdiğinizi görenler de onlardır; botlarla açılan bir yayında odada kimse olmaz."),
             ("Paketi durdurursam takipçiler gider mi?", "Gitmez. Onlar sizi kendi istekleriyle takip etti; paket bitince yalnızca yenileri gelmez. Paylaşmaya devam ettikçe kitle sizinle kalır."),
         ],
@@ -339,7 +339,7 @@ DATA = {
             ("p", "Sabit bir 3.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profiliniz her gün gerçek insanlara gösterilir, beğenenler sizi takip eder, her biri 2–3 beğeni bırakır ve yaklaşık her 10 kişiden biri yorum yapar. Rising Influencer ile 3.000 takipçiye genellikle bir ila iki ay içinde ulaşırsınız."),
             ("ul", [
                 "Birinci ay: genellikle 2.000–8.000 yeni takipçi.",
-                "En geç ikinci ay: neredeyse her hesap için 3.000.",
+                "Bu tempoda 3.000 en fazla iki ay sürer.",
                 "Baştan sona: yeni takipçi başına 2–3 beğeni ve her 10 takipçiden bir yorum.",
             ]),
             ("h2", "Bir günde 3.000 takipçi neden bot olur?"),
@@ -395,7 +395,7 @@ DATA = {
         ],
         "faqs": [
             ("Bir günde 10k TikTok takipçi mümkün mü?", "Sadece botlarla. Gerçek insanlar her gün gelir; Pro Influencer ile 10.000 TikTok takipçi genellikle bir ila üç ay sürer."),
-            ("10 bin takipçiye ulaşmanın maliyeti ne?", "Pro Influencer aylık $279.99. Çoğu hesap 10k'ya bir ila üç ayda ulaşır ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
+            ("10 bin takipçiye ulaşmanın maliyeti ne?", "Pro Influencer aylık $279.99. Ayda 4.000–16.000 yeni takipçiyle 10k yaklaşık bir ila üç ay sürer ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
             ("10k'dan fazlasını istersem?", "Paketi sürdürün: gerçek büyüme yuvarlak bir sayıda durmaz."),
         ],
     },
@@ -497,7 +497,7 @@ DATA = {
             ("p", "Üç şey doğruysa güvenlidir: şifrenizi kimseye vermezsiniz, hesabınıza hiçbir otomatik araç dokunmaz ve takipçiler sizi takip etmeyi kendisi seçen gerçek insanlardır. Paketlerimiz böyle çalışır. Giriş yapmanızı isteyen ya da bir saatte binlerce takipçi gönderen hiçbir şey güvenli değildir."),
             ("p", "Anında teslimat bu yüzden en riskli seçenektir. Anında TikTok takipçi ve beğeni yalnızca otomatik hesaplardan gelebilir; TikTok o hesapları sildiğinde sayı düşer, izlenmeniz de onunla birlikte."),
             ("h2", "Sterr güvenilir mi?"),
-            ("p", "Bizi de herhangi bir siteyi kontrol ettiğiniz gibi kontrol edin. Sterr'i Estonya'da kayıtlı Sterr Technologies OÜ işletir; sicil kodumuz ve adresimiz her sayfanın altında yazar. Kendi adımızla çalışırız. Ödemeyi Stripe alır, kart bilgileriniz bize ulaşmaz. Sipariş vermeden önce WhatsApp'tan istediğinizi sorabilirsiniz."),
+            ("p", "Bizi de herhangi bir siteyi kontrol ettiğiniz gibi kontrol edin. Sterr'i Estonya'da kayıtlı bir şirket işletir; adı, sicil kodu ve adresi her sayfanın altındaki linkte. Kendi adımızla çalışırız. Ödemeyi Stripe alır, kart bilgileriniz bize ulaşmaz. Sipariş vermeden önce WhatsApp'tan istediğinizi sorabilirsiniz."),
             ("h2", "Güvenilir takipçi sitesi nasıl anlaşılır?"),
             ("ul", [
                 "Arkasındaki şirketin adı ve adresi bellidir.",
@@ -517,7 +517,7 @@ DATA = {
             ("ul", [
                 "Artı: daha büyük bir kitle, yeni izleyicilerin size daha hızlı güvenmesini sağlar.",
                 "Artı: gerçek takipçiler izler, beğenir, yorum yapar ve satın alır.",
-                "Eksi: botlar, çıkması aylar ya da yıllar sürebilecek gizli bir ceza getirir.",
+                "Eksi: botlar etkileşim oranınızı düşürür, içeriğinizi daha az kişi görür.",
                 "Eksi: ucuz paketler çoğu zaman birkaç hafta içinde kaybolur.",
             ]),
             ("h2", "Değer mi?"),
@@ -626,7 +626,7 @@ DATA = {
             ("callout", "Gerçek TikTok beğenisi kitleyle birlikte gelir: aylık $79.99'dan başlayan her pakette var."),
         ],
         "faqs": [
-            ("Sterr TikTok beğeni için güvenilir mi?", "Evet. Sitenin arkasında Estonya'da kayıtlı Sterr Technologies OÜ var. Ödemeyi Stripe alır, giriş bilgilerinizi hiç görmeyiz. Burada uydurma yorumlar da bulmazsınız; WhatsApp'tan kullanıcı adınızı yazın, sizinki gibi bir hesabın ne bekleyebileceğini söyleyelim."),
+            ("Sterr TikTok beğeni için güvenilir mi?", "Evet. Sitenin arkasında Estonya'da kayıtlı bir şirket var; bilgileri her sayfanın altındaki linkte. Ödemeyi Stripe alır, giriş bilgilerinizi hiç görmeyiz. Burada uydurma yorumlar da bulmazsınız; WhatsApp'tan kullanıcı adınızı yazın, sizinki gibi bir hesabın ne bekleyebileceğini söyleyelim."),
             ("Tek bir video için TikTok beğeni satın alabilir miyim?", "Hayır, çünkü gerçek bir insana hangi videoyu beğeneceğini kimse söyleyemez. Sizin için en önemli olanı başa sabitleyin, ilk o görülür."),
             ("Gizli hesap için TikTok beğeni alabilir miyim?", "Hayır. Yeni insanlar gizli bir profili açamaz, dolayısıyla orada bir şey de beğenemez. Paket boyunca hesap herkese açık kalmalı."),
             ("TikTok beğeni satın almak için en iyi site hangisi?", "Beğeni tuşuna kimin bastığını söyleyebilen site. Karşınıza yalnızca bin beğeninin fiyatı çıkıyorsa tuşa yazılım basıyordur."),

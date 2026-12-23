@@ -489,7 +489,7 @@ DATA = {
             ("p", "No vendemos un paquete fijo de 3.000, porque las personas reales deciden por sí mismas si te siguen. Vendemos el crecimiento en paquetes de agencia: cada día mostramos tu perfil a personas reales, y a quien le gusta te sigue y deja 2–3 likes, con más o menos un comentario por cada 10. Con Rising Influencer sueles llegar a 3.000 en uno o dos meses."),
             ("ul", [
                 "Primer mes: normalmente 2.000–8.000 seguidores nuevos.",
-                "Como muy tarde en el segundo mes: 3.000 para casi cualquier cuenta.",
+                "A ese ritmo, llegar a 3.000 lleva como mucho dos meses.",
                 "Todo el tiempo: 2–3 likes por cada seguidor nuevo y un comentario por cada 10.",
             ]),
             ("h2", "Por qué 3.000 en un día serían bots"),
@@ -545,7 +545,7 @@ DATA = {
         ],
         "faqs": [
             ("¿Se pueden tener 10k seguidores en un día?", "Solo con bots. Las personas reales llegan cada día; con Pro Influencer, 10.000 seguidores de Instagram suelen llevar de uno a tres meses."),
-            ("¿Cuánto cuesta llegar a 10k?", "Pro Influencer cuesta $279.99 al mes. La mayoría de cuentas llega a 10k en uno a tres meses, y puedes cancelar cuando quieras desde tu cuenta."),
+            ("¿Cuánto cuesta llegar a 10k?", "Pro Influencer cuesta $279.99 al mes. Con 4.000–16.000 seguidores nuevos al mes, llegar a 10k lleva de uno a tres meses, y puedes cancelar cuando quieras desde tu cuenta."),
             ("¿Y si quiero más de 10k?", "Mantén el paquete activo: el crecimiento real no se detiene en una cifra redonda."),
         ],
     },
@@ -644,7 +644,7 @@ DATA = {
             ("ul", [
                 "Ventaja: un público más grande hace que quien te descubre confíe antes en ti.",
                 "Ventaja: los seguidores reales dan like, comentan y compran.",
-                "Desventaja: los bots esconden una penalización de la que puede costar meses o años salir.",
+                "Desventaja: los bots bajan tu interacción y menos gente ve tu contenido.",
                 "Desventaja: los paquetes baratos suelen desaparecer en pocas semanas.",
             ]),
             ("h2", "¿Vale la pena?"),

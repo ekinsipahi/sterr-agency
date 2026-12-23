@@ -388,7 +388,7 @@ DATA = {
             ("p", "Nous ne vendons pas de pack fixe de 3 000, car de vraies personnes décident elles-mêmes de vous suivre. Nous vendons la croissance sous forme de packs agence : votre profil est montré chaque jour à de vraies personnes, et celles qui l'apprécient vous suivent, chacune laissant 2 à 3 likes, avec environ un commentaire pour 10. Avec Rising Influencer, vous atteignez généralement 3 000 en un à deux mois."),
             ("ul", [
                 "Premier mois : en général 2 000 à 8 000 nouveaux abonnés.",
-                "Deuxième mois au plus tard : 3 000 pour presque tous les comptes.",
+                "À ce rythme, il faut deux mois au plus pour 3 000.",
                 "Tout du long : 2 à 3 likes par nouvel abonné et un commentaire pour 10.",
             ]),
             ("h2", "Pourquoi 3 000 en un jour, ce seraient des bots"),
@@ -444,7 +444,7 @@ DATA = {
         ],
         "faqs": [
             ("10k abonnés TikTok en un jour, c'est possible ?", "Seulement avec des bots. De vraies personnes arrivent chaque jour ; avec Pro Influencer, 10 000 abonnés TikTok prennent généralement un à trois mois."),
-            ("Combien coûte le chemin jusqu'à 10k ?", "Pro Influencer coûte $279.99 par mois. La plupart des comptes atteignent les 10k en un à trois mois, et vous pouvez résilier à tout moment depuis votre compte."),
+            ("Combien coûte le chemin jusqu'à 10k ?", "Pro Influencer coûte $279.99 par mois. Avec 4 000 à 16 000 nouveaux abonnés par mois, les 10k prennent environ un à trois mois, et vous pouvez résilier à tout moment depuis votre compte."),
             ("Et si je veux plus de 10k ?", "Gardez le pack actif : une vraie croissance ne s'arrête pas à un chiffre rond."),
         ],
     },
@@ -542,7 +542,7 @@ DATA = {
             ("ul", [
                 "Avantage : un public plus large met les nouveaux spectateurs en confiance plus vite.",
                 "Avantage : de vrais abonnés regardent, aiment, commentent et achètent.",
-                "Inconvénient : les bots cachent une pénalité dont il faut des mois, voire des années, pour se remettre.",
+                "Inconvénient : les bots font baisser votre engagement, et moins de monde voit vos contenus.",
                 "Inconvénient : les packs pas chers disparaissent souvent en quelques semaines.",
             ]),
             ("h2", "Est-ce que ça vaut le coup ?"),

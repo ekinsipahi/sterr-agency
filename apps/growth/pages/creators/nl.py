@@ -97,7 +97,7 @@ DATA = {
                 "Geen manier om te zien wat er met uw account gebeurt.",
             ]),
             ("h2", "Waarom botgroei de ergste is"),
-            ("p", "Bots brengen een verborgen algoritmestraf mee: uw posts bereiken stilletjes minder mensen, en daar weer uit klimmen kan maanden duren, soms jaren. Een bureau dat u met bots laat groeien, kost u veel meer dan zijn vergoeding."),
+            ("p", "Bots brengen een verborgen algoritmestraf mee: uw posts bereiken stilletjes minder mensen. Een bureau dat u met bots laat groeien, kost u veel meer dan zijn vergoeding."),
         ],
         "faqs": [
             ("Wat doe ik met onbetaalde vergoedingen?", "Vraag een schriftelijk overzicht van wat er openstaat, bewaar elk bericht, en blijft het onbetaald, vraag dan juridisch advies in uw land."),

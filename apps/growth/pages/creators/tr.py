@@ -116,7 +116,7 @@ DATA = {
                 "Hesabınızda neler olduğunu görmenin hiçbir yolunun olmaması.",
             ]),
             ("h2", "Botla büyüme neden en kötüsü?"),
-            ("p", "Botlar gizli bir algoritma cezası getirir: gönderileriniz sessizce daha az kişiye ulaşır ve bundan çıkmak aylar, bazen yıllar sürebilir. Sizi botlarla büyüten bir ajans, ücretinden çok daha fazlasına mal olur."),
+            ("p", "Botlar gizli bir algoritma cezası getirir: gönderileriniz sessizce daha az kişiye ulaşır. Sizi botlarla büyüten bir ajans, ücretinden çok daha fazlasına mal olur."),
         ],
         "faqs": [
             ("Ödenmeyen ücretler için ne yapmalıyım?", "Borçlu olunan tutarın yazılı dökümünü isteyin, her mesajı saklayın; ödenmezse ülkenizde hukuki destek alın."),
@@ -148,7 +148,7 @@ DATA = {
                 "Kendi bulduğunuz anlaşmalardan komisyon.",
                 "Ne zaman ödeme alacağınıza dair net bir tarih olmaması.",
                 "Şifrenizin istenmesi.",
-                "Bir gecede binlerce takipçi vaadi. Botlar gönderilerinizin daha az kişiye ulaşmasına yol açar, bundan çıkmak aylar sürebilir.",
+                "Bir gecede binlerce takipçi vaadi. Botlar gönderilerinizin daha az kişiye ulaşmasına yol açar.",
             ]),
             ("h2", "Ödenmeyen ücretler"),
             ("p", "Bir influencer ajansından ödenmeyen ücretlerinin peşine düşen içerik üreticileri sık duyulan bir hikâye. İmzalamadan önce ödemenin size nasıl ve ne zaman ulaşacağını sorun, yazılı alın ve ajansın zaten çalıştığı içerik üreticileriyle konuşun. Para gecikmişse borcun yazılı dökümünü isteyin ve her mesajı saklayın. Yine ödenmezse ülkenizde hukuki destek alın."),

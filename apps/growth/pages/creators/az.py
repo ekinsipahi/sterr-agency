@@ -98,7 +98,7 @@ DATA = {
                 "Hesabınızda nə baş verdiyini görməyin heç bir yolunun olmaması.",
             ]),
             ("h2", "Botla böyümə niyə ən pisidir?"),
-            ("p", "Botlar gizli alqoritm cəzası gətirir: paylaşımlarınız səssizcə daha az insana çatır və bundan çıxmaq aylar, bəzən illər çəkə bilər. Sizi botlarla böyüdən agentlik öz haqqından qat-qat baha başa gəlir."),
+            ("p", "Botlar gizli alqoritm cəzası gətirir: paylaşımlarınız səssizcə daha az insana çatır. Sizi botlarla böyüdən agentlik öz haqqından qat-qat baha başa gəlir."),
         ],
         "faqs": [
             ("Ödənilməmiş qonorarlarla bağlı nə etməliyəm?", "Borcun yazılı hesabatını istəyin, hər mesajı saxlayın; ödənilməsə, ölkənizdə hüquqi məsləhət alın."),

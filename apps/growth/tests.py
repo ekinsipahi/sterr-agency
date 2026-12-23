@@ -17,6 +17,7 @@ from django.utils import timezone
 
 from apps.core import google
 from apps.core.languages import LANGS
+from apps.intl.content import company_page
 
 from . import billing, linksterr
 from . import evidence
@@ -1489,7 +1490,8 @@ class PromoTests(FreshCache, TestCase):
                 self.assertIn(f'name="platform" value="{platform}"', html)
                 self.assertIn("$79.99", html)
                 self.assertIn(promo.network(code)["people"], html)
-                self.assertIn("Sterr Technologies OÜ", html)
+                self.assertNotIn("Sterr Technologies", html)      # the company stands on the About page only
+                self.assertIn(f'href="{company_page(code)["url"]}"', html)
                 self.assertIn(promo.TRUSTPILOT_URL, html)
                 self.assertEqual('name="googlebot" content="noindex"' in html, google.closed(path))
                 self.assertEqual(html.count("noindex"), int(google.closed(path)))

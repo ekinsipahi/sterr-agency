@@ -98,7 +98,7 @@ DATA = {
                 "Nessun modo di vedere cosa succede al tuo account.",
             ]),
             ("h2", "Perché la crescita con i bot è il peggiore"),
-            ("p", "I bot portano una penalizzazione nascosta dell'algoritmo: i tuoi post raggiungono in silenzio meno persone, e uscirne può richiedere mesi, a volte anni. Un'agenzia che ti fa crescere con i bot ti costa molto più della sua tariffa."),
+            ("p", "I bot portano una penalizzazione nascosta dell'algoritmo: i tuoi post raggiungono in silenzio meno persone. Un'agenzia che ti fa crescere con i bot ti costa molto più della sua tariffa."),
         ],
         "faqs": [
             ("Cosa devo fare con i pagamenti non ricevuti?", "Chiedi un riepilogo scritto di ciò che ti spetta, conserva ogni messaggio e, se il pagamento non arriva, chiedi una consulenza legale nel tuo paese."),

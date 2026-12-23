@@ -75,7 +75,7 @@ HUBS = {
                 ("How much does a digital marketing agency cost?", "Our plans start at {price} a month, paid at the start of each month. The number of channels and the amount of content move the price. The ad budget is separate and goes straight to Google or Meta."),
                 ("How quickly will I see results?", "Ads usually bring the first enquiries within weeks. Content is slower: give it three to six months before people start mentioning it when they call."),
                 ("Which industries do you work with?", "Tutors, online stores, clinics and professional services are the ones we know best, and our industries page explains how we work in each. Any business works if its demand can be measured."),
-                ("Do I need to visit your office?", "No. We work remotely with clients in 16 languages."),
+                ("Do I need to visit your office?", "No. We work remotely and in 16 languages."),
                 ("Who owns the ad accounts?", "You do, together with all the data inside them. We are added as an authorised user."),
             ),
         },

@@ -97,7 +97,7 @@ DATA = {
                 "Keine Möglichkeit zu sehen, was mit Ihrem Konto passiert.",
             ]),
             ("h2", "Warum Bot-Wachstum das schlimmste ist"),
-            ("p", "Bots bringen eine versteckte Algorithmus-Strafe: Ihre Beiträge erreichen leise weniger Menschen, und sich davon zu erholen kann Monate dauern, manchmal Jahre. Eine Agentur, die Sie mit Bots wachsen lässt, kostet Sie weit mehr als ihr Honorar."),
+            ("p", "Bots bringen eine versteckte Algorithmus-Strafe: Ihre Beiträge erreichen leise weniger Menschen. Eine Agentur, die Sie mit Bots wachsen lässt, kostet Sie weit mehr als ihr Honorar."),
         ],
         "faqs": [
             ("Was tue ich bei unbezahlten Honoraren?", "Verlangen Sie eine schriftliche Aufstellung dessen, was offen ist, bewahren Sie jede Nachricht auf, und wenn weiter nicht gezahlt wird, holen Sie sich rechtlichen Rat in Ihrem Land."),

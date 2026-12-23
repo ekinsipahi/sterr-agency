@@ -175,7 +175,7 @@ DATA = {
         ],
         "body": [
             ("h2", "An Instagram growth service, not a follower shop"),
-            ("p", "Most sites that sell followers are follower shops: a number, delivered in minutes, gone within a month. We are an Instagram growth service. Real people from our own network find your profile every day for a month and decide for themselves to follow, like and comment. That is what an organic Instagram growth service should be, and why businesses use our packages as their Instagram marketing service: one monthly price, no password, no bots."),
+            ("p", "Most sites that sell followers are follower shops: a number, delivered in minutes, gone within a month. We are an Instagram growth service. Real people from our own network find your profile every day for a month and decide for themselves to follow, like and comment. That is what an organic Instagram growth service should be, and our packages work the same way as an Instagram marketing service for a business: one monthly price, no password, no bots."),
             ("h2", "The best place to buy Instagram followers sends people"),
             ("p", "Most sites that sell Instagram followers sell bots: thousands in an hour for a few dollars. If you want to buy Instagram followers online without hurting your account, only one thing matters: who is behind each follow. Our platform to buy Instagram followers sends real people, and nothing else."),
             ("h2", "What one month of Starter Creator brings"),
@@ -201,7 +201,7 @@ DATA = {
             ("ul", [
                 "Enter your username and the country or city you want most. Keep your account public.",
                 "Choose a package and pay monthly by card, Apple Pay or Google Pay.",
-                "Follow your followers, likes and comments in your account.",
+                "See your new followers and profile visits in your account.",
                 "Cancel any time from your account.",
             ]),
             ("h2", "Followers from the USA, the UK, Australia, Europe or the UAE"),
@@ -351,7 +351,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 3,000, because real people decide for themselves whether to follow. We sell growth as agency packages: your profile is shown to real people every day, and those who like it follow you, each leaving 2–3 likes, with about one comment for every 10. With Rising Influencer you usually reach 3,000 within one to two months."),
             ("ul", [
                 "Month one: typically 2,000–8,000 new followers.",
-                "Month two at the latest: 3,000 for almost every account.",
+                "At that pace, 3,000 takes two months at most.",
                 "All along: 2–3 likes per new follower and a comment for every 10.",
             ]),
             ("h2", "Why 3,000 in a day would be bots"),
@@ -407,7 +407,7 @@ DATA = {
         ],
         "faqs": [
             ("Are 10k Instagram followers in a day possible?", "Only with bots. Real people arrive every day; with Pro Influencer 10,000 Instagram followers usually take one to three months."),
-            ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. Most accounts reach 10k within one to three months, and you can cancel any time from your account."),
+            ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. At its range of 4,000–16,000 new followers a month, 10k takes about one to three months, and you can cancel any time from your account."),
             ("What if I want more than 10k?", "Keep the package running: real growth doesn't stop at a round number."),
         ],
     },
@@ -509,7 +509,7 @@ DATA = {
             ("h2", "What does it cost, and do bought followers drop?"),
             ("p", "The price tells you what you're getting. Ten thousand followers for $5 are bots, and Instagram deletes them in waves; that's why sellers offer drop protection and refill you with more bots. Real people start at $79.99 a month with us, typically 1,000–4,000 followers with their likes and comments. They aren't deleted, though a few may unfollow over time, as on every account."),
             ("h2", "Is Sterr legit? How to check any site that sells followers"),
-            ("p", "Looking for reviews before you pay is smart, so check us the way you would check anyone. The site belongs to Sterr Technologies OÜ, a company in the Estonian Business Register under number 17591465. Stripe processes the payments, which means we never see your full card details, and you cancel in your own account. We don't publish made-up reviews; what you can read about us is on Trustpilot and Google, where we can't edit it."),
+            ("p", "Looking for reviews before you pay is smart, so check us the way you would check anyone. The site is run by a company registered in Estonia; its name, registry number and address are linked at the bottom of every page. Stripe processes the payments, which means we never see your full card details, and you cancel in your own account. We don't publish made-up reviews; what you can read about us is on Trustpilot and Google, where we can't edit it."),
             ("p", "Five questions separate a legitimate, trusted site from the rest:"),
             ("ul", [
                 "Does it ask for your password? A safe service only needs your username.",

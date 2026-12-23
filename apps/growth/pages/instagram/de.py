@@ -383,7 +383,7 @@ DATA = {
             ("p", "Wir verkaufen kein festes Paket mit 3.000, weil echte Menschen selbst entscheiden, ob sie folgen. Wir verkaufen Wachstum als Agenturpakete: Ihr Profil wird jeden Tag echten Menschen gezeigt, und wem es gefällt, folgt Ihnen und hinterlässt 2–3 Likes, dazu etwa ein Kommentar pro 10. Mit Rising Influencer erreichen Sie 3.000 meist innerhalb von ein bis zwei Monaten."),
             ("ul", [
                 "Erster Monat: typischerweise 2.000–8.000 neue Follower.",
-                "Spätestens im zweiten Monat: 3.000 für fast jedes Konto.",
+                "Bei diesem Tempo dauern 3.000 höchstens zwei Monate.",
                 "Die ganze Zeit: 2–3 Likes pro neuem Follower und ein Kommentar pro 10.",
             ]),
             ("h2", "Warum 3.000 an einem Tag Bots wären"),
@@ -438,8 +438,8 @@ DATA = {
             ("p", "Seiten, die 10.000 Follower an einem Tag verkaufen, verkaufen Bots. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Beiträge."),
         ],
         "faqs": [
-            ("Sind 10k Instagram Follower an einem Tag möglich?", "Nur mit Bots. Echte Menschen kommen jeden Tag; mit Pro Influencer dauern 10.000 Instagram Follower meist ein bis drei Monate."),
-            ("Was kostet es, auf 10k zu kommen?", "Pro Influencer kostet $279.99 im Monat. Die meisten Konten erreichen 10k innerhalb von ein bis drei Monaten, und Sie können jederzeit in Ihrem Konto kündigen."),
+            ("Sind 10k Instagram Follower an einem Tag möglich?", "Nur mit Bots. Echte Menschen kommen jeden Tag; mit Pro Influencer dauern 10.000 Instagram Follower etwa ein bis drei Monate."),
+            ("Was kostet es, auf 10k zu kommen?", "Pro Influencer kostet $279.99 im Monat. Bei 4.000–16.000 neuen Followern im Monat dauern 10k etwa ein bis drei Monate, und Sie können jederzeit in Ihrem Konto kündigen."),
             ("Was, wenn ich mehr als 10k will?", "Lassen Sie das Paket weiterlaufen: Echtes Wachstum hört nicht bei einer runden Zahl auf."),
         ],
     },
@@ -537,7 +537,7 @@ DATA = {
             ("ul", [
                 "Vorteil: Ein größeres Publikum lässt neue Besucherinnen und Besucher Ihnen schneller vertrauen.",
                 "Vorteil: Echte Follower liken, kommentieren und kaufen.",
-                "Nachteil: Bots bringen eine versteckte Strafe, von der man sich erst nach Monaten oder Jahren erholt.",
+                "Nachteil: Bots drücken Ihre Interaktionsrate, und weniger Menschen sehen Ihre Inhalte.",
                 "Nachteil: Billige Pakete verschwinden oft innerhalb von Wochen.",
             ]),
             ("h2", "Lohnt sich das?"),

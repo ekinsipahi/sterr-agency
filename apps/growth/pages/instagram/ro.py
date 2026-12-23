@@ -379,7 +379,7 @@ DATA = {
             ("p", "Nu vindem un pachet fix de 3.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: profilul tău este arătat zilnic unor oameni reali, iar cei cărora le place te urmăresc, fiecare lăsând 2–3 like-uri, cu cam un comentariu la fiecare 10. Cu Rising Influencer ajungi de obicei la 3.000 în una până la două luni."),
             ("ul", [
                 "Prima lună: de obicei 2.000–8.000 de urmăritori noi.",
-                "Cel târziu în a doua lună: 3.000 pentru aproape orice cont.",
+                "În ritmul acesta, 3.000 durează cel mult două luni.",
                 "Pe tot parcursul: 2–3 like-uri de la fiecare urmăritor nou și un comentariu la fiecare 10.",
             ]),
             ("h2", "De ce 3.000 într-o zi ar fi boți"),
@@ -435,7 +435,7 @@ DATA = {
         ],
         "faqs": [
             ("Se pot obține 10k urmăritori Instagram într-o zi?", "Doar cu boți. Oamenii reali vin în fiecare zi; cu Pro Influencer, 10.000 de urmăritori Instagram durează de obicei una până la trei luni."),
-            ("Cât costă să ajung la 10k?", "Pro Influencer costă $279.99 pe lună. Majoritatea conturilor ajung la 10k în una până la trei luni, iar pachetul îl poți anula oricând din contul tău."),
+            ("Cât costă să ajung la 10k?", "Pro Influencer costă $279.99 pe lună. La 4.000–16.000 de urmăritori noi pe lună, 10k durează cam una până la trei luni, iar pachetul îl poți anula oricând din contul tău."),
             ("Și dacă vreau mai mult de 10k?", "Lasă pachetul activ: creșterea reală nu se oprește la un număr rotund."),
         ],
     },
@@ -534,7 +534,7 @@ DATA = {
             ("ul", [
                 "Avantaj: un public mai mare îi face pe vizitatorii noi să aibă încredere mai repede.",
                 "Avantaj: urmăritorii reali apreciază, comentează și cumpără.",
-                "Dezavantaj: boții ascund o penalizare din care ieși abia după luni sau ani.",
+                "Dezavantaj: boții îți scad rata de interacțiune și mai puțini oameni îți văd conținutul.",
                 "Dezavantaj: pachetele ieftine dispar adesea în câteva săptămâni.",
             ]),
             ("h2", "Merită?"),

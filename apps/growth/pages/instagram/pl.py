@@ -471,7 +471,7 @@ DATA = {
             ("p", "Nie sprzedajemy stałej paczki 3000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom, a ci, którym się spodoba, zaczynają Cię obserwować, każdy zostawia 2–3 polubienia, a mniej więcej co dziesiąty komentuje. Z Rising Influencer do 3000 dochodzisz zwykle w ciągu jednego do dwóch miesięcy."),
             ("ul", [
                 "Pierwszy miesiąc: zwykle 2000–8000 nowych obserwujących.",
-                "Najpóźniej w drugim miesiącu: 3000 niemal na każdym koncie.",
+                "W tym tempie 3000 zajmuje najwyżej dwa miesiące.",
                 "Przez cały czas: 2–3 polubienia na nowego obserwującego i komentarz na każdych 10.",
             ]),
             ("h2", "Dlaczego 3000 w jeden dzień to boty"),
@@ -527,7 +527,7 @@ DATA = {
         ],
         "faqs": [
             ("Czy da się zdobyć 10k obserwujących na Instagramie w jeden dzień?", "Tylko jako boty. Prawdziwi ludzie przybywają codziennie; z Pro Influencer 10 000 obserwujących na Instagramie zajmuje zwykle od jednego do trzech miesięcy."),
-            ("Ile kosztuje dojście do 10k?", "Pro Influencer kosztuje $279.99 miesięcznie. Większość kont dochodzi do 10k w ciągu jednego do trzech miesięcy, a anulować możesz w dowolnym momencie na swoim koncie."),
+            ("Ile kosztuje dojście do 10k?", "Pro Influencer kosztuje $279.99 miesięcznie. Przy 4000–16 000 nowych obserwujących miesięcznie dojście do 10k zajmuje mniej więcej od jednego do trzech miesięcy, a anulować możesz w dowolnym momencie na swoim koncie."),
             ("A jeśli chcę więcej niż 10k?", "Po prostu zostań przy pakiecie: prawdziwy wzrost nie kończy się na okrągłej liczbie."),
         ],
     },
@@ -626,7 +626,7 @@ DATA = {
             ("ul", [
                 "Zaleta: większa publiczność sprawia, że nowi odwiedzający szybciej Ci ufają.",
                 "Zaleta: prawdziwi obserwujący lajkują, komentują i kupują.",
-                "Wada: boty niosą ukrytą karę, z której wychodzi się miesiącami albo latami.",
+                "Wada: boty obniżają Twoje zaangażowanie i mniej osób widzi Twoje treści.",
                 "Wada: tanie pakiety często znikają w ciągu kilku tygodni.",
             ]),
             ("h2", "Czy warto?"),

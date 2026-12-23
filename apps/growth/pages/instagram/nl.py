@@ -378,7 +378,7 @@ DATA = {
             ("p", "We verkopen geen vast pakket van 3.000, omdat echte mensen zelf beslissen of ze volgen. We verkopen groei als bureaupakketten: uw profiel wordt elke dag aan echte mensen getoond, en wie het mooi vindt volgt u, laat 2–3 likes achter, en ongeveer één op de 10 reageert. Met Rising Influencer haalt u de 3.000 meestal binnen één tot twee maanden."),
             ("ul", [
                 "Maand één: meestal 2.000–8.000 nieuwe volgers.",
-                "Uiterlijk maand twee: 3.000 voor bijna elk account.",
+                "In dat tempo duurt 3.000 hooguit twee maanden.",
                 "De hele tijd: 2–3 likes per nieuwe volger en een reactie per 10.",
             ]),
             ("h2", "Waarom 3.000 op één dag bots zouden zijn"),
@@ -434,7 +434,7 @@ DATA = {
         ],
         "faqs": [
             ("Zijn 10k Instagram volgers op één dag mogelijk?", "Alleen met bots. Echte mensen komen elke dag; met Pro Influencer duren 10.000 Instagram volgers meestal één tot drie maanden."),
-            ("Wat kost het om 10k te halen?", "Pro Influencer kost $279.99 per maand. De meeste accounts halen 10k binnen één tot drie maanden, en u kunt op elk moment opzeggen in uw account."),
+            ("Wat kost het om 10k te halen?", "Pro Influencer kost $279.99 per maand. Met 4.000–16.000 nieuwe volgers per maand duurt 10k ongeveer één tot drie maanden, en u kunt op elk moment opzeggen in uw account."),
             ("Wat als ik meer dan 10k wil?", "Laat het pakket doorlopen: echte groei stopt niet bij een rond getal."),
         ],
     },
@@ -532,7 +532,7 @@ DATA = {
             ("ul", [
                 "Voordeel: een groter publiek laat nieuwe bezoekers u sneller vertrouwen.",
                 "Voordeel: echte volgers liken, reageren en kopen.",
-                "Nadeel: bots verbergen een straf waar u maanden of jaren over doet om uit te komen.",
+                "Nadeel: bots verlagen uw engagement, en minder mensen zien uw content.",
                 "Nadeel: goedkope pakketten verdwijnen vaak binnen weken.",
             ]),
             ("h2", "Is het de moeite waard?"),

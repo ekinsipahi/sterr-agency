@@ -2,7 +2,7 @@
 {% block html_lang %}{{ code }}{% endblock %}
 {% block ga_page %}{"content_group": "website_offer", "page_type": "offer_{{ offer_key }}", "language": "{{ code }}"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title=p.title description=p.description og_locale=og_locale %}{% endblock %}
-{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.h1.0|escapejs }}{{ p.h1.1|escapejs }}","serviceType":"Website design and customer acquisition","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","legalName":"Sterr Technologies OÜ","url":"{{ SITE_URL }}/","sameAs":["{{ company.google_profile }}","{{ company.trustpilot }}"]},"areaServed":"Worldwide","url":"{{ canonical_url }}"}</script>{% endlocalize %}
+{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.h1.0|escapejs }}{{ p.h1.1|escapejs }}","serviceType":"Website design and customer acquisition","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","url":"{{ SITE_URL }}/","sameAs":["{{ company.google_profile }}","{{ company.trustpilot }}"]},"areaServed":"Worldwide","url":"{{ canonical_url }}"}</script>{% endlocalize %}
 {% include "partials/faq_schema.html" %}{% endblock %}
 {% block content %}
 <section class="page-hero">

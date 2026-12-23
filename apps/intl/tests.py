@@ -7,6 +7,7 @@ from django.utils.html import escape
 
 from apps.core.google import closed
 from apps.core.languages import INTL_CODES
+from apps.growth.content import page_path as growth_path
 
 from .content import CONTENT, PAGE_KEYS, SECTOR_KEYS, active_codes, alternates, page_path, resolve
 from .models import FxRate, IntlLead, Market
@@ -167,6 +168,22 @@ class PageTests(TestCase):
         self.assertIn('<link rel="canonical" href="https://sterragency.com/tr/">', turkish)
         self.assertIn('"name":"Ana sayfa","item":"https://sterragency.com/tr/"', self.client.get("/rehber/").content.decode())
         self.assertEqual(self.client.get("/hizmetler/").status_code, 200)   # the other Turkish pages keep their addresses
+
+    def test_company_data_stands_on_the_about_page_and_every_footer_links_to_it(self):
+        about = {"en": "/en/about/", "tr": "/hakkimizda/"}
+        for path in about.values():
+            html = self.client.get(path).content.decode()
+            self.assertIn('id="company"', html)
+            self.assertIn("17591465", html)
+        for path, lang in (("/", "en"), ("/tr/", "tr"), ("/paketler/", "tr"), ("/dental-tourism/", "en"), ("/dental-tourism/tr/", "tr"),
+                           (growth_path("en", "main"), "en"), (growth_path("tr", "main", "tiktok"), "tr"), (growth_path("de", "main"), "en")):
+            with self.subTest(path=path):
+                response = self.client.get(path, follow=True)
+                self.assertEqual(response.status_code, 200)
+                html = response.content.decode()
+                self.assertIn(f'href="{about[lang]}#company"', html)
+                for data in ("17591465", "Sterr Technologies", "Tornimäe", "legalName"):
+                    self.assertNotIn(data, html)
 
     def test_unknown_slug_404(self):
         self.assertEqual(self.client.get("/de/nope/").status_code, 404)

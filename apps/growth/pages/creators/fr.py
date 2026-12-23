@@ -98,7 +98,7 @@ DATA = {
                 "Aucun moyen de voir ce qui se passe sur votre compte.",
             ]),
             ("h2", "Pourquoi la croissance par bots est la pire"),
-            ("p", "Les bots entraînent une pénalité algorithmique cachée : vos publications touchent moins de monde, en silence, et s'en remettre peut prendre des mois, parfois des années. Une agence qui vous fait grandir avec des bots vous coûte bien plus que ses frais."),
+            ("p", "Les bots entraînent une pénalité algorithmique cachée : vos publications touchent moins de monde, en silence. Une agence qui vous fait grandir avec des bots vous coûte bien plus que ses frais."),
         ],
         "faqs": [
             ("Que faire en cas d'impayés ?", "Demandez un relevé écrit de ce qui vous est dû, gardez chaque message et, si rien n'est réglé, demandez un conseil juridique dans votre pays."),

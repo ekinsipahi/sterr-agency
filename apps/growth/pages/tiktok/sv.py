@@ -383,7 +383,7 @@ DATA = {
             ("p", "Vi säljer inget fast paket med 3 000, eftersom riktiga människor själva bestämmer om de vill följa. Vi säljer tillväxt som byråpaket: din profil visas för riktiga människor varje dag, och de som gillar den följer dig, var och en lämnar 2–3 likes, och ungefär var tionde kommenterar. Med Rising Influencer når du oftast 3 000 inom en till två månader."),
             ("ul", [
                 "Första månaden: oftast 2 000–8 000 nya följare.",
-                "Senast andra månaden: 3 000 för nästan alla konton.",
+                "I den takten tar 3 000 högst två månader.",
                 "Hela tiden: 2–3 likes per ny följare och en kommentar per 10.",
             ]),
             ("h2", "Varför 3 000 på en dag vore bottar"),
@@ -439,7 +439,7 @@ DATA = {
         ],
         "faqs": [
             ("Går det att få 10k TikTok-följare på en dag?", "Bara med bottar. Riktiga människor kommer varje dag; med Pro Influencer tar 10 000 TikTok-följare oftast en till tre månader."),
-            ("Vad kostar det att nå 10k?", "Pro Influencer kostar $279.99 i månaden. De flesta konton når 10k inom en till tre månader, och du kan säga upp när du vill från ditt konto."),
+            ("Vad kostar det att nå 10k?", "Pro Influencer kostar $279.99 i månaden. Med 4 000–16 000 nya följare i månaden tar 10k ungefär en till tre månader, och du kan säga upp när du vill från ditt konto."),
             ("Vad gör jag om jag vill ha fler än 10k?", "Låt paketet fortsätta: verklig tillväxt stannar inte vid ett jämnt tal."),
         ],
     },
@@ -537,7 +537,7 @@ DATA = {
             ("ul", [
                 "Fördel: en större publik gör att nya tittare litar på dig snabbare.",
                 "Fördel: äkta följare tittar, gillar, kommenterar och köper.",
-                "Nackdel: bottar döljer ett straff som kan ta månader eller år att ta sig ur.",
+                "Nackdel: bottar sänker ditt engagemang, och färre ser ditt innehåll.",
                 "Nackdel: billiga paket försvinner ofta inom några veckor.",
             ]),
             ("h2", "Är det värt det?"),

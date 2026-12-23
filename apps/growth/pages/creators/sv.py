@@ -96,7 +96,7 @@ DATA = {
                 "Du kan inte se vad som händer med ditt konto.",
             ]),
             ("h2", "Varför tillväxt med bottar är den värsta"),
-            ("p", "Bottar för med sig ett dolt straff från algoritmen: dina inlägg når i tysthet färre människor, och att ta sig ur det kan ta månader, ibland år. En byrå som får dig att växa med bottar kostar dig mycket mer än sitt arvode."),
+            ("p", "Bottar för med sig ett dolt straff från algoritmen: dina inlägg når i tysthet färre människor. En byrå som får dig att växa med bottar kostar dig mycket mer än sitt arvode."),
         ],
         "faqs": [
             ("Vad gör jag åt obetalda arvoden?", "Be om en skriftlig sammanställning av vad du har att få, spara varje meddelande och sök juridisk rådgivning i ditt land om det fortfarande inte betalas."),

@@ -124,7 +124,7 @@ DATA = {
                 "No way to see what's happening to your account.",
             ]),
             ("h2", "Why bot growth is the worst one"),
-            ("p", "Bots bring a hidden algorithm penalty: your posts quietly reach fewer people, and climbing out can take months, sometimes years. An agency that grows you with bots costs you far more than its fee."),
+            ("p", "Bots bring a hidden algorithm penalty: your posts quietly reach fewer people. An agency that grows you with bots costs you far more than its fee."),
         ],
         "faqs": [
             ("What should I do about unpaid fees?", "Ask for a written statement of what's owed, keep every message, and if it stays unpaid, get legal advice in your country."),
@@ -158,7 +158,7 @@ DATA = {
                 "Commission on deals you found yourself.",
                 "No clear date for when you get paid.",
                 "A request for your password.",
-                "A promise of thousands of followers overnight. Bots make your posts reach fewer people, and climbing out can take months.",
+                "A promise of thousands of followers overnight. Bots make your posts reach fewer people.",
             ]),
             ("h2", "Unpaid fees"),
             ("p", "Creators chasing unpaid fees from an influencer agency is a common story. Before you sign, ask how and when payments reach you, get it in writing, and talk to creators the agency already works with. If money is already late, ask for a written statement of what's owed and keep every message. When it stays unpaid, get legal advice in your country."),

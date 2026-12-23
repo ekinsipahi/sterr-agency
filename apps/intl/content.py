@@ -61,6 +61,14 @@ def page_path(code, key):
     return f"/{code}/{c['slugs'][group]}/{c[group][slug]['slug']}/"
 
 
+def company_page(code):
+    """The footer link to the company details: a block of the About page, the English one where
+    the agency pages of a language are not public. Name, registry code and address stand there and
+    on the legal pages, nowhere else (owner 2026-12-23: the sites are not tied to each other)."""
+    url = page_path(code if is_public(code) else DEFAULT, "about")
+    return {"url": f"{url}#company", "label": ABOUT[code]["company_title"]}
+
+
 def active_codes():
     """The /<code>/ languages whose agency pages are public (settings.AGENCY_LANGS)."""
     return [code for code in INTL_CODES if code in settings.AGENCY_LANGS]

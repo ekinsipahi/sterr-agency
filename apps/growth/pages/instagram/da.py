@@ -378,7 +378,7 @@ DATA = {
             ("p", "Vi sælger ikke en fast pakke med 3.000, fordi rigtige mennesker selv bestemmer, om de vil følge. Vi sælger vækst som bureaupakker: din profil bliver vist for rigtige mennesker hver dag, og dem, der kan lide den, følger dig og giver hver 2–3 likes, mens cirka hver tiende kommenterer. Med Rising Influencer når du som regel 3.000 inden for en til to måneder."),
             ("ul", [
                 "Første måned: typisk 2.000–8.000 nye følgere.",
-                "Senest i anden måned: 3.000 for næsten alle konti.",
+                "I det tempo tager 3.000 højst to måneder.",
                 "Hele vejen: 2–3 likes pr. ny følger og en kommentar pr. 10.",
             ]),
             ("h2", "Hvorfor 3.000 på én dag ville være bots"),
@@ -434,7 +434,7 @@ DATA = {
         ],
         "faqs": [
             ("Kan man få 10k Instagram-følgere på én dag?", "Kun med bots. Rigtige mennesker kommer hver dag; med Pro Influencer tager 10.000 Instagram-følgere som regel en til tre måneder."),
-            ("Hvad koster det at nå 10k?", "Pro Influencer koster $279.99 om måneden. De fleste konti når 10k inden for en til tre måneder, og du kan opsige når som helst fra din konto."),
+            ("Hvad koster det at nå 10k?", "Pro Influencer koster $279.99 om måneden. Med 4.000–16.000 nye følgere om måneden tager 10k cirka en til tre måneder, og du kan opsige når som helst fra din konto."),
             ("Hvad gør jeg, hvis jeg vil have mere end 10k?", "Lad pakken køre videre: ægte vækst stopper ikke ved et rundt tal."),
         ],
     },
@@ -532,7 +532,7 @@ DATA = {
             ("ul", [
                 "Fordel: et større publikum får nye besøgende til at stole på dig hurtigere.",
                 "Fordel: ægte følgere liker, kommenterer og køber.",
-                "Ulempe: bots skjuler en straf, som det kan tage måneder eller år at komme ud af.",
+                "Ulempe: bots sænker dit engagement, og færre ser dit indhold.",
                 "Ulempe: billige pakker forsvinder ofte inden for få uger.",
             ]),
             ("h2", "Er det det værd?"),

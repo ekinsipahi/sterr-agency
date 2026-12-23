@@ -3,7 +3,7 @@
 {% block html_dir %}{% if current_lang.rtl %} dir="rtl"{% endif %}{% endblock %}
 {% block ga_page %}{"content_group": "{{ platform }}_promotion", "page_type": "promotion", "language": "{{ code }}"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title=p.title description=p.description robots=robots %}{% endblock %}
-{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.nav|escapejs }}","serviceType":"{{ platform_name }} promotion","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","legalName":"Sterr Technologies OÜ","url":"{{ SITE_URL }}/"},"areaServed":"Worldwide","url":"{{ canonical_url }}","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"{{ plans.0.value }}","highPrice":"{% with last=plans|last %}{{ last.value }}{% endwith %}","offerCount":"{{ plans|length }}"}}</script>{% endlocalize %}
+{% block schema %}{% load l10n %}{% localize off %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"{{ p.nav|escapejs }}","serviceType":"{{ platform_name }} promotion","description":"{{ p.description|escapejs }}","inLanguage":"{{ code }}","provider":{"@type":"Organization","name":"Sterr Agency","url":"{{ SITE_URL }}/"},"areaServed":"Worldwide","url":"{{ canonical_url }}","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"{{ plans.0.value }}","highPrice":"{% with last=plans|last %}{{ last.value }}{% endwith %}","offerCount":"{{ plans|length }}"}}</script>{% endlocalize %}
 {% if faqs %}{% include "partials/faq_schema.html" %}{% endif %}{% endblock %}
 {% block content %}
 <section class="hero">

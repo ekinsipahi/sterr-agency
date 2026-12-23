@@ -97,7 +97,7 @@ DATA = {
                 "No hay forma de ver qué está pasando con tu cuenta.",
             ]),
             ("h2", "Por qué el crecimiento con bots es la peor"),
-            ("p", "Los bots traen una penalización oculta del algoritmo: tus publicaciones llegan en silencio a menos gente, y salir de ahí puede llevar meses, a veces años. Una agencia que te hace crecer con bots te cuesta mucho más que su tarifa."),
+            ("p", "Los bots traen una penalización oculta del algoritmo: tus publicaciones llegan en silencio a menos gente. Una agencia que te hace crecer con bots te cuesta mucho más que su tarifa."),
         ],
         "faqs": [
             ("¿Qué hago con los pagos pendientes?", "Pide por escrito un desglose de lo que se te debe, guarda todos los mensajes y, si sigue sin pagarse, busca asesoría legal en tu país."),

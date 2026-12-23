@@ -64,7 +64,7 @@ wrapper template adds its proof/work section through the `proof` include.{% endc
 
 <section class="section section--line">
   <div class="container split">
-    <div class="reveal"><h2 class="h2">{{ a.company_title }}</h2></div>
+    <div class="reveal"><h2 class="h2" id="company">{{ a.company_title }}</h2></div>
     <div class="prose reveal">
       <table>
         {% for label, value in a.rows %}<tr><th>{{ label }}</th><td>{{ value }}</td></tr>{% endfor %}

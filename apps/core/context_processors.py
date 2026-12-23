@@ -7,7 +7,7 @@ from apps.dental.languages import page_path as dental_path
 from apps.growth.content import FOLLOWERS_NAV, followers_menu
 from apps.intl.about import FOUNDER_INSTAGRAM
 from apps.intl.offers import path as offer_path
-from apps.intl.content import CLUSTER_KEYS, GUIDE_KEYS, SECTOR_KEYS, alternates, lang_links
+from apps.intl.content import CLUSTER_KEYS, GUIDE_KEYS, SECTOR_KEYS, alternates, company_page, lang_links
 
 from . import google
 from .company import COMPANY
@@ -24,6 +24,7 @@ def site(request):
         # Footer Instagram: the admin setting, else the founder's account.
         "instagram_link": settings_obj.instagram_url or f"https://www.instagram.com/{FOUNDER_INSTAGRAM}/",
         "company": COMPANY,
+        "company_page": company_page("tr"),   # footer link; the other languages' views set their own
         # Guides and blog posts are written by the founder (Article schema + the byline).
         "author": {"name": "Ekin Sipahi", "instagram": FOUNDER_INSTAGRAM, "url": f"https://www.instagram.com/{FOUNDER_INSTAGRAM}/"},
         "SITE_URL": settings.SITE_URL,

@@ -386,7 +386,7 @@ DATA = {
             ("p", "Non vendiamo un pacchetto fisso da 3.000, perché sono le persone reali a decidere se seguirti. Vendiamo la crescita in pacchetti agenzia: ogni giorno il tuo profilo viene mostrato a persone reali, e chi lo apprezza ti segue, lasciando 2–3 like a testa, con circa un commento ogni 10. Con Rising Influencer di solito arrivi a 3.000 in uno o due mesi."),
             ("ul", [
                 "Primo mese: di solito 2.000–8.000 nuovi follower.",
-                "Al più tardi nel secondo mese: 3.000 per quasi tutti gli account.",
+                "A questo ritmo, per 3.000 servono al massimo due mesi.",
                 "Sempre: 2–3 like per ogni nuovo follower e un commento ogni 10.",
             ]),
             ("h2", "Perché 3.000 in un giorno sarebbero bot"),
@@ -442,7 +442,7 @@ DATA = {
         ],
         "faqs": [
             ("10k follower Instagram in un giorno sono possibili?", "Solo con i bot. Le persone reali arrivano ogni giorno; con Pro Influencer per 10.000 follower Instagram servono di solito da uno a tre mesi."),
-            ("Quanto costa arrivare a 10k?", "Pro Influencer costa $279.99 al mese. La maggior parte degli account arriva a 10k in uno-tre mesi, e puoi disdire quando vuoi dal tuo account."),
+            ("Quanto costa arrivare a 10k?", "Pro Influencer costa $279.99 al mese. Con 4.000–16.000 nuovi follower al mese, per i 10k servono circa uno-tre mesi, e puoi disdire quando vuoi dal tuo account."),
             ("E se voglio più di 10k?", "Tieni attivo il pacchetto: la crescita reale non si ferma a un numero tondo."),
         ],
     },
@@ -541,7 +541,7 @@ DATA = {
             ("ul", [
                 "Pro: un pubblico più ampio fa sì che chi arriva sul profilo si fidi prima.",
                 "Pro: i follower reali mettono like, commentano e comprano.",
-                "Contro: i bot nascondono una penalizzazione da cui possono servire mesi o anni per uscire.",
+                "Contro: i bot abbassano il tuo engagement e meno persone vedono i tuoi contenuti.",
                 "Contro: i pacchetti economici spesso spariscono in poche settimane.",
             ]),
             ("h2", "Conviene?"),

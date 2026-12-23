@@ -31,7 +31,7 @@ UI = {
     "plan_pro": "Pro Influencer",
     "plan_pro_for": "Oturmuş içerik üreticileri ve markalar için",
     "per_month": "/ ay",
-    "popular": "En çok tercih edilen",
+    "popular": "Önerilen",
     "from_price": "başlangıç: {price} / ay",
     "plan_items": [
         "{followers} yeni takipçi",
@@ -96,10 +96,10 @@ UI = {
     "instant_title": ("Anında, kaliteli demek değildir. ", "Bot demektir."),
     "instant_text": "Hiçbir gerçek insan, bir ödemeden saniyeler sonra bir hesabı takip etmez. Takipçiler anında geliyorsa bunlar bottur. Bizim büyümemiz aya yayılır, çünkü her takipçi profilinizi gören ve sizi takip etmeyi seçen gerçek bir insandır.",
     "bots_title": ("Sahte takipçinin ", "gizli cezası."),
-    "bots_text": "Botlar izlemez, beğenmez, satın almaz. Her biri kitlenizin etkileşime giren kısmının oranını düşürür ve {platform} bunu kimsenin istemediği içerik olarak okur. Bunu size söylemez: gönderileriniz sessizce daha az kişiye ulaşır. Bot hesaplar dalgalar halinde silinir; sayı düşer ama hesabınızın itibarına verilen zarar kalır. Bundan kurtulmak aylar, bazen yıllar sürebilir. Size bu bedeli hiç ödetmeyen tek takipçi gerçek insandır.",
+    "bots_text": "Botlar izlemez, beğenmez, satın almaz. Her biri kitlenizin etkileşime giren kısmının oranını düşürür ve {platform} bunu kimsenin istemediği içerik olarak okur. Bunu size söylemez: gönderileriniz sessizce daha az kişiye ulaşır. Bot hesaplar dalgalar halinde silinir; sayı düşer ama hesabınızın itibarına verilen zarar kalır. Size bu bedeli hiç ödetmeyen tek takipçi gerçek insandır.",
     # Success page
     "success_title": "Ödeme alındı. Büyümeniz başladı.",
-    "success_text": "@{handle} için {package} paketiniz aktif. Gerçek insanlar profilinizi şimdi keşfetmeye başlıyor; takipçilerinizi, beğenilerinizi ve yorumlarınızı hesabınızda göreceksiniz. Makbuzunuz e-posta kutunuza gönderiliyor.",
+    "success_text": "@{handle} için {package} paketiniz aktif. Gerçek insanlar profilinizi şimdi keşfetmeye başlıyor; yeni takipçilerinizi ve profil ziyaretlerinizi hesabınızda göreceksiniz. Makbuzunuz e-posta kutunuza gönderiliyor.",
     "pending_title": "Teşekkürler, talebinizi aldık.",
     "pending_text": "@{handle} için {package} paketi talebiniz bize ulaştı. Başlamanız için size e-posta göndereceğiz. Talebinizi hesabınızdan takip edebilirsiniz.",
     "to_account": "Hesabıma git",
@@ -128,7 +128,7 @@ UI = {
     "acc_no_data": "İlk rakamlarınız birkaç gün içinde burada görünür.",
     "acc_visits": "Profil ziyareti",
     "acc_countries": "Ülkelere göre ziyaret:",
-    "acc_count_note": "Bu sayılar teslimat sistemimizden gelir: yeni takipçiler, profilinize getirdiğimiz ve sizi takip eden gerçek kişilerdir, profil ziyaretlerinden sayılır; profil ziyaretleri, ağımızdan profilinizi açan kişilerdir. Hesabınızın kendi toplamı, diğer büyümenizle ve takipten çıkanlarla da değişir.",
+    "acc_count_note": "Bu sayılar teslimat sistemimizden gelir: yeni takipçiler, profilinize getirdiğimiz ve sizi takip eden gerçek kişilerdir, sayıları profil ziyaretlerinden tahmin edilir; profil ziyaretleri, ağımızdan profilinizi açan kişilerdir. Hesabınızın kendi toplamı, diğer büyümenizle ve takipten çıkanlarla da değişir.",
     "acc_projection": "Bugünkü hızla önümüzdeki 30 gün: ortalama yaklaşık {count} yeni takipçi ({low}–{high}). Tahmindir, söz değildir.",
     "acc_proof": 'Kullanıcı adını paylaşan takipçiler',
     "acc_proof_note": 'Gönderdiğimiz kişilerden {count} tanesi sizi takip ettikten sonra {platform} kullanıcı adını yazdı. Her hesabın var olduğunu ve gerçek bir kişiye ait olduğunu kontrol ettik; onları takipçi listenizde bulabilirsiniz. Doğrulayamadığımız adlar listede yer almaz.',
@@ -188,5 +188,5 @@ TIKTOK = {
     "instant_title": ("Bir dakikada bin takipçi mi? ", "Hiçbiri izlemiyor."),
     "instant_text": "En son birini nasıl takip ettiğinizi düşünün. Bir video sizi durdurdu, profili açtınız, iki video daha izlediniz. Bir insan için bu birkaç dakika, bir kalabalık için haftalar demek. Ödemeden saniyeler sonra takip eden hesap videolarınızın hiçbirini görmemiştir, görmeyecek de.",
     "bots_title": ("Botlar bir sonraki ", "videonuza ne yapar?"),
-    "bots_text": "Bir videonun nereye kadar gideceğine ilk izleyenler karar verir. Kitlenizin bir kısmı botsa o ilk izleyenlerin bir kısmı aslında yoktur: izlenme süresi yok, beğeni yok, video ne kadar iyi olsa da erken durur. Kimse sizi uyarmaz. İzlenmeler düşük kalır, zayıf videolar profilinizde durduğu için toparlanmak aylar alır. TikTok bot hesapları topluca sildiğinde takipçi sayısı da gider.",
+    "bots_text": "Bir videonun nereye kadar gideceğine ilk izleyenler karar verir. Kitlenizin bir kısmı botsa o ilk izleyenlerin bir kısmı aslında yoktur: izlenme süresi yok, beğeni yok, video ne kadar iyi olsa da erken durur. Kimse sizi uyarmaz. İzlenmeler düşük kalır, zayıf videolar da profilinizde durur. TikTok bot hesapları topluca sildiğinde takipçi sayısı da gider.",
 }

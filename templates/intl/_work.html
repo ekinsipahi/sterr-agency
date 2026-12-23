@@ -11,7 +11,7 @@
         <div class="case__media"><img src="{% static w.img %}" alt="{{ w.name }}" loading="lazy" width="1280" height="800"></div>
         <div class="case__body">
           <span class="case__meta">{{ w.name }}</span>
-          <h3 class="h3">{% if w.key == "work_linksterr" %}{{ ui.work_linksterr }}{% elif w.key == "work_dt" %}{{ ui.work_dt }}{% else %}{{ ui.work_clinic }}{% endif %}</h3>
+          <h3 class="h3">{% if w.key == "work_dt" %}{{ ui.work_dt }}{% else %}{{ ui.work_clinic }}{% endif %}</h3>
           <span class="link-arrow">{{ ui.work_visit }} {% include "partials/icons/arrow.svg" %}</span>
         </div>
       </a>
