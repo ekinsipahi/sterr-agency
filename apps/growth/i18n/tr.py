@@ -22,7 +22,7 @@ UI = {
     "compare_cols": ("", "Anında / bot takipçi", "Sterr gerçek takipçi"),
     # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
     "packages_title": ("Influencer paketleri. ", "Takipçi, beğeni, izlenme ve yorum bir arada."),
-    "packages_lead": "Büyümeyi bir ajansın çalıştığı gibi, paketler halinde satıyoruz. Her paket sizi takip eden, beğenen, izleyen ve yorum yapan gerçek insanlar getirir; hepsi 30 güne yayılır. Aylık, istediğiniz zaman iptal edin.",
+    "packages_lead": "Büyümeyi bir ajansın çalıştığı gibi, paketler halinde satıyoruz. Her paket gerçek insanlardan takipçi, beğeni, izlenme ve yorum getirir; hepsi 30 güne yayılır. Aylık, istediğiniz zaman iptal edin.",
     "plan_label": "Influencer paketi",
     "plan_starter": "Starter Creator",
     "plan_starter_for": "Yeni ve küçük hesaplar için",
@@ -62,7 +62,7 @@ UI = {
     "f_phone_help": "Influencer olarak sizinle iletişimde kalmak ve bağımızın kopmaması için.",
     "f_email": "E-posta",
     "f_email_ph": "siz@ornek.com",
-    "f_password": "Şifre",
+    "f_password": "Sterr hesabınız için şifre",
     "f_password_help": "İlk kez mi geliyorsunuz? Bu şifreyle hesabınız oluşturulur. Zaten hesabınız varsa şifrenizi girin.",
     "f_consent": "Kullanım koşullarını ve gizlilik politikasını kabul ediyorum.",
     "signed_in_as": "{email} olarak giriş yapıldı",
@@ -181,7 +181,7 @@ UI = {
 
 # What TikTok pages say in their own words (see en.py): the video is what counts there, not the profile.
 TIKTOK = {
-    "packages_lead": "Aylık üç paket. Her biri sizi takip eden, videolarınızı izleyen, beğenen ve yorum yazan insanlar getirir; bir kerede değil, 30 gün boyunca her gün. İstediğiniz an iptal edersiniz.",
+    "packages_lead": "Aylık üç paket. Her biri gerçek insanlardan takipçi, izlenme, beğeni ve yorum getirir; bir kerede değil, 30 gün boyunca her gün. İstediğiniz an iptal edersiniz.",
     "compare_title": ("Bot satan site mi, ", "izleyen bir kitle mi?"),
     "engagement_title": ("Beğeni, izlenme ve yorum pakette. ", "Yeni takipçilerinizden gelir."),
     "engagement_text": "Bunları bizden tek tek alamazsınız, çünkü TikTok'ta ancak birlikte bir anlamları var. On bin beğenisi olup izlenme süresi olmayan bir video herkese tuhaf gelir, en başta da algoritmaya. Pakette bunları sizi takip eden insanlardan rica ediyoruz; genellikle izler, iki üç beğeni bırakır, arada bir satır yazarlar. Yaklaşık on yeni takipçiye bir yorum düşer.",

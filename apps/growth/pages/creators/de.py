@@ -26,7 +26,7 @@ DATA = {
         "lede": "Sie machen die Inhalte. Wir sorgen für das Wachstum. Sterr ist eine Social Media Agentur für Influencer, die Ihr Publikum auf Instagram und TikTok mit echten Menschen aufbaut, damit Marken Sie aus den richtigen Gründen bemerken.",
         "platforms": [
             ("Instagram", "Influencer Agentur Instagram, ganz ohne Bots: echte Follower, nach und nach geliefert. So wachsen Instagram-Creator mit uns."),
-            ("TikTok", "Influencer Agentur TikTok, ganz ohne Passwort: aktives, echtes Wachstum mit Menschen, die Ihre Videos anschauen, liken und kommentieren können. Ihr Benutzername reicht."),
+            ("TikTok", "Influencer Agentur TikTok, ganz ohne Passwort: aktives, echtes Wachstum mit Menschen, die Ihre Videos anschauen, liken und kommentieren können. Von Ihrem Konto brauchen wir nur den Benutzernamen."),
             ("YouTube", "Noch nicht. Wir verkaufen nur, was wir mit echten Menschen liefern können, und das sind heute Instagram und TikTok."),
             ("Gaming", "Gaming-Creator wachsen mit uns über ihre Clips auf Instagram und TikTok. Nennen Sie uns das Land, in dem Ihre Zuschauer spielen, und wir versuchen es dort zuerst."),
         ],
@@ -44,9 +44,9 @@ DATA = {
         "faqs": [
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
             ("Arbeiten Sie auch mit kleinen Accounts?", "Ja. Kleine Creator sind genau die, für die wir da sind: Echtes Wachstum zählt am meisten, wenn man gerade anfängt."),
-            ("Bekomme ich durch Sie Markendeals?", "Nein, wir treten nicht als Ihr Management auf. Wir bauen das echte Publikum auf, mit dem Marken zusammenarbeiten wollen."),
+            ("Bekomme ich durch Sie Markendeals?", "Nein, wir treten nicht als Ihr Management auf. Wir bauen ein Publikum auf, wie Marken es suchen: echte Menschen."),
             ("Muss ich einen Vertrag unterschreiben?", "Nein. Das Agenturpaket ist monatlich, und Sie können es jederzeit in Ihrem Konto kündigen."),
-            ("Brauchen Sie mein Passwort?", "Nie. Nur Ihren Benutzernamen."),
+            ("Brauchen Sie mein Passwort?", "Nie. Wir fragen nach Ihrem Benutzernamen, das Passwort behalten Sie für sich."),
         ],
     },
     "guide_what": {
@@ -128,7 +128,7 @@ DATA = {
         "faqs": [
             ("Wie viele Follower brauche ich für einen Vertrag?", "Das hängt von Agentur und Nische ab; viele nehmen Creator ab etwa 10.000 echten Followern unter Vertrag, manche früher, wenn die Interaktion stark ist."),
             ("Sollte ich Agenturen direkt anschreiben?", "Ja: eine kurze E-Mail mit Ihrer Nische, Ihren Publikumszahlen und Ihren besten Arbeiten."),
-            ("Bekomme ich mit gekauften Followern schneller einen Vertrag?", "Mit Bots werden Sie schneller abgelehnt. Nur echte Follower helfen."),
+            ("Bekomme ich mit gekauften Followern schneller einen Vertrag?", "Mit Bots werden Sie schneller abgelehnt. Nur echte Follower können helfen."),
         ],
     },
     "guide_small": {

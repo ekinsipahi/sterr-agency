@@ -25,7 +25,7 @@ DATA = {
         "lede": "Du är kreatören. Vi är tillväxten. Sterr är en sociala medier-byrå för influencers som bygger din publik på Instagram och TikTok med riktiga människor, så att varumärken lägger märke till dig av rätt skäl.",
         "platforms": [
             ("Instagram", "Äkta följare, levererade gradvis. Den influencerbyrå för Instagram som kreatörer använder för att växa utan bottar."),
-            ("TikTok", "Aktiv, äkta tillväxt: vi visar din profil för riktiga människor. En influencerbyrå för TikTok som du kan lita på med bara ditt användarnamn."),
+            ("TikTok", "Aktiv, äkta tillväxt: vi visar din profil för riktiga människor. En influencerbyrå för TikTok som du kan lita på utan att lämna ut ditt lösenord."),
             ("YouTube", "Inte än. Vi säljer bara det vi kan leverera med riktiga människor, och i dag är det Instagram och TikTok."),
             ("Gaming", "Kreatörer inom gaming växer med oss genom sina klipp på Instagram och TikTok. De kan ange landet där deras tittare spelar, så försöker vi där först."),
         ],
@@ -43,9 +43,9 @@ DATA = {
         "faqs": [
             ("Vad händer om månadens tillväxtmål inte nås?", "Tillväxttakten kan variera från månad till månad. Om vi till exempel inte når målet på 1 000 nya följare under en månad, registrerar vi skillnaden som tillväxt att ta igen åt dig. Antalet går inte förlorat: vi tar igen det under kommande månader, utöver de månadernas tillväxt, utan extra kostnad."),
             ("Arbetar ni med små kreatörer?", "Ja. Små kreatörer är precis dem vi finns till för: äkta tillväxt betyder mest när du är i början."),
-            ("Skaffar ni varumärkessamarbeten åt mig?", "Nej, vi fungerar inte som din manager. Vi bygger den äkta publik som får varumärken att vilja jobba med dig."),
+            ("Skaffar ni varumärkessamarbeten åt mig?", "Nej, vi fungerar inte som din manager. Vi hjälper dig att bygga en sådan publik som varumärken letar efter: riktiga människor."),
             ("Måste jag skriva på ett kontrakt?", "Nej. Byråpaketet löper månadsvis och du kan säga upp det när du vill från ditt konto."),
-            ("Behöver ni mitt lösenord?", "Aldrig. Bara ditt användarnamn."),
+            ("Behöver ni mitt lösenord?", "Aldrig. Vi ber om ditt användarnamn, inte om ditt lösenord."),
         ],
     },
     "guide_what": {

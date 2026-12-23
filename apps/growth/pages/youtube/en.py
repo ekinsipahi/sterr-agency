@@ -86,7 +86,7 @@ DATA = {
         "steps": [
             ("Choose your package", "Starter Creator, Rising Influencer or Pro Influencer, from $79.99 a month. Subscribers, views, likes and comments come together, from the same real people."),
             ("Tell us where", "Your channel's @handle and the country or city you want most; we try there first. Add a video if you like: new viewers are sent there after they subscribe. We never ask for your password."),
-            ("Real people see you", "Every day we show your channel to real people and ask them to subscribe, watch and comment. Each one decides. You see the numbers in your account."),
+            ("Real people see you", "Every day we show your channel to real people and ask them to subscribe, watch and comment. Some do, some don't. Your Sterr account shows new subscribers and channel visits."),
         ],
         "compare_rows": [
             ("Who they are", "Bots and empty accounts", "Real people"),
@@ -142,7 +142,7 @@ DATA = {
             ("Is it safe to buy YouTube subscribers from Sterr?", "You never share your Google or YouTube password, nothing automated touches your channel, and every subscriber is a real person who chose to subscribe. We don't create the bot signals YouTube removes."),
             ("Are the subscribers real?", "Yes, every one is a real person. That's why growth is spread across the month instead of landing in a minute."),
             ("How many subscribers do I get?", "Typically 1,000–4,000 a month with Starter Creator, 2,000–8,000 with Rising Influencer and 4,000–16,000 with Pro Influencer, with 2–3 likes per new subscriber and about one comment for every 10. Real people decide for themselves, so every month is a little different."),
-            ("Do you need my password?", "Never. We only need your channel's @handle. Keep the channel and its videos public while the package runs."),
+            ("Do you need my password?", "Never. The @handle is all we need from your channel. Keep the channel and its videos public while the package runs."),
             ("Can I choose where the subscribers come from?", "You can name the city, region or country you want most, such as the USA, the UK or Australia, and we try there first. It isn't a promise that everyone comes from one place: that depends on who is in our network."),
             ("Will this get my channel monetized?", "We don't promise monetization. Real subscribers count toward YouTube's subscriber requirement because they are real accounts, but watch hours have to be earned by your videos, and YouTube decides who joins its Partner Program."),
             ("What makes a good website to buy subscribers?", "Three things: it never asks for your password, its growth takes days and weeks, and it tells you who the subscribers are. If a website promises thousands in minutes, those are bots."),
@@ -194,7 +194,7 @@ DATA = {
             ("p", "Our packages are monthly by design. You're billed each month and can cancel any time from your account. Canceling stops the next payment; the month you've paid for runs to its end and isn't refunded."),
             ("h2", "Apple Pay, Google Pay or card"),
             ("p", "Whether you came to buy YouTube views with Apple Pay, subscribers with Google Pay or a package by credit or debit card, the checkout is the same: a secure Stripe page, in US dollars. We never see your full card details."),
-            ("callout", "A fair price for real people: subscribers, views, likes and comments, from $79.99 a month."),
+            ("callout", "Real subscribers, views, likes and comments at a fair price: from $79.99 a month."),
         ],
         "faqs": [
             CARRYOVER,
@@ -209,7 +209,7 @@ DATA = {
         "title": "Buy 1000 YouTube Subscribers: Real People, Not Bots",
         "description": "Buy 1000 YouTube subscribers who are real people, with views, likes and comments from the same viewers. Starter Creator: $79.99 a month, cancel any time.",
         "h1": ("1,000 real YouTube subscribers. ", "The first milestone."),
-        "lede": "1,000 subscribers is the number every new channel looks at. With the Starter Creator package you usually get there within the first month, with people who actually watch.",
+        "lede": "1,000 subscribers is the number every new channel looks at. With the Starter Creator package you usually get there within the first month, with real people instead of bots.",
         "body": [
             ("h2", "Who it's for"),
             ("p", "New channels, creators who have been posting to an empty room, and anyone who wants to buy 1000 YouTube subscribers to see what real growth feels like."),
@@ -217,7 +217,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 1,000, because real people decide for themselves whether to subscribe. We sell growth as agency packages: every day we show your channel to real people and ask them to subscribe, watch, like and comment. Typically about one new subscriber in 10 writes something. With Starter Creator you usually reach 1,000 within the first month."),
             ("ul", [
                 "First days: the first real subscribers, views and comments.",
-                "Weeks 2–4: a few more every day.",
+                "Weeks 2–4: new ones every day.",
                 "End of month one: typically 1,000–4,000 new subscribers.",
             ]),
             ("h2", "1,000 subscribers and the Partner Program"),
@@ -245,7 +245,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 10,000, because real people decide for themselves whether to subscribe. Every day we show your channel to real people and ask them to subscribe, watch and like. Each one decides. With Pro Influencer you usually reach 10,000 in one to three months."),
             ("ul", [
                 "Month one: typically 4,000–16,000 new subscribers.",
-                "Months two and three: your audience keeps building every day.",
+                "Months two and three: we keep showing your channel to new people every day.",
                 "On the way to 10k: 20,000–30,000 likes and about 1,000 comments.",
             ]),
             ("h2", "50k or 100k subscribers"),
@@ -256,7 +256,7 @@ DATA = {
         "faqs": [
             ("Are 10k YouTube subscribers in a day possible?", "Only with bots. Real people arrive every day; with Pro Influencer 10,000 YouTube subscribers usually take one to three months."),
             ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. At its range of 4,000–16,000 new subscribers a month, 10k takes about one to three months, and you can cancel any time from your account."),
-            ("What if I want more than 10k?", "Keep the package running: real growth doesn't stop at a round number."),
+            ("What if I want more than 10k?", "Keep the package running. Every further month typically adds 4,000–16,000 new subscribers."),
         ],
     },
     "agency": {
@@ -280,7 +280,7 @@ DATA = {
         ],
         "faqs": [
             ("Do you make or edit videos?", "No. You create, we grow. Keep uploading: fresh videos give the people we bring a reason to subscribe, watch and comment."),
-            ("Do you need access to my channel?", "Never. We only need your channel's @handle."),
+            ("Do you need access to my channel?", "Never. The @handle is all we need from your channel."),
             ("Do you run ads from my account?", "No. We never touch your account or its settings. We promote your channel to real people through our own network."),
         ],
     },
@@ -410,7 +410,7 @@ DATA = {
         "title": "Buy YouTube Likes From Real Viewers | Agency Packages",
         "description": "Buy YouTube likes from real people who watched: 2–3 likes for every new subscriber in our packages. Video, music and community post likes explained. From $79.99.",
         "h1": ("YouTube likes from real viewers. ", "Inside every package."),
-        "lede": "A like on YouTube only helps when the person who gave it also watched. We don't sell likes by the thousand; our packages bring real people who subscribe and like your videos: typically 2–3 likes for every new subscriber.",
+        "lede": "A like on YouTube only helps when the person who gave it also watched. We don't sell likes by the thousand; they come inside our packages, together with real subscribers: typically 2–3 likes for every new subscriber.",
         "body": [
             ("h2", "How to buy likes on YouTube with Sterr"),
             ("p", "Choose an influencer package, enter your channel's @handle and the country you want most, and pay securely online. From then on, we show your channel to real people every day and ask them to subscribe, watch and like. Each one decides. The first likes usually come within days, never within seconds."),
@@ -443,7 +443,7 @@ DATA = {
         "lede": "Buy views on YouTube that count: we show your channel to real people and ask them to subscribe, then to watch your latest video or the one you name. Views come with every influencer package.",
         "body": [
             ("h2", "How to buy YouTube video views with Sterr"),
-            ("p", "Pick a package, enter your channel's @handle and the country you want most, and pay online. If you want to buy views for a YouTube video in particular, name it when you order: we ask new viewers to subscribe first, then to watch that video. Real people start arriving within days, and every view is someone who actually pressed play."),
+            ("p", "Pick a package, enter your channel's @handle and the country you want most, and pay online. If you want to buy views for a YouTube video in particular, name it when you order: we ask new viewers to subscribe first, then to watch that video. Real people start arriving within days, and there is a person behind every view."),
             ("h2", "High retention YouTube views"),
             ("p", "Sellers list high retention views as a product. Retention is how much of a video a viewer watches, and the viewer decides that, not the seller. Bot views that pretend to watch are exactly what YouTube's systems look for. Views with retention come from people who stay because the video holds them, so we don't promise a retention figure or watch hours: we bring the people, and your video does the rest."),
             ("h2", "Non drop views"),

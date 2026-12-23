@@ -164,7 +164,7 @@ DATA = {
         "steps": [
             ("Choose your package", "Starter Creator, Rising Influencer or Pro Influencer, from $79.99 a month. Followers, likes and comments come together, from the same real people."),
             ("Tell us where", "Your Instagram username and the country or city you want most. We try there first, and we never ask for your password."),
-            ("Real people see you", "We show your profile to new people every day and ask them to follow, like and comment. Some do, some don't. You see the numbers in your account."),
+            ("Real people see you", "We show your profile to new people every day and ask them to follow, like and comment. Some do, some don't. Your Sterr account shows new followers and profile visits."),
         ],
         "compare_rows": [
             ("Who they are", "Bots and fake profiles", "Real people"),
@@ -214,7 +214,7 @@ DATA = {
             ("Is it safe to purchase Instagram followers from Sterr?", "Yes. You never share your password, and every follower is a real person who chose to follow you. Nothing we do creates the fake signals Instagram penalizes."),
             ("Are the followers real?", "Yes, every one is a real person. That's why growth is spread across the month instead of landing in a minute."),
             ("How many followers do I get?", "Typically 1,000–4,000 a month with Starter Creator, 2,000–8,000 with Rising Influencer and 4,000–16,000 with Pro Influencer, with 2–3 likes per new follower and about one comment for every 10. Real people decide for themselves, so every month is a little different."),
-            ("Do you need my password?", "Never. We only need your username. Keep the account public while the package runs."),
+            ("Do you need my password?", "Never. The username is all we need from your account. Keep the account public while the package runs."),
             ("Can I choose where the followers come from?", "You can name the country or city you want most, and we try there first. We can't promise that everyone comes from one place: most people in our network speak English, Spanish or Portuguese right now, and the order form shows today's share."),
             ("What makes a good website to buy followers?", "Three things: it never asks for your password, its growth takes days and weeks, and it tells you who the followers are. If a website promises thousands in minutes, those are bots."),
         ],
@@ -252,7 +252,7 @@ DATA = {
             ("callout", "Buy Instagram followers that are real: agency packages with followers, likes and comments, from $79.99 a month."),
         ],
         "faqs": [
-            ("Will real followers also give me likes?", "Yes. We also ask them to like your latest post and leave a comment: typically 2–3 likes per new follower. We don't sell likes separately, because likes without a person behind them are a fake signal."),
+            ("Will real followers also give me likes?", "Usually, yes. We also ask them to like your latest post and leave a comment: typically 2–3 likes per new follower. We don't sell likes separately, because likes without a person behind them are a fake signal."),
             ("What makes these high quality Instagram followers?", "They are real people who saw your profile and chose to follow. Quality is who the follower is, not how fast they arrive."),
             ("Can I target a specific city?", "You can name it, and we try there first. We can't promise that everyone comes from one city: it depends on who is in our network, and the order form shows today's mix of languages."),
             ("Will I lose followers if I cancel?", "Not in waves. The people who followed you stay your followers; only new ones stop arriving. A few may unfollow over time, as on any account."),
@@ -280,7 +280,7 @@ DATA = {
             ("p", "You're billed monthly and can cancel any time from your account. Canceling stops the next payment; the month you've paid for runs to its end and isn't refunded."),
             ("h2", "How to pay"),
             ("p", "By credit or debit card, Apple Pay or Google Pay, processed securely by Stripe."),
-            ("callout", "The best low price for real people: followers, likes and comments, from $79.99 a month."),
+            ("callout", "Real followers, likes and comments at a low price: from $79.99 a month."),
         ],
         "faqs": [
             ("What if growth falls short of the monthly target?", "Growth can vary from month to month. For example, if we fall short of a target of 1,000 new followers in a month, we record the difference as growth carried forward for you. That number is not lost: we make it up in later months, on top of those months’ growth, at no extra charge."),
@@ -302,7 +302,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 1,000, because real people decide for themselves whether to follow. We sell growth as agency packages: every day we show your profile to real people and ask them to follow, like and comment. Typically each new follower leaves 2–3 likes, and about one in 10 writes a comment. With Starter Creator you usually reach 1,000 within the first month."),
             ("ul", [
                 "First days: the first real followers, likes and comments.",
-                "Weeks 2–4: a few more every day.",
+                "Weeks 2–4: new ones every day.",
                 "End of month one: typically 1,000–4,000 new followers.",
             ]),
             ("h2", "Why 1,000 in a day would be bots"),
@@ -351,7 +351,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 3,000, because real people decide for themselves whether to follow. We sell growth as agency packages: every day we show your profile to real people and ask them to follow, like and comment. Typically each new follower leaves 2–3 likes, and about one in 10 writes a comment. With Rising Influencer you usually reach 3,000 within one to two months."),
             ("ul", [
                 "Month one: typically 2,000–8,000 new followers.",
-                "At that pace, 3,000 takes two months at most.",
+                "Month two, if the first brought fewer than 3,000: usually the rest.",
                 "All along: 2–3 likes per new follower and a comment for every 10.",
             ]),
             ("h2", "Why 3,000 in a day would be bots"),
@@ -399,7 +399,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 10,000, because real people decide for themselves whether to follow. We sell growth as agency packages: every day we show your profile to real people and ask them to follow, like and comment. Typically each new follower leaves 2–3 likes, and about one in 10 writes a comment. With Pro Influencer you usually reach 10,000 in one to three months."),
             ("ul", [
                 "Month one: typically 4,000–16,000 new followers.",
-                "Months two and three: your audience keeps building every day.",
+                "Months two and three: we keep showing your profile to new people every day.",
                 "On the way to 10k: 20,000–30,000 likes and about 1,000 comments.",
             ]),
             ("h2", "Why 10,000 in a day would be bots"),
@@ -408,7 +408,7 @@ DATA = {
         "faqs": [
             ("Are 10k Instagram followers in a day possible?", "Only with bots. Real people arrive every day; with Pro Influencer 10,000 Instagram followers usually take one to three months."),
             ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. At its range of 4,000–16,000 new followers a month, 10k takes about one to three months, and you can cancel any time from your account."),
-            ("What if I want more than 10k?", "Keep the package running: real growth doesn't stop at a round number."),
+            ("What if I want more than 10k?", "Keep the package running. Every further month typically adds 4,000–16,000 new followers."),
         ],
     },
     "agency": {
@@ -434,8 +434,8 @@ DATA = {
         ],
         "faqs": [
             ("Do you create content or Reels?", "No. You create, we grow. Keep posting Reels: fresh content gives the people we bring a reason to follow, like and comment."),
-            ("Do you need access to my account?", "Never. We only need your username."),
-            ("Do you work with influencers?", "Yes. Creators are a big part of who we grow, from small accounts to established ones."),
+            ("Do you need access to my account?", "Never. The username is all we need from your account."),
+            ("Do you work with influencers?", "Yes. The packages are made for creators, from small accounts to established ones."),
         ],
     },
     "non_drop": {
@@ -483,7 +483,7 @@ DATA = {
                 "Comments: about one for every 10 new followers.",
             ]),
             ("h2", "What daily growth looks like"),
-            ("p", "Followers arrive daily in small numbers, some days more, some days fewer. That uneven rhythm is what real growth looks like."),
+            ("p", "Followers arrive spread over the month, some days more, some days fewer. That uneven rhythm is what real growth looks like."),
             ("callout", "Want growth that's real? Choose your package and watch it build day by day."),
         ],
         "faqs": [
@@ -512,7 +512,7 @@ DATA = {
             ("p", "Looking for reviews before you pay is smart, so check us the way you would check anyone. The site is run by a company registered in Estonia; its name, registry number and address are linked at the bottom of every page. Stripe processes the payments, which means we never see your full card details, and you cancel in your own account. We don't publish made-up reviews; what you can read about us is on Trustpilot and Google, where we can't edit it."),
             ("p", "Five questions separate a legitimate, trusted site from the rest:"),
             ("ul", [
-                "Does it ask for your password? A safe service only needs your username.",
+                "Does it ask for your password? A safe service never does.",
                 "How fast is it? People take days and weeks. Minutes mean software.",
                 "Who takes the money? A payment company such as Stripe, never a transfer to a private account.",
                 "Does it say who the followers are? \"High quality\" is not an answer.",
@@ -570,7 +570,7 @@ DATA = {
         "lede": "We're an agency, so we sell growth as packages, not as loose numbers. With every Instagram package we show your profile to real visitors of our own network and ask them to follow you, like your latest post and comment.",
         "body": [
             ("h2", "Buy Instagram followers, likes & views together"),
-            ("p", "Most sites sell likes, views and followers one by one, each from a different pile of bots. We sell Instagram combo packages only: one package, one audience. The people who follow you are the same people who like, watch and comment. That's why you can buy Instagram likes and followers here only together."),
+            ("p", "Most sites sell likes, views and followers one by one, each from a different pile of bots. We sell Instagram combo packages only: one package, one audience. Followers, likes and comments come from the same people. That's why you can buy Instagram likes and followers here only together."),
             ("h2", "Three Instagram combo packages: a monthly growth plan for every size"),
             ("ul", [
                 "Starter Creator, $79.99 a month: typically 1,000–4,000 new followers, 2,000–12,000 likes, 100–400 comments, plus views.",
@@ -597,7 +597,7 @@ DATA = {
         "title": "Buy Instagram Likes From Real People | Agency Packages",
         "description": "Buy Instagram likes from real people, not bots: 2–3 likes for every new follower in our influencer packages. Real accounts, organic, from $79.99 a month.",
         "h1": ("Instagram likes from real people. ", "Inside every package."),
-        "lede": "Instagram likes only help when a real person is behind each one. You don't purchase Instagram likes by the thousand here; our packages bring real people who follow you and like your posts: typically 2–3 likes for every new follower.",
+        "lede": "Instagram likes only help when a real person is behind each one. You don't purchase Instagram likes by the thousand here; they come inside our packages, together with real followers: typically 2–3 likes for every new follower.",
         "body": [
             ("h2", "How to buy Instagram likes online with Sterr"),
             ("p", "Choose an influencer package, enter your username and the country you want most, and pay securely online. From then on, we show your profile to real people every day and ask them to follow you and like your latest post. Each one decides. You can buy Instagram likes now and see the first ones within days, never seconds."),
@@ -628,7 +628,7 @@ DATA = {
             ("h2", "Instagram likes in 2026"),
             ("p", "In 2026 Instagram ranks a post by what people do with it: how long they look, whether they share it, save it or send it to a friend. A like counts as one part of that. Likes can't make a post go viral on their own; a post goes viral when the people who see it pass it on. Real likes come from people who could do exactly that."),
             ("h2", "Why not buy Instagram likes cheap?"),
-            ("p", "The cheapest likes, a pack for $1, come from bots. You pay for them later in reach, because Instagram sees likes from accounts that never engage again. We keep a low price for real people, never a low price for bots."),
+            ("p", "The cheapest likes, a pack for $1, come from bots. You pay for them later in reach, because Instagram sees likes from accounts that never engage again. We keep a low price too, but our likes come from real people."),
             ("callout", "Get real Instagram likes with every package: from $79.99 a month."),
         ],
         "faqs": [
@@ -704,9 +704,9 @@ DATA = {
     },
     "likes_reels": {
         "title": "Buy Instagram Likes for Reels: Real People Who Watch",
-        "description": "Get Instagram likes on Reels from real people who actually watch them. Likes for Reels come inside our influencer packages, from $79.99 a month.",
-        "h1": ("Likes on Reels. ", "From people who watched them."),
-        "lede": "Reels live and die by the first hours. Buy Instagram likes for Reels the agency way: real people who see your profile, watch your Reels and like them.",
+        "description": "Get Instagram likes on Reels from real people, not bots. Likes for Reels come inside our influencer packages, from $79.99 a month.",
+        "h1": ("Likes on Reels. ", "From real people."),
+        "lede": "Reels live and die by the first hours. Buy Instagram likes for Reels the agency way: we show your profile to real people and ask them to like what you posted last, Reels included.",
         "body": [
             ("h2", "How to get Instagram likes on Reels"),
             ("p", "Instagram now shares almost every new video as a Reel, so if you came to buy Instagram video likes, this is where they come from. Our packages bring real people to your profile. We ask them to follow you and to like your latest post, and when that is a Reel, the like lands on the Reel. Rising Influencer and Pro Influencer bring more people and stronger promotion; each person decides what to like."),
@@ -726,7 +726,7 @@ DATA = {
         "title": "Buy Instagram Views From Real People | Agency Packages",
         "description": "Buy views on IG that come from real people: Reels, posts and profile views inside our influencer packages. No bots, no instant spikes. From $79.99 a month.",
         "h1": ("Instagram views from real people. ", "Not view bots."),
-        "lede": "Buy views on IG that count: views from real people who see your profile, watch your Reels and posts, and often follow. Views come with every influencer package.",
+        "lede": "Buy views on IG that count: every day we show your profile, with your Reels on it, to real people and ask them to follow you. Views come with every influencer package.",
         "body": [
             ("h2", "How to buy Instagram views online with Sterr"),
             ("p", "Choose a package, enter your username and the country you want most, and pay online. Within days real people start opening your profile, where they see your Reels and posts. When you buy views on Instagram this way, there is a person behind every view."),
@@ -942,7 +942,7 @@ DATA = {
             ("h2", "What does it cost to buy Instagram likes?"),
             ("p", "The IG likes you see advertised cost a few dollars per thousand, and they are bots. Real people cost more, because someone has to bring them. Our packages start at $79.99 a month and typically bring 2,000–12,000 likes, together with the followers who leave them. You pay by credit or debit card, Apple Pay or Google Pay, through Stripe. The price is in US dollars and your bank converts it."),
             ("h2", "Why not buy cheap Instagram likes?"),
-            ("p", "If you buy Instagram likes cheap, a pack for $1 for example, you pay for them later in reach: Instagram sees likes from accounts that never engage again. We keep a low price for real people, never the cheapest price for bots."),
+            ("p", "If you buy Instagram likes cheap, a pack for $1 for example, you pay for them later in reach: Instagram sees likes from accounts that never engage again. We keep a low price as well, but never the cheapest, because our likes come from real people."),
             ("h2", "Can you still buy Instagram likes in 2026?"),
             ("p", "You can, and bot likes help less every year. Instagram ranks a post by what people do with it: how long they look, whether they share it, save it or send it to a friend. A like counts as one part of that. A post with thousands of likes and none of the rest looks wrong, and fewer people get to see it. Likes can't make a post go viral on their own. Likes from people who really looked still help, because the other signals can come with them."),
             ("h2", "Is it against Instagram's rules to buy likes?"),
@@ -958,7 +958,7 @@ DATA = {
             ("callout", "Get real Instagram likes with every package: from $79.99 a month."),
         ],
         "faqs": [
-            ("Can you buy likes on Instagram?", "Yes, and many sites sell insta likes, but most are bots that vanish and can hurt your reach. Ours come inside a package, from real people who follow you and like your posts: typically 2–3 likes per new follower."),
+            ("Can you buy likes on Instagram?", "Yes, and many sites sell insta likes, but most are bots that vanish and can hurt your reach. Ours come inside a package, from the same real people we ask to follow you: typically 2–3 likes per new follower."),
             ("What's the best website to buy Instagram likes?", "One that sends real people, never asks for your password and doesn't promise thousands in minutes. The best way to buy likes is to get them from the same people who follow you."),
             ("Is Sterr legit for Instagram likes?", "Yes. We never ask for your password, payments run through Stripe and every like comes from a real person. We don't publish made-up reviews; ask us anything on WhatsApp."),
             ("Can I buy likes on Instagram for another account?", "Yes. Enter that account's username when you order. It has to be public, and nobody needs its password. If it isn't yours, ask the owner first: they will see the new followers and likes arrive."),
@@ -994,7 +994,7 @@ DATA = {
             ("p", "For a salon, a shop, a coach or a restaurant, pay per view is the wrong question. One Reel that brings three new customers is worth more than any rate. Put the offer in your bio, answer messages the same day and judge a Reel by enquiries, not by views."),
             ("h2", "How to grow views that pay off"),
             ("p", "Post on the same days every week, show the result in the first second, and build followers who come back for the next one. That last part is what our packages help with: every day we show your profile to real people and ask them to follow, like and comment. We don't promise income. That depends on your content and your deals."),
-            ("callout", "Grow the real audience brands pay for: choose a package."),
+            ("callout", "Grow a real audience first: choose a package."),
         ],
         "faqs": [
             ("How much does IG pay per view?", "Nothing by itself. There is no rate per view; creators earn from brand deals, gifts, subscriptions and, if they are invited, bonuses."),

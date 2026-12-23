@@ -25,7 +25,7 @@ DATA = {
         "lede": "Du er skaberen. Vi er væksten. Sterr er et social media-bureau for influencere, der bygger dit publikum op på Instagram og TikTok med rigtige mennesker, så brands lægger mærke til dig af de rigtige grunde.",
         "platforms": [
             ("Instagram", "Ægte følgere, leveret gradvist. Det influencerbureau til Instagram, som skabere bruger til at vokse uden bots."),
-            ("TikTok", "Aktiv, ægte vækst med mennesker, der kan se, like og kommentere dine videoer. Et influencerbureau til TikTok, du kan stole på med kun dit brugernavn."),
+            ("TikTok", "Aktiv, ægte vækst med mennesker, der kan se, like og kommentere dine videoer. Et influencerbureau til TikTok, du kan stole på: vi beder om dit brugernavn, aldrig om din adgangskode."),
             ("YouTube", "Ikke endnu. Vi sælger kun det, vi kan levere med rigtige mennesker, og i dag er det Instagram og TikTok."),
             ("Gaming", "Skabere inden for gaming vokser med os gennem deres klip på Instagram og TikTok. Nævn det land, hvor dine seere spiller, så prøver vi der først."),
         ],
@@ -45,7 +45,7 @@ DATA = {
             ("Arbejder I med små skabere?", "Ja. Små skabere er præcis dem, vi er her for: ægte vækst betyder mest, når du er i gang med at starte."),
             ("Skaffer I mig brandaftaler?", "Nej, vi fungerer ikke som din manager. Vi bygger det ægte publikum, der får brands til at ville arbejde med dig."),
             ("Skal jeg skrive under på en kontrakt?", "Nej. Bureaupakken kører månedsvis, og du kan opsige den når som helst fra din konto."),
-            ("Skal I bruge min adgangskode?", "Aldrig. Kun dit brugernavn."),
+            ("Skal I bruge min adgangskode?", "Aldrig. Vi skal kende dit brugernavn, men adgangskoden beholder du for dig selv."),
         ],
     },
     "guide_what": {

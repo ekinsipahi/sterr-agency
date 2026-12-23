@@ -27,7 +27,7 @@ DATA = {
         "lede": "Vous créez. Nous faisons grandir. Sterr est une agence social media pour influenceurs qui construit votre audience sur Instagram et TikTok avec de vraies personnes, pour que les marques vous remarquent pour les bonnes raisons.",
         "platforms": [
             ("Instagram", "De vrais abonnés, livrés progressivement. L'agence d'influenceurs Instagram pour grandir sans bots."),
-            ("TikTok", "Une croissance active et réelle, avec de vraies personnes qui peuvent regarder, aimer et commenter vos vidéos. Une agence d'influenceurs TikTok à qui il suffit de donner un nom d'utilisateur."),
+            ("TikTok", "Une croissance active et réelle, avec de vraies personnes qui peuvent regarder, aimer et commenter vos vidéos. Une agence d'influenceurs TikTok à qui vous donnez votre nom d'utilisateur, jamais votre mot de passe."),
             ("YouTube", "Pas encore. Nous ne vendons que ce que nous pouvons livrer avec de vraies personnes, et aujourd'hui, c'est Instagram et TikTok."),
             ("Gaming", "Les comptes gaming grandissent avec nous grâce à leurs clips Instagram et TikTok, et peuvent indiquer le pays où joue leur public : c'est là que nous essayons d'abord."),
         ],
@@ -45,9 +45,9 @@ DATA = {
         "faqs": [
             ("Que se passe-t-il si l’objectif de croissance mensuel n’est pas atteint ?", "Le rythme de croissance peut varier d’un mois à l’autre. Par exemple, si nous n’atteignons pas l’objectif de 1 000 nouveaux abonnés sur un mois, nous enregistrons la différence comme une croissance à compléter pour vous. Ce nombre n’est pas perdu : nous le rattrapons les mois suivants, en plus de la croissance de ces mois, sans frais supplémentaires."),
             ("Travaillez-vous avec les petits comptes ?", "Oui. Les petits comptes sont exactement notre public : une vraie croissance compte le plus quand on démarre."),
-            ("Me trouvez-vous des partenariats avec des marques ?", "Non, nous ne jouons pas le rôle de manager. Nous faisons grandir la vraie audience qui donne envie aux marques de travailler avec vous."),
+            ("Me trouvez-vous des partenariats avec des marques ?", "Non, nous ne jouons pas le rôle de manager. Nous faisons grandir le type d'audience que recherchent les marques : de vraies personnes."),
             ("Dois-je signer un contrat ?", "Non. Le pack agence est mensuel et vous pouvez le résilier à tout moment depuis votre compte."),
-            ("Avez-vous besoin de mon mot de passe ?", "Jamais. Seulement votre nom d'utilisateur."),
+            ("Avez-vous besoin de mon mot de passe ?", "Jamais. Nous travaillons à partir de votre nom d'utilisateur."),
         ],
     },
     "guide_what": {
@@ -129,7 +129,7 @@ DATA = {
         "faqs": [
             ("Combien d'abonnés faut-il pour rejoindre une agence ?", "Cela dépend de l'agence et de la niche ; beaucoup signent des créateurs à partir d'environ 10 000 vrais abonnés, certaines plus tôt si l'engagement est fort."),
             ("Faut-il écrire directement aux agences ?", "Oui : un e-mail court avec votre niche, les chiffres de votre audience et vos meilleurs contenus."),
-            ("Des abonnés achetés m'aideront-ils à décrocher un contrat plus vite ?", "Les bots vous font refuser plus vite. Seuls de vrais abonnés vous aident."),
+            ("Des abonnés achetés m'aideront-ils à décrocher un contrat plus vite ?", "Les bots vous font refuser plus vite. Seuls de vrais abonnés peuvent vous aider."),
         ],
     },
     "guide_small": {

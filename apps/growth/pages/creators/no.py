@@ -26,7 +26,7 @@ DATA = {
         "lede": "Du er innholdsskaperen. Vi er veksten. Sterr er et byrå for influencere som bygger publikummet ditt på Instagram og TikTok med ekte mennesker, så merkevarer legger merke til deg av de riktige grunnene.",
         "platforms": [
             ("Instagram", "Ekte følgere, levert gradvis. Et influencerbyrå Instagram-skapere bruker for å vokse uten bots."),
-            ("TikTok", "Aktiv, ekte vekst med mennesker som kan se, like og kommentere videoene dine. Et influencerbyrå TikTok-skapere kan stole på med bare et brukernavn."),
+            ("TikTok", "Aktiv, ekte vekst med mennesker som kan se, like og kommentere videoene dine. Et influencerbyrå TikTok-skapere kan stole på: vi ber om brukernavnet ditt, aldri om passordet."),
             ("YouTube", "Ikke ennå. Vi selger bare det vi kan levere med ekte mennesker, og i dag er det Instagram og TikTok."),
             ("Gaming", "Gaming-skapere vokser med oss gjennom klippene sine på Instagram og TikTok. Oppgi landet der seerne dine spiller, så prøver vi der først."),
         ],
@@ -46,7 +46,7 @@ DATA = {
             ("Jobber dere med små innholdsskapere?", "Ja. Små innholdsskapere er nettopp dem vi er til for: ekte vekst betyr mest når du er i startfasen."),
             ("Skaffer dere meg samarbeidsavtaler med merkevarer?", "Nei, vi fungerer ikke som manageren din. Vi bygger det ekte publikummet som får merkevarer til å ville jobbe med deg."),
             ("Må jeg signere en kontrakt?", "Nei. Byråpakken går månedlig, og du kan si den opp når som helst fra kontoen din."),
-            ("Trenger dere passordet mitt?", "Aldri. Bare brukernavnet ditt."),
+            ("Trenger dere passordet mitt?", "Aldri. Vi trenger brukernavnet ditt, men passordet beholder du for deg selv."),
         ],
     },
     "guide_what": {

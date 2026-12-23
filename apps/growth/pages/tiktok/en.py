@@ -186,7 +186,7 @@ DATA = {
         "body": [
             ("h2", "The best place to buy TikTok followers: will they watch?"),
             ("p", "TikTok shows a new video to a small group first, and some of your own followers are in that group. If they watch it through, it travels further. If they are bots, nobody watches and the video stops there. That makes the number the least important part of any offer. When you buy TikTok followers online, ask one thing: will these accounts ever press play?"),
-            ("p", "Our platform to buy TikTok followers works with visitors of our own network. We show them your profile and ask them to follow, watch your latest video, like it and leave a comment. Each one decides. Whoever doesn't like what they see moves on, and that is exactly why the ones who follow are worth having."),
+            ("p", "Our platform to buy TikTok followers works with visitors of our own network. We show them your profile and ask them to follow, watch your latest video, like it and leave a comment. Whoever doesn't like what they see moves on, and that is exactly why the ones who follow are worth having."),
             ("h2", "A month with Starter Creator, in numbers"),
             ("p", "Think of 1,000 to 4,000 people joining your audience over thirty days. Each of them usually leaves two or three likes, which adds up to somewhere between 2,000 and 12,000, and roughly one in ten writes something, so 100 to 400 comments. The views they bring come on top. We don't promise a number for those, because how much of a video someone watches is up to them."),
             ("p", "Rising Influencer usually doubles these figures and Pro Influencer brings around four times as much. Your own videos move them too: a month with three good ones ends higher than a month with none."),
@@ -275,7 +275,7 @@ DATA = {
             ("p", "If you buy TikTok followers cheap, say 10,000 for $5, you get 10,000 accounts that will never press play. TikTok tests each new video on a small group, your own followers among them. When nobody in that group watches, the video stops there. A low price up front, and you pay the rest in reach."),
             ("h2", "Paying and canceling"),
             ("p", "Pay by credit or debit card, Apple Pay or Google Pay; Stripe handles the payment. The package renews every month until you cancel in your account. Canceling stops the next payment; the month you've paid for runs to its end and isn't refunded."),
-            ("callout", "A low price for real people: followers, likes, views and comments, from $79.99 a month."),
+            ("callout", "Real followers, likes, views and comments at a low price: from $79.99 a month."),
         ],
         "faqs": [
             ("What if growth falls short of the monthly target?", "Growth can vary from month to month. For example, if we fall short of a target of 1,000 new followers in a month, we record the difference as growth carried forward for you. That number is not lost: we make it up in later months, on top of those months’ growth, at no extra charge."),
@@ -295,7 +295,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 1,000, because real people decide for themselves whether to follow. We sell growth as agency packages: every day we show your profile to real people and ask them to follow, like and comment. Typically each new follower leaves 2–3 likes, and about one in 10 writes a comment. With Starter Creator you usually reach 1,000 within the first month."),
             ("ul", [
                 "First days: the first real followers, likes and comments.",
-                "Weeks 2–4: a few more every day.",
+                "Weeks 2–4: new ones every day.",
                 "End of month one: typically 1,000–4,000 new followers.",
             ]),
 
@@ -349,7 +349,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 3,000, because real people decide for themselves whether to follow. We sell growth as agency packages: every day we show your profile to real people and ask them to follow, like and comment. Typically each new follower leaves 2–3 likes, and about one in 10 writes a comment. With Rising Influencer you usually reach 3,000 within one to two months."),
             ("ul", [
                 "Month one: typically 2,000–8,000 new followers.",
-                "At that pace, 3,000 takes two months at most.",
+                "Month two, if the first brought fewer than 3,000: usually the rest.",
                 "All along: 2–3 likes per new follower and a comment for every 10.",
             ]),
             ("h2", "Why 3,000 in a day would be bots"),
@@ -397,7 +397,7 @@ DATA = {
             ("p", "We don't sell a fixed pack of 10,000, because real people decide for themselves whether to follow. We sell growth as agency packages: every day we show your profile to real people and ask them to follow, like and comment. Typically each new follower leaves 2–3 likes, and about one in 10 writes a comment. With Pro Influencer you usually reach 10,000 in one to three months."),
             ("ul", [
                 "Month one: typically 4,000–16,000 new followers.",
-                "Months two and three: your audience keeps building every day.",
+                "Months two and three: we keep showing your profile to new people every day.",
                 "On the way to 10k: 20,000–30,000 likes and about 1,000 comments.",
             ]),
             ("h2", "Why 10,000 in a day would be bots"),
@@ -406,7 +406,7 @@ DATA = {
         "faqs": [
             ("Are 10k TikTok followers in a day possible?", "Only with bots. Real people arrive every day; with Pro Influencer 10,000 TikTok followers usually take one to three months."),
             ("What does it cost to get to 10k?", "Pro Influencer is $279.99 a month. At its range of 4,000–16,000 new followers a month, 10k takes about one to three months, and you can cancel any time from your account."),
-            ("What if I want more than 10k?", "Keep the package running: real growth doesn't stop at a round number."),
+            ("What if I want more than 10k?", "Keep the package running. Every further month typically adds 4,000–16,000 new followers."),
         ],
     },
     "agency": {
@@ -436,7 +436,7 @@ DATA = {
         ],
         "faqs": [
             ("Do you make videos for me?", "No. You know your subject better than we do. We bring people to what you film."),
-            ("Do you need access to my account?", "Never. As a TikTok followers agency we work from your username alone, and the account only has to be public."),
+            ("Do you need access to my account?", "Never. As a TikTok followers agency we don't need access to your account; as long as it is public, the username is enough."),
             ("Do you run TikTok ads?", "Not in these packages. Ads show a video to people who scroll past it; our packages show your profile to visitors of our own network and ask them to follow. If you want your ads managed, our social media agency does that."),
         ],
     },
@@ -485,7 +485,7 @@ DATA = {
                 "Comments: about one for every 10 new followers.",
             ]),
             ("h2", "What daily growth looks like"),
-            ("p", "Followers arrive daily in small numbers, more on days a video does well, fewer on others. That uneven rhythm is what real growth looks like."),
+            ("p", "Followers arrive spread over the month, more on days a video does well, fewer on others. That uneven rhythm is what real growth looks like."),
             ("callout", "Want growth that's real? Choose your package and watch it build day by day."),
         ],
         "faqs": [
@@ -599,9 +599,9 @@ DATA = {
     },
     "likes": {
         "title": "Buy TikTok Likes From Real People | From $79.99 a Month",
-        "description": "Real TikTok likes from people who actually watch: 2–3 per new follower, with followers and comments in one package. ✓ No password ✓ Cancel any time.",
+        "description": "Real TikTok likes from people, not bots: typically 2–3 per new follower, with followers and comments in one package. ✓ No password ✓ Cancel any time.",
         "h1": ("Real TikTok likes. ", "From people who watch your videos."),
-        "lede": "A TikTok like comes from someone who was watching. That's why we don't sell TikTok likes by the thousand: our packages bring people who watch your videos, follow you and usually leave two or three likes each.",
+        "lede": "A TikTok like comes from someone who was watching. That's why we don't sell TikTok likes by the thousand: they come inside our packages, together with real followers. Usually that means two or three likes per new follower.",
         "body": [
             ("h2", "How to buy TikTok likes online with Sterr"),
             ("p", "You buy TikTok likes online here as part of a monthly package. Pick one, type in your username and pay by card, Apple Pay or Google Pay; we never ask for your TikTok password. Within days the first people open your profile, and we ask them to like your latest video. If you want to buy TikTok likes now for a new clip, post it first, so it is the latest one when they arrive."),
@@ -679,14 +679,14 @@ DATA = {
         "faqs": [
             ("How slow is slow?", "Likes arrive day by day, all month long, at the pace real people set."),
             ("Can you speed it up?", "A bigger package brings more people per day. Faster than real people would mean bots."),
-            ("Will the likes stay?", "Yes. Real likes don't drop the way bot likes do."),
+            ("Will the likes stay?", "As a rule, yes. Real likes don't drop the way bot likes do."),
         ],
     },
     "likes_reels": {
         "title": "Buy TikTok Likes for Videos: Real People Who Watch",
-        "description": "Get TikTok likes on videos from real people who actually watch them. Video likes come inside our influencer packages, from $79.99 a month.",
-        "h1": ("Likes on your videos. ", "From people who watched them."),
-        "lede": "Videos live and die by the first hours. Buy TikTok likes for videos the agency way: real people who see your profile, watch your videos and like them.",
+        "description": "Get TikTok likes on videos from real people, not bots. Video likes come inside our influencer packages, from $79.99 a month.",
+        "h1": ("Likes on your videos. ", "From real people."),
+        "lede": "Videos live and die by the first hours. Buy TikTok likes for videos the agency way: we show your profile to real people and ask for the like where it counts most, on your latest video.",
         "body": [
             ("h2", "How to get real TikTok likes on your videos"),
             ("p", "A TikTok like is a double tap in the middle of watching, so it needs someone who is watching. That's what a package brings: real people who open your profile. We ask them to watch your latest video and like it, and each one decides. Genuine TikTok likes come with a view in front of them and often a follow behind them. Rising Influencer and Pro Influencer bring more people and stronger promotion."),
@@ -713,7 +713,7 @@ DATA = {
             ("h2", "Views on every post, videos and your profile"),
             ("p", "Views land on each post people open, on your videos and on your profile itself. Profile views are where growth starts: a visitor who likes what they see can follow you, like and comment."),
             ("h2", "TikTok views in 2026: what changed"),
-            ("p", "TikTok weighs watch time more than ever. View counts without watch time are easy for it to spot, which is why instant view packs stopped working. Real people watch, so their views carry weight."),
+            ("p", "TikTok weighs watch time more than ever. View counts without watch time are easy for it to spot, which is why instant view packs stopped working. Only a real person can bring watch time along with the view."),
             ("h2", "Cheap TikTok views?"),
             ("p", "If you buy TikTok views cheap, from the cheapest sites at a low price, you get views without people. They don't watch, follow or buy. Our packages cost a little more and bring the people themselves."),
             ("h2", "High retention TikTok views"),
@@ -909,7 +909,7 @@ DATA = {
             ("h2", "2. Check the delivery time"),
             ("p", "Likes in seconds are bots. A good likes package spreads real likes over days and weeks."),
             ("h2", "3. Never share your password"),
-            ("p", "A legit service only needs your username."),
+            ("p", "A legit service never asks for it. Whoever has your password can lock you out of your own account."),
             ("h2", "4. Look for followers in the package"),
             ("p", "Likes that come without followers don't match your account. Choose a package where the same people follow, like and comment."),
             ("h2", "5. Check how you pay"),

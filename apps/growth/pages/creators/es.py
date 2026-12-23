@@ -26,7 +26,7 @@ DATA = {
         "lede": "Tú pones el contenido. Nosotros, el crecimiento. Sterr es una agencia de redes sociales para influencers que construye tu público en Instagram y TikTok con personas reales, para que las marcas se fijen en ti por los motivos correctos.",
         "platforms": [
             ("Instagram", "Seguidores reales, entregados poco a poco. La agencia de influencers en Instagram para crecer sin bots."),
-            ("TikTok", "Crecimiento activo y real: personas que pueden mirar tus vídeos, dar like y comentar. Una agencia de influencers en TikTok a la que basta con darle tu usuario."),
+            ("TikTok", "Crecimiento activo y real: personas que pueden mirar tus vídeos, dar like y comentar. Una agencia de influencers en TikTok a la que le das tu usuario, nunca tu contraseña."),
             ("YouTube", "Todavía no. Solo vendemos lo que podemos entregar con personas reales, y hoy eso es Instagram y TikTok."),
             ("Gaming", "Las cuentas de gaming crecen con nosotros a través de sus clips en Instagram y TikTok. Dinos en qué país juega tu público y lo intentamos primero allí."),
         ],
@@ -44,9 +44,9 @@ DATA = {
         "faqs": [
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Trabajáis con cuentas pequeñas?", "Sí. Las cuentas pequeñas son justo para quienes trabajamos: el crecimiento real importa más cuando estás empezando."),
-            ("¿Me conseguís acuerdos con marcas?", "No, no hacemos de representantes. Hacemos crecer el público real que hace que las marcas quieran trabajar contigo."),
+            ("¿Me conseguís acuerdos con marcas?", "No, no hacemos de representantes. Hacemos crecer el tipo de público que buscan las marcas: personas reales."),
             ("¿Tengo que firmar un contrato?", "No. El paquete de agencia es mensual y puedes cancelarlo cuando quieras desde tu cuenta."),
-            ("¿Hace falta mi contraseña?", "Nunca. Solo tu usuario."),
+            ("¿Hace falta mi contraseña?", "Nunca. Te pedimos el usuario, la contraseña no."),
         ],
     },
     "guide_what": {

@@ -165,7 +165,7 @@ DATA = {
         "steps": [
             ("Paketinizi seçin", "Starter Creator, Rising Influencer ya da Pro Influencer; aylık $79.99'dan başlayan fiyatlarla. Takipçi, beğeni ve yorum birlikte, aynı gerçek insanlardan gelir."),
             ("Nereden olsun, söyleyin", "Instagram kullanıcı adınız ve en çok istediğiniz ülke ya da şehir. Önce orayı deneriz; şifrenizi asla istemeyiz."),
-            ("Gerçek insanlar sizi görür", "Profilinizi her gün gerçek insanlara gösterip onlardan bir takip, bir beğeni ve bir yorum istiyoruz. Karar onların. Rakamları hesabınızdan görürsünüz."),
+            ("Gerçek insanlar sizi görür", "Profilinizi her gün gerçek insanlara gösterip onlardan bir takip, bir beğeni ve bir yorum istiyoruz. Karar onların. Yeni takipçileri ve profil ziyaretlerini Sterr hesabınızda görürsünüz."),
         ],
         "compare_rows": [
             ("Kimler?", "Botlar ve sahte profiller", "Gerçek insanlar"),
@@ -220,7 +220,7 @@ DATA = {
             ("Sterr'den Instagram takipçi satın almak güvenli mi?", "Evet. Şifrenizi hiç paylaşmazsınız ve her takipçi sizi takip etmeyi kendisi seçen gerçek bir insandır. Yaptığımız hiçbir şey Instagram'ın cezalandırdığı sahte sinyalleri üretmez."),
             ("Takipçiler gerçek mi?", "Evet, her biri gerçek bir insan. Büyümenin bir dakikada değil, ay boyunca gelmesinin sebebi de bu."),
             ("Kaç takipçi kazanırım?", "Genellikle ayda Starter Creator ile 1.000–4.000, Rising Influencer ile 2.000–8.000, Pro Influencer ile 4.000–16.000; her yeni takipçi için 2–3 beğeni ve yaklaşık her 10 takipçiden bir yorum. Gerçek insanlar kendileri karar verir, bu yüzden her ay biraz farklıdır."),
-            ("Şifremi istiyor musunuz?", "Asla. Sadece kullanıcı adınız yeterli. Paket sürerken hesabınızı herkese açık tutun."),
+            ("Şifremi istiyor musunuz?", "Asla. Hesabınızla ilgili tek istediğimiz kullanıcı adınız. Paket sürerken hesabınızı herkese açık tutun."),
             ("Takipçilerin nereden geleceğini seçebilir miyim?", "En çok istediğiniz ülkeyi ya da şehri söyleyebilirsiniz, önce orayı deneriz. Herkesin tek bir yerden geleceğine söz veremeyiz: ağımızdaki insanların çoğu şu anda İngilizce, İspanyolca ya da Portekizce konuşuyor ve sipariş formu güncel oranları gösteriyor."),
             ("İyi bir takipçi sitesi nasıl anlaşılır?", "Üç şeyden: şifrenizi asla istemez, büyüme günler ve haftalar sürer ve takipçilerin kim olduğunu açıkça söyler. Bir site dakikalar içinde binlerce takipçi vaat ediyorsa, bunlar bottur."),
             ("Paketi iptal edersem takipçi kaybeder miyim?", "Dalgalar halinde değil. Sizi takip eden insanlar takipçiniz olarak kalır, yalnızca yeni gelenler durur. Her hesapta olduğu gibi zamanla birkaç kişi takipten çıkabilir."),
@@ -246,7 +246,7 @@ DATA = {
             ("callout", "Gerçek, aktif takipçi satın alın: takipçi, beğeni ve yorum içeren ajans paketleri, aylık $79.99'dan başlayan fiyatlarla."),
         ],
         "faqs": [
-            ("Gerçek takipçiler beğeni de getirir mi?", "Evet. Onlardan en yeni gönderinizi beğenmelerini ve yorum bırakmalarını da rica ediyoruz: genellikle her yeni takipçi için 2–3 beğeni. Beğeniyi ayrıca satmıyoruz, çünkü arkasında insan olmayan beğeni sahte bir sinyaldir."),
+            ("Gerçek takipçiler beğeni de getirir mi?", "Çoğu zaman evet. Onlardan en yeni gönderinizi beğenmelerini ve yorum bırakmalarını da rica ediyoruz: genellikle her yeni takipçi için 2–3 beğeni. Beğeniyi ayrıca satmıyoruz, çünkü arkasında insan olmayan beğeni sahte bir sinyaldir."),
             ("Bu takipçileri kaliteli Instagram takipçisi yapan ne?", "Profilinizi görüp takip etmeye kendisi karar veren gerçek insanlar olmaları. Kalite, takipçinin ne kadar hızlı geldiği değil, kim olduğudur."),
             ("Yalnızca Türk takipçi gelir mi?", "Hayır, buna söz veremeyiz. Türkiye'yi ya da şehrinizi yazarsanız önce orayı deneriz, ama ağımızda Türkçe konuşanların payı şu anda küçük. Size sadece Türk takipçi gerekiyorsa başlamadan önce WhatsApp'tan sorun."),
         ],
@@ -265,7 +265,7 @@ DATA = {
             ("p", "Aylık faturalandırılırsınız ve hesabınızdan istediğiniz zaman iptal edebilirsiniz. İptal, bir sonraki ödemeyi durdurur; ödemesini yaptığınız ay sonuna kadar devam eder ve iade edilmez."),
             ("h2", "Nasıl ödenir?"),
             ("p", "Kredi kartı ya da banka kartı, Apple Pay veya Google Pay ile; ödemeler Stripe tarafından güvenle işlenir."),
-            ("callout", "Gerçek insanlar için en uygun fiyat, en düşük fiyat: takipçi, beğeni ve yorum, aylık $79.99'dan."),
+            ("callout", "Uygun fiyata gerçek takipçi, beğeni ve yorum: aylık $79.99'dan."),
         ],
         "faqs": [
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
@@ -336,7 +336,7 @@ DATA = {
             ("p", "Sabit bir 3.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profilinizi her gün gerçek insanlara gösterip takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz. Genellikle her yeni takipçi 2–3 beğeni bırakır ve yaklaşık her 10 takipçiden biri yorum yapar. Rising Influencer ile 3.000 takipçiye genellikle bir ila iki ay içinde ulaşırsınız."),
             ("ul", [
                 "Birinci ay: genellikle 2.000–8.000 yeni takipçi.",
-                "Bu tempoda 3.000 en fazla iki ay sürer.",
+                "İkinci ay: ilk ay 3.000'e yetmediyse genellikle kalanı.",
                 "Baştan sona: yeni takipçi başına 2–3 beğeni ve her 10 takipçiden bir yorum.",
             ]),
             ("h2", "Bir günde 3.000 takipçi neden bot olur?"),
@@ -384,7 +384,7 @@ DATA = {
             ("p", "Sabit bir 10.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profilinizi her gün gerçek insanlara gösterip takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz. Genellikle her yeni takipçi 2–3 beğeni bırakır ve yaklaşık her 10 takipçiden biri yorum yapar. Pro Influencer ile 10.000 takipçiye genellikle bir ila üç ayda ulaşırsınız."),
             ("ul", [
                 "Birinci ay: genellikle 4.000–16.000 yeni takipçi.",
-                "İkinci ve üçüncü aylar: kitleniz her gün büyümeye devam eder.",
+                "İkinci ve üçüncü aylar: profilinizi her gün yeni insanlara göstermeye devam ederiz.",
                 "10k yolunda: 20.000–30.000 beğeni ve yaklaşık 1.000 yorum.",
             ]),
             ("h2", "Bir günde 10.000 takipçi neden bot olur?"),
@@ -393,7 +393,7 @@ DATA = {
         "faqs": [
             ("Bir günde 10k Instagram takipçi mümkün mü?", "Sadece botlarla. Gerçek insanlar her gün gelir; Pro Influencer ile 10.000 Instagram takipçi genellikle bir ila üç ay sürer."),
             ("10 bin takipçiye ulaşmanın maliyeti ne?", "Pro Influencer aylık $279.99. Ayda 4.000–16.000 yeni takipçiyle 10k yaklaşık bir ila üç ay sürer ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
-            ("10k'dan fazlasını istersem?", "Paketi sürdürün: gerçek büyüme yuvarlak bir sayıda durmaz."),
+            ("10k'dan fazlasını istersem?", "Paketi sürdürün. Her yeni ay genellikle 4.000–16.000 yeni takipçi daha getirir."),
         ],
     },
     "agency": {
@@ -417,8 +417,8 @@ DATA = {
         ],
         "faqs": [
             ("İçerik ya da Reels üretiyor musunuz?", "Hayır. Siz üretin, biz büyütelim. Reels paylaşmaya devam edin: taze içerik, getirdiğimiz insanlara takip etmek, beğenmek ve yorum yapmak için bir sebep verir."),
-            ("Hesabıma erişim gerekiyor mu?", "Asla. Sadece kullanıcı adınız yeterli."),
-            ("Influencer'larla çalışıyor musunuz?", "Evet. Küçük hesaplardan oturmuş hesaplara kadar, büyüttüğümüz hesapların büyük bölümü içerik üreticilerine ait."),
+            ("Hesabıma erişim gerekiyor mu?", "Asla. Hesabınızla ilgili tek istediğimiz kullanıcı adınız."),
+            ("Influencer'larla çalışıyor musunuz?", "Evet. Paketler, küçük hesaplardan oturmuş hesaplara kadar tüm içerik üreticileri için hazırlandı."),
         ],
     },
     "non_drop": {
@@ -466,7 +466,7 @@ DATA = {
                 "Yorum: yaklaşık her 10 yeni takipçiden bir.",
             ]),
             ("h2", "Günlük büyüme neye benzer?"),
-            ("p", "Takipçiler her gün az sayıda gelir; bazı günler daha çok, bazı günler daha az. Bu düzensiz ritim, gerçek büyümenin ta kendisidir."),
+            ("p", "Takipçiler aya yayılarak gelir; bazı günler daha çok, bazı günler daha az. Bu düzensiz ritim, gerçek büyümenin ta kendisidir."),
             ("callout", "Gerçek bir büyüme mi istiyorsunuz? Paketinizi seçin ve gün gün büyümesini izleyin."),
         ],
         "faqs": [
@@ -498,7 +498,7 @@ DATA = {
             ("p", "Ödemeden önce yorumlara bakmak akıllıca; bizi de herkesi kontrol ettiğiniz gibi kontrol edin. Siteyi Estonya'da kayıtlı bir şirket işletiyor; adı, sicil numarası ve adresi her sayfanın altındaki linkte. Ödemeyi Stripe alır, kart bilgilerinizin tamamını biz görmeyiz, iptali de kendi hesabınızdan yaparsınız. Uydurma yorum yayınlamıyoruz; hakkımızda yazılanlar bizim değiştiremeyeceğimiz yerlerde, Google'da ve Trustpilot'ta duruyor."),
             ("p", "Güvenilir takipçi sitesi ararken beş soru yeter:"),
             ("ul", [
-                "Şifrenizi istiyor mu? Güvenli bir hizmete kullanıcı adınız yeter.",
+                "Şifrenizi istiyor mu? Güvenli bir hizmet istemez.",
                 "Ne kadar hızlı? İnsanlar günler ve haftalar içinde gelir, dakikalar içinde gelen yazılımdır.",
                 "Parayı kim alıyor? Stripe gibi bir ödeme şirketi olmalı, bir kişinin hesabı değil.",
                 "Takipçilerin kim olduğunu söylüyor mu? \"Kaliteli takipçi\" bir cevap değildir.",
@@ -556,7 +556,7 @@ DATA = {
         "lede": "Biz bir ajansız; bu yüzden büyümeyi dağınık sayılar olarak değil, paketler halinde satıyoruz. Her Instagram paketinde profilinizi ağımızdaki gerçek ziyaretçilere gösterip sizi takip etmelerini, en yeni gönderinizi beğenmelerini ve yorum yapmalarını rica ediyoruz.",
         "body": [
             ("h2", "Instagram takipçi, beğeni ve izlenme satın alın: hepsi bir arada"),
-            ("p", "Çoğu site beğeniyi, izlenmeyi ve takipçiyi tek tek satar, her birini farklı bir bot yığınından. Biz tersini yapıyoruz: tek paket, tek kitle. Sizi takip eden insanlar, beğenen, izleyen ve yorum yapan insanlarla aynıdır. Bu yüzden Instagram beğeni ve takipçi satın almak bizde yalnızca birlikte mümkün."),
+            ("p", "Çoğu site beğeniyi, izlenmeyi ve takipçiyi tek tek satar, her birini farklı bir bot yığınından. Biz tersini yapıyoruz: tek paket, tek kitle. Takipçi, beğeni ve yorum aynı insanlardan gelir. Bu yüzden Instagram beğeni ve takipçi satın almak bizde yalnızca birlikte mümkün."),
             ("h2", "Her ay yenilenen üç Instagram paketi"),
             ("ul", [
                 "Starter Creator, aylık $79.99: genellikle 1.000–4.000 yeni takipçi, 2.000–12.000 beğeni, 100–400 yorum ve izlenmeler.",
@@ -587,7 +587,7 @@ DATA = {
         "title": "Gerçek İnsanlardan Instagram Beğeni Satın Al | Ajans Paketleri",
         "description": "Bot değil, gerçek insanlardan Instagram beğeni satın alın: influencer paketlerimizde her yeni takipçi için 2–3 beğeni. Gerçek hesaplar, organik, aylık $79.99'dan.",
         "h1": ("Gerçek insanlardan Instagram beğeni satın alın. ", "Her paketin içinde."),
-        "lede": "Instagram beğeni ancak her birinin arkasında gerçek bir insan varsa işe yarar. Binlerce beğeniyi tek başına satmıyoruz; paketlerimiz sizi takip eden ve gönderilerinizi beğenen gerçek insanlar getirir: genellikle her yeni takipçi için 2–3 beğeni.",
+        "lede": "Instagram beğeni ancak her birinin arkasında gerçek bir insan varsa işe yarar. Binlerce beğeniyi tek başına satmıyoruz; beğeni, paketlerimizin içinde, gerçek takipçiyle birlikte gelir: genellikle her yeni takipçi için 2–3 beğeni.",
         "body": [
             ("h2", "Sterr ile online Instagram beğeni satın almak"),
             ("p", "Bir influencer paketi seçin, kullanıcı adınızı ve en çok istediğiniz ülkeyi ya da şehri girin, ödemeyi online ve güvenle yapın. O andan itibaren profilinizi her gün gerçek insanlara gösterip sizi takip etmelerini ve en yeni gönderinizi beğenmelerini rica ediyoruz; kararı kendileri veriyor. Hemen Instagram beğeni satın alabilir ve ilk beğenileri saniyeler içinde değil, birkaç gün içinde görebilirsiniz."),
@@ -683,14 +683,14 @@ DATA = {
     },
     "likes_reels": {
         "title": "Instagram Reels Beğeni Satın Al: İzleyen Gerçek İnsanlar",
-        "description": "Reels videolarını gerçekten izleyen gerçek insanlardan Instagram Reels beğenisi. Influencer paketlerimizin içinde, aylık $79.99'dan.",
-        "h1": ("Reels beğenisi. ", "İzleyen insanlardan."),
-        "lede": "Reels ilk saatlerinde yükselir ya da söner. Instagram Reels beğeni satın almanın ajans yolu: profilinizi gören, Reels videolarınızı izleyen ve beğenen gerçek insanlar.",
+        "description": "Botlardan değil, gerçek insanlardan Instagram Reels beğenisi. Influencer paketlerimizin içinde, aylık $79.99'dan.",
+        "h1": ("Reels beğenisi. ", "Gerçek insanlardan."),
+        "lede": "Reels ilk saatlerinde yükselir ya da söner. Instagram Reels beğeni satın almanın ajans yolu: profilinizi gerçek insanlara gösterip son paylaşımınızı beğenmelerini rica ediyoruz; buna Reels de dahil.",
         "body": [
             ("h2", "Reels videolarına beğeni nasıl gelir?"),
             ("p", "Her paket profilinize gerçek insanlar gönderir. Onlardan sizi takip etmelerini ve en yeni gönderinizi beğenmelerini rica ediyoruz; bu bir Reels ise beğeni o videoya gelir. Rising Influencer ve Pro Influencer daha çok insan ve daha güçlü tanıtım getirir; başka neyi izleyip beğeneceklerine ise kendileri karar verir."),
             ("h2", "Reels'te bot beğenisi neden ters teper?"),
-            ("p", "Instagram insanların bir Reels videosunu ne kadar izlediğini ölçer. Arkasında izlenme süresi olmayan beğeniler, algoritmanın fark ettiği bir uyumsuzluktur ve video gösterilmeyi bırakır. Gerçek insanlar izler ve beğenir, böylece sinyaller uyuşur."),
+            ("p", "Instagram insanların bir Reels videosunu ne kadar izlediğini ölçer. Arkasında izlenme süresi olmayan beğeniler, algoritmanın fark ettiği bir uyumsuzluktur ve video gösterilmeyi bırakır. Sinyaller ancak gerçek bir insan hem izleyip hem beğendiğinde uyuşur."),
             ("h2", "Neden bir Reels beğeni alır, sonraki almaz?"),
             ("p", "Instagram her videoyu tek başına değerlendirir. İyi bir Reels sizi hiç tanımayan insanlara ulaşabilir, bir sonraki sessiz kalabilir. Takipçiler bu farkı azaltır: videolarınızı daha sık görür ve yabancılardan daha çok beğenirler. Paketin büyüttüğü kısım budur."),
             ("callout", "Paketle Instagram Reels beğeni satın alın: aylık $79.99'dan."),
@@ -737,7 +737,7 @@ DATA = {
             ("İzlenmeyi tek başına satıyor musunuz?", "Hayır. Paket satıyoruz; bu yüzden izlenme gerçek takipçi, beğeni ve yorumla birlikte gelir."),
             ("İzlenme almak için en iyi site hangisi?", "İzlenme sayısı değil, gerçek izleyici gönderen site. Kimin izlediğini söyleyemiyorsa, izleyen de yoktur."),
             ("Kaç Reels izlenmesi alırım?", "Reels videolarınıza ve paketinize bağlı. Her izleyici gerçek bir insandır ve ne kadar izleyeceğine kendisi karar verir; bu yüzden önceden sayı vermeyiz."),
-            ("Şifresiz Instagram izlenme alınır mı?", "Evet, başka türlüsünü kabul etmeyin zaten. Bize yalnızca kullanıcı adınızı verirsiniz. Şifrenizi isteyen bir site hesabınıza girebilir."),
+            ("Şifresiz Instagram izlenme alınır mı?", "Evet, başka türlüsünü kabul etmeyin zaten. Hesabınızla ilgili tek istediğimiz kullanıcı adınız. Şifrenizi isteyen bir site hesabınıza girebilir."),
             ("Hikaye izlenmesini ayrıca satıyor musunuz?", "Hayır. Hikayelerinizi sizi takip eden insanlar izler; takipçiniz arttıkça hikaye izlenmesi de artabilir."),
         ],
     },
@@ -937,7 +937,7 @@ DATA = {
             ("p", "Kuaför, butik, restoran ya da özel ders öğretmeni için izlenme ücreti yanlış sorudur. Üç yeni müşteri getiren tek bir Reels, hiçbir platformun ödeyeceği tutarla karşılaştırılamaz. Teklifinizi biyografiye yazın, mesajlara aynı gün cevap verin ve videoyu izlenmeyle değil, gelen soruyla ölçün."),
             ("h2", "Karşılığını veren izlenmeler nasıl büyütülür?"),
             ("p", "Her hafta aynı günlerde paylaşın, sonucu ilk saniyede gösterin ve bir sonraki videoya geri dönen bir kitle kurun. Paketlerimiz bu son kısma yardımcı olur: profilinizi her gün gerçek insanlara gösterip takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz. Gelir sözü vermiyoruz, onu içeriğiniz ve anlaşmalarınız belirler."),
-            ("callout", "Markaların para ödediği gerçek kitleyi büyütün: bir paket seçin."),
+            ("callout", "Önce gerçek bir kitle kurun: bir paket seçin."),
         ],
         "faqs": [
             ("Reels izlenmesi para kazandırır mı?", "Tek başına hayır. Hediye gönderen izleyiciler, bir marka anlaşması ya da kendi satışınız kazandırır; izlenme bunların kapısını açar."),

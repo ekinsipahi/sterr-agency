@@ -27,7 +27,7 @@ DATA = {
         "lede": "Tu crei. Noi ti facciamo crescere. Sterr è un'agenzia social media per influencer che costruisce il tuo pubblico su Instagram e TikTok con persone reali, così i brand ti notano per i motivi giusti.",
         "platforms": [
             ("Instagram", "Follower reali, consegnati gradualmente. L'agenzia influencer Instagram che i creator usano per crescere senza bot."),
-            ("TikTok", "Una crescita attiva e reale: persone che possono guardare i tuoi video, mettere like e commentare. Un'agenzia influencer TikTok a cui basta il tuo nome utente."),
+            ("TikTok", "Una crescita attiva e reale: persone che possono guardare i tuoi video, mettere like e commentare. Un'agenzia influencer TikTok a cui dai il nome utente, mai la password."),
             ("YouTube", "Non ancora. Vendiamo solo ciò che possiamo consegnare con persone reali, e oggi questo vuol dire Instagram e TikTok."),
             ("Gaming", "I creator gaming crescono con noi attraverso le clip su Instagram e TikTok. Dicci in quale paese gioca il tuo pubblico e proviamo prima lì."),
         ],
@@ -45,9 +45,9 @@ DATA = {
         "faqs": [
             ("Cosa succede se non si raggiunge l’obiettivo di crescita mensile?", "Il ritmo di crescita può variare da un mese all’altro. Ad esempio, se non raggiungiamo l’obiettivo di 1.000 nuovi follower in un mese, registriamo la differenza come crescita da recuperare per te. Quel numero non va perso: lo recuperiamo nei mesi successivi, in aggiunta alla crescita di quei mesi, senza costi aggiuntivi."),
             ("Lavorate con piccoli creator?", "Sì. I piccoli creator sono proprio le persone per cui esistiamo: la crescita reale conta di più quando sei agli inizi."),
-            ("Mi trovate collaborazioni con i brand?", "No, non facciamo da manager. Facciamo crescere il pubblico reale che fa venire ai brand la voglia di lavorare con te."),
+            ("Mi trovate collaborazioni con i brand?", "No, non facciamo da manager. Facciamo crescere il tipo di pubblico che i brand cercano: persone reali."),
             ("Devo firmare un contratto?", "No. Il pacchetto agenzia è mensile e puoi disdirlo quando vuoi dal tuo account."),
-            ("Vi serve la mia password?", "Mai. Solo il tuo nome utente."),
+            ("Vi serve la mia password?", "Mai. Il nome utente sì, la password no."),
         ],
     },
     "guide_what": {

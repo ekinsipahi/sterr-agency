@@ -27,7 +27,7 @@ DATA = {
         "lede": "Kontenti siz yaradırsınız, böyüməni biz gətiririk. Sterr influencerlər üçün sosial media agentliyidir: auditoriyanızı Instagram və TikTok-da real insanlarla böyüdür ki, brendlər sizi düzgün səbəblərə görə görsün.",
         "platforms": [
             ("Instagram", "Tədricən gələn real izləyicilər. Botsuz böyümək istəyən yaradıcıların istifadə etdiyi Instagram influencer agentliyi."),
-            ("TikTok", "Aktiv, real böyümə: videolarınıza baxa, onları bəyənə və şərh yaza bilən insanlar. Yalnız istifadəçi adınızla etibar edə biləcəyiniz TikTok influencer agentliyi."),
+            ("TikTok", "Aktiv, real böyümə: videolarınıza baxa, onları bəyənə və şərh yaza bilən insanlar. Şifrənizi heç vaxt istəməyən, etibar edə biləcəyiniz TikTok influencer agentliyi."),
             ("YouTube", "Hələ yox. Yalnız real insanlarla təqdim edə bildiyimiz şeyi satırıq, bu gün isə bu, Instagram və TikTok-dur."),
             ("Gaming", "Gaming yaradıcıları Instagram və TikTok klipləri ilə bizimlə böyüyür. Tamaşaçılarının oyun oynadığı ölkəni deyə bilərlər, əvvəlcə oradan izləyici gətirməyə çalışırıq."),
         ],
@@ -45,9 +45,9 @@ DATA = {
         "faqs": [
             ("Aylıq artım hədəfinə çatmasaq, nə baş verir?", "Artımın tempi aydan aya dəyişə bilər. Məsələn, bir ayda 1.000 yeni izləyici hədəfinə çatmasaq, aradakı fərqi sizin üçün növbəti aylara keçirilən artım kimi qeydə alırıq. Bu say itmir: sonrakı aylarda həmin ayların artımına əlavə olaraq tamamlanır. Bunun üçün əlavə ödəniş etmirsiniz."),
             ("Kiçik yaradıcılarla işləyirsiniz?", "Bəli. Biz məhz kiçik yaradıcılar üçün varıq: real böyümə ən çox yeni başlayanda önəmlidir."),
-            ("Mənə brend sövdələşmələri tapırsınız?", "Xeyr, menecer kimi çalışmırıq. Brendlərin sizinlə işləmək istəməsini təmin edən real auditoriyanı böyüdürük."),
+            ("Mənə brend sövdələşmələri tapırsınız?", "Xeyr, menecer kimi çalışmırıq. Biz real insanlardan ibarət auditoriya böyüdürük, brendlərin axtardığı da budur."),
             ("Müqavilə imzalamalıyam?", "Xeyr. Agentlik paketi aylıqdır və onu istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
-            ("Şifrəm lazımdır?", "Heç vaxt. Yalnız istifadəçi adınız."),
+            ("Şifrəm lazımdır?", "Heç vaxt. Bizə istifadəçi adınız lazımdır, şifrəniz yox."),
         ],
     },
     "guide_what": {
@@ -129,7 +129,7 @@ DATA = {
         "faqs": [
             ("Müqavilə üçün neçə izləyici lazımdır?", "Agentlikdən və nişdən asılıdır; çoxu təxminən 10.000 real izləyicidən başlayaraq müqavilə bağlayır, aktivlik güclüdürsə, bəziləri daha tez."),
             ("Agentliklərə birbaşa e-poçt yazmalıyam?", "Bəli: nişinizi, auditoriya rəqəmlərinizi və ən yaxşı işlərinizi göstərən qısa e-poçt."),
-            ("Alınmış izləyicilər müqaviləni sürətləndirər?", "Botlar rədd edilməyinizi sürətləndirər. Kömək edən yeganə izləyicilər real olanlardır."),
+            ("Alınmış izləyicilər müqaviləni sürətləndirər?", "Botlar rədd edilməyinizi sürətləndirər. Kömək edə bilən yeganə izləyicilər real olanlardır."),
         ],
     },
     "guide_small": {

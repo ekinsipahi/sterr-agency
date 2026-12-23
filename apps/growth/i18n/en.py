@@ -25,7 +25,7 @@ UI = {
     "compare_cols": ("", "Instant / bot followers", "Sterr real followers"),
     # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
     "packages_title": ("Influencer packages. ", "Followers, likes, views and comments in one."),
-    "packages_lead": "We sell growth as packages, the way an agency works. Every package brings real people who follow you, like, watch and comment, spread over 30 days. Monthly, cancel any time.",
+    "packages_lead": "We sell growth as packages, the way an agency works. Every package brings followers, likes, views and comments from real people, spread over 30 days. Monthly, cancel any time.",
     "plan_label": "Influencer package",
     "plan_starter": "Starter Creator",
     "plan_starter_for": "For new and small accounts",
@@ -60,7 +60,7 @@ UI = {
     "f_phone_help": "To stay in touch with you as an influencer, so we never lose contact.",
     "f_email": "Email",
     "f_email_ph": "you@example.com",
-    "f_password": "Password",
+    "f_password": "Password for your Sterr account",
     "f_password_help": "New here? This creates your account. Already have one? Enter your password.",
     "f_consent": "I agree to the terms and the privacy policy.",
     "signed_in_as": "Signed in as {email}",
@@ -180,7 +180,7 @@ UI = {
 # What TikTok pages say in their own words: the video is what counts there, not the profile. The Instagram
 # pages keep the general text, so the two "buy followers" pages don't repeat each other.
 TIKTOK = {
-    "packages_lead": "Three monthly packages. Each one brings people who follow you, watch your videos, leave likes and write comments, spread over 30 days. Cancel whenever you like.",
+    "packages_lead": "Three monthly packages. Each one brings followers, views, likes and comments from real people, spread over 30 days. Cancel whenever you like.",
     "compare_title": ("A bot shop vs ", "an audience that watches."),
     "engagement_title": ("Likes, views and comments are included. ", "Your new followers leave them."),
     "engagement_text": "You can't buy them from us one by one, because on TikTok they only mean something together. A video with ten thousand likes and no watch time looks wrong to everyone, and to the algorithm first of all. In a package we ask the people who follow you to watch, like and comment: typically they leave two or three likes, and now and then someone writes a line. One comment for about every ten new followers is normal.",
@@ -198,7 +198,7 @@ YOUTUBE = {
     "compare_title": ("Instant subscribers vs ", "real people."),
     "compare_cols": ("", "Instant / bot subscribers", "Sterr real subscribers"),
     "packages_title": ("Influencer packages. ", "Subscribers, views, likes and comments in one."),
-    "packages_lead": "We sell growth as packages, the way an agency works. Every package brings real people who subscribe, watch, like and comment, spread over 30 days. Monthly, cancel any time.",
+    "packages_lead": "We sell growth as packages, the way an agency works. Every package brings subscribers, views, likes and comments from real people, spread over 30 days. Monthly, cancel any time.",
     "plan_starter_for": "For new and small channels",
     "plan_items": [
         "{followers} new subscribers",

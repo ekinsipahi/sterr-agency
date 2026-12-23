@@ -112,7 +112,7 @@ DATA = {
             ("TikTok'un Promote düğmesinden farkı ne?", "Promote, bütçe sürdüğü sürece tek bir videoyu reklam olarak göstermesi için TikTok'a ödeme yapmaktır. Biz profilinizi bir ay boyunca, sabit fiyatla kendi ağımızda tanıtıp ziyaretçilerden sizi takip etmelerini rica ediyoruz; takip edip etmemek onlara kalır."),
             ("Belirli bir videoyu tanıtabilir miyim?", "Paket profilinizi tanıtır. Gelen insanlardan en yeni videonuzu izlemelerini ve beğenmelerini rica ediyoruz; ilk görülmesini istediğiniz videoyu sabitleyin."),
             ("Yeni bir hesapta işe yarar mı?", "Evet, hesap herkese açık olduğu ve birkaç videosu bulunduğu sürece. Ziyaretçiler saniyeler içinde karar verir; yeni hesapta ilk izlenim daha da önemlidir."),
-            ("Hesabım sorun yaşar mı?", "Şifre yok, giriş yok, hesabınızda çalışan bir uygulama yok. 30 gün boyunca gerçek insanlar profilinizi ziyaret eder ve ne yapacaklarına kendileri karar verir."),
+            ("Hesabım sorun yaşar mı?", "TikTok şifresi yok, TikTok girişi yok, hesabınızda çalışan bir uygulama yok. 30 gün boyunca gerçek insanlar profilinizi ziyaret eder ve ne yapacaklarına kendileri karar verir."),
             ("İptal edebilir miyim?", "Evet, hesabınızdan istediğiniz zaman. İptal bir sonraki ödemeyi durdurur; ödediğiniz ay sonuna kadar sürer. Her teslimat kayıt altında olduğu için başlamış bir ayın iadesi yapılmaz."),
         ),
     },

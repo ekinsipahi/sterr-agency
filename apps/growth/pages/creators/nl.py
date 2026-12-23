@@ -26,7 +26,7 @@ DATA = {
         "lede": "U bent de creator. Wij zijn de groei. Sterr is een social media bureau voor influencers dat uw publiek op Instagram en TikTok opbouwt met echte mensen, zodat merken u om de juiste redenen opmerken.",
         "platforms": [
             ("Instagram", "Influencer bureau Instagram, zonder bots: echte volgers, geleidelijk geleverd. Zo groeien Instagram-creators met ons."),
-            ("TikTok", "Influencer bureau TikTok, zonder wachtwoord: actieve, echte groei met mensen die uw video's kunnen bekijken en liken en erop kunnen reageren. Uw gebruikersnaam is genoeg."),
+            ("TikTok", "Influencer bureau TikTok, zonder wachtwoord: actieve, echte groei met mensen die uw video's kunnen bekijken en liken en erop kunnen reageren. Van uw account hebben we alleen de gebruikersnaam nodig."),
             ("YouTube", "Nog niet. We verkopen alleen wat we met echte mensen kunnen leveren, en dat zijn vandaag Instagram en TikTok."),
             ("Gaming", "Gamingcreators groeien met ons via hun clips op Instagram en TikTok. Noem het land waar uw kijkers spelen, en we proberen het daar eerst."),
         ],
@@ -44,9 +44,9 @@ DATA = {
         "faqs": [
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
             ("Werkt u met kleine creators?", "Ja. Kleine creators zijn precies voor wie we er zijn: echte groei telt het meest als u net begint."),
-            ("Regelt u merkdeals voor mij?", "Nee, we treden niet op als uw management. We bouwen het echte publiek op waardoor merken met u willen werken."),
+            ("Regelt u merkdeals voor mij?", "Nee, we treden niet op als uw management. We bouwen het soort publiek op dat merken zoeken: echte mensen."),
             ("Moet ik een contract tekenen?", "Nee. Het bureaupakket is maandelijks en u kunt het altijd opzeggen in uw account."),
-            ("Heeft u mijn wachtwoord nodig?", "Nooit. Alleen uw gebruikersnaam."),
+            ("Heeft u mijn wachtwoord nodig?", "Nooit. We vragen om uw gebruikersnaam; uw wachtwoord houdt u voor uzelf."),
         ],
     },
     "guide_what": {
@@ -128,7 +128,7 @@ DATA = {
         "faqs": [
             ("Hoeveel volgers heb ik nodig om te tekenen?", "Dat hangt af van het bureau en de niche; veel bureaus tekenen creators vanaf ongeveer 10.000 echte volgers, sommige eerder als de betrokkenheid sterk is."),
             ("Moet ik bureaus direct mailen?", "Ja: een korte e-mail met uw niche, uw publieksaantallen en uw beste werk."),
-            ("Kom ik met gekochte volgers sneller bij een bureau?", "Met bots wordt u sneller afgewezen. Alleen echte volgers helpen."),
+            ("Kom ik met gekochte volgers sneller bij een bureau?", "Met bots wordt u sneller afgewezen. Alleen echte volgers kunnen helpen."),
         ],
     },
     "guide_small": {

@@ -28,10 +28,10 @@ DATA = {
         "h1": ("İçerik üreticileri için influencer ajansı. ", "Sizi gerçek insanlarla büyütüyoruz."),
         "lede": "İçeriği siz üretirsiniz, büyümeyi biz getiririz. Sterr, influencer'lar için sosyal medya ajansı olarak kitlenizi Instagram ve TikTok'ta gerçek insanlarla büyütür; böylece markalar sizi doğru sebeplerle fark eder.",
         "platforms": [
-            ("Instagram", "Kademeli gelen gerçek takipçiler. Botsuz büyümek isteyen içerik üreticilerinin kullandığı Instagram influencer ajansı."),
+            ("Instagram", "Kademeli gelen gerçek takipçiler. Botsuz büyümek isteyen içerik üreticileri için Instagram influencer ajansı."),
             ("TikTok", "Videolarınızı gerçekten izleyebilecek insanlarla aktif, gerçek büyüme. Yalnızca kullanıcı adınızla çalışan bir TikTok influencer ajansı."),
-            ("YouTube", "Kanalınıza gerçek aboneler: izleyen, beğenen ve yorum yapan insanlar. YouTube paketlerimiz şimdilik İngilizce sayfada."),
-            ("Gaming", "Gaming içerik üreticileri, Instagram ve TikTok klipleriyle bizimle büyür."),
+            ("YouTube", "Kanalınıza gerçek aboneler; onlardan izlemelerini, beğenmelerini ve yorum yapmalarını da rica ediyoruz. YouTube paketlerimiz şimdilik İngilizce sayfada."),
+            ("Gaming", "Gaming içerik üreticileri, Instagram ve TikTok klipleriyle bizimle büyüyebilir."),
         ],
         "body": [
             ("h2", "İçerik üreticileri neden influencer ajansı arar?"),
@@ -57,7 +57,7 @@ DATA = {
             ("Küçük içerik üreticileriyle çalışıyor musunuz?", "Evet. Tam da küçük içerik üreticileri için varız: gerçek büyüme en çok yeni başlarken önemlidir."),
             ("Bana marka anlaşması buluyor musunuz?", "Hayır, menajeriniz olarak çalışmıyoruz. Biz gerçek insanlardan oluşan bir kitle büyütüyoruz; markaların aradığı da budur."),
             ("Sözleşme imzalamam gerekiyor mu?", "Hayır. Ajans paketi aylıktır ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
-            ("Şifremi istiyor musunuz?", "Asla. Sadece kullanıcı adınızı."),
+            ("Şifremi istiyor musunuz?", "Asla. Hesabınızla ilgili tek istediğimiz kullanıcı adınız."),
             ("1.000 takipçi bir ajans için çok mu az?", "Menajerlik ajansı için genellikle evet. Büyüme için ise başlamanın tam zamanı."),
             ("Küçük bir influencer markalardan kazanç elde edebilir mi?", "Evet, özellikle gerçek ve yakındaki bir kitleye değer veren yerel markalardan."),
         ],
@@ -159,7 +159,7 @@ DATA = {
         "faqs": [
             ("Bir ajansla anlaşmak için kaç takipçi gerekir?", "Ajansa ve nişe göre değişir; birçoğu yaklaşık 10.000 gerçek takipçiden itibaren anlaşır, etkileşim güçlüyse bazıları daha erken."),
             ("Ajanslara doğrudan e-posta göndermeli miyim?", "Evet: nişinizi, kitle rakamlarınızı ve en iyi işlerinizi içeren kısa bir e-posta."),
-            ("Satın alınan takipçiler daha hızlı anlaşmamı sağlar mı?", "Botlar daha hızlı reddedilmenizi sağlar. İşe yarayan tek takipçi gerçek olandır."),
+            ("Satın alınan takipçiler daha hızlı anlaşmamı sağlar mı?", "Botlar daha hızlı reddedilmenizi sağlar. Yalnızca gerçek takipçi işe yarayabilir."),
             ("Bir ajansa katılmak için ödeme yapmak normal mi?", "Hayır. Temsil genellikle katılım ücretiyle değil, anlaşmalardan alınan komisyonla ödenir."),
             ("Bir ajansın gerçek olduğunu nasıl anlarım?", "Bir şirket adı, konuşabileceğiniz gerçek insanlar, onunla çalıştığını doğrulayan içerik üreticileri ve normal bir ödeme altyapısı."),
         ],

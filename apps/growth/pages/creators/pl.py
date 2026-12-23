@@ -26,7 +26,7 @@ DATA = {
         "lede": "Ty tworzysz. My odpowiadamy za wzrost. Sterr to agencja social media dla influencerów, która buduje Twoją publiczność na Instagramie i TikToku z prawdziwymi ludźmi, żeby marki zauważały Cię z właściwych powodów.",
         "platforms": [
             ("Instagram", "Prawdziwi obserwujący, dostarczani stopniowo. Agencja influencerów Instagram, z którą twórcy rosną bez botów."),
-            ("TikTok", "Aktywny wzrost: pokazujemy Twój profil prawdziwym ludziom. Agencja influencerów TikTok, której wystarczy sama nazwa użytkownika."),
+            ("TikTok", "Aktywny wzrost: pokazujemy Twój profil prawdziwym ludziom. Agencja influencerów TikTok, która działa bez Twojego hasła."),
             ("YouTube", "Jeszcze nie. Sprzedajemy tylko to, co możemy dostarczyć z prawdziwymi ludźmi, a dziś to Instagram i TikTok."),
             ("Gaming", "Twórcy z branży gaming rosną z nami dzięki klipom na Instagramie i TikToku. Mogą podać kraj, w którym grają ich widzowie, a my najpierw spróbujemy tam."),
         ],
@@ -44,9 +44,9 @@ DATA = {
         "faqs": [
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
             ("Czy pracujecie z małymi twórcami?", "Tak. Mali twórcy to dokładnie ci, dla których jesteśmy: prawdziwy wzrost liczy się najbardziej na starcie."),
-            ("Czy załatwiacie współprace z markami?", "Nie, nie działamy jako manager. Rozwijamy prawdziwą publiczność, dzięki której marki chcą z Tobą współpracować."),
+            ("Czy załatwiacie współprace z markami?", "Nie, nie działamy jako manager. Pomagamy budować publiczność, jakiej szukają marki: złożoną z prawdziwych ludzi."),
             ("Czy muszę podpisać umowę?", "Nie. Pakiet agencyjny jest miesięczny i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy potrzebujecie mojego hasła?", "Nigdy. Tylko nazwy użytkownika."),
+            ("Czy potrzebujecie mojego hasła?", "Nigdy. Prosimy o nazwę użytkownika, nie o hasło."),
         ],
     },
     "guide_what": {

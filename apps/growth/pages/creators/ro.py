@@ -27,7 +27,7 @@ DATA = {
         "lede": "Tu creezi. Noi aducem creșterea. Sterr este o agenție de social media pentru influenceri care îți construiește publicul pe Instagram și TikTok cu oameni reali, ca brandurile să te observe din motivele potrivite.",
         "platforms": [
             ("Instagram", "Urmăritori reali, livrați treptat. O agenție de influenceri Instagram cu care creatorii cresc fără boți."),
-            ("TikTok", "Creștere activă și reală, cu oameni care îți pot privi videoclipurile, pot da like și pot comenta. O agenție de influenceri TikTok căreia îi dai doar numele de utilizator."),
+            ("TikTok", "Creștere activă și reală, cu oameni care îți pot privi videoclipurile, pot da like și pot comenta. O agenție de influenceri TikTok căreia îi dai numele de utilizator, niciodată parola."),
             ("YouTube", "Încă nu. Vindem doar ce putem livra cu oameni reali, iar azi asta înseamnă Instagram și TikTok."),
             ("Gaming", "Creatorii de gaming cresc cu noi prin clipurile de pe Instagram și TikTok. Spune-ne țara în care se joacă publicul tău și încercăm mai întâi acolo."),
         ],
@@ -45,9 +45,9 @@ DATA = {
         "faqs": [
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
             ("Lucrați cu creatori mici?", "Da. Creatorii mici sunt exact cei pentru care existăm: creșterea reală contează cel mai mult la început."),
-            ("Îmi aduceți colaborări cu branduri?", "Nu, nu acționăm ca manager. Creștem publicul real care face brandurile să vrea să lucreze cu tine."),
+            ("Îmi aduceți colaborări cu branduri?", "Nu, nu acționăm ca manager. Creștem genul de public pe care îl caută brandurile: oameni reali."),
             ("Trebuie să semnez un contract?", "Nu. Pachetul de agenție este lunar și îl poți anula oricând din contul tău."),
-            ("Aveți nevoie de parola mea?", "Niciodată. Doar de numele de utilizator."),
+            ("Aveți nevoie de parola mea?", "Niciodată. Pornim de la numele tău de utilizator."),
         ],
     },
     "guide_what": {
@@ -129,7 +129,7 @@ DATA = {
         "faqs": [
             ("De câți urmăritori am nevoie ca să semnez cu o agenție?", "Depinde de agenție și de nișă; multe semnează cu creatori de la aproximativ 10.000 de urmăritori reali, unele mai devreme dacă interacțiunea este puternică."),
             ("Ar trebui să scriu direct agențiilor?", "Da: un e-mail scurt cu nișa ta, cifrele publicului și cele mai bune materiale."),
-            ("Urmăritorii cumpărați mă ajută să semnez mai repede?", "Boții duc mai repede la un refuz. Urmăritorii reali sunt singurii care ajută."),
+            ("Urmăritorii cumpărați mă ajută să semnez mai repede?", "Boții duc mai repede la un refuz. Urmăritorii reali sunt singurii care pot ajuta."),
         ],
     },
     "guide_small": {

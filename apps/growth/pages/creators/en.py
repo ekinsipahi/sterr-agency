@@ -32,10 +32,10 @@ DATA = {
         "h1": ("An influencer agency for creators. ", "We grow you with real people."),
         "lede": "You're the creator. We're the growth. Sterr is a social media agency for influencers that builds your audience on Instagram, TikTok and YouTube with real people, so brands notice you for the right reasons.",
         "platforms": [
-            ("Instagram", "Real followers, delivered gradually. The influencer agency Instagram creators use to grow without bots."),
+            ("Instagram", "Real followers, delivered gradually. The influencer agency Instagram creators can use to grow without bots."),
             ("TikTok", "Active, real growth: people who can watch, like and comment. An influencer agency TikTok creators can trust with just a username."),
-            ("YouTube", "Real subscribers for your channel: people who watch, like and comment. You can name one video, and new viewers are sent there after they subscribe."),
-            ("Gaming", "Gaming creators grow with us through their YouTube videos and their Instagram and TikTok clips, and can name the country where their viewers play."),
+            ("YouTube", "Real subscribers for your channel: people we also ask to watch, like and comment. You can name one video, and new viewers are sent there after they subscribe."),
+            ("Gaming", "Gaming creators can grow with us through their YouTube videos and their Instagram and TikTok clips, and can name the country where their viewers play."),
         ],
         "body": [
             ("h2", "Why creators look for an influencer agency"),
@@ -65,7 +65,7 @@ DATA = {
             ("Do you work with small creators?", "Yes. Small creators are exactly who we're for: real growth matters most when you're starting out."),
             ("Do you get me brand deals?", "No, we don't act as your manager. We grow the kind of audience brands look for: real people."),
             ("Do I have to sign a contract?", "No. The agency package is monthly and you can cancel it any time from your account."),
-            ("Do you need my password?", "Never. Only your username."),
+            ("Do you need my password?", "Never. The username is all we need from your account."),
             ("Is 1,000 followers too small for an agency?", "For a management agency, usually yes. For growth, it's a good time to start."),
             ("Can a small influencer earn from brands?", "Yes, especially from local brands that value a real, nearby audience."),
         ],
@@ -171,7 +171,7 @@ DATA = {
         "faqs": [
             ("How many followers do I need to get signed?", "It depends on the agency and the niche; many sign creators from around 10,000 real followers, some earlier if engagement is strong."),
             ("Should I email agencies directly?", "Yes: a short email with your niche, audience numbers and best work."),
-            ("Will bought followers get me signed faster?", "Bots get you rejected faster. Real followers are the only kind that help."),
+            ("Will bought followers get me signed faster?", "Bots get you rejected faster. Only real followers can help."),
             ("Is it normal to pay to join an agency?", "No. Representation is usually paid by commission on deals, not by joining fees."),
             ("How do I check an agency is real?", "A company name, real people you can talk to, creators who confirm they work with it, and payments through a normal processor."),
         ],

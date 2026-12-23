@@ -114,7 +114,7 @@ DATA = {
             ("How is this different from TikTok's Promote button?", "Promote pays TikTok to show one video as an ad for as long as the budget lasts. We promote your profile in our own network for a whole month, at a fixed price: visitors are asked to follow you, and each one decides."),
             ("Can I promote a specific video?", "The package promotes your profile. We ask visitors to watch your latest video and like it; pin the one you want seen first."),
             ("Does TikTok promotion work for a new account?", "Yes, as long as the account is public and has a few videos. Visitors decide in seconds, so a clear first impression matters more on a new account."),
-            ("Will this get my account in trouble?", "No password, no login, no apps on your account. Real people visit your profile and choose what to do, spread over 30 days."),
+            ("Will this get my account in trouble?", "No TikTok password, no TikTok login, no apps on your account. Real people visit your profile and choose what to do, spread over 30 days."),
             ("Can I cancel the TikTok promotion service?", "Yes, any time in your account. Canceling stops the next payment; the month you've paid for runs to its end. Every delivery is logged, so a month that has started isn't refunded."),
         ),
     },
