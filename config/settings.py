@@ -223,7 +223,7 @@ GOOGLE_SITE_VERIFICATION = env("GOOGLE_SITE_VERIFICATION", default="")
 # Crawler visits are counted on the live site only: never in local development, which can be connected to the
 # live database. Tests count as well, but write when they say so.
 CRAWL_LOG = "manual" if "test" in sys.argv[1:2] else "off" if DEBUG else "on"
-# Optional shared key: set the same CRAWL_KEY here and on the Netlify sites of ipsterr and proxysterr, and only
+# Optional shared key: set the same CRAWL_KEY here and on the Netlify sites of the proxy storefronts, and only
 # they can report visits.
 CRAWL_KEY = "" if "test" in sys.argv[1:2] else env("CRAWL_KEY", default="")
 

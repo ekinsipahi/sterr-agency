@@ -1,8 +1,8 @@
-"""POST /api/crawl/ — ipsterr.com and proxysterr.com report the crawler visits they get (their edge function
-netlify/edge-functions/crawl-log.js), so that all three sites are in one report.
+"""POST /api/crawl/ — ipsterr.com, proxysterr.com and maskaproxy.com report the crawler visits they get (their edge
+function netlify/edge-functions/crawl-log.js), so that all sites are in one report.
 
 Body: {"site": "ipsterr", "hits": [{"p": path, "s": status, "ua": User-Agent, "ip": IP, "ms": duration,
-"c": content type, "x": closed to Google, "t": unix time}]}. With CRAWL_KEY set here and on the two sites, the
+"c": content type, "x": closed to Google, "t": unix time}]}. With CRAWL_KEY set here and on those sites, the
 header X-Crawl-Key must match; without it, the size, rate and rows-per-day limits hold."""
 import hmac
 import json
@@ -16,7 +16,7 @@ from django.views.decorators.http import require_POST
 from . import bots, recorder
 from .middleware import TEST_AGENT, client_ip
 
-SENDERS = {"ipsterr", "proxysterr"}
+SENDERS = {"ipsterr", "proxysterr", "maskaproxy"}
 BODY_MAX = 64 * 1024
 HITS_MAX = 50
 CALLS_PER_MINUTE = 1200     # per sending address

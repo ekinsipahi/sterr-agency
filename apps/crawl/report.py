@@ -20,7 +20,7 @@ from .models import CrawlHit
 logger = logging.getLogger(__name__)
 
 PERIODS = [(1, "Bugün"), (7, "7 gün"), (28, "28 gün"), (90, "90 gün")]
-SITEMAPS = {"ipsterr": "https://ipsterr.com/sitemap.xml", "proxysterr": "https://proxysterr.com/sitemap.xml"}
+SITEMAPS = {site: f"https://{site}.com/sitemap.xml" for site in ("ipsterr", "proxysterr", "maskaproxy")}
 SITEMAP_SECONDS = 3600
 GOOGLEBOT = ("googlebot-mobile", "googlebot-desktop")    # the two that fetch pages for the search results
 BOTS = {

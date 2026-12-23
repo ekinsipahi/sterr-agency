@@ -5,7 +5,7 @@ class CrawlHit(models.Model):
     """How often a crawler asked for an address: one row per site, day, bot, IP check, status code and path.
     The IP is only used for the check and never stored. Rows older than recorder.KEEP_DAYS are deleted."""
 
-    SITES = [("sterragency", "sterragency.com"), ("ipsterr", "ipsterr.com"), ("proxysterr", "proxysterr.com")]
+    SITES = [("sterragency", "sterragency.com"), ("ipsterr", "ipsterr.com"), ("proxysterr", "proxysterr.com"), ("maskaproxy", "maskaproxy.com")]
     GROUPS = [("google", "Google"), ("bing", "Bing"), ("ai", "Yapay zeka"), ("yandex", "Yandex"), ("other", "Diğer")]
     VERIFIED = [("y", "Gerçek (IP doğrulandı)"), ("n", "Sahte (IP tutmuyor)"), ("-", "Kontrol edilemedi")]
     KINDS = [("page", "Sayfa"), ("file", "robots / site haritası"), ("static", "Stil, kod, görsel"), ("other", "Diğer")]

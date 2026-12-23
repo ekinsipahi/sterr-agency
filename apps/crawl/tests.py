@@ -177,14 +177,17 @@ class RecorderTests(Base):
 
 
 class IntakeTests(Base):
-    def test_the_two_sites_report_their_visits(self):
+    def test_the_other_sites_report_their_visits(self):
         answer = self.report([hit(), hit(ms=80), hit("/zh/locations/japan", x=True), hit("/old", 410)])
         self.assertEqual((answer.status_code, answer.json()), (200, {"ok": True, "n": 4}))
         self.report([hit()], site="proxysterr")
+        self.report([hit("/buy-rotating-proxies")], site="maskaproxy")
         recorder.flush()
         self.assertEqual(sorted(CrawlHit.objects.values_list("site", "path", "status", "closed", "hits", "ms_total")), [
             ("ipsterr", "/buy-proxies", 200, False, 2, 200), ("ipsterr", "/old", 410, False, 1, 120),
-            ("ipsterr", "/zh/locations/japan", 200, True, 1, 120), ("proxysterr", "/buy-proxies", 200, False, 1, 120)])
+            ("ipsterr", "/zh/locations/japan", 200, True, 1, 120), ("maskaproxy", "/buy-rotating-proxies", 200, False, 1, 120),
+            ("proxysterr", "/buy-proxies", 200, False, 1, 120)])
+        self.assertEqual(set(report.SITEMAPS) | {"sterragency"}, {site for site, _ in CrawlHit.SITES})
 
     def test_the_ip_is_checked_and_not_stored(self):
         self.report([hit(), hit(ip=FAKE_IP)])
