@@ -29,7 +29,7 @@ DATA = {
         "lede": "İçeriği siz üretirsiniz, büyümeyi biz getiririz. Sterr, influencer'lar için sosyal medya ajansı olarak kitlenizi Instagram ve TikTok'ta gerçek insanlarla büyütür; böylece markalar sizi doğru sebeplerle fark eder.",
         "platforms": [
             ("Instagram", "Kademeli gelen gerçek takipçiler. Botsuz büyümek isteyen içerik üreticilerinin kullandığı Instagram influencer ajansı."),
-            ("TikTok", "Videolarınız yeni insanlara ulaşmaya devam etsin diye aktif, gerçek büyüme. Yalnızca kullanıcı adınızla güvenebileceğiniz bir TikTok influencer ajansı."),
+            ("TikTok", "Videolarınız yeni insanlara ulaşmaya devam etsin diye aktif, gerçek büyüme. Yalnızca kullanıcı adınızla çalışan bir TikTok influencer ajansı."),
             ("YouTube", "Kanalınıza gerçek aboneler: izleyen, beğenen ve yorum yapan insanlar. YouTube paketlerimiz şimdilik İngilizce sayfada."),
             ("Gaming", "Gaming içerik üreticileri, Instagram ve TikTok klipleriyle bizimle büyür."),
         ],
@@ -45,8 +45,8 @@ DATA = {
             ("ul", [
                 "Bir niş seçin ve onunla tanınacak kadar uzun süre orada kalın.",
                 "Her hafta paylaşın, kötü geçen haftalarda da.",
-                "Çalışmak istediğiniz pazarlardaki gerçek insanlarla büyüyün.",
-                "Kitleniz gerçek ve büyüyor olduğunda menajerlik ajanslarına yazın.",
+                "Gerçek insanlarla büyüyün. En çok istediğiniz pazarı söyleyin, önce orayı deneriz.",
+                "Kitleniz gerçekse ve büyüyorsa menajerlik ajanslarına yazın.",
             ]),
             ("h2", "Dünya çapında, Türkiye merkezli"),
             ("p", "Dünya çapında, Avrupa'ya yayılmış bir ekiple çalışıyoruz ve her şey online yürüyor, bu yüzden nerede yaşadığınız fark etmez. Önemli olan kitlenizin nerede olması gerektiği. En çok istediğiniz ülkeyi ya da şehri söyleyin, önce orayı deneriz; sipariş formu ağımızda bugün hangi dillerin konuşulduğunu gösterir."),
@@ -153,7 +153,7 @@ DATA = {
             ("h2", "Ödenmeyen ücretler"),
             ("p", "Bir influencer ajansından ödenmeyen ücretlerinin peşine düşen içerik üreticileri sık duyulan bir hikâye. İmzalamadan önce ödemenin size nasıl ve ne zaman ulaşacağını sorun, yazılı alın ve ajansın zaten çalıştığı içerik üreticileriyle konuşun. Para gecikmişse borcun yazılı dökümünü isteyin ve her mesajı saklayın. Yine ödenmezse ülkenizde hukuki destek alın."),
             ("h2", "Markalara hazır hale daha hızlı gelmek"),
-            ("p", "Üretmeye devam edin, düzenli paylaşın ve kitlenizi çalışmak istediğiniz pazarlardaki gerçek insanlarla büyütün. Bu son kısımda biz yardımcı oluyoruz."),
+            ("p", "Üretmeye devam edin, düzenli paylaşın ve kitlenizi gerçek insanlarla büyütün. Bu son kısımda biz yardımcı oluyoruz: en çok istediğiniz ülkeyi söyleyin, önce orayı deneriz."),
             ("callout", "Instagram ya da TikTok'ta gerçek takipçilerle markalara hazır olun."),
         ],
         "faqs": [
@@ -179,8 +179,8 @@ DATA = {
             ("ul", [
                 "Bir niş seçin ve ona bağlı kalın.",
                 "Düzenli paylaşın.",
-                "İstediğiniz pazarlardaki gerçek insanlarla büyüyün.",
-                "Kitleniz gerçek ve büyüyor olduğunda ajanslara başvurun.",
+                "Gerçek insanlarla büyüyün.",
+                "Kitleniz gerçekse ve büyüyorsa ajanslara başvurun.",
             ]),
         ],
         "faqs": [

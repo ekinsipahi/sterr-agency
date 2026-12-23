@@ -52,6 +52,8 @@ def _context(request, code, page, form=None):
         # The agency home in this language, or the English one where the agency pages are retired.
         "urls": {**{pg: page_path(code, pg) for pg in PAGES},
                  "agency": agency_path(code if agency_active(code) else DEFAULT, "home")},
+        "crumb_home": ("Sterr Agency", agency_path(code if agency_active(code) else DEFAULT, "home")),
+        "crumbs": [(ui["nav_home"], page_path(code, "hub")), (ui["nav_partners"], None)] if page == "partners" else None,
         "canonical_url": settings.SITE_URL + path,
         "og_locale": LANG_BY_CODE[code].og_locale,
         "whatsapp_url": f"https://wa.me/{settings.WHATSAPP_NUMBER}?text={quote(ui['wa_text'])}",

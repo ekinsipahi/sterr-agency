@@ -64,7 +64,7 @@ UI = {
     "submit": "Attiva l'abbonamento",
     "secure_note": "Pagamento sicuro con Stripe: carta, Apple Pay e Google Pay. Addebito mensile, disdici quando vuoi.",
     "submit_request": "Invia la mia richiesta",
-    "request_note": "Nessun pagamento ora. Ti scriviamo entro 24 ore per farti partire.",
+    "request_note": "Nessun pagamento ora. Ti scriviamo per farti partire.",
     "policy": "Addebito mensile, disdici quando vuoi dal tuo account. La disdetta blocca il pagamento successivo; il mese già pagato prosegue fino alla fine e non viene rimborsato.",
     "public_warning": "Il tuo profilo deve essere pubblico, non privato. Non possiamo far crescere un profilo privato: tienilo pubblico finché il pacchetto è attivo.",
     "country_notice": "Al momento la maggior parte dei follower parla le lingue qui sotto, qualunque località tu indichi.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Pagamento ricevuto. La tua crescita è partita.",
     "success_text": "Il tuo pacchetto {package} per @{handle} è attivo. Da ora persone reali iniziano a scoprire il tuo profilo; vedrai follower, like e commenti nel tuo account. Una ricevuta è in arrivo nella tua casella email.",
     "pending_title": "Grazie, abbiamo ricevuto la tua richiesta.",
-    "pending_text": "La tua richiesta del pacchetto {package} per @{handle} è arrivata. Ti scriviamo entro 24 ore per farti partire. Puoi seguirla dal tuo account.",
+    "pending_text": "La tua richiesta del pacchetto {package} per @{handle} è arrivata. Ti scriviamo per farti partire. Puoi seguirla dal tuo account.",
     "to_account": "Vai al mio account",
     # Account
     "acc_title": "Il tuo account",

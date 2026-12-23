@@ -15,8 +15,8 @@ Out of Google:
 They stay on the site and keep selling to visitors from ChatGPT, Bing and direct links (two of the four sales
 up to 2026-12-22 came to such pages from ChatGPT). Only Googlebot is told: <meta name="googlebot"
 content="noindex"> (templates/partials/meta.html) and "X-Robots-Tag: googlebot: noindex"
-(GoogleClosedMiddleware). They leave the regular sitemaps and the hreflang sets; for a few weeks a separate
-sitemap lists them so that Google recrawls them and sees the noindex sooner (views.REMOVED_SECTION).
+(GoogleClosedMiddleware). They leave the regular sitemaps and the hreflang sets; a sitemap of their own
+(views.REMOVED_SECTION) stays: Google sees the noindex sooner, and Bing and ChatGPT find the pages there.
 A page Google gets links only to such pages in its lists; the main follower pages also link to the packs and
 the countries, so Bing and ChatGPT keep finding them."""
 import re
@@ -29,12 +29,16 @@ _CLOSED_LANG = re.compile(r"^/(?:%s)/" % "|".join(code for code in INTL_CODES if
 
 # Follower pages kept out of Google -> the page of the same platform that answers their searches now. Chosen with
 # Search Console (2026-10-01 to 12-21): pages that sold or got clicks stay, and where two pages were shown for the
-# same searches the one Google preferred stays (TikTok views: views_reels, 11 clicks, not the views page with 1).
+# same searches the one Google preferred stays: TikTok views: views_reels, 11 clicks, not the views page with 1;
+# Instagram likes: the guide, 1,863 impressions at best around place 16, not the packages page with 33 (the guide now
+# carries the packages page's text and prices); Instagram views: views_reels, 5 clicks against 2. Exception: likes_monthly
+# had 2 checkouts from Google but no sale; the likes guide carries its searches.
 MERGED = {
     ("en", "instagram"): {
-        "non_drop": "real", "guide_speed": "likes_gradual", "instant": "likes_gradual", "likes_monthly": "likes",
-        "likes_reels": "likes", "views_story": "views", "comments_custom": "comments", "blog_still_buy": "blog_choose_likes",
-        "blog_comment_limit": "comments", "blog_more_views": "views_reels", "legit": "guide_buy",
+        "non_drop": "real", "guide_speed": "likes_gradual", "instant": "likes_gradual", "likes": "blog_choose_likes",
+        "likes_monthly": "blog_choose_likes", "likes_reels": "blog_choose_likes", "blog_still_buy": "blog_choose_likes",
+        "views": "views_reels", "views_story": "views_reels", "blog_more_views": "views_reels", "comments_custom": "comments",
+        "blog_comment_limit": "comments", "legit": "guide_buy",
     },
     ("en", "tiktok"): {
         "non_drop": "real", "guide_speed": "main", "instant": "main", "legit": "guide_buy", "likes_monthly": "likes",
@@ -47,8 +51,8 @@ MERGED = {
     ("tr", "instagram"): {
         "real": "main", "pricing": "packages", "agency": "main", "non_drop": "main", "guide_speed": "main",
         "instant": "guide_buy", "likes_monthly": "likes", "likes_gradual": "likes", "likes_reels": "likes",
-        "views_reels": "views", "views_story": "views", "comments_custom": "comments", "blog_still_buy": "blog_choose_likes",
-        "blog_comment_limit": "comments", "blog_more_views": "views", "legit": "guide_buy",
+        "views_reels": "views", "views_story": "views", "comments_custom": "comments", "blog_choose_likes": "likes",
+        "blog_still_buy": "likes", "blog_comment_limit": "comments", "blog_more_views": "views", "legit": "guide_buy",
     },
     ("tr", "tiktok"): {
         "real": "main", "pricing": "packages", "agency": "main", "non_drop": "main", "guide_speed": "main",

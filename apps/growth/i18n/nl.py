@@ -69,7 +69,7 @@ UI = {
     "submit": "Start het abonnement",
     "secure_note": "Veilig betalen via Stripe: kaart, Apple Pay en Google Pay. Maandelijks gefactureerd, altijd opzegbaar.",
     "submit_request": "Aanvraag versturen",
-    "request_note": "Nu nog niet betalen. We mailen u binnen 24 uur om van start te gaan.",
+    "request_note": "Nu nog niet betalen. We mailen u om van start te gaan.",
     "policy": "Maandelijks gefactureerd, altijd opzegbaar in uw account. Opzeggen stopt de volgende betaling; de maand die u al betaald heeft loopt door tot het einde en wordt niet terugbetaald.",
     "public_warning": "Uw account moet openbaar zijn, niet privé. Een privéaccount kunnen we niet laten groeien: houd het openbaar zolang uw pakket loopt.",
     "country_notice": "Op dit moment spreken de meeste volgers de talen hieronder, welke locatie u ook invult.",
@@ -101,7 +101,7 @@ UI = {
     "success_title": "Betaling ontvangen. Uw groei is gestart.",
     "success_text": "Uw {package}-pakket voor @{handle} is actief. Echte mensen beginnen nu uw profiel te ontdekken; uw volgers, likes en reacties ziet u in uw account. Een betaalbewijs is onderweg naar uw inbox.",
     "pending_title": "Bedankt, we hebben uw aanvraag.",
-    "pending_text": "Uw aanvraag voor het {package}-pakket voor @{handle} is binnen. We mailen u binnen 24 uur om van start te gaan. U kunt alles volgen in uw account.",
+    "pending_text": "Uw aanvraag voor het {package}-pakket voor @{handle} is binnen. We mailen u om van start te gaan. U kunt alles volgen in uw account.",
     "to_account": "Naar mijn account",
     # Account
     "acc_title": "Uw account",

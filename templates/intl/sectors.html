@@ -2,6 +2,7 @@
 {% block content %}
 <section class="page-hero">
   <div class="container">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">{{ ui.eyebrow_sectors }}</p>
     <h1 class="h1 reveal" style="max-width:1000px">{{ p.h1 }}</h1>
     <p class="lede reveal">{{ p.lede }}</p>
@@ -12,6 +13,7 @@
 </section>
 {% include "partials/sector_sections.html" with pains_title=ui.pains_title system_title=ui.system_title %}
 {% include "partials/hub_blocks.html" %}
+<section class="section section--line"><div class="container reveal"><p class="eyebrow">{{ ui.eyebrow_services }}</p><div class="chips">{% for cl, url in urls.clusters %}<a class="chip" href="{{ url }}">{{ cl.name }}</a>{% endfor %}</div></div></section>
 {% include "intl/_faq.html" %}
 {% include "intl/_cta.html" %}
 {% include "intl/_form.html" %}

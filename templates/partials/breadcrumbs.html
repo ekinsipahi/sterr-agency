@@ -1,5 +1,8 @@
-<nav class="crumbs" aria-label="Sayfa yolu">
-  <a href="{% url 'core:home' %}">Ana sayfa</a>
-  {% for label, url in crumbs %}<span aria-hidden="true">/</span>{% if url %}<a href="{{ url }}">{{ label }}</a>{% else %}<span>{{ label }}</span>{% endif %}{% endfor %}
+{% comment %}Where the page sits: home / section / page. `crumbs` = [(label, url), …], the last one without a url.
+`crumb_home` = (label, url) of the home page, the Turkish one by default. With `crumbs_short` the page's own name
+stays off the screen (its heading follows right below) and in the data.{% endcomment %}{% url 'core:home' as tr_home %}
+<nav class="crumbs" aria-label="{% if crumb_home %}Breadcrumb{% else %}Sayfa yolu{% endif %}">
+  <a href="{{ crumb_home.1|default:tr_home }}">{{ crumb_home.0|default:"Ana sayfa" }}</a>
+  {% for label, url in crumbs %}{% if url %}<span aria-hidden="true">/</span><a href="{{ url }}">{{ label }}</a>{% elif not crumbs_short %}<span aria-hidden="true">/</span><span>{{ label }}</span>{% endif %}{% endfor %}
 </nav>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ana sayfa","item":"{{ SITE_URL }}{% url 'core:home' %}"}{% for label, url in crumbs %},{"@type":"ListItem","position":{{ forloop.counter|add:1 }},"name":"{{ label|escapejs }}"{% if url %},"item":"{{ SITE_URL }}{{ url }}"{% endif %}}{% endfor %}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"{{ crumb_home.0|default:"Ana sayfa"|escapejs }}","item":"{{ SITE_URL }}{{ crumb_home.1|default:tr_home }}"}{% for label, url in crumbs %},{"@type":"ListItem","position":{{ forloop.counter|add:1 }},"name":"{{ label|escapejs }}"{% if url %},"item":"{{ SITE_URL }}{{ url }}"{% endif %}}{% endfor %}]}</script>

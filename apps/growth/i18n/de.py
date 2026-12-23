@@ -69,7 +69,7 @@ UI = {
     "submit": "Abo starten",
     "secure_note": "Sichere Zahlung über Stripe: Karte, Apple Pay und Google Pay. Monatliche Abrechnung, jederzeit kündbar.",
     "submit_request": "Anfrage senden",
-    "request_note": "Jetzt keine Zahlung. Wir melden uns innerhalb von 24 Stunden per E-Mail, damit es losgehen kann.",
+    "request_note": "Jetzt keine Zahlung. Wir melden uns per E-Mail, damit es losgehen kann.",
     "policy": "Monatliche Abrechnung, jederzeit in Ihrem Konto kündbar. Eine Kündigung stoppt die nächste Zahlung; der bezahlte Monat läuft bis zu seinem Ende und wird nicht erstattet.",
     "public_warning": "Ihr Konto muss öffentlich sein, nicht privat. Ein privates Konto können wir nicht wachsen lassen: Lassen Sie es öffentlich, solange Ihr Paket läuft.",
     "country_notice": "Derzeit sprechen die meisten Follower die unten gezeigten Sprachen, egal welchen Ort Sie angeben.",
@@ -101,7 +101,7 @@ UI = {
     "success_title": "Zahlung erhalten. Ihr Wachstum hat begonnen.",
     "success_text": "Ihr {package}-Paket für @{handle} ist aktiv. Echte Menschen beginnen jetzt, Ihr Profil zu entdecken; Ihre Follower, Likes und Kommentare sehen Sie in Ihrem Konto. Eine Quittung ist auf dem Weg in Ihr Postfach.",
     "pending_title": "Danke, Ihre Anfrage ist da.",
-    "pending_text": "Ihre Anfrage für das {package}-Paket für @{handle} ist eingegangen. Wir melden uns innerhalb von 24 Stunden per E-Mail, damit es losgehen kann. Den Stand sehen Sie in Ihrem Konto.",
+    "pending_text": "Ihre Anfrage für das {package}-Paket für @{handle} ist eingegangen. Wir melden uns per E-Mail, damit es losgehen kann. Den Stand sehen Sie in Ihrem Konto.",
     "to_account": "Zu meinem Konto",
     # Account
     "acc_title": "Ihr Konto",

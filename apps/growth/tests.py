@@ -1494,8 +1494,9 @@ class PromoTests(FreshCache, TestCase):
                 self.assertEqual('name="googlebot" content="noindex"' in html, google.closed(path))
                 self.assertEqual(html.count("noindex"), int(google.closed(path)))
                 self.assertNotRegex(html.lower(), r"linksterr|\{people\}|\{countries\}|\{as_of\}")
+                # A page kept out of Google names no other language either: the open pages don't link back to it
                 for code_alt, url in google.open_alternates(promo.alternates(platform)):
-                    self.assertIn(f'hreflang="{code_alt}" href="https://sterragency.com{url}"', html)
+                    self.assertEqual(f'hreflang="{code_alt}" href="https://sterragency.com{url}"' in html, not google.closed(path))
 
     def test_sitemap_nav_and_the_noindex_flag(self):
         from . import promo

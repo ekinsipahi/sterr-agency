@@ -42,10 +42,12 @@ INSTALLED_APPS = [
     "apps.dental",
     "apps.intl",
     "apps.growth",
+    "apps.crawl",
 ]
 
 MIDDLEWARE = [
     "apps.core.health.HealthCheckMiddleware",
+    "apps.crawl.middleware.CrawlLogMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "apps.core.middleware.CanonicalHostMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
@@ -216,6 +218,14 @@ GA4_API_SECRET = env("GA4_API_SECRET", default="")
 GTM_ID = env("GTM_ID", default="")
 META_PIXEL_ID = env("META_PIXEL_ID", default="")
 GOOGLE_SITE_VERIFICATION = env("GOOGLE_SITE_VERIFICATION", default="")
+
+# --- Googlebot report (apps.crawl, admin → Googlebot takibi) ------------------
+# Crawler visits are counted on the live site only: never in local development, which can be connected to the
+# live database. Tests count as well, but write when they say so.
+CRAWL_LOG = "manual" if "test" in sys.argv[1:2] else "off" if DEBUG else "on"
+# Optional shared key: set the same CRAWL_KEY here and on the Netlify sites of ipsterr and proxysterr, and only
+# they can report visits.
+CRAWL_KEY = "" if "test" in sys.argv[1:2] else env("CRAWL_KEY", default="")
 
 # Serve uploaded media through Django in production (fine for a small site;
 # put media behind nginx/S3 when traffic grows).

@@ -28,7 +28,7 @@
 {% if hub.cities %}<section class="section section--line">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">Şehirler</p><h2 class="h2">{{ hub.cities_title }}</h2></div>
-    <div class="grid grid-2">{% for slug, name, text in hub.cities %}<div class="card reveal"><h3 class="h3">{{ name }}</h3><p>{{ text }}</p><a class="card__foot link-arrow" href="{% url 'leads:apply' %}?il={{ slug }}">{{ name }} için başvuru yap {% include "partials/icons/arrow.svg" %}</a></div>{% endfor %}</div>
+    <div class="grid grid-2">{% for slug, name, text in hub.cities %}<div class="card reveal"><h3 class="h3">{{ name }} {{ cluster.name|lower }}</h3><p>{{ text }}</p><a class="card__foot link-arrow" href="{% url 'leads:apply' %}?il={{ slug }}">{{ name }} için başvuru yap {% include "partials/icons/arrow.svg" %}</a></div>{% endfor %}</div>
     <p class="muted mt-m reveal">Başka bir şehirde misiniz? <a href="{% url 'seo:regions' %}">81 ilin tamamında çalışıyoruz</a>.</p>
   </div>
 </section>{% endif %}
@@ -44,7 +44,7 @@
 
 <section class="section section--line">
   <div class="container grid grid-2">
-    <div class="reveal"><p class="eyebrow">Diğer hizmetler</p><div class="chips">{% for c in other_clusters %}<a class="chip" href="{% url 'seo:cluster' c.slug %}">{{ c.name }}</a>{% endfor %}</div></div>
+    <div class="reveal"><p class="eyebrow">Diğer hizmetler</p><div class="chips">{% for c in other_clusters %}<a class="chip" href="{% url 'seo:cluster' c.slug %}">{{ c.name }}</a>{% endfor %}<a class="chip" href="{% url 'seo:sectors' %}">Çalıştığımız sektörler</a><a class="chip" href="{% url 'core:method' %}">Nasıl çalışıyoruz?</a></div></div>
     {% if guides %}<div class="reveal"><p class="eyebrow">Rehber</p><div class="chips">{% for g in guides %}<a class="chip" href="{% url 'seo:guide' g.slug %}">{{ g.h1 }}</a>{% endfor %}</div></div>{% endif %}
   </div>
 </section>

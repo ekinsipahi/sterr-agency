@@ -20,7 +20,7 @@ HUBS = {
                 "Bütçe planlıyorsanız: sosyal medya ajansı fiyatları ve dijital pazarlama ajansı fiyatları rehberleri.",
                 "Teklif elinizdeyse: sosyal medya ajans sözleşmesi rehberindeki maddeleri tek tek kontrol edin.",
             )),
-            ("p", "Rehberlerde reklam bütçesiyle ajans ücretinin farkını, aylık raporda hangi rakamları görmeniz gerektiğini ve hangi vaatlerin uyarı işareti olduğunu bulacaksınız. Fiyatlar ve platform kuralları değiştikçe rehberleri güncelliyoruz."),
+            ("p", "Rehberlerde reklam bütçesiyle ajans ücretinin farkını, aylık raporda hangi rakamları görmeniz gerektiğini ve imzadan önce neleri sormanız gerektiğini bulacaksınız. Fiyatlar ve platform kuralları değiştikçe rehberleri güncelliyoruz."),
         ),
         "faqs": (
             ("Bir ajansla çalışmadan önce ne sormalıyım?", "Hesabınızla kimin ilgileneceğini, aylık raporda hangi rakamları göreceğinizi, reklam bütçesinin ajans ücretine dahil olup olmadığını ve sözleşmenin nasıl sona erdiğini sorun. Bunlara net cevap veremeyen ajans, çalışmaya başladıktan sonra da net olmaz."),
@@ -57,7 +57,7 @@ HUBS = {
         "cards": (
             ("Google ve Meta reklamları", "Hizmetinizi o anda arayan ya da almaya yakın duran kişiye ulaşan kampanyalar. Çalışmayan reklamı kapatır, bütçeyi çalışana kaydırırız."),
             ("Başvuru akışı", "Reklamdan gelen kişi önce birkaç kısa soruyu yanıtlar. Yalnızca fiyat soranla gerçekten almak isteyeni burada ayırırız."),
-            ("İçerik üretimi", "Video, fotoğraf ve metin. Elinizde içerik yoksa ekibimiz işletmenize gelir ve çeker."),
+            ("İçerik üretimi", "Video, fotoğraf ve metin. İvme paketinden itibaren ekibimiz ayda bir gün işletmenize gelir ve çeker."),
             ("Yapay zekâda görünürlük", "Müşteriniz artık ChatGPT'ye de soruyor. Markanızı ve ne yaptığınızı internette açık ve tutarlı anlatan içerikler hazırlarız."),
             ("Aylık rapor", "Harcanan her liranın kaç görüşmeye ve satışa dönüştüğünü görürsünüz."),
         ),
@@ -71,7 +71,7 @@ HUBS = {
                 "Bir müşteri size ne kazandırıyor? Reklam bütçesi bu cevaba göre belirlenir.",
             )),
             ("p", "Üçüncü soru en önemlisi. Bir müşteriden 2.000 ₺ kazanan işletmeyle 50.000 ₺ kazanan işletme aynı reklamı aynı bütçeyle veremez. Hesap tutmuyorsa bunu başlamadan söyleriz."),
-            ("h2", "Dijital pazarlama ajansı fiyatları"),
+            ("h2", "Dijital pazarlama ajansı ücretini ne belirler?"),
             ("p", "Paketlerimiz aylık 38.499 ₺'den başlar, ödeme ayın başında alınır. Fiyatı yönetilen kanal sayısı, üretilen içerik miktarı ve reklamın kapsamı belirler; hangi ilde olduğunuz değiştirmez. Reklam bütçesi ayrıdır ve doğrudan Google'a ya da Meta'ya ödenir."),
         ),
         "cities_title": "Dijital pazarlamada şehir neyi değiştirir?",
@@ -82,7 +82,7 @@ HUBS = {
         "faqs": (
             ("Ajansla çalışmak için ofisinize gelmem gerekiyor mu?", "Hayır. Görüşmeler ve raporlar online yürür, çekim gerektiğinde ekibimiz işletmenize gelir. Türkiye'nin 81 ilinde böyle çalışıyoruz."),
             ("Sonucu ne zaman görürüm?", "Reklamda ilk nitelikli talepler genellikle ilk haftalarda gelir. İçerik ve marka tarafı daha yavaştır, etkisini 3–6 ayda gösterir. Bu yüzden ikisini birlikte yürütürüz."),
-            ("Hangi sektörlerle çalışıyorsunuz?", "Özel ders öğretmenleri, e-ticaret markaları, klinikler ve profesyonel hizmetler için ayrı sayfalarımız var. Talebin ölçülebildiği her işle çalışabiliriz; size uygun değilsek baştan söyleriz."),
+            ("Hangi sektörlerle çalışıyorsunuz?", "En iyi bildiğimiz alanlar özel ders öğretmenleri, e-ticaret markaları, klinikler ve profesyonel hizmetler; her birinde nasıl çalıştığımızı sektörler sayfamızda anlatıyoruz. Talebin ölçülebildiği her işle çalışabiliriz; size uygun değilsek baştan söyleriz."),
             ("Reklam hesapları kimin adına açılır?", "Sizin. Hesaplar ve içindeki veriler, çalışmayı bıraksak da sizde kalır."),
         ),
     },
@@ -96,7 +96,7 @@ HUBS = {
             ("Aylık rapor", "Raporun başında erişim değil, kaç mesaj, kaç randevu ve kaç satış geldiği yazar."),
         ),
         "blocks": (
-            ("h2", "Sosyal medya ajansı ne satar, siz ne alırsınız?"),
+            ("h2", "Sosyal medya pazarlama ajansı ne satar, siz ne alırsınız?"),
             ("p", "Çoğu ajans paylaşım adedi satar: ayda şu kadar gönderi, bu kadar hikâye, birkaç Reels. Adet tutar ama müşteri gelmez, çünkü o gönderilerin neye hizmet ettiğini kimse sormamıştır. Biz önce satışı konuşuruz. Hangi hizmeti satmak istiyorsunuz, müşteri kararını neye bakarak veriyor, sizden önce kime soruyor? İçerik planı bu cevaplardan çıkar."),
             ("h2", "Takipçi mi, müşteri mi?"),
             ("p", "İkisi aynı şey değil. Birkaç yüz takipçili bir klinik her hafta randevu dolduruyor olabilir, on binlerce takipçili bir kafe boş kalabilir. Hesabınızı büyütürüz, ama hedefi takipçi sayısına değil, gelen mesaja ve randevuya koyarız."),
@@ -107,7 +107,7 @@ HUBS = {
                 "YouTube ve LinkedIn: kararı uzun süren, önce güven isteyen hizmetler için.",
             )),
             ("p", "Hepsinde birden olmak zorunda değilsiniz. Bir platformu iyi kullanan işletme, dördünde idare edenden daha çok müşteri alır."),
-            ("h2", "Sosyal medya ajansı fiyatları"),
+            ("h2", "Sosyal medya ajansı ücretini ne belirler?"),
             ("p", "Paketlerimiz aylık 38.499 ₺'den başlar; içerik üretimi, reklam yönetimi ve rapor bu fiyatın içindedir. Reklam bütçesi ayrıca planlanır ve doğrudan platforma ödenir. Ücret 81 ilde aynıdır."),
         ),
         "cities_title": "Sosyal medya ajansı ararken şehriniz neyi değiştirir?",
@@ -118,7 +118,7 @@ HUBS = {
             ("mersin", "Mersin", "Liman, tarım ya da ihracat firmasının müşterisi çoğu zaman başka bir şehirde ya da ülkededir; sahildeki kafe ve klinik ise mahalleye satar. Mersin'de ikisinin sosyal medyası aynı şekilde yönetilmez."),
         ),
         "faqs": (
-            ("İçerik çekimi için işletmeme gelir misiniz?", "Evet. İçeriğiniz yoksa ekibimiz Türkiye'nin 81 ilinde yerinde çekim planlar."),
+            ("İçerik çekimi için işletmeme gelir misiniz?", "Evet. İvme paketinden itibaren ayda bir çekim günü fiyatın içindedir; ekibimiz bunun için Türkiye'nin 81 ilinde işletmenize gelir."),
             ("Hangi platformları yönetiyorsunuz?", "Instagram, Facebook, TikTok, YouTube ve LinkedIn. Sektörünüzde en çok müşteri getiren kanaldan başlarız."),
             ("Sözleşme süresi ne kadar?", "Aylık abonelikle çalışıyoruz. Ödeme ayın başında alınır, sonuçlar her ay raporlanır."),
             ("Yalnızca takipçi istiyorum, bu hizmet bana uygun mu?", "Değil, bu hizmet müşteri getirmek içindir. Yalnızca hesabınızı büyütmek istiyorsanız Instagram ve TikTok için aylık büyüme paketlerimiz var; onlar çok daha düşük bir bütçeyle başlar."),

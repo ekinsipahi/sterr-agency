@@ -64,7 +64,7 @@ UI = {
     "submit": "Démarrer l'abonnement",
     "secure_note": "Paiement sécurisé par Stripe : carte, Apple Pay et Google Pay. Facturé chaque mois, résiliable à tout moment.",
     "submit_request": "Envoyer ma demande",
-    "request_note": "Aucun paiement maintenant. Nous vous écrivons sous 24 heures pour lancer votre croissance.",
+    "request_note": "Aucun paiement maintenant. Nous vous écrivons pour lancer votre croissance.",
     "policy": "Facturé chaque mois, résiliable à tout moment depuis votre compte. La résiliation arrête le prochain paiement ; le mois déjà payé se poursuit jusqu'à son terme et n'est pas remboursé.",
     "public_warning": "Votre compte doit être public, pas privé. Nous ne pouvons pas faire grandir un compte privé : gardez-le public tant que votre pack est actif.",
     "country_notice": "En ce moment, la plupart des abonnés parlent les langues ci-dessous, quelle que soit la localisation que vous indiquez.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Paiement reçu. Votre croissance a commencé.",
     "success_text": "Votre pack {package} pour @{handle} est actif. De vraies personnes commencent dès maintenant à découvrir votre profil ; vous verrez vos abonnés, likes et commentaires dans votre compte. Un reçu est en route vers votre boîte mail.",
     "pending_title": "Merci, nous avons bien reçu votre demande.",
-    "pending_text": "Votre demande de pack {package} pour @{handle} est enregistrée. Nous vous écrivons sous 24 heures pour lancer votre croissance. Vous pouvez la suivre dans votre compte.",
+    "pending_text": "Votre demande de pack {package} pour @{handle} est enregistrée. Nous vous écrivons pour lancer votre croissance. Vous pouvez la suivre dans votre compte.",
     "to_account": "Aller à mon compte",
     # Account
     "acc_title": "Votre compte",

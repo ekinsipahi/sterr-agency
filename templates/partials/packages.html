@@ -3,7 +3,7 @@
   {% for p in packages %}
   <article class="plan{% if p.is_featured %} plan--featured{% endif %} reveal">
     {% if p.is_featured %}<span class="plan__badge">En çok tercih edilen</span>{% endif %}
-    <h3 class="plan__name">{{ p.name }}</h3>
+    <{{ level|default:"h3" }} class="plan__name">{{ p.name }}</{{ level|default:"h3" }}>
     <p class="plan__tag">{{ p.tagline }}</p>
     <div class="plan__price">
       {% if p.price_prefix %}<span class="plan__prefix">{{ p.price_prefix }}</span>{% endif %}

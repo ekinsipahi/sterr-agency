@@ -7,6 +7,7 @@
 {% block content %}
 <section class="page-hero">
   <div class="container">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">{{ ou.eyebrow }}</p>
     <h1 class="h1 reveal" style="max-width:1000px">{{ p.h1.0 }}<span class="serif">{{ p.h1.1 }}</span></h1>
     {% if p.plan.price_usd %}<div class="cur reveal" role="group" aria-label="Currency"><button type="button" data-cur="gbp" aria-pressed="true">£ GBP</button><button type="button" data-cur="usd" aria-pressed="false">$ USD</button></div>{% endif %}
@@ -62,7 +63,7 @@
   <div class="container">
     <div class="section-head reveal"><h2 class="h2">{{ ou.proof_title.0 }}<span class="serif">{{ ou.proof_title.1 }}</span></h2><p class="lede">{{ ou.proof_text }}</p></div>
     <div class="grid grid-3">{% for name, url, img, caption in ou.proof_work %}<a class="card reveal" href="{{ url }}" target="_blank" rel="noopener"><img src="{% static img %}" alt="{{ name }}" width="600" height="375" loading="lazy" style="width:100%;height:auto;border-radius:10px;margin-bottom:12px"><h3 class="h3">{{ name }}</h3><p>{{ caption }}</p></a>{% endfor %}</div>
-    <div class="btn-row mt-m reveal"><a class="btn btn--signal" href="{{ company.google_profile }}" target="_blank" rel="noopener">{{ ou.proof_google }} {% include "partials/icons/arrow.svg" %}</a><a class="btn btn--ghost" href="{{ company.trustpilot }}" target="_blank" rel="noopener">{{ ou.proof_trustpilot }}</a></div>
+    <div class="btn-row mt-m reveal"><a class="btn btn--signal" href="{{ company.google_profile }}" target="_blank" rel="noopener">{{ ou.proof_google }} {% include "partials/icons/arrow.svg" %}</a><a class="btn btn--ghost" href="{{ company.trustpilot }}" target="_blank" rel="noopener">{{ ou.proof_trustpilot }}</a>{% if code == "tr" %}<a class="btn btn--ghost" href="{% url 'works:list' %}">Tüm çalışmalarımız</a>{% endif %}</div>
   </div>
 </section>
 
@@ -70,7 +71,7 @@
 {% include "intl/_ai.html" %}
 <section class="section section--line" id="paketler">
   <div class="container">
-    <div class="section-head reveal"><p class="eyebrow">Paketler</p><h2 class="h2">Aylık paketler, <span class="serif">site dahil.</span></h2></div>
+    <div class="section-head reveal"><p class="eyebrow">Paketler</p><h2 class="h2">Aylık paketler, <span class="serif">site dahil.</span></h2><p class="lede">Sitenizin ve CRM'inizin kurulumu üç pakette de fiyatın içindedir. Aşağıdaki listeler bunun üzerine yapılan işleri gösterir.</p></div>
     {% include "partials/packages.html" %}
   </div>
 </section>

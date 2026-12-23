@@ -1,5 +1,6 @@
 <section class="hero hero--dt">
   <div class="container">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">{{ p.eyebrow }}</p>
     <h1 class="h1 hero__title reveal">{{ p.h1 }}</h1>
     <div class="hero__bottom">

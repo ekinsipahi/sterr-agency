@@ -88,7 +88,7 @@ class KeptOutOfGoogle(TestCase):
         # languages, city pages and their list, packs (two of YouTube's), countries, merged follower pages, creators
         # guides, lead generation, industries, portfolio pages without a story
         self.assertEqual(len(removed), 904 + 324 + 1 + 22 + 10 + len(merged_pages()) + 4 + 2 + 12 + bare)
-        self.assertEqual(len(merged_pages()), 62)
+        self.assertEqual(len(merged_pages()), 65)
         self.assertIn(f"/sitemaps/{REMOVED_SECTION}.xml", self.client.get("/sitemap.xml").content.decode())
 
     def test_a_merged_page_leaves_only_when_another_page_answers_its_searches(self):
@@ -104,7 +104,9 @@ class KeptOutOfGoogle(TestCase):
         for code in google.OPEN_LANGS:
             for page in ("main", "packages", "likes", "comments", "guide_buy", "blog_views_money"):
                 for platform in ("instagram", "tiktok"):
-                    self.assertFalse(google.closed(page_path(code, page, platform)), (code, page, platform))
+                    # Google preferred the English Instagram likes guide: it is the likes page now
+                    kept = "blog_choose_likes" if (code, platform, page) == ("en", "instagram", "likes") else page
+                    self.assertFalse(google.closed(page_path(code, kept, platform)), (code, kept, platform))
 
     def test_a_portfolio_page_opens_once_its_story_is_written(self):
         case = CaseStudy.objects.create(title="Klinik", slug="ornek-klinik", client="X", sector="Klinik", summary="Özet.")

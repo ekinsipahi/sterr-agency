@@ -25,6 +25,7 @@ from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, S
 from .checkout import TIER_KEYS, enabled as checkout_enabled
 from .forms import IntlLeadForm
 from .offers import AI as OFFER_AI
+from .offers import path as offer_path
 from .hubs import HUBS
 from .notifications import notify_intl_lead
 from .pricing import price_for
@@ -75,6 +76,7 @@ def _base_context(code, key, form=None):
         "price": price,
         "form": form,
         "current_lang": LANG_BY_CODE[code],
+        "crumb_home": ("Home" if code == "en" else "Sterr Agency", _home(code)),
         "lang_links": lang_links(key),
         "alternates": alternates(key),
         "canonical_url": settings.SITE_URL + path,
@@ -106,6 +108,8 @@ def _render(request, code, key, form=None, status=200):
     ctx = _base_context(code, key, form)
     data = ctx["c"]
     kind, _, slug = key.partition(":")
+    # The website pages, linked under the Google and AI block (the website pages link to each other themselves).
+    ctx["ai_links"] = [(label, offer_path(code, k)) for k, label in (ctx["ai"] or {}).get("links", ())]
     if kind == "home":
         ctx.update(p=data["home"], faqs=data["home"]["faqs"], template="intl/home.html")
     elif kind == "cluster":
@@ -129,6 +133,13 @@ def _render(request, code, key, form=None, status=200):
         guide, more = data["guides"][slug], HUBS.get(code, {}).get(key, {})
         ctx.update(p={**guide, "body": [*guide["body"], *more.get("blocks", ())]}, faqs=[*guide["faqs"], *more.get("faqs", ())],
                    template="intl/guide.html", others=[(g, url) for g, url in ctx["urls"]["guide_list"] if g is not guide][:3])
+    # Breadcrumbs (partials/breadcrumbs.html): every page but the home page.
+    ui, own = ctx["ui"], {"cluster": lambda: ctx["p"]["name"], "sectors": lambda: ctx["ui"]["eyebrow_sectors"],
+                          "guides": lambda: ctx["ui"]["eyebrow_guides"], "about": lambda: ctx["p"]["nav"]}
+    if kind in own:
+        ctx["crumbs"] = [(own[kind](), None)]
+    elif kind == "guide":
+        ctx.update(crumbs=[(ui["eyebrow_guides"], ctx["urls"]["guides"]), (ctx["p"]["h1"], None)], crumbs_short=True)
     return render(request, ctx["template"], ctx, status=status)
 
 
@@ -157,6 +168,7 @@ def offer(request, lang, key):
         "full": key in ("main", "leads", "trades"),   # what we build and the steps; the cost and AI pages keep to their question
         "others": [{"url": offers.path(lang, k), "p": offers.page(lang, k, price)[1]} for k in offers.keys(lang)
                    if k != key and not closed(offers.path(lang, k))],
+        "crumbs": [(p["nav"], None)] if key == "main" else [(offers.OFFERS[lang]["pages"]["main"]["nav"], offers.path(lang, "main")), (p["nav"], None)],
         "og_locale": LANG_BY_CODE[lang].og_locale,
         "money_plan": p.get("plan") or {},   # the plan whose price the currency switch changes (none on most pages)
     })

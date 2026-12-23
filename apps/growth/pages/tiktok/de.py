@@ -246,7 +246,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Die beste Seite, um TikTok Follower zu kaufen, schickt Menschen"),
-            ("p", "Die meisten Seiten, die TikTok Follower verkaufen, verkaufen Bots: Tausende in einer Stunde für ein paar Dollar. Wenn Sie TikTok Follower online kaufen wollen, ohne Ihrem Konto zu schaden, zählt nur eines: wer hinter jedem Follow steht. Unsere Plattform schickt echte Menschen aus dem Ort, den Sie wählen, und sonst nichts."),
+            ("p", "Die meisten Seiten, die TikTok Follower verkaufen, verkaufen Bots: Tausende in einer Stunde für ein paar Dollar. Wenn Sie TikTok Follower online kaufen wollen, ohne Ihrem Konto zu schaden, zählt nur eines: wer hinter jedem Follow steht. Unsere Plattform schickt echte Menschen und sonst nichts."),
             ("h2", "Was ein Monat Starter Creator bringt"),
             ("ul", [
                 "Typischerweise 1.000–4.000 neue Follower.",
@@ -257,7 +257,7 @@ DATA = {
             ("p", "Rising Influencer bringt typischerweise etwa das Doppelte, Pro Influencer etwa das Vierfache. Das sind Schätzungen aus dem, was echte Menschen tatsächlich tun. Jeder Follower ist ein Mensch, der sich entschieden hat, Ihnen zu folgen, darum bringt mancher Monat mehr und mancher weniger. TikTok beobachtet, wie sich Ihr Publikum verhält; echtes, stetiges Wachstum hält Ihre Videos im For You Feed."),
             ("h2", "Follower auf TikTok kaufen bei Sterr: so geht's"),
             ("ul", [
-                "Benutzernamen und Zielort eingeben, nach Land oder Stadt: deutsche, italienische, amerikanische Follower oder von überall sonst. Lassen Sie Ihr Konto öffentlich.",
+                "Benutzernamen und Wunschort eingeben, nach Land oder Stadt, etwa für deutsche, italienische oder amerikanische Follower. Dort versuchen wir es zuerst. Lassen Sie Ihr Konto öffentlich.",
                 "Paket wählen und monatlich mit Karte, Apple Pay oder Google Pay bezahlen.",
                 "Follower, Likes und Kommentare in Ihrem Konto verfolgen.",
                 "Jederzeit in Ihrem Konto kündigen.",
@@ -270,33 +270,33 @@ DATA = {
             ("Sind die Follower echt?", "Ja, jeder einzelne ist ein echter Mensch. Deshalb verteilt sich das Wachstum über den Monat, statt in einer Minute zu landen."),
             ("Wie viele Follower bekomme ich?", "Typischerweise 1.000–4.000 im Monat mit Starter Creator, 2.000–8.000 mit Rising Influencer und 4.000–16.000 mit Pro Influencer, dazu 2–3 Likes pro neuem Follower und etwa ein Kommentar pro 10. Echte Menschen entscheiden selbst, deshalb ist jeder Monat etwas anders."),
             ("Brauchen Sie mein Passwort?", "Nie. Wir brauchen nur Ihren Benutzernamen. Lassen Sie das Konto öffentlich, solange das Paket läuft."),
-            ("Kann ich wählen, woher die Follower kommen?", "Ja. Nennen Sie eine Stadt, eine Region oder ein Land, und das Wachstum konzentriert sich dort."),
+            ("Kann ich wählen, woher die Follower kommen?", "Sie können uns die Stadt, die Region oder das Land nennen, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst. Dass alle aus einem Ort kommen, können wir nicht versprechen. Welche Sprachen die Menschen in unserem Netzwerk derzeit sprechen, sehen Sie im Bestellformular."),
             ("Woran erkenne ich eine gute Webseite, um Follower zu kaufen?", "An drei Dingen: Sie fragt nie nach Ihrem Passwort, ihr Wachstum dauert Tage und Wochen, und sie sagt Ihnen, wer die Follower sind. Verspricht eine Webseite Tausende in Minuten, sind es Bots."),
         ],
     },
     "real": {
         "title": "Echte TikTok Follower kaufen: aktive Menschen, die interagieren",
-        "description": "Echte, aktive TikTok Follower kaufen: authentische Menschen aus Ihrem Wunschort, die von selbst schauen, liken und kommentieren. Keine Bots, ab $79.99/Monat.",
+        "description": "Echte, aktive TikTok Follower kaufen: Menschen, die schauen, liken und kommentieren. Nennen Sie Ihre Stadt, wir versuchen es dort zuerst. Ab $79.99 im Monat.",
         "h1": ("Echte, aktive TikTok Follower. ", "Authentische Menschen."),
-        "lede": "Wenn Sie echte TikTok Follower kaufen wollen, ist die Frage einfach: Steht hinter jedem Follow ein Mensch? Bei uns immer. Echte aktive TikTok Follower, gezielt aus Ihrem Ort, jeden Tag.",
+        "lede": "Wenn Sie echte TikTok Follower kaufen wollen, ist die Frage einfach: Steht hinter jedem Follow ein Mensch? Bei uns immer. Echte aktive TikTok Follower, jeden Tag.",
         "body": [
             ("h2", "Was echt hier bedeutet"),
             ("p", "Echte aktive TikTok Follower sind authentische Menschen mit eigenen Konten, Videos und Leben. Sie sollen nicht nur echt aussehen, sie sind echt. Sie schauen zu, sie liken, manche kommentieren, manche werden zu Ihrer Kundschaft, alles aus eigenem Antrieb. Genau das macht sie zu hochwertigen TikTok Followern. Wer echte Follower kaufen will, sollte genau darauf achten."),
             ("h2", "Aktive TikTok Follower, die interagieren"),
-            ("p", "Interaktion lässt sich nicht fälschen, nur von Menschen verdienen. Weil unsere Follower authentisch sind und gezielt aus dem Ort kommen, den Sie wählen, sind es realistische, aktive TikTok Follower, die mit Ihren Videos interagieren: typischerweise 2–3 Likes pro neuem Follower und etwa ein Kommentar pro 10. Sie wollen deutsche Follower? Wählen Sie Deutschland oder Ihre Stadt."),
+            ("p", "Interaktion lässt sich nicht fälschen, nur von Menschen verdienen. Weil unsere Follower authentische Menschen sind, die sich selbst für Ihr Profil entscheiden, sind es realistische, aktive TikTok Follower, die mit Ihren Videos interagieren: typischerweise 2–3 Likes pro neuem Follower und etwa ein Kommentar pro 10. Sie wünschen sich deutsche Follower? Nennen Sie Deutschland oder Ihre Stadt, und wir versuchen es dort zuerst."),
             ("h2", "Organisch, authentisch, gezielt"),
             ("ul", [
                 "Organisch: Menschen, die sich entscheiden, Ihnen zu folgen, und mit dem interagieren, was Sie posten.",
                 "Authentisch: echte Profile, keine Bots, keine Fake-Konten.",
-                "Gezielt: aus der Stadt, der Region oder dem Land Ihrer Wahl.",
+                "Gezielt: Nennen Sie die Stadt, die Region oder das Land, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst.",
                 "Schrittweise: jeden Tag, nie sofort.",
             ]),
             ("callout", "Echte TikTok Follower kaufen: Agenturpakete mit Followern, Likes und Kommentaren, ab $79.99 im Monat."),
         ],
         "faqs": [
             ("Bringen echte Follower auch Likes und Views?", "Ja, ganz von selbst: typischerweise 2–3 Likes pro neuem Follower, und sie schauen Ihre Videos. Wir verkaufen weder Likes noch Views einzeln, weil gekaufte ein falsches Signal sind; echte Menschen, die schauen und liken, sind das echte."),
-            ("Was sind hochwertige TikTok Follower?", "Es sind echte Menschen aus dem Ort Ihrer Wahl, die Ihr Profil gefunden und sich fürs Folgen entschieden haben. Qualität ist, wer hinter dem Follow steht, nicht wie schnell es geht."),
-            ("Kann ich eine bestimmte Stadt wählen?", "Ja. Nennen Sie die Stadt, die Region oder das Land, und das Wachstum konzentriert sich dort."),
+            ("Was sind hochwertige TikTok Follower?", "Es sind echte Menschen, die Ihr Profil gefunden und sich fürs Folgen entschieden haben. Qualität ist, wer hinter dem Follow steht, nicht wie schnell es geht."),
+            ("Kann ich eine bestimmte Stadt wählen?", "Sie können die Stadt, die Region oder das Land nennen, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst. Dass alle aus einem Ort kommen, können wir nicht versprechen."),
         ],
     },
     "pricing": {
@@ -446,9 +446,9 @@ DATA = {
     },
     "agency": {
         "title": "TikTok Agentur für Wachstum: echte Follower, keine Bots",
-        "description": "Eine TikTok Wachstumsagentur für Marken und Creator: echte Follower, Likes und Kommentare aus Ihrem Zielort, kein Passwort. Ab $79.99 im Monat.",
+        "description": "Eine TikTok Wachstumsagentur für Marken und Creator: Follower, Likes und Kommentare von echten Menschen, kein Passwort. Ab $79.99 im Monat.",
         "h1": ("Eine TikTok Agentur, ", "die echte Menschen schickt."),
-        "lede": "Sie suchen eine TikTok Agentur, die Ihr Konto wachsen lässt? Wir sind der Wachstumsteil: Sie drehen weiter Videos, wir bringen jeden Tag aktiv echte Menschen aus den Orten Ihrer Wahl.",
+        "lede": "Sie suchen eine TikTok Agentur, die Ihr Konto wachsen lässt? Wir sind der Wachstumsteil: Sie drehen weiter Videos, wir bringen jeden Tag aktiv echte Menschen auf Ihr Profil.",
         "body": [
             ("h2", "Was wir tun, und was nicht"),
             ("p", "Wir sind eine TikTok Wachstumsagentur, keine Content-Agentur: Wir drehen keine Videos, schreiben keine Hooks und übernehmen nie Ihr Konto. Als TikTok Follower Agentur machen wir eine Sache richtig gut: echte, gezielte Menschen zu den Videos bringen, die Sie schon drehen."),
@@ -542,7 +542,7 @@ DATA = {
                 "Nachteil: Billige Pakete verschwinden oft innerhalb von Wochen.",
             ]),
             ("h2", "Lohnt sich das?"),
-            ("p", "Bots: nein. Echte Menschen aus Ihrem Zielort: Wenn Ihre Follower zu Ihrer Kundschaft werden können, deckt ein einziger neuer Auftrag meist den Monat."),
+            ("p", "Bots: nein. Echte Menschen: Wenn Ihre Follower zu Ihrer Kundschaft werden können, deckt ein einziger neuer Auftrag meist den Monat."),
             ("h2", "So kaufen Sie auf iPhone oder Android"),
             ("p", "Keine App nötig. Öffnen Sie unsere Seite im Browser Ihres iPhone oder Android-Handys, geben Sie Ihren Benutzernamen ein und zahlen Sie mit Apple Pay, Google Pay oder Karte."),
             ("h2", "Wie viele Follower kann man bekommen?"),
@@ -630,7 +630,7 @@ DATA = {
             ("h2", "Video Likes und Likes für Beiträge"),
             ("p", "Likes landen dort, wo echte Menschen hinschauen: Video Likes auf Ihren neuesten Videos, Likes für Beiträge, einen nach dem anderen, und Aufmerksamkeit für angepinnte Videos, wenn Besucherinnen und Besucher Ihr Profil erkunden."),
             ("h2", "Ausrichtung nach Land"),
-            ("p", "Nennen Sie uns Land oder Stadt: deutsche Likes, österreichische, schweizerische, amerikanische, indische oder von überall sonst. Aus Indien können Sie mit Ihrer Karte in Rupien zahlen; abgerechnet wird in US-Dollar, und Ihre Bank rechnet um. Karte, Apple Pay und Google Pay funktionieren alle."),
+            ("p", "Nennen Sie uns das Land oder die Stadt, die Ihnen am wichtigsten ist, etwa für deutsche Likes, österreichische, schweizerische, amerikanische oder indische. Dort versuchen wir es zuerst. Aus Indien können Sie mit Ihrer Karte in Rupien zahlen; abgerechnet wird in US-Dollar, und Ihre Bank rechnet um. Karte, Apple Pay und Google Pay funktionieren alle."),
             ("h2", "Warum nicht TikTok Likes günstig kaufen?"),
             ("p", "Die Likes, die am günstigsten sind, etwa ein Paket für $1, kommen von Bots. Wer TikTok Likes billig kaufen will, zahlt später mit Reichweite, weil TikTok Likes von Konten sieht, die nie wieder interagieren. Ein niedriger Preis für echte Menschen, ja; ein niedriger Preis für Bots, nie."),
             ("callout", "Echte TikTok Likes in jedem Paket: ab $79.99 im Monat."),
@@ -692,7 +692,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "TikTok Likes für Videos kaufen: echte Menschen, die zuschauen",
-        "description": "TikTok Likes auf Videos bekommen, von echten Menschen, die sie wirklich schauen. Likes für Videos in unseren Influencer-Paketen, aus dem Land Ihrer Wahl.",
+        "description": "TikTok Likes auf Videos bekommen, von echten Menschen, die sie wirklich schauen. Likes für Videos in unseren Influencer-Paketen, ohne Bots und ohne Passwort.",
         "h1": ("Likes auf Ihre Videos. ", "Von Menschen, die sie geschaut haben."),
         "lede": "Videos stehen und fallen mit den ersten Stunden. TikTok Likes für Videos kaufen, auf Agenturart: echte Menschen, die Ihr Profil entdecken, Ihre Videos schauen und sie liken.",
         "body": [
@@ -701,7 +701,7 @@ DATA = {
             ("h2", "Warum Bot-Likes auf Videos nach hinten losgehen"),
             ("p", "TikTok misst, wie lange Menschen ein Video schauen. Likes ohne Wiedergabezeit dahinter sind ein Widerspruch, den der Algorithmus bemerkt, und das Video wird nicht mehr ausgespielt. Echte Menschen schauen und liken, also passen die Signale zusammen."),
             ("h2", "Video Likes aus Deutschland und darüber hinaus"),
-            ("p", "Sie wollen Video Likes aus Deutschland, Österreich, Indien, den USA oder von überall sonst? Nennen Sie Land oder Stadt, und das Wachstum konzentriert sich dort."),
+            ("p", "Sie wollen Video Likes aus Deutschland, Österreich, Indien, den USA oder von überall sonst? Nennen Sie das Land oder die Stadt, und wir versuchen es dort zuerst."),
             ("callout", "TikTok Likes auf Videos mit einem Paket: ab $79.99 im Monat."),
         ],
         "faqs": [
@@ -725,7 +725,7 @@ DATA = {
             ("h2", "Günstige TikTok Views?"),
             ("p", "Wer TikTok Views günstig kaufen will, auf Seiten, die am günstigsten sind und wo ein niedriger Preis lockt, bekommt Views ohne Menschen. Sie schauen nicht, folgen nicht, kaufen nicht. Unsere Pakete kosten etwas mehr und bringen die Menschen selbst. Eine gute Webseite verkauft Zuschauende, keine Zahlen."),
             ("h2", "Aus Deutschland, Österreich oder von überall"),
-            ("p", "Wählen Sie das Land oder die Stadt, aus der Ihre Zuschauenden kommen sollen: Deutschland, Österreich, die Schweiz, Indien, Pakistan, die USA oder von überall sonst. Zahlen Sie mit Karte, Apple Pay oder Google Pay."),
+            ("p", "Nennen Sie das Land oder die Stadt, die Ihnen am wichtigsten ist: Deutschland, Österreich, die Schweiz, Indien, Pakistan, die USA oder ein anderes Land. Dort versuchen wir es zuerst. Zahlen Sie mit Karte, Apple Pay oder Google Pay."),
             ("callout", "Mehr Views auf TikTok, auf die echte Art: Starten Sie mit einem beliebigen Paket."),
         ],
         "faqs": [
@@ -736,7 +736,7 @@ DATA = {
     },
     "views_reels": {
         "title": "TikTok Video Views kaufen: echte Zuschauende, echte Watchtime",
-        "description": "TikTok Video Views kaufen, von echten Menschen, die schauen, liken und folgen. Video-Aufrufe in unseren Influencer-Paketen, aus jedem Land. Ab $79.99.",
+        "description": "TikTok Video Views kaufen, von echten Menschen, die schauen, liken und folgen. Video-Aufrufe in unseren Influencer-Paketen, ohne Bots. Ab $79.99.",
         "h1": ("Video Views von echten Zuschauenden. ", "Mit echter Wiedergabezeit."),
         "lede": "Für Creator sind Video Views die wichtigste Zahl. Wir bringen echte Menschen, die Ihre Videos bis zum Ende schauen, sie liken und Ihnen folgen, nie leere Aufrufzahlen.",
         "body": [
@@ -750,14 +750,14 @@ DATA = {
             ]),
             ("h2", "TikTok Video Views günstig kaufen? Lesen Sie das zuerst"),
             ("p", "Angebote, bei denen Sie TikTok Views für Videos kaufen können, für ein paar Cent, sind Bots. Selbst die billigsten, in Deutschland oder anderswo, kosten Sie das Einzige, was zählt: dass das Video echten Menschen gezeigt wird."),
-            ("h2", "Views auf TikTok Videos aus Ihrem Land"),
-            ("p", "Views auf TikTok Videos von echten Zuschauenden aus Deutschland, Österreich, aus der Schweiz, aus Indien oder von überall sonst: Nennen Sie Land oder Stadt, und das Wachstum konzentriert sich dort."),
+            ("h2", "Views auf TikTok Videos nach Land"),
+            ("p", "Sie wünschen sich Views auf TikTok Videos von echten Zuschauenden aus Deutschland, Österreich, aus der Schweiz, aus Indien oder aus einem anderen Land? Nennen Sie das Land oder die Stadt, und wir versuchen es dort zuerst."),
             ("callout", "Lassen Sie Ihre Videos mit echten Zuschauenden wachsen: Wählen Sie ein Paket."),
         ],
         "faqs": [
             ("Wie viele Video Views bekomme ich?", "Das hängt von Ihren Videos und Ihrem Paket ab. Jeder Zuschauende ist ein echter Mensch, also kommt mit jedem View auch Wiedergabezeit."),
             ("Kommen auch Likes?", "Ja: Dieselben Menschen liken, kommentieren und folgen."),
-            ("Kann ich Zuschauende aus einem bestimmten Land wählen?", "Ja, aus jedem Land oder jeder Stadt."),
+            ("Kann ich Zuschauende aus einem bestimmten Land wählen?", "Sie können das Land nennen, und wir versuchen es dort zuerst. Ein Versprechen ist das nicht."),
         ],
     },
     "views_story": {
@@ -803,7 +803,7 @@ DATA = {
             ("h2", "Likes auf Kommentare"),
             ("p", "Likes auf Kommentare kommen genauso: echte Menschen, die auf das Gespräch unter Ihrem Beitrag reagieren."),
             ("h2", "Aus Deutschland, Österreich, der Schweiz und mehr"),
-            ("p", "Nennen Sie Land oder Stadt: Deutschland, Österreich, die Schweiz, Indien, Nigeria oder irgendwo sonst. Wer deutsche Kommentare will, wählt ein deutschsprachiges Zielgebiet; die Menschen schreiben dann in ihrer eigenen Sprache. Abgerechnet wird in US-Dollar."),
+            ("p", "Nennen Sie das Land oder die Stadt, die Ihnen am wichtigsten ist: Deutschland, Österreich, die Schweiz, Indien, Nigeria oder ein anderes Land. Dort versuchen wir es zuerst. Wer sich deutsche Kommentare wünscht, nennt ein deutschsprachiges Land; versprechen können wir sie nicht, denn jeder Mensch schreibt in seiner eigenen Sprache. Abgerechnet wird in US-Dollar."),
             ("callout", "Echte Kommentare in jedem Paket: ab $79.99 im Monat."),
         ],
         "faqs": [

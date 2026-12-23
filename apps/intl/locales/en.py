@@ -35,7 +35,7 @@ DATA = {
         "in_short_text": "Sterr Agency combines ads and content distribution into one system that brings you customers. Plans from {price} per month.",
         "faq_title": "Frequently asked questions",
         "faq_lead": "Another question? Message us on WhatsApp or use the form below.",
-        "work_title": "Live projects, real numbers",
+        "work_title": "Live projects you can open and check",
         "work_lead": "Products and websites we designed, built and grew ourselves.",
         "work_linksterr": "SaaS that reached 3,000 users in 5 months",
         "work_dt": "Dental tourism platform in 16 languages",
@@ -47,12 +47,12 @@ DATA = {
         "pricing_lede": "Plans from {price} per month, paid upfront at the start of each month. Ad spend is separate and paid directly to the platforms.",
         "pricing_from": "from",
         "pricing_month": "per month",
-        "pricing_note": "Prices in {currency}, calculated from today's exchange rate.",
+        "pricing_note": "Prices in {currency}. If your card is in another currency, your bank converts the amount.",
         "pricing_popular": "Most chosen",
         "tiers": [
             ("Spark", "For businesses that want a steady flow of enquiries from one or two channels.", ["Strategy and positioning", "Ads on Google or Meta", "Monthly content production", "Monthly results report"]),
             ("Momentum", "For businesses ready to grow on several channels at once.", ["Everything in Spark", "Ads on Google and Meta", "AI-assisted content distribution", "Location-focused organic Instagram growth"]),
-            ("Dominance", "For brands that want to lead their market across countries and languages.", ["Everything in Momentum", "Dedicated content team", "Weekly reporting and calls"]),
+            ("Dominance", "For brands that want to lead their market across countries and languages.", ["Everything in Momentum, plus ads on TikTok and YouTube", "Dedicated content team", "Weekly reporting and calls"]),
         ],
         "form_title": "Tell us about your business",
         "form_lead": "Fill in the short form. We look at your business and come back to you with a proposal.",
@@ -403,7 +403,7 @@ DATA = {
                 ("h2", "Does location matter?"),
                 ("p", "Not any more. Strategy, ads and reporting run online. We work with businesses in 16 languages from one team."),
                 ("h2", "How much does it cost?"),
-                ("p", "It depends on scope; see our guide to digital marketing agency pricing. Our plans start at {price} per month."),
+                ("p", "It depends on scope; the guide to digital marketing agency pricing at the end of this page explains it. Our plans start at {price} per month."),
             ],
             "faqs": [
                 ("What is the difference between a digital marketing agency and an advertising agency?", "A classic advertising agency mainly produces creative campaigns. A digital marketing agency runs ads, social media and analytics together with a measurable sales goal."),
@@ -419,7 +419,7 @@ DATA = {
             "minutes": 5,
             "body": [
                 ("p", "Digital marketing agency prices range from a few hundred to tens of thousands per month. The gap is not because agencies charge differently for the same work; it is because they do very different work."),
-                ("h2", "Five things that set the price"),
+                ("h2", "What a digital marketing agency costs: five things that set the price"),
                 ("ol", [
                     "Number of channels: only Instagram, or Google, Meta and content together?",
                     "Content production: stock visuals, or original video and editing?",
@@ -429,12 +429,14 @@ DATA = {
                 ]),
                 ("h2", "Agency fee and ad spend are two different things"),
                 ("p", "The agency fee pays for strategy, management, content and reporting. Ad spend goes directly to Google, Meta or TikTok. A transparent agency keeps the two separate and adds no hidden commission to your ad budget."),
+                ("h2", "Marketing agency rates: monthly, hourly or per project"),
+                ("p", "Digital marketing agency rates are usually quoted by the hour, by the project or by the month. An hourly rate suits a small, one-off job, such as checking an ad account. A project price suits work with an end, such as a website or a launch. A monthly fee suits ads and content, because that work never stops. If you are given a rate card, ask what one unit includes: an hour of a senior and an hour of an intern can stand on the same line. We charge by the month, from {price}."),
                 ("h2", "Sterr Agency pricing"),
                 ("pricing",),
                 ("p", "On all plans, payment is taken upfront at the start of each month."),
                 ("callout", "A cheap offer looks attractive, but every month without new customers is the most expensive month you pay for. Compare cost per customer, not price."),
                 ("h2", "Does the price change by country?"),
-                ("p", "Our fee is set per market and shown in your local currency. Ad costs vary with competition in each country, and the strategy is built around that."),
+                ("p", "The plans on this page are priced in US dollars, from {price} a month. What changes from country to country is the cost of the ads: it varies with competition, and the strategy is built around that."),
             ],
             "faqs": [
                 ("Is ad spend included in the agency fee?", "No. Ad spend is planned separately and paid directly to the platforms, so you see exactly where it goes."),
@@ -474,7 +476,7 @@ DATA = {
             ],
             "faqs": [
                 ("Can a social media agency work remotely?", "Yes. Social media management runs fully online; filming can be planned with you."),
-                ("What does a social media agency cost?", "It varies widely with scope. Our plans start at {price} per month; see our social media agency pricing guide."),
+                ("What does a social media agency cost?", "It varies widely with scope. Our plans start at {price} per month; the social media agency pricing guide is linked below."),
             ],
         },
         "sosyal-medya-ajansi-fiyatlari": {
@@ -485,8 +487,8 @@ DATA = {
             "lede": "One offer is a few hundred a month, another several thousand. Both say \"social media management\", but they describe very different work.",
             "minutes": 5,
             "body": [
-                ("p", "Social media agency prices differ hugely depending on what is in the package, and Instagram marketing agency pricing is no exception: one quote covers three posts a week, another covers filming, ads and every message. Before comparing numbers, compare what you actually get."),
-                ("h2", "What sets social media agency fees?"),
+                ("p", "Social media agency rates differ hugely depending on what is in the package, and Instagram marketing agency pricing is no exception: one quote covers three posts a week, another covers filming, ads and every message. Before comparing numbers, compare what you actually get."),
+                ("h2", "What sets social media marketing agency pricing?"),
                 ("table", [
                     ["Item", "Low-budget offer", "Results-focused offer"],
                     ["Content", "Template visuals", "Original video, filming and editing"],
@@ -495,12 +497,12 @@ DATA = {
                     ["DMs and comments", "Not included", "Managed and steered towards sales"],
                     ["Report", "Likes and reach", "Messages, bookings, sales"],
                 ]),
-                ("h2", "Our prices"),
+                ("h2", "Social media agency price list: our plans"),
                 ("pricing",),
-                ("p", "This includes content production, ad management, strategy and reporting. Ad spend is planned separately and paid directly to the platform."),
+                ("p", "Every plan includes content production, ad management, strategy and reporting. Ad spend is planned separately and paid directly to the platform."),
                 ("callout", "When comparing offers, ask: \"How many new customers can I expect per month with this package?\" An agency that cannot answer cannot commit to results either."),
                 ("h2", "Why cheap packages often cost more"),
-                ("p", "A social media account that brings no customers is a fixed monthly cost. Paying a little and winning nobody is far more expensive than paying more and receiving dozens of qualified enquiries. What matters is cost per customer."),
+                ("p", "A social media account that brings no customers is a fixed monthly cost. Paying a little and winning nobody costs you more than paying more and winning customers. What matters is cost per customer."),
             ],
             "faqs": [
                 ("Do prices differ by platform?", "Scope matters more than the platform: how much content, whether ads are included and how results are reported."),

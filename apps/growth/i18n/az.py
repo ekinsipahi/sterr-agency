@@ -64,7 +64,7 @@ UI = {
     "submit": "Abunəliyə başla",
     "secure_note": "Stripe ilə təhlükəsiz ödəniş: kart, Apple Pay və Google Pay. Aylıq ödəniş, istənilən vaxt ləğv edə bilərsiniz.",
     "submit_request": "Müraciətimi göndər",
-    "request_note": "İndi ödəniş yoxdur. Başlamaq üçün 24 saat ərzində sizə e-poçt yazacağıq.",
+    "request_note": "İndi ödəniş yoxdur. Başlamaq üçün sizə e-poçt yazacağıq.",
     "policy": "Aylıq ödəniş, hesabınızdan istənilən vaxt ləğv edə bilərsiniz. Ləğv növbəti ödənişi dayandırır; ödənilmiş ay sonuna qədər davam edir və geri qaytarılmır.",
     "public_warning": "Hesabınız gizli deyil, açıq olmalıdır. Gizli hesabı böyüdə bilmirik: paket davam etdiyi müddətdə hesabınızı açıq saxlayın.",
     "country_notice": "Hazırda izləyicilərin çoxu, hansı məkanı yazmağınızdan asılı olmayaraq, aşağıdakı dillərdə danışır.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Ödəniş alındı. Böyüməniz başladı.",
     "success_text": "@{handle} üçün {package} paketiniz aktivdir. Real insanlar artıq profilinizi kəşf etməyə başlayır; izləyiciləri, bəyənmələri və şərhləri hesabınızda görəcəksiniz. Qəbz e-poçtunuza göndərilir.",
     "pending_title": "Təşəkkürlər, müraciətinizi aldıq.",
-    "pending_text": "@{handle} üçün {package} paketi müraciətiniz bizə çatdı. Başlamaq üçün 24 saat ərzində sizə e-poçt yazacağıq. Müraciəti hesabınızda izləyə bilərsiniz.",
+    "pending_text": "@{handle} üçün {package} paketi müraciətiniz bizə çatdı. Başlamaq üçün sizə e-poçt yazacağıq. Müraciəti hesabınızda izləyə bilərsiniz.",
     "to_account": "Hesabıma keç",
     # Account
     "acc_title": "Hesabınız",

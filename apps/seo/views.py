@@ -26,7 +26,7 @@ def cluster(request, cluster):
         "packages": Package.objects.filter(is_active=True),
         "guides": [GUIDE_BY_SLUG[g] for g in c.related_guides],
         "other_clusters": [x for x in CLUSTERS if x != c],
-        "crumbs": [("Hizmet bölgeleri", reverse("seo:regions")), (c.name, None)],
+        "crumbs": [("Hizmetler", reverse("core:services")), (c.name, None)],
     })
 
 
@@ -55,7 +55,9 @@ def regions(request):
 
 
 def sectors(request):
-    return render(request, "seo/sectors.html", {"sectors": SECTORS, "crumbs": [("Sektörler", None)], "hub": HUBS["sectors"]})
+    return render(request, "seo/sectors.html", {
+        "sectors": SECTORS, "clusters": CLUSTERS, "crumbs": [("Sektörler", None)], "hub": HUBS["sectors"],
+    })
 
 
 def sector(request, slug):

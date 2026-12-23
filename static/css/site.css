@@ -330,6 +330,7 @@ a.chip:hover { color: var(--text); border-color: var(--signal); background: var(
 
 /* ---------- Breadcrumbs ---------- */
 .crumbs { display: flex; flex-wrap: wrap; gap: 8px; font-size: 13.5px; color: var(--dim); margin-bottom: 26px; }
+.center .crumbs { justify-content: center; }
 .crumbs a { color: var(--muted); }
 .crumbs a:hover { color: var(--text); }
 .crumbs span[aria-hidden] { opacity: .5; }
@@ -351,8 +352,8 @@ a.chip:hover { color: var(--text); border-color: var(--signal); background: var(
 .table-wrap { overflow-x: auto; }
 .toc { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; font-size: 15px; }
 .toc b { display: block; margin-bottom: 12px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
-.toc a { display: block; padding: 6px 0; color: var(--muted); }
-.toc a:hover { color: var(--signal); }
+.toc a:not(.btn) { display: block; padding: 6px 0; color: var(--muted); }
+.toc a:not(.btn):hover { color: var(--signal); }
 
 /* ---------- Form ---------- */
 .apply { display: grid; grid-template-columns: 1fr 1.3fr; gap: clamp(32px, 6vw, 80px); align-items: start; }
@@ -366,7 +367,7 @@ a.chip:hover { color: var(--text); border-color: var(--signal); background: var(
 .no-js .fstep { display: block; margin-bottom: 36px; }
 @keyframes fade { from { opacity: 0; transform: translateY(8px); } }
 .fstep__label { font-size: 13px; color: var(--dim); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
-.fstep h3 { font-size: clamp(22px, 2.4vw, 28px); margin-bottom: 22px; }
+.fstep h2, .fstep h3 { font-size: clamp(22px, 2.4vw, 28px); margin-bottom: 22px; }
 .options { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 @media (max-width: 560px) { .options { grid-template-columns: 1fr; } }
 .options ul, .options > div { display: contents; }

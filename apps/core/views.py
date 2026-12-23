@@ -51,23 +51,25 @@ def home(request):
 
 
 def services(request):
-    return render(request, "core/services.html", {"clusters": CLUSTERS, "sectors": SECTORS})
+    return render(request, "core/services.html", {"clusters": CLUSTERS, "sectors": SECTORS, "crumbs": [("Hizmetler", None)]})
 
 
 def packages(request):
     return render(request, "core/packages.html", {
         "packages": Package.objects.filter(is_active=True),
         "faqs": PACKAGE_FAQS,
+        "crumbs": [("Paketler", None)],
     })
 
 
 def method(request):
-    return render(request, "core/method.html")
+    return render(request, "core/method.html", {"crumbs": [("Yöntem", None)]})
 
 
 def about(request):
     return render(request, "core/about.html", {
         "a": ABOUT["tr"], "instagram": FOUNDER_INSTAGRAM, "contact_label": "İletişim", "proof": "core/_about_proof.html",
+        "crumbs": [(ABOUT["tr"]["nav"], None)],
         "cases": CaseStudy.objects.filter(is_published=True, is_featured=True)[:3],
     })
 
@@ -132,7 +134,7 @@ def growth_sitemap_urls():
     promotion pages of the indexed languages and the creators hub in the public languages."""
     from apps.growth.content import alternates as growth_alternates, routes as growth_routes
     prio = {"main": "0.9", "packages": "0.9", "likes": "0.9", "views": "0.9", "comments": "0.8", "real": "0.8", "pricing": "0.8",
-            "views_reels": "0.8", "likes_monthly": "0.8", "agency": "0.7", "geo": "0.7"}
+            "views_reels": "0.8", "blog_choose_likes": "0.8", "likes_monthly": "0.8", "agency": "0.7", "geo": "0.7"}
     from apps.growth.content import creator_alternates, creator_routes
     rows = [("/" + route, prio.get(page.partition(":")[0], "0.6"), growth_alternates(page, platform), platform)
             for route, code, page, platform in growth_routes()]
@@ -155,11 +157,15 @@ def _url(site, path, prio, alts=None, lastmod=""):
     return f"<url><loc>{site}{path}</loc>{stamp}<priority>{prio}</priority>{links}</url>"
 
 
-# For a few weeks after the pages left Google (apps/core/google.py), one sitemap lists them with the date they
-# changed, so that Google recrawls them and sees the noindex sooner. Search Console reports them as
-# "submitted URL marked noindex": expected. Take this section out once they show as excluded (from 2027-02-01).
+# The pages kept out of Google (apps/core/google.py) have a sitemap of their own, with the date they changed.
+# Google recrawls them sooner and sees the noindex; Search Console reports them as "submitted URL marked
+# noindex": expected. Bing and ChatGPT, which keep sending visitors to these pages, find them here: do not remove it.
 REMOVED_SECTION = "removed-from-google"
-REMOVED_ON = "2026-12-22"
+REMOVED_ON = "2026-12-23"
+# The day the texts of the open pages last changed (all of them, compared with the live site before the release),
+# so that Google comes back for them soon. Give it a new date only after a change on most pages: a date that
+# moves without a new text teaches Google to ignore it.
+CHANGED_ON = "2026-12-23"
 
 
 def _sections():
@@ -167,9 +173,14 @@ def _sections():
     Google are only in REMOVED_SECTION."""
     sections = _all_sections()
     out = {name: (lambda rows=rows: [row for row in rows() if not google.closed(row[0])]) for name, rows in sections.items()}
-    out[REMOVED_SECTION] = lambda: [(row[0], row[1], None, REMOVED_ON) for rows in sections.values()
+    out[REMOVED_SECTION] = lambda: [(row[0], row[1], None) for rows in sections.values()
                                     for row in rows() if google.closed(row[0])]
     return out
+
+
+def open_paths():
+    """Every page Google gets, in sitemap order (the admin's Googlebot report compares its visits with them)."""
+    return list(dict.fromkeys(row[0] for name, rows in _sections().items() if name != REMOVED_SECTION for row in rows()))
 
 
 def _all_sections():
@@ -204,7 +215,7 @@ def sitemap_section(request, name):
     if rows is None:
         raise Http404
     site = settings.SITE_URL
-    body = "".join(_url(site, row[0], row[1], row[2], row[3] if name == REMOVED_SECTION else "") for row in rows())
+    body = "".join(_url(site, row[0], row[1], row[2], REMOVED_ON if name == REMOVED_SECTION else CHANGED_ON) for row in rows())
     xml = ('<?xml version="1.0" encoding="UTF-8"?>'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
            f"{body}</urlset>")

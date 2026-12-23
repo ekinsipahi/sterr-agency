@@ -3,6 +3,7 @@
 wrapper template adds its proof/work section through the `proof` include.{% endcomment %}
 <section class="page-hero">
   <div class="container">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">{{ a.nav }}</p>
     <h1 class="h1 reveal" style="max-width:1100px">{{ a.h1.0 }}<span class="serif">{{ a.h1.1 }}</span>{{ a.h1.2 }}</h1>
     <p class="lede reveal">{{ a.lede }}</p>

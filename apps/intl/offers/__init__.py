@@ -41,6 +41,9 @@ AI = {
             ("Reviews", "A simple way to ask happy customers for a review, so your proof keeps growing."),
             ("One identity everywhere", "The same name, address and phone on every listing, so Google and AI tools are sure it's you."),
         ),
+        "links_title": "It starts with the website",
+        "links": (("main", "Small business website design"), ("cost", "What website design costs in 2026"),
+                  ("ai", "An AI website builder or an agency?"), ("trades", "Websites for plumbers and electricians")),
     },
     "tr": {
         "eyebrow": "Google ve yapay zeka görünürlüğü",

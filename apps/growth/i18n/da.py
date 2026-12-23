@@ -64,7 +64,7 @@ UI = {
     "submit": "Start abonnementet",
     "secure_note": "Sikker betaling via Stripe: kort, Apple Pay og Google Pay. Betales månedligt, opsig når som helst.",
     "submit_request": "Send min forespørgsel",
-    "request_note": "Ingen betaling nu. Vi skriver til dig inden for 24 timer, så du kan komme i gang.",
+    "request_note": "Ingen betaling nu. Vi skriver til dig, så du kan komme i gang.",
     "policy": "Betales månedligt, opsig når som helst på din konto. En opsigelse stopper næste betaling; den måned, du allerede har betalt for, kører til ende og refunderes ikke.",
     "public_warning": "Din konto skal være offentlig, ikke privat. Vi kan ikke få en privat konto til at vokse: hold den offentlig, så længe pakken kører.",
     "country_notice": "Lige nu taler de fleste følgere sprogene nedenfor, uanset hvilken placering du skriver.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Betalingen er modtaget. Din vækst er i gang.",
     "success_text": "Din pakke {package} til @{handle} er aktiv. Rigtige mennesker begynder at opdage din profil nu, og du kan se dine følgere, likes og kommentarer på din konto. En kvittering er på vej til din indbakke.",
     "pending_title": "Tak, vi har modtaget din forespørgsel.",
-    "pending_text": "Din forespørgsel på pakken {package} til @{handle} er modtaget. Vi skriver til dig inden for 24 timer, så du kan komme i gang. Du kan følge den på din konto.",
+    "pending_text": "Din forespørgsel på pakken {package} til @{handle} er modtaget. Vi skriver til dig, så du kan komme i gang. Du kan følge den på din konto.",
     "to_account": "Gå til min konto",
     # Account
     "acc_title": "Din konto",

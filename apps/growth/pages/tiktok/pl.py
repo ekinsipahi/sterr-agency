@@ -332,7 +332,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Najlepsza strona do kupienia obserwujących wysyła ludzi"),
-            ("p", "Większość stron, które sprzedają obserwujących na TikToku, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, liczy się tylko jedno: kto stoi za każdym obserwowaniem. Nasza platforma wysyła prawdziwych ludzi z wybranej przez Ciebie lokalizacji. Żadnych fałszywych followersów, nic poza tym."),
+            ("p", "Większość stron, które sprzedają obserwujących na TikToku, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, liczy się tylko jedno: kto stoi za każdym obserwowaniem. Nasza platforma wysyła prawdziwych ludzi. Żadnych fałszywych followersów, nic poza tym."),
             ("h2", "Co daje jeden miesiąc pakietu Starter Creator"),
             ("ul", [
                 "Zwykle 1000–4000 nowych obserwujących.",
@@ -343,7 +343,7 @@ DATA = {
             ("p", "Rising Influencer daje zwykle mniej więcej dwa razy tyle, a Pro Influencer około cztery razy tyle. To szacunki oparte na tym, co prawdziwi ludzie faktycznie robią. Każdy obserwujący to osoba, która sama zdecydowała się Cię obserwować, więc jeden miesiąc przynosi więcej, a inny mniej. TikTok obserwuje, jak zachowuje się Twoja publiczność; prawdziwy, równy wzrost sprawia, że Twoje filmy dalej trafiają na stronę Dla Ciebie."),
             ("h2", "Jak kupić obserwujących na TikToku w Sterr"),
             ("ul", [
-                "Podaj nazwę użytkownika i docelową lokalizację, kraj albo miasto: Polska, Niemcy, Włochy, USA lub dowolne inne miejsce. Konto musi być publiczne.",
+                "Podaj nazwę użytkownika oraz kraj lub miasto, na którym najbardziej Ci zależy: Polska, Niemcy, Włochy, USA lub dowolne inne miejsce. Najpierw spróbujemy tam. Konto musi być publiczne.",
                 "Wybierz pakiet i płać miesięcznie kartą, Apple Pay lub Google Pay.",
                 "Śledź obserwujących, polubienia i komentarze na swoim koncie.",
                 "Zrezygnuj w dowolnym momencie na swoim koncie.",
@@ -356,33 +356,33 @@ DATA = {
             ("Czy obserwujący na TikToku od Sterr są prawdziwi?", "Tak, każdy z nich to prawdziwa osoba. Dlatego wzrost rozkłada się na cały miesiąc, a nie pojawia się w minutę."),
             ("Ilu obserwujących dostanę?", "Zwykle 1000–4000 miesięcznie ze Starter Creator, 2000–8000 z Rising Influencer i 4000–16 000 z Pro Influencer, do tego 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Prawdziwi ludzie decydują sami, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy potrzebujecie mojego hasła?", "Nigdy. Wystarczy nazwa użytkownika. Dopóki pakiet działa, konto musi być publiczne."),
-            ("Czy mogę wybrać, skąd pochodzą obserwujący?", "Tak. Podaj miasto, region lub kraj, a wzrost skupi się właśnie tam."),
+            ("Czy mogę wybrać, skąd pochodzą obserwujący?", "Możesz podać miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą z jednego miejsca. W formularzu zamówienia widać, jakimi językami mówią dziś ludzie w naszej sieci."),
             ("Po czym poznać dobrą stronę do kupienia obserwujących?", "Po trzech rzeczach: nigdy nie prosi o hasło, jej wzrost trwa dni i tygodnie, a nie minuty, i mówi, kim są obserwujący. Jeśli strona obiecuje tysiące w kilka minut, to są boty."),
         ],
     },
     "real": {
         "title": "Prawdziwi, aktywni obserwujący na TikToku | Bez botów",
-        "description": "Kup prawdziwych, aktywnych obserwujących na TikToku: autentyczni ludzie z wybranej lokalizacji, którzy sami oglądają, lajkują i komentują. Od $79.99.",
+        "description": "Kup prawdziwych, aktywnych obserwujących na TikToku: ludzie, którzy sami oglądają, lajkują i komentują. Podaj miasto, najpierw spróbujemy tam. Od $79.99.",
         "h1": ("Prawdziwi, aktywni obserwujący na TikToku. ", "Autentyczni ludzie."),
-        "lede": "Jeśli chcesz kupić prawdziwych obserwujących, pytanie jest proste: czy za każdym obserwowaniem stoi człowiek? U nas zawsze. Prawdziwi, aktywni obserwujący na TikToku, targetowani na Twoją lokalizację, każdego dnia.",
+        "lede": "Jeśli chcesz kupić prawdziwych obserwujących, pytanie jest proste: czy za każdym obserwowaniem stoi człowiek? U nas zawsze. Prawdziwi, aktywni obserwujący na TikToku, każdego dnia.",
         "body": [
             ("h2", "Co u nas znaczy „prawdziwi”"),
             ("p", "Prawdziwi obserwujący to autentyczni ludzie z własnymi kontami, filmami i życiem. Nie tylko wyglądają na prawdziwych, oni są prawdziwi. Oglądają, lajkują, część komentuje, część zostaje klientami, i wszystko to z własnej woli. Właśnie dlatego to obserwujący wysokiej jakości."),
             ("h2", "Zaangażowani obserwujący na TikToku"),
-            ("p", "Zaangażowania nie da się podrobić, można je tylko zdobyć u ludzi. Nasi obserwujący są autentyczni i targetowani na wybrane miejsce, więc to aktywni obserwujący, którzy reagują na Twoje filmy: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Chcesz, żeby polscy obserwujący z Twojego miasta widzieli Twoje filmy? Wystarczy wskazać miasto."),
+            ("p", "Zaangażowania nie da się podrobić, można je tylko zdobyć u ludzi. Nasi obserwujący to autentyczni ludzie, którzy sami wybierają Twój profil, więc są to aktywni obserwujący, którzy reagują na Twoje filmy: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Chcesz, żeby Twoje filmy widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
             ("h2", "Organiczni, autentyczni, targetowani"),
             ("ul", [
                 "Organiczni: ludzie, którzy sami decydują się Cię obserwować i reagują na to, co publikujesz.",
                 "Autentyczni: prawdziwe profile, bez botów i fałszywych kont.",
-                "Targetowani: z miasta, regionu lub kraju, który wybierzesz.",
+                "Targetowani: podaj miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam.",
                 "Stopniowo: codziennie, nigdy natychmiast.",
             ]),
             ("callout", "Kup prawdziwych obserwujących na TikToku w pakiecie agencyjnym: obserwujący, polubienia i komentarze od $79.99 miesięcznie."),
         ],
         "faqs": [
             ("Czy prawdziwi obserwujący dadzą mi też polubienia i wyświetlenia?", "Tak, z własnej inicjatywy: zwykle 2–3 polubienia na każdego nowego obserwującego, a do tego oglądają Twoje filmy. Nie sprzedajemy polubień ani wyświetleń osobno, bo kupione to fałszywy sygnał; prawdziwy sygnał to ludzie, którzy oglądają i lajkują."),
-            ("Co sprawia, że to obserwujący wysokiej jakości?", "To prawdziwi ludzie z wybranej lokalizacji, którzy znaleźli Twój profil i sami zdecydowali się Cię obserwować. Jakość to to, kim jest obserwujący, a nie to, jak szybko się pojawia."),
-            ("Czy mogę targetować konkretne miasto?", "Tak. Podaj miasto, region lub kraj, a wzrost skupi się właśnie tam."),
+            ("Co sprawia, że to obserwujący wysokiej jakości?", "To prawdziwi ludzie, którzy znaleźli Twój profil i sami zdecydowali się Cię obserwować. Jakość to to, kim jest obserwujący, a nie to, jak szybko się pojawia."),
+            ("Czy mogę targetować konkretne miasto?", "Możesz podać miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą z jednego miejsca."),
         ],
     },
     "pricing": {
@@ -532,9 +532,9 @@ DATA = {
     },
     "agency": {
         "title": "Agencja TikTok do wzrostu: prawdziwi obserwujący, nie boty",
-        "description": "Agencja do rozwoju TikToka dla marek i twórców: prawdziwi obserwujący, polubienia i komentarze z docelowej lokalizacji, bez hasła. Od $79.99 miesięcznie.",
+        "description": "Agencja do rozwoju TikToka dla marek i twórców: obserwujący, polubienia i komentarze od prawdziwych ludzi, bez hasła. Od $79.99 miesięcznie.",
         "h1": ("Agencja do rozwoju TikToka, ", "która sprowadza prawdziwych ludzi."),
-        "lede": "Szukasz agencji, która rozwinie Twój TikTok? Odpowiadamy za wzrost: Ty dalej nagrywasz filmy, my codziennie aktywnie sprowadzamy prawdziwych ludzi z wybranych miejsc.",
+        "lede": "Szukasz agencji, która rozwinie Twój TikTok? Odpowiadamy za wzrost: Ty dalej nagrywasz filmy, my codziennie aktywnie sprowadzamy prawdziwych ludzi na Twój profil.",
         "body": [
             ("h2", "Co robimy, a czego nie"),
             ("p", "Jesteśmy agencją wzrostu, nie agencją contentową: nie nagrywamy Twoich filmów, nie piszemy hooków i nigdy nie przejmujemy konta. Jako agencja obserwujących robimy jedną rzecz dobrze: sprowadzamy prawdziwych, targetowanych ludzi do filmów, które już tworzysz."),
@@ -628,7 +628,7 @@ DATA = {
                 "Wada: tanie pakiety często znikają w ciągu kilku tygodni.",
             ]),
             ("h2", "Czy warto?"),
-            ("p", "Boty: nie. Prawdziwi ludzie z docelowej lokalizacji: jeśli Twoi obserwujący mogą zostać klientami, zwykle jeden nowy klient pokrywa koszt miesiąca."),
+            ("p", "Boty: nie. Prawdziwi ludzie: jeśli Twoi obserwujący mogą zostać klientami, zwykle jeden nowy klient pokrywa koszt miesiąca."),
             ("h2", "Jak kupić na telefonie: iPhone i Android"),
             ("p", "Aplikacja nie jest potrzebna. Otwórz naszą stronę w przeglądarce telefonu (iPhone albo Android), podaj nazwę użytkownika i zapłać Apple Pay, Google Pay lub kartą."),
             ("h2", "Ilu obserwujących można zdobyć?"),
@@ -716,7 +716,7 @@ DATA = {
             ("h2", "Polubienia pod filmami i polubienia pod postem za postem"),
             ("p", "Polubienia trafiają tam, gdzie patrzą prawdziwi ludzie: polubienia pod filmami, które właśnie dodajesz, polubienia pod postem za postem i uwaga dla Twoich przypiętych filmów, gdy odwiedzający przeglądają profil. Przypięte filmy to pierwsze, co widzi nowa osoba."),
             ("h2", "Targetowanie według kraju"),
-            ("p", "Podaj kraj lub miasto: Polska, USA, Wielka Brytania, Indie, Pakistan, Nigeria lub dowolne inne miejsce. Chcesz polskie polubienia od ludzi z Twojego miasta? Wystarczy je wskazać. Z Indii możesz płacić kartą w rupiach: rachunek wystawiamy w dolarach amerykańskich, a Twój bank przelicza kwotę. Działa karta, Apple Pay i Google Pay."),
+            ("p", "Podaj kraj lub miasto, na którym najbardziej Ci zależy: Polska, USA, Wielka Brytania, Indie, Pakistan, Nigeria lub dowolne inne miejsce. Najpierw spróbujemy tam. Chcesz polskie polubienia? Podaj Polskę lub swoje miasto, ale nie możemy obiecać, że wszystkie będą stamtąd. Z Indii możesz płacić kartą w rupiach: rachunek wystawiamy w dolarach amerykańskich, a Twój bank przelicza kwotę. Działa karta, Apple Pay i Google Pay."),
             ("h2", "Dlaczego nie tanie polubienia na TikToku?"),
             ("p", "Najtańsze polubienia, na przykład paczka za $1, pochodzą od botów. Płacisz za nie później zasięgiem, bo TikTok widzi lajki od kont, które już nigdy nie reagują. Niska cena? Tak, ale za prawdziwych ludzi, nigdy za boty."),
             ("callout", "Prawdziwe polubienia na TikToku w każdym pakiecie: od $79.99 miesięcznie."),
@@ -778,7 +778,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "Polubienia pod filmami na TikToku: ludzie, którzy oglądają",
-        "description": "Polubienia pod filmami na TikToku od prawdziwych ludzi, którzy naprawdę je oglądają. Polubienia pod filmami w naszych pakietach dla influencerów, z wybranego kraju.",
+        "description": "Polubienia pod filmami na TikToku od prawdziwych ludzi, którzy naprawdę je oglądają. Polubienia pod filmami w naszych pakietach dla influencerów, bez botów i hasła.",
         "h1": ("Polubienia pod Twoimi filmami. ", "Od ludzi, którzy je obejrzeli."),
         "lede": "Filmy żyją albo umierają w pierwszych godzinach. Polubienia pod filmami na TikToku po agencyjnemu: prawdziwi ludzie odkrywają Twój profil, oglądają Twoje filmy i je lajkują.",
         "body": [
@@ -787,7 +787,7 @@ DATA = {
             ("h2", "Dlaczego polubienia od botów pod filmami szkodzą"),
             ("p", "TikTok mierzy, jak długo ludzie oglądają film. Polubienia bez czasu oglądania to niezgodność, którą algorytm zauważa, i film przestaje być pokazywany. Prawdziwi ludzie oglądają i lajkują, więc sygnały do siebie pasują."),
             ("h2", "Polubienia z Polski i nie tylko"),
-            ("p", "Chcesz polubienia z Polski, z Indii, z USA albo z dowolnego innego miejsca? Podaj kraj lub miasto, a wzrost skupi się właśnie tam."),
+            ("p", "Chcesz polubienia z Polski, z Indii, z USA albo z dowolnego innego miejsca? Podaj kraj lub miasto, a my najpierw spróbujemy tam."),
             ("callout", "Polubienia pod filmami w pakiecie: od $79.99 miesięcznie."),
         ],
         "faqs": [
@@ -811,7 +811,7 @@ DATA = {
             ("h2", "Tanie wyświetlenia na TikToku?"),
             ("p", "Jeśli kupujesz tanie wyświetlenia na TikToku tam, gdzie są najtańsze, za niską cenę, dostajesz wyświetlenia bez ludzi. Nie oglądają, nie obserwują i nic nie kupują. Niska cena kusi, ale nasze pakiety kosztują trochę więcej i sprowadzają samych ludzi."),
             ("h2", "Z Polski, z Indii albo z dowolnego miejsca"),
-            ("p", "Wybierz kraj lub miasto, z którego mają pochodzić widzowie: Polska, Indie, Pakistan, Wielka Brytania, USA lub dowolne inne miejsce. Płać kartą, Apple Pay lub Google Pay."),
+            ("p", "Podaj kraj lub miasto, na którym najbardziej Ci zależy: Polska, Indie, Pakistan, Wielka Brytania, USA lub dowolne inne miejsce. Najpierw spróbujemy tam. Płać kartą, Apple Pay lub Google Pay."),
             ("callout", "Więcej wyświetleń na TikToku w prawdziwy sposób: zacznij od dowolnego pakietu."),
         ],
         "faqs": [
@@ -837,13 +837,13 @@ DATA = {
             ("h2", "Tanie wyświetlenia filmów? Najpierw przeczytaj to"),
             ("p", "Oferty, w których możesz kupić wyświetlenia filmów za kilka groszy, to boty. Nawet najtańsze kosztują Cię to, co najważniejsze: to, że film jest pokazywany prawdziwym ludziom."),
             ("h2", "Wyświetlenia filmów z Polski"),
-            ("p", "Chcesz wyświetlenia filmów z Polski, z Warszawy, Krakowa czy Wrocławia, albo z dowolnego innego kraju? Podaj kraj lub miasto, a wzrost skupi się właśnie tam."),
+            ("p", "Chcesz wyświetlenia filmów z Polski, z Warszawy, Krakowa czy Wrocławia, albo z dowolnego innego kraju? Podaj kraj lub miasto, a my najpierw spróbujemy tam."),
             ("callout", "Rozwijaj filmy z prawdziwymi widzami: wybierz pakiet."),
         ],
         "faqs": [
             ("Ile wyświetleń filmów dostanę?", "To zależy od Twoich filmów i pakietu. Każdy widz to prawdziwa osoba, więc z każdym wyświetleniem idzie czas oglądania."),
             ("Czy polubienia też przyjdą?", "Tak: te same osoby lajkują, komentują i obserwują."),
-            ("Czy mogę targetować widzów z konkretnego kraju?", "Tak, z Polski albo z dowolnego innego kraju lub miasta."),
+            ("Czy mogę targetować widzów z konkretnego kraju?", "Możesz podać kraj, na przykład Polskę, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy widzowie będą stamtąd."),
         ],
     },
     "views_story": {
@@ -889,7 +889,7 @@ DATA = {
             ("h2", "Polubienia komentarzy"),
             ("p", "Polubienia komentarzy przychodzą tak samo: prawdziwi ludzie reagują na rozmowę pod Twoim postem."),
             ("h2", "Polska, Indie, Pakistan, Nigeria i nie tylko"),
-            ("p", "Podaj kraj lub miasto: Polska, Indie, Pakistan, Nigeria lub dowolne inne miejsce. Z Indii możesz płacić kartą w rupiach; rachunek wystawiamy w dolarach amerykańskich."),
+            ("p", "Podaj kraj lub miasto, na którym najbardziej Ci zależy: Polska, Indie, Pakistan, Nigeria lub dowolne inne miejsce. Najpierw spróbujemy tam. Z Indii możesz płacić kartą w rupiach; rachunek wystawiamy w dolarach amerykańskich."),
             ("callout", "Prawdziwe komentarze w każdym pakiecie: od $79.99 miesięcznie."),
         ],
         "faqs": [

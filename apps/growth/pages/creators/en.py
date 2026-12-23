@@ -49,7 +49,7 @@ DATA = {
             ("ul", [
                 "Pick a niche and stay in it long enough to be known for it.",
                 "Post every week, also in the weeks that go badly.",
-                "Grow with real people in the markets you want to work in.",
+                "Grow with real people. Name the market you want most and we try there first.",
                 "Write to management agencies once your audience is real and growing.",
             ]),
             ("h2", "Talent agency or creator management for TikTok"),
@@ -165,7 +165,7 @@ DATA = {
             ("h2", "Influencer marketing gigs without an agency"),
             ("p", "You don't have to be signed to get paid work. Influencer marketing gigs, one-off paid posts or short campaigns, are posted on creator marketplaces and offered by local brands directly. They are a good way to build a track record before an agency takes you on, and brands check the same thing an agency would: whether your audience is real."),
             ("h2", "Getting brand-ready faster"),
-            ("p", "Keep creating, post consistently, and grow your audience with real people in the markets you want to work in. That last part is what we help with."),
+            ("p", "Keep creating, post consistently, and grow your audience with real people. That last part is what we help with: name the country you want most and we try there first."),
             ("callout", "Get brand-ready with a real audience on Instagram, TikTok or YouTube."),
         ],
         "faqs": [
@@ -191,7 +191,7 @@ DATA = {
             ("ul", [
                 "Pick a niche and stick with it.",
                 "Post consistently.",
-                "Grow with real people in the markets you want.",
+                "Grow with real people.",
                 "Approach agencies once your audience is real and growing.",
             ]),
         ],

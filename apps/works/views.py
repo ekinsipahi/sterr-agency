@@ -4,7 +4,9 @@ from .models import CaseStudy
 
 
 def case_list(request):
-    return render(request, "works/list.html", {"cases": CaseStudy.objects.filter(is_published=True)})
+    return render(request, "works/list.html", {
+        "cases": CaseStudy.objects.filter(is_published=True), "crumbs": [("Çalışmalarımız", None)],
+    })
 
 
 def case_detail(request, slug):

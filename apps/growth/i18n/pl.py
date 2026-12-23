@@ -67,7 +67,7 @@ UI = {
     "submit": "Rozpocznij subskrypcję",
     "secure_note": "Bezpieczna płatność przez Stripe: karta, Apple Pay i Google Pay. Płatność co miesiąc, rezygnacja w dowolnym momencie.",
     "submit_request": "Wyślij zgłoszenie",
-    "request_note": "Teraz bez płatności. W ciągu 24 godzin napiszemy e-mail, żeby wszystko uruchomić.",
+    "request_note": "Teraz bez płatności. Napiszemy e-mail, żeby wszystko uruchomić.",
     "policy": "Płatność co miesiąc, anulujesz w dowolnym momencie na swoim koncie. Anulowanie zatrzymuje kolejną płatność; opłacony miesiąc trwa do końca i nie jest zwracany.",
     "public_warning": "Twoje konto musi być publiczne, a nie prywatne. Konta prywatnego nie da się rozwijać: zostaw je publiczne przez cały czas działania pakietu.",
     "country_notice": "Obecnie większość obserwujących mówi w językach poniżej, niezależnie od wpisanej lokalizacji.",
@@ -99,7 +99,7 @@ UI = {
     "success_title": "Płatność otrzymana. Wzrost ruszył.",
     "success_text": "Pakiet {package} dla @{handle} jest aktywny. Prawdziwi ludzie zaczynają właśnie odkrywać Twój profil; obserwujących, polubienia i komentarze zobaczysz na swoim koncie. Potwierdzenie płatności jest już w drodze na Twoją skrzynkę.",
     "pending_title": "Dziękujemy, zgłoszenie dotarło.",
-    "pending_text": "Zgłoszenie na pakiet {package} dla @{handle} dotarło. W ciągu 24 godzin napiszemy e-mail, żeby wszystko uruchomić. Status sprawdzisz na swoim koncie.",
+    "pending_text": "Zgłoszenie na pakiet {package} dla @{handle} dotarło. Napiszemy e-mail, żeby wszystko uruchomić. Status sprawdzisz na swoim koncie.",
     "to_account": "Przejdź do mojego konta",
     # Account
     "acc_title": "Twoje konto",

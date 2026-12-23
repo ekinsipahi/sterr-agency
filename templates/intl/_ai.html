@@ -2,5 +2,6 @@
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">{{ ai.eyebrow }}</p><h2 class="h2">{{ ai.title.0 }}<span class="serif">{{ ai.title.1 }}</span></h2><p class="lede">{{ ai.text }}</p></div>
     <div class="grid grid-2">{% for t, x in ai.points %}<div class="card reveal"><h3 class="h3">{{ t }}</h3><p>{{ x }}</p></div>{% endfor %}</div>
+    {% if ai_links %}<p class="eyebrow mt-m reveal">{{ ai.links_title }}</p><div class="chips reveal">{% for label, url in ai_links %}<a class="chip" href="{{ url }}">{{ label }}</a>{% endfor %}</div>{% endif %}
   </div>
 </section>{% endif %}

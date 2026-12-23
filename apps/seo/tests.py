@@ -69,7 +69,7 @@ class ServicePageTests(TestCase):
                 for question, answer in hub["faqs"]:
                     self.assertIn(escape(question), html)
                 for _, name, _ in hub.get("cities", ()):
-                    self.assertIn(f"<h3 class=\"h3\">{name}</h3>", html)
+                    self.assertIn(f"<h3 class=\"h3\">{name} {cl.name.lower()}</h3>", html)
                 self.assertNotRegex(str(hub).lower(), r"\bseo\b|garanti|ücretsiz|bedava|24 saat")
             texts[cl.slug] = {text for _, text in hub["cards"]} | {b for kind, b in hub["blocks"] if kind == "p"}
         for a in texts:

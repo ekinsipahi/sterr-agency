@@ -64,7 +64,7 @@ UI = {
     "submit": "Empezar la suscripción",
     "secure_note": "Pago seguro con Stripe: tarjeta, Apple Pay y Google Pay. Cobro mensual, cancela cuando quieras.",
     "submit_request": "Enviar mi solicitud",
-    "request_note": "Sin pago ahora. Te escribimos en menos de 24 horas para ponerlo en marcha.",
+    "request_note": "Sin pago ahora. Te escribimos para ponerlo en marcha.",
     "policy": "Cobro mensual, cancela cuando quieras desde tu cuenta. Al cancelar se detiene el próximo pago; el mes que ya pagaste sigue hasta el final y no se reembolsa.",
     "public_warning": "Tu cuenta tiene que ser pública, no privada. No podemos hacer crecer una cuenta privada: mantenla pública mientras tu paquete esté activo.",
     "country_notice": "Ahora mismo la mayoría de los seguidores habla los idiomas de abajo, sea cual sea la ubicación que escribas.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Pago recibido. Tu crecimiento ha empezado.",
     "success_text": "Tu paquete {package} para @{handle} está activo. Personas reales empiezan a descubrir tu perfil desde ahora; verás tus seguidores, likes y comentarios en tu cuenta. El recibo va de camino a tu bandeja de entrada.",
     "pending_title": "Gracias, hemos recibido tu solicitud.",
-    "pending_text": "Tu solicitud del paquete {package} para @{handle} está registrada. Te escribimos en menos de 24 horas para ponerlo en marcha. Puedes seguirla desde tu cuenta.",
+    "pending_text": "Tu solicitud del paquete {package} para @{handle} está registrada. Te escribimos para ponerlo en marcha. Puedes seguirla desde tu cuenta.",
     "to_account": "Ir a mi cuenta",
     # Account
     "acc_title": "Tu cuenta",

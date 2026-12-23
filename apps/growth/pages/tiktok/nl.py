@@ -240,7 +240,7 @@ DATA = {
         ],
         "body": [
             ("h2", "De beste site om TikTok volgers te kopen stuurt mensen"),
-            ("p", "De meeste sites die TikTok volgers verkopen, verkopen bots: duizenden in een uur voor een paar dollar. Wilt u TikTok volgers online kopen zonder uw account te schaden, dan telt maar één ding: wie er achter elke volg zit. Ons platform stuurt echte mensen uit de locatie die u kiest, en verder niets. Waar TikTok volgers kopen? Bij een website die dat eerlijk zegt."),
+            ("p", "De meeste sites die TikTok volgers verkopen, verkopen bots: duizenden in een uur voor een paar dollar. Wilt u TikTok volgers online kopen zonder uw account te schaden, dan telt maar één ding: wie er achter elke volg zit. Ons platform stuurt echte mensen, en verder niets. Waar TikTok volgers kopen? Bij een website die dat eerlijk zegt."),
             ("h2", "Wat één maand Starter Creator oplevert"),
             ("ul", [
                 "Meestal 1.000–4.000 nieuwe volgers.",
@@ -251,7 +251,7 @@ DATA = {
             ("p", "Rising Influencer brengt meestal ongeveer het dubbele, Pro Influencer ongeveer vier keer zoveel. Dit zijn schattingen op basis van wat echte mensen werkelijk doen. Elke volger is iemand die ervoor koos u te volgen, dus de ene maand brengt meer en de andere minder. TikTok let op hoe uw publiek zich gedraagt; echte, gestage groei houdt uw video's op de Voor jou-pagina."),
             ("h2", "Volgers kopen op TikTok bij Sterr: zo werkt het"),
             ("ul", [
-                "Vul uw gebruikersnaam en doellocatie in, per land of stad: Nederlandse, Belgische, Duitse volgers of waar dan ook. Houd uw account openbaar.",
+                "Vul uw gebruikersnaam en gewenste locatie in, per land of stad, bijvoorbeeld voor Nederlandse, Belgische of Duitse volgers. We proberen het daar eerst. Houd uw account openbaar.",
                 "Kies een pakket en betaal maandelijks met kaart, Apple Pay of Google Pay.",
                 "Volg uw volgers, likes en reacties in uw account.",
                 "Zeg op elk moment op in uw account.",
@@ -264,33 +264,33 @@ DATA = {
             ("Zijn de volgers echt?", "Ja, elke volger is een echt mens. Daarom is de groei over de maand verspreid in plaats van in één minuut binnen te komen."),
             ("Hoeveel volgers krijg ik?", "Meestal 1.000–4.000 per maand met Starter Creator, 2.000–8.000 met Rising Influencer en 4.000–16.000 met Pro Influencer, met 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Echte mensen beslissen zelf, dus elke maand is net iets anders."),
             ("Heeft u mijn wachtwoord nodig?", "Nooit. We hebben alleen uw gebruikersnaam nodig. Houd het account openbaar zolang het pakket loopt."),
-            ("Kan ik kiezen waar de volgers vandaan komen?", "Ja. Noem een stad, regio of land en de groei richt zich daarop."),
+            ("Kan ik kiezen waar de volgers vandaan komen?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt. In het bestelformulier ziet u welke talen de mensen in ons netwerk op dit moment spreken."),
             ("Wat maakt een goede website om volgers te kopen?", "Drie dingen: hij vraagt nooit om uw wachtwoord, de groei duurt dagen en weken, en hij vertelt u wie de volgers zijn. Belooft een website duizenden in minuten, dan zijn het bots."),
         ],
     },
     "real": {
         "title": "Echte TikTok volgers kopen: actieve mensen, geen bots",
-        "description": "Echte, actieve TikTok volgers uit de locatie die u kiest: mensen die zelf kijken, liken en reageren. ✓ Geen wachtwoord ✓ Verspreid over 30 dagen. Vanaf $79.99.",
+        "description": "Echte, actieve TikTok volgers: mensen die zelf kijken, liken en reageren. Noem uw stad, we proberen het daar eerst. ✓ Verspreid over 30 dagen. Vanaf $79.99.",
         "h1": ("Echte, actieve TikTok volgers. ", "Authentieke mensen."),
-        "lede": "Wilt u echte TikTok volgers kopen, dan is de vraag simpel: zit er achter elke volg een mens? Bij ons altijd. Echte actieve TikTok volgers, gericht op uw locatie, elke dag.",
+        "lede": "Wilt u echte TikTok volgers kopen, dan is de vraag simpel: zit er achter elke volg een mens? Bij ons altijd. Echte actieve TikTok volgers, elke dag.",
         "body": [
             ("h2", "Wat echt hier betekent"),
             ("p", "Echte actieve TikTok volgers zijn authentieke mensen met hun eigen account, video's en leven. Het gaat niet om volgers die alleen echt lijken: ze zijn echt. Ze kijken, ze liken, sommigen reageren, sommigen worden klant, allemaal uit zichzelf. Dat maakt ze tot kwalitatieve TikTok volgers. Wie echte volgers kopen wil, moet precies daarop letten."),
             ("h2", "Actieve TikTok volgers die reageren"),
-            ("p", "Betrokkenheid kun je niet faken, alleen verdienen bij mensen. Omdat onze volgers authentiek zijn en gericht op de plek die u kiest, zijn het realistische, actieve TikTok volgers die reageren op uw video's: meestal 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Wilt u Nederlandse volgers? Kies Nederland of uw stad."),
+            ("p", "Betrokkenheid kun je niet faken, alleen verdienen bij mensen. Omdat onze volgers authentieke mensen zijn die er zelf voor kiezen u te volgen, zijn het realistische, actieve TikTok volgers die reageren op uw video's: meestal 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Wilt u graag Nederlandse volgers? Noem Nederland of uw stad, en we proberen het daar eerst."),
             ("h2", "Organisch, authentiek, gericht"),
             ("ul", [
                 "Organisch: mensen die ervoor kiezen u te volgen en reageren op wat u post.",
                 "Authentiek: echte profielen, geen bots, geen nepaccounts.",
-                "Gericht: uit de stad, regio of het land dat u kiest.",
+                "Gericht: noem de stad, de regio of het land dat voor u het belangrijkst is, en we proberen het daar eerst.",
                 "Geleidelijk: elke dag, nooit direct.",
             ]),
             ("callout", "Echte TikTok volgers kopen: bureaupakketten met volgers, likes en reacties, vanaf $79.99 per maand."),
         ],
         "faqs": [
             ("Geven echte volgers mij ook likes en views?", "Ja, uit zichzelf: meestal 2–3 likes per nieuwe volger, en ze bekijken uw video's. We verkopen geen losse likes of views, omdat gekochte een nepsignaal zijn; echte mensen die kijken en liken, zijn het echte signaal."),
-            ("Wat zijn kwalitatieve TikTok volgers?", "Echte mensen uit de locatie die u kiest, die uw profiel vonden en ervoor kozen u te volgen. Kwaliteit gaat over wie de volger is, niet over hoe snel hij binnenkomt."),
-            ("Kan ik op een specifieke stad richten?", "Ja. Vertel ons de stad, regio of het land, en de groei richt zich daarop."),
+            ("Wat zijn kwalitatieve TikTok volgers?", "Echte mensen die uw profiel vonden en ervoor kozen u te volgen. Kwaliteit gaat over wie de volger is, niet over hoe snel hij binnenkomt."),
+            ("Kan ik op een specifieke stad richten?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt."),
         ],
     },
     "pricing": {
@@ -440,9 +440,9 @@ DATA = {
     },
     "agency": {
         "title": "TikTok groeibureau: echte volgers, geen bots",
-        "description": "Een TikTok groeibureau voor merken en creators: echte volgers, likes en reacties uit uw doellocatie, geen wachtwoord. Vanaf $79.99 per maand.",
+        "description": "Een TikTok groeibureau voor merken en creators: volgers, likes en reacties van echte mensen, geen wachtwoord. Vanaf $79.99 per maand.",
         "h1": ("Een TikTok bureau ", "dat echte mensen stuurt."),
-        "lede": "Op zoek naar een TikTok bureau of TikTok agency om uw account te laten groeien? Wij zijn het groeideel: u blijft video's maken, wij brengen elke dag actief echte mensen uit de plaatsen die u kiest.",
+        "lede": "Op zoek naar een TikTok bureau of TikTok agency om uw account te laten groeien? Wij zijn het groeideel: u blijft video's maken, wij brengen elke dag actief echte mensen naar uw profiel.",
         "body": [
             ("h2", "Wat we doen, en wat niet"),
             ("p", "We zijn een TikTok groeibureau, geen contentbureau: we filmen geen video's, schrijven geen hooks en nemen uw account nooit over. Als TikTok volgers bureau doen we één ding goed: echte, gerichte mensen naar de video's brengen die u al maakt."),
@@ -536,7 +536,7 @@ DATA = {
                 "Nadeel: goedkope pakketten verdwijnen vaak binnen weken.",
             ]),
             ("h2", "Is het de moeite waard?"),
-            ("p", "Bots: nee. Echte mensen uit uw doellocatie: als uw volgers klant kunnen worden, verdient één nieuwe klant de maand meestal al terug."),
+            ("p", "Bots: nee. Echte mensen: als uw volgers klant kunnen worden, verdient één nieuwe klant de maand meestal al terug."),
             ("h2", "Zo koopt u op iPhone of Android"),
             ("p", "Geen app nodig. Open onze site in de browser van uw iPhone of Android, vul uw gebruikersnaam in en betaal met Apple Pay, Google Pay of een kaart."),
             ("h2", "Hoeveel volgers kun je krijgen?"),
@@ -624,7 +624,7 @@ DATA = {
             ("h2", "Video likes en likes op een post na de andere"),
             ("p", "Likes komen waar echte mensen kijken: video likes op uw nieuwste video's, likes op een post na de andere, en aandacht voor uw vastgezette video's als bezoekers uw profiel verkennen."),
             ("h2", "Gericht per land"),
-            ("p", "Vertel ons het land of de stad: Nederlandse likes, uit België, Duitsland of waar dan ook. U betaalt met uw kaart; u wordt gefactureerd in US-dollars en uw bank rekent het om naar euro's. Kaart, Apple Pay en Google Pay werken allemaal."),
+            ("p", "Vertel ons welk land of welke stad voor u het belangrijkst is, bijvoorbeeld voor Nederlandse likes of likes uit België of Duitsland. We proberen het daar eerst. U betaalt met uw kaart; u wordt gefactureerd in US-dollars en uw bank rekent het om naar euro's. Kaart, Apple Pay en Google Pay werken allemaal."),
             ("h2", "Waarom niet goedkoop TikTok likes kopen?"),
             ("p", "De goedkoopste likes, zoals een pakketje voor $1, komen van bots. Wie goedkoop TikTok likes kopen wil, betaalt later met bereik, omdat TikTok likes ziet van accounts die nooit meer reageren. Wij houden een lage prijs voor echte mensen, nooit een lage prijs voor bots."),
             ("callout", "Krijg echte TikTok likes met elk pakket: vanaf $79.99 per maand."),
@@ -686,7 +686,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "TikTok likes voor video's kopen: echte mensen die kijken",
-        "description": "TikTok likes op video's krijgen van echte mensen die ze echt bekijken. Video likes in onze influencerpakketten, uit het land dat u kiest.",
+        "description": "TikTok likes op video's krijgen van echte mensen die ze echt bekijken. Video likes in onze influencerpakketten, zonder bots en zonder wachtwoord.",
         "h1": ("Likes op uw video's. ", "Van mensen die ze bekeken."),
         "lede": "Video's staan of vallen met de eerste uren. TikTok likes voor video's kopen op de manier van een bureau: echte mensen die uw profiel ontdekken, uw video's bekijken en ze liken.",
         "body": [
@@ -695,7 +695,7 @@ DATA = {
             ("h2", "Waarom botlikes op video's averechts werken"),
             ("p", "TikTok meet hoe lang mensen naar een video kijken. Likes op uw video's zonder kijktijd erachter zijn een mismatch die het algoritme opmerkt, en de video wordt niet meer getoond. Echte mensen kijken en liken, dus de signalen kloppen."),
             ("h2", "Nederlandse video likes, en verder"),
-            ("p", "Wilt u Nederlandse video likes, of likes uit België, Duitsland of waar dan ook? Noem het land of de stad en de groei richt zich daarop."),
+            ("p", "Wilt u Nederlandse video likes, of likes uit België, Duitsland of waar dan ook? Noem het land of de stad, en we proberen het daar eerst."),
             ("callout", "Likes op uw video's met een pakket: vanaf $79.99 per maand."),
         ],
         "faqs": [
@@ -719,7 +719,7 @@ DATA = {
             ("h2", "Goedkope TikTok views?"),
             ("p", "Wie goedkoop TikTok views kopen wil, bij de goedkoopste sites voor een lage prijs, krijgt views zonder mensen. Ze kijken niet, volgen niet en kopen niet. Onze pakketten kosten iets meer en brengen de mensen zelf. Kies een website die dat eerlijk zegt."),
             ("h2", "Uit Nederland, België of waar dan ook"),
-            ("p", "Kies het land of de stad waar uw kijkers vandaan moeten komen: Nederland, België, Duitsland of elders. Betaal met kaart, Apple Pay of Google Pay."),
+            ("p", "Noem het land of de stad die voor u het belangrijkst is: Nederland, België, Duitsland of een ander land. We proberen het daar eerst. Betaal met kaart, Apple Pay of Google Pay."),
             ("callout", "Meer views op TikTok, op de echte manier: begin met een van onze pakketten."),
         ],
         "faqs": [
@@ -730,7 +730,7 @@ DATA = {
     },
     "views_reels": {
         "title": "TikTok video views kopen: echte kijkers, echte kijktijd",
-        "description": "TikTok video views kopen van echte mensen die kijken, liken en volgen. Video views in onze influencerpakketten, uit Nederland of elders. Vanaf $79.99.",
+        "description": "TikTok video views kopen van echte mensen die kijken, liken en volgen. Video views in onze influencerpakketten, zonder bots. Vanaf $79.99.",
         "h1": ("Video views van echte kijkers. ", "Met echte kijktijd."),
         "lede": "Voor creators zijn video views het belangrijkste getal. Wij brengen echte mensen die uw video's tot het einde bekijken, ze liken en u volgen, nooit lege viewaantallen.",
         "body": [
@@ -745,13 +745,13 @@ DATA = {
             ("h2", "Goedkoop TikTok video views kopen? Lees dit eerst"),
             ("p", "Aanbiedingen om TikTok views voor video's kopen voor een paar cent zijn bots. Zelfs de goedkoopste, in Nederland of elders, kosten u het enige wat telt: dat de video aan echte mensen wordt getoond."),
             ("h2", "Video views uit Nederland"),
-            ("p", "Wilt u video views uit Nederland of Nederlandse video views uit de grote steden, of juist uit België? Noem het land of de stad en de groei richt zich daarop, met echte kijkers."),
+            ("p", "Wilt u video views uit Nederland of Nederlandse video views uit de grote steden, of juist uit België? Noem het land of de stad, en we proberen het daar eerst, altijd met echte kijkers."),
             ("callout", "Laat uw video's groeien met echte kijkers: kies een pakket."),
         ],
         "faqs": [
             ("Hoeveel video views krijg ik?", "Dat hangt af van uw video's en uw pakket. Elke kijker is een echt mens, dus bij elke view hoort kijktijd."),
             ("Komen er ook likes?", "Ja: dezelfde mensen liken, reageren en volgen."),
-            ("Kan ik op Belgische kijkers richten?", "Ja, of op elk ander land of elke andere stad."),
+            ("Kan ik op Belgische kijkers richten?", "U kunt België noemen, en we proberen het daar eerst. We kunnen niet beloven dat alle kijkers Belgisch zijn."),
         ],
     },
     "views_story": {
@@ -797,7 +797,7 @@ DATA = {
             ("h2", "Likes op reacties"),
             ("p", "Likes op reacties komen op dezelfde manier: echte mensen die reageren op het gesprek onder uw post."),
             ("h2", "Uit Nederland, België en verder"),
-            ("p", "Kies per land of stad: Nederland, België, Duitsland of waar dan ook. U betaalt met uw kaart; u wordt gefactureerd in US-dollars."),
+            ("p", "U kunt per land of stad aangeven wat voor u het belangrijkst is: Nederland, België, Duitsland of een ander land. We proberen het daar eerst. U betaalt met uw kaart; u wordt gefactureerd in US-dollars."),
             ("callout", "Krijg echte reacties met elk pakket: vanaf $79.99 per maand."),
         ],
         "faqs": [

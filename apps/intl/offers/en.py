@@ -186,7 +186,7 @@ DATA = {
                 ("h2", "Digital marketing for plumbers and electricians"),
                 ("p", "A website on its own doesn't ring your phone. Our marketing for plumbers and electricians sends local people to your site every month with ads in the areas you work, and every call, message and quote request lands in one list, so no job slips through."),
                 ("h2", "Show up when people ask AI for a plumber"),
-                ("p", "More and more people don't scroll through search results any more: they ask ChatGPT or Google's AI for a good plumber or electrician nearby. Those answers come from businesses that are properly online: a real website, a complete Google profile and reviews that match. We set all of it up, so when someone asks, you're one of the names that comes back."),
+                ("p", "More and more people don't scroll through search results any more: they ask ChatGPT or Google's AI for a good plumber or electrician nearby. Those answers come from businesses that are properly online: a real website, a complete Google profile and reviews that match. We set all of it up, so you can be one of the names that comes back."),
                 ("h2", "Who you're working with"),
                 ("p", "Sterr Agency is run by Sterr Technologies OÜ, a company registered in Estonia and managed from inside the European Union (registry code 17591465). Everything is above board: payments go through Stripe, so your card details never reach us, and you get an invoice every month. Shall we get started together?"),
                 ("h2", "Why £599 a month?"),

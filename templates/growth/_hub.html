@@ -10,6 +10,7 @@
     <div class="hub-groups{% if landing %} mt-m{% endif %} reveal">
       {% for label, items in hub_groups %}<div class="hub-group"><h3 class="hub-group__title">{{ label }}</h3><ul>{% for item in items %}<li>{% if item.here %}<span aria-current="page">{{ item.p.h1.0 }}{{ item.p.h1.1 }}</span>{% else %}<a href="{{ item.url }}">{{ item.p.h1.0 }}{{ item.p.h1.1 }}</a>{% endif %}</li>{% endfor %}</ul></div>{% endfor %}
     </div>
+    {% if creator_guides %}<p class="eyebrow mt-m reveal">{{ creators_link.label }}</p><div class="chips reveal">{% for label, url in creator_guides %}<a class="chip" href="{{ url }}">{{ label }}</a>{% endfor %}</div>{% endif %}
     {% if chips or promo_link and not landing %}<div class="chips mt-m reveal">{% if promo_link and not landing %}<a class="chip" href="{{ promo_link.url }}">{{ promo_link.label }}</a>{% endif %}{% for label, url in chips %}<a class="chip" href="{{ url }}">{{ label }}</a>{% endfor %}</div>{% endif %}
   </div>
 </section>

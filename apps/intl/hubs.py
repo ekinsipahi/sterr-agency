@@ -21,7 +21,7 @@ HUBS = {
                     "Planning a budget? Read the guides on digital marketing agency pricing and social media agency pricing.",
                     "Holding a quote? Check it clause by clause against the social media agency contract guide.",
                 )),
-                ("p", "You'll find the difference between the ad budget and the agency fee, the numbers a monthly report should show you, and the promises that are a warning sign. We update the guides when prices and platform rules change."),
+                ("p", "You'll find the difference between the ad budget and the agency fee, the numbers a monthly report should show you, and the questions to ask before you sign. We update the guides when prices and platform rules change."),
             ),
             "faqs": (
                 ("What should I ask an agency before signing?", "Who will work on your account, which numbers you will see in the monthly report, whether the ad budget is included in the fee, and how the contract ends. An agency that can't answer these clearly won't get clearer after you start."),
@@ -103,6 +103,8 @@ HUBS = {
                 ("p", "You don't have to be everywhere. A business that uses one platform well gets more out of it than one that half-uses four."),
                 ("h2", "Instagram marketing agency or social media agency?"),
                 ("p", "The names describe parts of the same job. An Instagram marketing agency looks after content and community on Instagram, an Instagram advertising agency buys the ads there. Our team does both, and adds the other platforms when your customers are on them too."),
+                ("h2", "Looking for an SMM agency or an SMM company?"),
+                ("p", "SMM is short for social media marketing, so an SMM agency, an SMM company, an SMM marketing agency and a social media agency all do the same job. We plan the month, film and edit, publish, answer the messages and run the ads, for one monthly price from {price}. What we don't sell is numbers without people: our report starts with messages, bookings and orders."),
                 ("h2", "What we need from you"),
                 ("ul", (
                     "An hour at the start, so you can explain your business the way you explain it to a customer.",
@@ -136,7 +138,7 @@ HUBS = {
                     "If we part ways, the account, the content and the ad data stay with you.",
                 )),
                 ("h2", "One team instead of four suppliers"),
-                ("p", "On Instagram this work is often split up: an Instagram branding agency for the look and the voice, an Instagram creative agency for photos and designs, an Instagram Reels agency for the videos, an Instagram digital agency for ads and reports. With one team you explain your business once. If you are the face of it, as a doctor, a coach or a founder, we work as your Instagram personal branding agency: you talk, and we turn that into a month of content."),
+                ("p", "On Instagram this work is often split between suppliers: a branding agency for the look and the voice, a creative agency for photos and designs, a Reels agency for the videos and somebody else for ads and reports. With one team you explain your business once. If you are the face of it, as a doctor, a coach or a founder, we also do the job of an Instagram personal branding agency: you talk, and we turn that into a month of content."),
                 ("h2", "An agency or somebody in the office?"),
                 ("p", "Somebody who works next to you sees things we can't: a customer's reaction, the new delivery, the joke at lunch. But the same person can't be expected to film, edit, write, advertise and read the numbers too. The set-up that works best is a shared one. Your employee films the everyday moments with a phone; we plan, edit, publish and advertise."),
                 ("h2", "Accounts in more than one language"),
@@ -190,7 +192,7 @@ HUBS = {
         },
         "guide:dijital-pazarlama-ajansi-fiyatlari": {
             "blocks": (
-                ("h2", "How do agencies charge? The four usual fee structures"),
+                ("h2", "How do agencies charge? Fee structures compared"),
                 ("ul", (
                     "Monthly fee, also called a retainer: one price for the agreed work, every month. Easy to plan, as long as the work is written down.",
                     "Project fee: a fixed price for one job, such as a website or a launch. Good for work with an end, weak for ads that need attention every week.",

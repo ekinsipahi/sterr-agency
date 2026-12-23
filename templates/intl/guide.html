@@ -6,6 +6,7 @@
 {% block content %}
 <section class="page-hero">
   <div class="container">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">{{ ui.eyebrow_guides }} · {{ p.minutes }} {{ ui.minutes }}</p>
     <h1 class="h1 reveal" style="max-width:1000px">{{ p.h1 }}</h1>
     {% include "partials/byline.html" %}

@@ -77,3 +77,6 @@ services:
         sync: false
       - key: GOOGLE_SITE_VERIFICATION
         sync: false
+      # Optional: the same value as CRAWL_KEY on the Netlify sites of ipsterr and proxysterr (Googlebot report)
+      - key: CRAWL_KEY
+        sync: false

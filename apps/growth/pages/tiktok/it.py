@@ -248,7 +248,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Il miglior sito per comprare follower TikTok ti porta persone"),
-            ("p", "La maggior parte dei siti che vendono follower TikTok vende bot: migliaia in un'ora per pochi dollari. Se vuoi comprare follower TikTok online senza danneggiare il tuo account, conta una cosa sola: chi c'è dietro ogni follow. La nostra piattaforma per comprare follower TikTok porta persone reali dalla zona che scegli, e nient'altro."),
+            ("p", "La maggior parte dei siti che vendono follower TikTok vende bot: migliaia in un'ora per pochi dollari. Se vuoi comprare follower TikTok online senza danneggiare il tuo account, conta una cosa sola: chi c'è dietro ogni follow. La nostra piattaforma per comprare follower TikTok porta persone reali, e nient'altro."),
             ("h2", "Cosa porta un mese di Starter Creator"),
             ("ul", [
                 "Di solito 1.000–4.000 nuovi follower.",
@@ -259,7 +259,7 @@ DATA = {
             ("p", "Rising Influencer porta di solito circa il doppio, Pro Influencer circa il quadruplo. Sono stime basate su ciò che le persone reali fanno davvero. Ogni follower è una persona che ha scelto di seguirti, quindi alcuni mesi portano di più e altri di meno. TikTok osserva come si comporta il tuo pubblico: una crescita reale e costante è ciò che tiene i tuoi video nei Per te."),
             ("h2", "Come comprare follower su TikTok con Sterr"),
             ("ul", [
-                "Inserisci il tuo nome utente e la zona da raggiungere, per paese o per città: follower italiani, tedeschi, americani o di qualsiasi altro posto. Tieni il profilo pubblico.",
+                "Inserisci il tuo nome utente e la zona che ti interessa di più, per paese o per città: follower italiani, tedeschi o americani, per esempio. Proviamo prima lì. Tieni il profilo pubblico.",
                 "Scegli un pacchetto e paga ogni mese con carta, Apple Pay o Google Pay.",
                 "Segui follower, like e commenti dal tuo account.",
                 "Disdici quando vuoi dal tuo account.",
@@ -272,33 +272,33 @@ DATA = {
             ("I follower sono reali?", "Sì, ognuno è una persona reale. Per questo la crescita si distribuisce lungo il mese invece di arrivare in un minuto."),
             ("Quanti follower ricevo?", "Di solito 1.000–4.000 al mese con Starter Creator, 2.000–8.000 con Rising Influencer e 4.000–16.000 con Pro Influencer, con 2–3 like per ogni nuovo follower e circa un commento ogni 10. Le persone reali decidono da sole, quindi ogni mese è un po' diverso."),
             ("Vi serve la mia password?", "Mai. Ci basta il tuo nome utente. Tieni il profilo pubblico finché il pacchetto è attivo."),
-            ("Posso scegliere da dove arrivano i follower?", "Sì. Indica una città, una regione o un paese e la crescita si concentra lì."),
+            ("Posso scegliere da dove arrivano i follower?", "Puoi indicare la città, la regione o il paese che ti interessa di più e proviamo prima lì. Non possiamo promettere che arrivino tutti da un unico posto. Nel modulo d'ordine vedi quali lingue parlano in questo momento le persone della nostra rete."),
             ("Come si riconosce un buon sito per comprare follower?", "Da tre cose: non chiede mai la password, la sua crescita richiede giorni e settimane e ti dice chi sono i follower. Se un sito promette migliaia di follower in pochi minuti, sono bot."),
         ],
     },
     "real": {
         "title": "Comprare follower TikTok reali: persone attive che interagiscono",
-        "description": "Compra follower TikTok reali e attivi: persone autentiche della zona che scegli, che guardano, mettono like e commentano da sole. Niente bot, da $79.99 al mese.",
+        "description": "Compra follower TikTok reali e attivi, che guardano, mettono like e commentano da soli. Indica la tua città e proviamo prima lì. Niente bot, da $79.99 al mese.",
         "h1": ("Follower TikTok reali e attivi. ", "Persone autentiche."),
-        "lede": "Se vuoi comprare follower TikTok reali, la domanda è semplice: c'è una persona dietro ogni follow? Da noi c'è sempre. Follower TikTok attivi e reali, mirati sulla tua zona, ogni giorno.",
+        "lede": "Se vuoi comprare follower TikTok reali, la domanda è semplice: c'è una persona dietro ogni follow? Da noi c'è sempre. Follower TikTok attivi e reali, ogni giorno.",
         "body": [
             ("h2", "Cosa significa reale, qui"),
             ("p", "I follower TikTok reali e attivi sono persone autentiche, con il proprio account, i propri video e la propria vita. Non sembrano soltanto reali: lo sono. Guardano, mettono like, alcuni commentano, alcuni diventano clienti, tutto per scelta loro. È questo che li rende follower TikTok di qualità."),
             ("h2", "Follower TikTok attivi che interagiscono"),
-            ("p", "Le interazioni non si falsificano: si guadagnano dalle persone. Visto che i nostri follower sono autentici e mirati sulla zona che scegli, sono follower TikTok attivi e realistici che interagiscono con i tuoi video: di solito 2–3 like per ogni nuovo follower e circa un commento ogni 10."),
+            ("p", "Le interazioni non si falsificano: si guadagnano dalle persone. Visto che i nostri follower sono persone autentiche che scelgono da sole di seguirti, sono follower TikTok attivi e realistici che interagiscono con i tuoi video: di solito 2–3 like per ogni nuovo follower e circa un commento ogni 10."),
             ("h2", "Organici, autentici, mirati"),
             ("ul", [
                 "Organici: persone che scelgono di seguirti e interagiscono con ciò che pubblichi.",
                 "Autentici: profili reali, niente bot, niente account falsi.",
-                "Mirati: dalla città, dalla regione o dal paese che scegli, per esempio follower italiani se il tuo pubblico è in Italia.",
+                "Mirati: indica la città, la regione o il paese che ti interessa di più e proviamo prima lì, per esempio in Italia se cerchi follower italiani.",
                 "Graduali: ogni giorno, mai all'istante.",
             ]),
             ("callout", "Compra follower TikTok reali: pacchetti agenzia con follower, like e commenti, da $79.99 al mese."),
         ],
         "faqs": [
             ("I follower reali mi porteranno anche like e visualizzazioni?", "Sì, di loro iniziativa: di solito 2–3 like per ogni nuovo follower, e guardano i tuoi video. Non vendiamo like o visualizzazioni a parte, perché quelli comprati sono un segnale falso; persone reali che guardano e mettono like sono il segnale vero."),
-            ("Cosa li rende follower TikTok di qualità?", "Sono persone reali della zona che scegli, che hanno trovato il tuo profilo e hanno scelto di seguirti. La qualità è chi è il follower, non quanto in fretta arriva."),
-            ("Posso puntare su una città precisa?", "Sì. Indica la città, la regione o il paese e la crescita si concentra lì."),
+            ("Cosa li rende follower TikTok di qualità?", "Sono persone reali che hanno trovato il tuo profilo e hanno scelto di seguirti. La qualità è chi è il follower, non quanto in fretta arriva."),
+            ("Posso puntare su una città precisa?", "Puoi indicare la città, la regione o il paese che ti interessa di più e proviamo prima lì. Non possiamo promettere che arrivino tutti da un unico posto."),
         ],
     },
     "pricing": {
@@ -448,9 +448,9 @@ DATA = {
     },
     "agency": {
         "title": "Agenzia di crescita TikTok: follower reali, non bot",
-        "description": "Un'agenzia di crescita TikTok per brand e creator: follower reali, like e commenti dalla tua zona, nessuna password. Da $79.99 al mese.",
+        "description": "Un'agenzia di crescita TikTok per brand e creator: follower, like e commenti da persone reali, nessuna password. Da $79.99 al mese.",
         "h1": ("Un'agenzia di crescita TikTok ", "che porta persone reali."),
-        "lede": "Cerchi un'agenzia TikTok per far crescere il tuo account? Noi siamo la parte della crescita: tu continui a fare video, noi portiamo attivamente persone reali dai luoghi che scegli, ogni giorno.",
+        "lede": "Cerchi un'agenzia TikTok per far crescere il tuo account? Noi siamo la parte della crescita: tu continui a fare video, noi portiamo attivamente persone reali sul tuo profilo, ogni giorno.",
         "body": [
             ("h2", "Cosa facciamo, e cosa no"),
             ("p", "Siamo un'agenzia di crescita TikTok, non un'agenzia di contenuti: non giriamo i tuoi video, non scriviamo i tuoi hook e non prendiamo mai il controllo del tuo account. Come agenzia follower TikTok facciamo una cosa sola, e la facciamo bene: portare persone reali e mirate ai video che già fai."),
@@ -544,7 +544,7 @@ DATA = {
                 "Contro: i pacchetti economici spesso spariscono in poche settimane.",
             ]),
             ("h2", "Conviene?"),
-            ("p", "Con i bot no. Con persone reali della tua zona: se i tuoi follower possono diventare clienti, di solito basta un nuovo cliente per ripagare il mese."),
+            ("p", "Con i bot no. Con persone reali: se i tuoi follower possono diventare clienti, di solito basta un nuovo cliente per ripagare il mese."),
             ("h2", "Come comprare da iPhone o Android"),
             ("p", "Non serve nessuna app. Apri il nostro sito dal browser del telefono, su iPhone o Android, inserisci il tuo nome utente e paga con Apple Pay, Google Pay o carta."),
             ("h2", "Quanti follower si possono avere?"),
@@ -632,7 +632,7 @@ DATA = {
             ("h2", "Like ai video e like ai post, uno dopo l'altro"),
             ("p", "I like arrivano dove guardano le persone reali: like ai video più recenti, like ai post uno dopo l'altro e attenzione per i tuoi video fissati quando chi visita esplora il tuo profilo."),
             ("h2", "Target per paese"),
-            ("p", "Indicaci il paese o la città: follower americani, britannici, indiani, pakistani, nigeriani o di qualsiasi altro posto. Dall'India puoi pagare in rupie con la tua carta; l'addebito è in dollari USA e la tua banca fa il cambio. Funzionano carta, Apple Pay e Google Pay."),
+            ("p", "Indicaci il paese o la città che ti interessa di più: follower americani, britannici, indiani, pakistani, nigeriani o di qualsiasi altro posto. Proviamo prima lì. Dall'India puoi pagare in rupie con la tua carta; l'addebito è in dollari USA e la tua banca fa il cambio. Funzionano carta, Apple Pay e Google Pay."),
             ("h2", "Perché non comprare like TikTok economici?"),
             ("p", "I like più economici, come un pacchetto da $1, vengono dai bot. Se compri like TikTok a poco prezzo paghi dopo in copertura, perché TikTok vede like da account che non interagiscono mai più. Teniamo un prezzo basso per persone reali, mai un prezzo basso per i bot."),
             ("callout", "Ricevi like TikTok reali con ogni pacchetto: da $79.99 al mese."),
@@ -694,7 +694,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "Comprare like per i video TikTok: persone reali che guardano",
-        "description": "Ottieni like sui video TikTok da persone reali che li guardano davvero. Like ai video dentro i nostri pacchetti influencer, dal paese che scegli.",
+        "description": "Ottieni like sui video TikTok da persone reali che li guardano davvero. Like ai video dentro i nostri pacchetti influencer, senza bot e senza password.",
         "h1": ("Like sui tuoi video. ", "Da persone che li hanno guardati."),
         "lede": "I video vivono o muoiono nelle prime ore. Comprare like per i video TikTok alla maniera di un'agenzia significa persone reali che scoprono il tuo profilo, guardano i tuoi video e mettono like.",
         "body": [
@@ -703,7 +703,7 @@ DATA = {
             ("h2", "Perché i like dei bot sui video si ritorcono contro"),
             ("p", "TikTok misura per quanto tempo le persone guardano un video. Like senza tempo di visione alle spalle sono un'incongruenza che l'algoritmo nota, e il video smette di essere mostrato. Le persone reali guardano e mettono like sui tuoi video, quindi i segnali coincidono."),
             ("h2", "Like ai video dall'India e da altrove"),
-            ("p", "Vuoi like ai video dall'India, dagli Stati Uniti o da qualsiasi altro posto? Indica il paese o la città e la crescita si concentra lì."),
+            ("p", "Vuoi like ai video dall'India, dagli Stati Uniti o da qualsiasi altro posto? Indica il paese o la città e proviamo prima lì."),
             ("callout", "Ricevi like sui video TikTok con un pacchetto: da $79.99 al mese."),
         ],
         "faqs": [
@@ -727,7 +727,7 @@ DATA = {
             ("h2", "Visualizzazioni TikTok economiche?"),
             ("p", "Se vuoi comprare visualizzazioni TikTok economiche, dai siti più economici a un prezzo basso, ottieni visualizzazioni senza persone. Non guardano, non ti seguono e non comprano. I nostri pacchetti costano un po' di più e portano le persone stesse."),
             ("h2", "Dall'India, dal Pakistan o da qualsiasi posto"),
-            ("p", "Scegli il paese o la città da cui devono arrivare i tuoi spettatori: India, Pakistan, Regno Unito, Stati Uniti o qualsiasi altro posto. Paga con carta, Apple Pay o Google Pay."),
+            ("p", "Indica il paese o la città che ti interessa di più: India, Pakistan, Regno Unito, Stati Uniti o qualsiasi altro posto. Proviamo prima lì. Paga con carta, Apple Pay o Google Pay."),
             ("callout", "Vuoi avere più visualizzazioni su TikTok nel modo giusto? Inizia con qualsiasi pacchetto."),
         ],
         "faqs": [
@@ -738,7 +738,7 @@ DATA = {
     },
     "views_reels": {
         "title": "Comprare visualizzazioni video TikTok: spettatori reali",
-        "description": "Compra visualizzazioni video TikTok da persone reali che guardano, mettono like e ti seguono. Nei pacchetti influencer, dall'India agli USA. Da $79.99.",
+        "description": "Compra visualizzazioni video TikTok da persone reali che guardano, mettono like e ti seguono. Nei pacchetti influencer, senza password. Da $79.99.",
         "h1": ("Visualizzazioni dei video da spettatori reali. ", "Con un vero tempo di visione."),
         "lede": "Per i creator, le visualizzazioni dei video sono il numero che conta di più. Portiamo persone reali che guardano i tuoi video fino alla fine, mettono like e ti seguono, mai contatori vuoti.",
         "body": [
@@ -753,13 +753,13 @@ DATA = {
             ("h2", "Visualizzazioni video TikTok economiche? Leggi prima questo"),
             ("p", "Le offerte per comprare visualizzazioni TikTok per i video a pochi centesimi sono bot. Anche le più economiche in India o altrove ti costano l'unica cosa che conta: che il video venga mostrato a persone reali."),
             ("h2", "Visualizzazioni sui video TikTok in India"),
-            ("p", "Vuoi comprare visualizzazioni video TikTok in India, o visualizzazioni sui video TikTok in India e nelle sue grandi città, da spettatori indiani reali? Indica il paese o la città e la crescita si concentra lì."),
+            ("p", "Vuoi comprare visualizzazioni video TikTok in India, o visualizzazioni sui video TikTok in India e nelle sue grandi città? Indica il paese o la città e proviamo prima lì. Non possiamo promettere che gli spettatori siano tutti indiani."),
             ("callout", "Fai crescere i tuoi video con spettatori reali: scegli un pacchetto."),
         ],
         "faqs": [
             ("Quante visualizzazioni sui video riceverò?", "Dipende dai tuoi video e dal tuo pacchetto. Ogni spettatore è una persona reale, quindi con ogni visualizzazione arriva anche il tempo di visione."),
             ("Arrivano anche i like?", "Sì: le stesse persone mettono like, commentano e ti seguono."),
-            ("Posso puntare su spettatori indiani?", "Sì, o su qualsiasi altro paese o città."),
+            ("Posso puntare su spettatori indiani?", "Puoi indicare il paese e proviamo prima lì. Non è una promessa."),
         ],
     },
     "views_story": {
@@ -805,7 +805,7 @@ DATA = {
             ("h2", "Like ai commenti"),
             ("p", "I like ai commenti arrivano allo stesso modo: persone reali che reagiscono alla conversazione sotto il tuo post."),
             ("h2", "Da India, Pakistan, Nigeria e altri paesi"),
-            ("p", "Indica il paese o la città: India, Pakistan, Nigeria o qualsiasi altro posto. Dall'India puoi pagare in rupie con la tua carta; l'addebito è in dollari USA."),
+            ("p", "Indica il paese o la città che ti interessa di più: India, Pakistan, Nigeria o qualsiasi altro posto. Proviamo prima lì. Dall'India puoi pagare in rupie con la tua carta; l'addebito è in dollari USA."),
             ("callout", "Ricevi commenti reali con ogni pacchetto: da $79.99 al mese."),
         ],
         "faqs": [

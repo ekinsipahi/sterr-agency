@@ -64,7 +64,7 @@ DATA = {
                 ("h2", "Kurumsal web tasarım ajansı mı, şablon mu?"),
                 ("p", "Şablon size bir sayfa verir. Pazarlamanızı da yöneten bir kurumsal web tasarım ajansı ise müşteri getirir: hangi sayfanın talep getirdiğini görür, getirmeyenleri ay ay değiştiririz. Tasarımcı, metin yazarı, reklamcı ve yazılımcıyı ayrı ayrı bulmanız gerekmez; sonuçtan sorumlu tek bir ekiple çalışırsınız."),
                 ("h2", "Web tasarım ajansı fiyatları ve paketler"),
-                ("p", "Üç aylık paketimiz var ve hepsi sitenizin ve CRM'inizin kurulumuyla başlar. Reklam bütçesi ayrıdır ve doğrudan platformlara ödenir; ajans bedeline gizli pay eklenmez."),
+                ("p", "Aylık ödenen üç paketimiz var; hepsi sitenizin ve CRM'inizin kurulumuyla başlar. Reklam bütçesi ayrıdır ve doğrudan platformlara ödenir; ajans bedeline gizli pay eklenmez."),
             ),
             "faqs": (
                 ("Web sitesi yaptırmak ne kadar tutar?", "Paketlerimiz aylık {price}'den başlar; site, CRM kurulumu ve müşteri getiren aylık çalışma dahildir. Reklam bütçesi ayrıdır."),

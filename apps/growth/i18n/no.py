@@ -64,7 +64,7 @@ UI = {
     "submit": "Start abonnementet",
     "secure_note": "Sikker betaling via Stripe: kort, Apple Pay og Google Pay. Faktureres månedlig, si opp når du vil.",
     "submit_request": "Send forespørselen min",
-    "request_note": "Ingen betaling nå. Vi sender deg en e-post innen 24 timer, så du kan komme i gang.",
+    "request_note": "Ingen betaling nå. Vi sender deg en e-post, så du kan komme i gang.",
     "policy": "Faktureres månedlig, si opp når du vil på kontoen din. En oppsigelse stopper neste betaling; måneden du allerede har betalt for, løper ut og refunderes ikke.",
     "public_warning": "Kontoen din må være offentlig, ikke privat. Vi kan ikke få en privat konto til å vokse: hold den offentlig så lenge pakken løper.",
     "country_notice": "Akkurat nå snakker de fleste følgerne språkene nedenfor, uansett hvilket sted du skriver inn.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Betalingen er mottatt. Veksten din er i gang.",
     "success_text": "Pakken {package} for @{handle} er aktiv. Ekte mennesker begynner å oppdage profilen din nå, og du ser følgerne, likes og kommentarer på kontoen din. En kvittering er på vei til innboksen din.",
     "pending_title": "Takk, vi har mottatt forespørselen din.",
-    "pending_text": "Forespørselen din om pakken {package} for @{handle} er mottatt. Vi sender deg en e-post innen 24 timer, så du kan komme i gang. Du kan følge den på kontoen din.",
+    "pending_text": "Forespørselen din om pakken {package} for @{handle} er mottatt. Vi sender deg en e-post, så du kan komme i gang. Du kan følge den på kontoen din.",
     "to_account": "Gå til kontoen min",
     # Account
     "acc_title": "Kontoen din",

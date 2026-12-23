@@ -64,7 +64,7 @@ UI = {
     "submit": "Pornește abonamentul",
     "secure_note": "Plată securizată prin Stripe: card, Apple Pay și Google Pay. Facturare lunară, anulezi oricând.",
     "submit_request": "Trimite cererea",
-    "request_note": "Fără plată acum. Îți scriem în 24 de ore ca să pornim.",
+    "request_note": "Fără plată acum. Îți scriem ca să pornim.",
     "policy": "Facturare lunară, anulezi oricând din contul tău. Anularea oprește plata următoare; luna deja plătită continuă până la final și nu se rambursează.",
     "public_warning": "Contul tău trebuie să fie public, nu privat. Nu putem crește un cont privat: păstrează-l public cât timp pachetul este activ.",
     "country_notice": "În acest moment, cei mai mulți urmăritori vorbesc limbile de mai jos, indiferent de locația pe care o scrii.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Plata a fost primită. Creșterea a început.",
     "success_text": "Pachetul {package} pentru @{handle} este activ. Oameni reali încep acum să îți descopere profilul; urmăritorii, like-urile și comentariile le vezi în contul tău. Chitanța este pe drum spre e-mailul tău.",
     "pending_title": "Mulțumim, am primit cererea.",
-    "pending_text": "Cererea ta pentru pachetul {package} pentru @{handle} a ajuns la noi. Îți scriem în 24 de ore ca să pornim. O poți urmări în contul tău.",
+    "pending_text": "Cererea ta pentru pachetul {package} pentru @{handle} a ajuns la noi. Îți scriem ca să pornim. O poți urmări în contul tău.",
     "to_account": "Mergi la contul meu",
     # Account
     "acc_title": "Contul tău",

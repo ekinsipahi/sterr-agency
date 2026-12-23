@@ -250,7 +250,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Le meilleur site pour acheter des abonnés TikTok envoie des personnes"),
-            ("p", "La plupart des sites qui vendent des abonnés TikTok vendent des bots : des milliers en une heure pour quelques dollars. Si vous voulez acheter des abonnés TikTok en ligne sans abîmer votre compte, une seule chose compte : qui se cache derrière chaque nouvel abonné. Notre plateforme pour acheter des abonnés TikTok envoie de vraies personnes depuis la zone de votre choix, et rien d'autre."),
+            ("p", "La plupart des sites qui vendent des abonnés TikTok vendent des bots : des milliers en une heure pour quelques dollars. Si vous voulez acheter des abonnés TikTok en ligne sans abîmer votre compte, une seule chose compte : qui se cache derrière chaque nouvel abonné. Notre plateforme pour acheter des abonnés TikTok envoie de vraies personnes, et rien d'autre."),
             ("h2", "Ce qu'apporte un mois de Starter Creator"),
             ("ul", [
                 "En général 1 000 à 4 000 nouveaux abonnés.",
@@ -261,7 +261,7 @@ DATA = {
             ("p", "Rising Influencer apporte en général environ le double, Pro Influencer environ quatre fois plus. Ce sont des estimations fondées sur ce que font réellement de vraies personnes. Chaque abonné a choisi de vous suivre : certains mois en apportent plus, d'autres moins. TikTok observe le comportement de votre audience ; une croissance réelle et régulière, c'est ce qui garde vos vidéos dans le fil Pour toi."),
             ("h2", "Comment acheter des followers TikTok avec Sterr"),
             ("ul", [
-                "Saisissez votre nom d'utilisateur et la zone ciblée, par pays ou par ville : abonnés italiens, allemands, américains ou d'ailleurs. Gardez votre compte public.",
+                "Saisissez votre nom d'utilisateur et la zone que vous préférez, par pays ou par ville : abonnés italiens, allemands ou américains, par exemple. C'est là que nous essayons d'abord. Gardez votre compte public.",
                 "Choisissez un pack et payez chaque mois par carte, Apple Pay ou Google Pay.",
                 "Suivez vos abonnés, likes et commentaires dans votre compte.",
                 "Résiliez à tout moment depuis votre compte.",
@@ -274,33 +274,33 @@ DATA = {
             ("Les abonnés sont-ils réels ?", "Oui, chacun est une vraie personne. C'est pour cela que la croissance s'étale sur le mois au lieu d'arriver en une minute."),
             ("Combien d'abonnés vais-je recevoir ?", "En général 1 000 à 4 000 par mois avec Starter Creator, 2 000 à 8 000 avec Rising Influencer et 4 000 à 16 000 avec Pro Influencer, avec 2 à 3 likes par nouvel abonné et environ un commentaire pour 10. De vraies personnes décident par elles-mêmes, donc chaque mois est un peu différent."),
             ("Avez-vous besoin de mon mot de passe ?", "Jamais. Votre nom d'utilisateur nous suffit. Gardez le compte public tant que le pack est actif."),
-            ("Puis-je choisir d'où viennent les abonnés ?", "Oui. Indiquez une ville, une région ou un pays, et la croissance s'y concentre."),
+            ("Puis-je choisir d'où viennent les abonnés ?", "Vous pouvez indiquer la ville, la région ou le pays qui compte le plus pour vous, et c'est là que nous essayons d'abord. Nous ne pouvons pas promettre que tous viendront du même endroit. Le formulaire de commande montre quelles langues parlent en ce moment les personnes de notre réseau."),
             ("À quoi reconnaît-on un bon site pour acheter des abonnés ?", "À trois choses : il ne demande jamais votre mot de passe, sa croissance se compte en jours et en semaines, et il vous dit qui sont les abonnés. Si un site promet des milliers d'abonnés en quelques minutes, ce sont des bots."),
         ],
     },
     "real": {
         "title": "Acheter de vrais abonnés TikTok : actifs et engagés",
-        "description": "Achetez de vrais abonnés TikTok actifs : des personnes authentiques de la zone choisie, qui regardent, aiment et commentent d'elles-mêmes. Sans bots, dès $79.99.",
+        "description": "Achetez de vrais abonnés TikTok actifs, qui regardent, aiment et commentent d'eux-mêmes. Indiquez votre ville, c'est là que nous essayons d'abord. Dès $79.99/mois.",
         "h1": ("De vrais abonnés TikTok actifs. ", "Des personnes authentiques."),
-        "lede": "Si vous voulez acheter de vrais abonnés TikTok, la question est simple : y a-t-il une personne derrière chaque abonné ? Chez nous, toujours. Des abonnés TikTok réels et actifs, ciblés selon votre zone, chaque jour.",
+        "lede": "Si vous voulez acheter de vrais abonnés TikTok, la question est simple : y a-t-il une personne derrière chaque abonné ? Chez nous, toujours. Des abonnés TikTok réels et actifs, chaque jour.",
         "body": [
             ("h2", "Ce que « réel » veut dire ici"),
             ("p", "De vrais abonnés TikTok actifs sont des personnes authentiques, avec leur propre compte, leurs vidéos et leur vie. Ils n'ont pas seulement l'air vrais : ils le sont. Ils regardent, ils aiment, certains commentent, d'autres deviennent clients, tout cela d'eux-mêmes. C'est ce qui en fait des abonnés TikTok de qualité."),
             ("h2", "Des abonnés TikTok actifs qui interagissent"),
-            ("p", "L'engagement ne s'achète pas, il se gagne auprès de vraies personnes. Parce que nos abonnés sont authentiques et ciblés selon la zone que vous choisissez, ce sont des abonnés TikTok actifs et réalistes qui interagissent avec vos vidéos : en général 2 à 3 likes par nouvel abonné et environ un commentaire pour 10."),
+            ("p", "L'engagement ne s'achète pas, il se gagne auprès de vraies personnes. Parce que nos abonnés sont des personnes authentiques qui choisissent elles-mêmes de vous suivre, ce sont des abonnés TikTok actifs et réalistes qui interagissent avec vos vidéos : en général 2 à 3 likes par nouvel abonné et environ un commentaire pour 10."),
             ("h2", "Organiques, authentiques, ciblés"),
             ("ul", [
                 "Organiques : des personnes qui choisissent de vous suivre et qui réagissent à ce que vous publiez.",
                 "Authentiques : de vrais profils, aucun bot, aucun faux compte.",
-                "Ciblés : depuis la ville, la région ou le pays de votre choix, par exemple des abonnés TikTok français si votre public est en France.",
+                "Ciblés : indiquez la ville, la région ou le pays qui compte le plus pour vous, et c'est là que nous essayons d'abord, par exemple en France si vous cherchez des abonnés TikTok français.",
                 "Progressifs : chaque jour, jamais instantanément.",
             ]),
             ("callout", "Achetez de vrais abonnés TikTok avec nos packs agence : abonnés, likes et commentaires, dès $79.99 par mois."),
         ],
         "faqs": [
             ("De vrais abonnés vont-ils aussi m'apporter des likes et des vues ?", "Oui, d'eux-mêmes : en général 2 à 3 likes par nouvel abonné, et ils regardent vos vidéos. Nous ne vendons ni likes ni vues à part, car ceux qu'on achète sont un faux signal ; de vraies personnes qui regardent et aiment, c'est le vrai."),
-            ("Qu'est-ce qui en fait des abonnés TikTok de qualité ?", "Ce sont de vraies personnes de la zone que vous choisissez, qui ont trouvé votre profil et choisi de vous suivre. La qualité, c'est qui est derrière l'abonnement, pas la vitesse d'arrivée."),
-            ("Puis-je cibler une ville précise ?", "Oui. Indiquez la ville, la région ou le pays, et la croissance s'y concentre."),
+            ("Qu'est-ce qui en fait des abonnés TikTok de qualité ?", "Ce sont de vraies personnes qui ont trouvé votre profil et choisi de vous suivre. La qualité, c'est qui est derrière l'abonnement, pas la vitesse d'arrivée."),
+            ("Puis-je cibler une ville précise ?", "Vous pouvez indiquer la ville, la région ou le pays qui compte le plus pour vous, et c'est là que nous essayons d'abord. Nous ne pouvons pas promettre que tous viendront du même endroit."),
         ],
     },
     "pricing": {
@@ -450,9 +450,9 @@ DATA = {
     },
     "agency": {
         "title": "Agence de croissance TikTok : de vrais abonnés, pas des bots",
-        "description": "Une agence de croissance TikTok pour marques et créateurs : de vrais abonnés, likes et commentaires de votre zone cible, sans mot de passe. Dès $79.99 par mois.",
+        "description": "Une agence de croissance TikTok pour marques et créateurs : abonnés, likes et commentaires de vraies personnes, sans mot de passe. Dès $79.99 par mois.",
         "h1": ("Une agence de croissance TikTok ", "qui envoie de vraies personnes."),
-        "lede": "Vous cherchez une agence TikTok pour faire grandir votre compte ? Nous sommes la partie croissance : vous continuez à faire des vidéos, nous amenons activement chaque jour de vraies personnes des zones que vous choisissez.",
+        "lede": "Vous cherchez une agence TikTok pour faire grandir votre compte ? Nous sommes la partie croissance : vous continuez à faire des vidéos, nous amenons activement chaque jour de vraies personnes sur votre profil.",
         "body": [
             ("h2", "Ce que nous faisons, et ce que nous ne faisons pas"),
             ("p", "Nous sommes une agence de croissance TikTok, pas une agence de contenu : nous ne tournons pas vos vidéos, n'écrivons pas vos accroches et ne prenons jamais la main sur votre compte. En tant qu'agence d'abonnés TikTok, nous faisons une seule chose, et nous la faisons bien : amener de vraies personnes ciblées vers les vidéos que vous faites déjà."),
@@ -546,7 +546,7 @@ DATA = {
                 "Inconvénient : les packs pas chers disparaissent souvent en quelques semaines.",
             ]),
             ("h2", "Est-ce que ça vaut le coup ?"),
-            ("p", "Des bots : non. De vraies personnes de votre zone cible : si vos abonnés peuvent devenir clients, un seul nouveau client couvre généralement le mois."),
+            ("p", "Des bots : non. De vraies personnes : si vos abonnés peuvent devenir clients, un seul nouveau client couvre généralement le mois."),
             ("h2", "Comment acheter sur iPhone ou Android"),
             ("p", "Aucune application nécessaire. Ouvrez notre site dans le navigateur de votre téléphone, sur iPhone ou Android, saisissez votre nom d'utilisateur et payez avec Apple Pay, Google Pay ou une carte."),
             ("h2", "Combien d'abonnés peut-on obtenir ?"),
@@ -634,7 +634,7 @@ DATA = {
             ("h2", "Likes sur les vidéos et likes sur les publications"),
             ("p", "Les likes arrivent là où regardent de vraies personnes : likes sur les vidéos les plus récentes, likes sur les publications l'une après l'autre, et de l'attention pour vos vidéos épinglées quand les visiteurs explorent votre profil."),
             ("h2", "Ciblage par pays"),
-            ("p", "Indiquez le pays ou la ville : publics américains, britanniques, indiens, pakistanais, nigérians ou d'ailleurs. Depuis l'Inde, vous pouvez payer en roupies avec votre carte ; vous êtes facturé en dollars américains et votre banque fait la conversion. Carte, Apple Pay et Google Pay fonctionnent."),
+            ("p", "Indiquez le pays ou la ville qui compte le plus pour vous : publics américains, britanniques, indiens, pakistanais, nigérians ou d'ailleurs. C'est là que nous essayons d'abord. Depuis l'Inde, vous pouvez payer en roupies avec votre carte ; vous êtes facturé en dollars américains et votre banque fait la conversion. Carte, Apple Pay et Google Pay fonctionnent."),
             ("h2", "Pourquoi ne pas acheter des likes TikTok pas cher ?"),
             ("p", "Les likes les moins chers, comme un pack à $1, viennent de bots. Le like le moins cher se paie plus tard en portée : des likes TikTok à petit prix viennent de comptes qui n'interagissent plus jamais, et TikTok le voit. Nous gardons un prix bas pour de vraies personnes, jamais un prix bas pour des bots."),
             ("callout", "Recevez de vrais likes TikTok avec chaque pack : dès $79.99 par mois."),
@@ -696,7 +696,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "Acheter des likes TikTok pour vos vidéos : de vrais spectateurs",
-        "description": "Avoir des likes TikTok sur vos vidéos de vraies personnes qui les regardent vraiment. Des likes de vidéos dans nos packs influenceur, du pays de votre choix.",
+        "description": "Avoir des likes TikTok sur vos vidéos de vraies personnes qui les regardent vraiment. Des likes de vidéos dans nos packs influenceur, sans mot de passe.",
         "h1": ("Des likes sur vos vidéos. ", "De personnes qui les ont regardées."),
         "lede": "Une vidéo se joue dans ses premières heures. Acheter des likes TikTok pour vos vidéos à la façon d'une agence : de vraies personnes découvrent votre profil, regardent vos vidéos et les aiment.",
         "body": [
@@ -705,7 +705,7 @@ DATA = {
             ("h2", "Pourquoi les likes de bots sur les vidéos se retournent contre vous"),
             ("p", "TikTok mesure combien de temps les gens regardent une vidéo. Des likes sur vos vidéos sans temps de visionnage derrière, c'est une incohérence que l'algorithme remarque, et la vidéo cesse d'être montrée. De vraies personnes regardent et aiment : les signaux concordent."),
             ("h2", "Des likes de vidéos depuis l'Inde et ailleurs"),
-            ("p", "Vous voulez des likes de vidéos depuis l'Inde, les États-Unis ou ailleurs ? Indiquez le pays ou la ville, et la croissance s'y concentre."),
+            ("p", "Vous voulez des likes de vidéos depuis l'Inde, les États-Unis ou ailleurs ? Indiquez le pays ou la ville, et c'est là que nous essayons d'abord."),
             ("callout", "Des likes TikTok sur vos vidéos avec un pack : dès $79.99 par mois."),
         ],
         "faqs": [
@@ -729,7 +729,7 @@ DATA = {
             ("h2", "Des vues TikTok pas cher ?"),
             ("p", "Acheter des vues TikTok pas cher, sur le site le moins cher, à prix bas, c'est obtenir des vues sans personnes. Elles ne regardent pas, ne suivent pas, n'achètent pas. Nos packs coûtent un peu plus et amènent les personnes elles-mêmes."),
             ("h2", "Depuis l'Inde, le Pakistan ou ailleurs"),
-            ("p", "Choisissez le pays ou la ville d'où doivent venir vos spectateurs : Inde, Pakistan, Royaume-Uni, États-Unis ou ailleurs. Payez par carte, Apple Pay ou Google Pay."),
+            ("p", "Indiquez le pays ou la ville qui compte le plus pour vous : Inde, Pakistan, Royaume-Uni, États-Unis ou ailleurs. C'est là que nous essayons d'abord. Payez par carte, Apple Pay ou Google Pay."),
             ("callout", "Avoir plus de vues sur TikTok, la vraie façon : commencez avec n'importe quel pack."),
         ],
         "faqs": [
@@ -740,7 +740,7 @@ DATA = {
     },
     "views_reels": {
         "title": "Acheter des vues vidéo TikTok : de vrais spectateurs engagés",
-        "description": "Achetez des vues vidéo TikTok de vraies personnes qui regardent, aiment et suivent. Des vues vidéo dans nos packs influenceur, de l'Inde aux États-Unis. Dès $79.99.",
+        "description": "Achetez des vues vidéo TikTok de vraies personnes qui regardent, aiment et suivent. Des vues vidéo dans nos packs influenceur, sans mot de passe. Dès $79.99.",
         "h1": ("Des vues vidéo de vrais spectateurs. ", "Avec un vrai temps de visionnage."),
         "lede": "Pour les créateurs, les vues vidéo sont le chiffre qui compte le plus. Nous amenons de vraies personnes qui regardent vos vidéos jusqu'au bout, les aiment et vous suivent, jamais des compteurs vides.",
         "body": [
@@ -755,13 +755,13 @@ DATA = {
             ("h2", "Des vues vidéo TikTok pas cher ? Lisez ceci d'abord"),
             ("p", "Les offres pour acheter des vues TikTok pour vos vidéos à quelques centimes, ce sont des bots. Même le moins cher en Inde ou ailleurs vous coûte la seule chose qui compte : que la vidéo soit montrée à de vraies personnes."),
             ("h2", "Des vues vidéo TikTok depuis l'Inde"),
-            ("p", "Acheter des vues sur les vidéos TikTok en Inde, ou des vues vidéo TikTok en Inde dans les plus grandes villes du pays, de vrais spectateurs indiens : indiquez le pays ou la ville, et la croissance s'y concentre."),
+            ("p", "Vous voulez acheter des vues sur les vidéos TikTok en Inde, ou des vues vidéo TikTok en Inde dans les plus grandes villes du pays ? Indiquez le pays ou la ville, et c'est là que nous essayons d'abord. Nous ne pouvons pas promettre que tous les spectateurs seront indiens."),
             ("callout", "Faites grandir vos vidéos avec de vrais spectateurs : choisissez un pack."),
         ],
         "faqs": [
             ("Combien de vues vidéo vais-je recevoir ?", "Cela dépend de vos vidéos et de votre pack. Chaque spectateur est une vraie personne, donc le temps de visionnage accompagne chaque vue."),
             ("Les likes viennent-ils aussi ?", "Oui : les mêmes personnes aiment, commentent et vous suivent."),
-            ("Puis-je cibler des spectateurs indiens ?", "Oui, ou n'importe quel autre pays ou ville."),
+            ("Puis-je cibler des spectateurs indiens ?", "Vous pouvez indiquer le pays, et c'est là que nous essayons d'abord. Ce n'est pas une promesse."),
         ],
     },
     "views_story": {
@@ -807,7 +807,7 @@ DATA = {
             ("h2", "Likes sur les commentaires"),
             ("p", "Les likes sur les commentaires arrivent de la même façon : de vraies personnes qui réagissent à la conversation sous votre publication."),
             ("h2", "Depuis l'Inde, le Pakistan, le Nigeria et ailleurs"),
-            ("p", "Indiquez le pays ou la ville : Inde, Pakistan, Nigeria ou ailleurs. Depuis l'Inde, vous pouvez payer en roupies avec votre carte ; vous êtes facturé en dollars américains."),
+            ("p", "Indiquez le pays ou la ville qui compte le plus pour vous : Inde, Pakistan, Nigeria ou ailleurs. C'est là que nous essayons d'abord. Depuis l'Inde, vous pouvez payer en roupies avec votre carte ; vous êtes facturé en dollars américains."),
             ("callout", "De vrais commentaires avec chaque pack : dès $79.99 par mois."),
         ],
         "faqs": [

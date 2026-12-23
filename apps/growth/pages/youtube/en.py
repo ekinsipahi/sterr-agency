@@ -85,7 +85,7 @@ DATA = {
         "lede": "Agency packages for your channel: real people discover it every day, subscribe, watch your videos, like them and comment, all on their own. Typically 1,000–4,000 new subscribers a month. No bots, no password, cancel any time.",
         "steps": [
             ("Choose your package", "Starter Creator, Rising Influencer or Pro Influencer, from $79.99 a month. Subscribers, views, likes and comments come together, from the same real people."),
-            ("Tell us where", "Your channel's @handle and the city, region or country your audience should come from. Add a video if you want new viewers to start there. We never ask for your password."),
+            ("Tell us where", "Your channel's @handle and the country or city you want most; we try there first. Add a video if you like: new viewers watch it after they subscribe. We never ask for your password."),
             ("Real people find you", "Every day your channel is shown to real people. Those who like it subscribe, watch and comment. You see the numbers in your account."),
         ],
         "compare_rows": [
@@ -374,9 +374,9 @@ DATA = {
         ],
     },
     "packages": {
-        "title": "Buy YouTube Subscribers, Views & Likes: Influencer Packages",
+        "title": "YouTube Packages: Buy Subscribers, Views & Likes in One",
         "description": "Influencer packages for YouTube: real subscribers, views, likes and comments in one, spread over 30 days. Starter Creator, Rising Influencer, Pro Influencer.",
-        "h1": ("Influencer packages for YouTube. ", "Subscribers, views, likes and comments in one."),
+        "h1": ("YouTube packages. ", "Subscribers, views, likes and comments in one."),
         "lede": "We're an agency, so we sell growth as packages, not as loose numbers. Each package brings real people who subscribe to your channel, watch your videos, like them and comment, spread over 30 days.",
         "body": [
             ("h2", "Buy YouTube views and subscribers together"),
@@ -384,7 +384,7 @@ DATA = {
             ("h2", "Three packages, every 30 days"),
             ("ul", [
                 "Starter Creator, $79.99 a month: typically 1,000–4,000 new subscribers, 2,000–12,000 likes, 100–400 comments, plus views.",
-                "Rising Influencer, $149.99 a month: typically 2,000–8,000 new subscribers, 4,000–24,000 likes, 200–800 comments, plus views, and you choose which videos get the attention.",
+                "Rising Influencer, $149.99 a month: typically 2,000–8,000 new subscribers, 4,000–24,000 likes, 200–800 comments, plus views, with stronger promotion.",
                 "Pro Influencer, $279.99 a month: typically 4,000–16,000 new subscribers, 8,000–48,000 likes, 400–1,600 comments, plus views, priority placement and a direct WhatsApp line.",
             ]),
             ("p", "All three spread delivery over 30 days and renew monthly until you cancel. Views are the one number we don't quote in advance: real people watch what interests them, for as long as it holds them."),
@@ -402,7 +402,7 @@ DATA = {
             ("What's in each package?", "Real subscribers, views, likes and comments from the same people, spread over 30 days. The bigger the package, the more people discover your channel."),
             ("Can I buy YouTube views and likes on their own?", "No. We're an agency and we sell growth as packages, because views and likes that don't match your subscribers are a fake signal."),
             ("Are the numbers fixed?", "They're typical monthly ranges. Real people choose to subscribe and like, so every month is a little different."),
-            ("Can I pick the video that gets the views?", "Yes. You can name one video when you order, and new viewers are sent there after they subscribe. With Rising Influencer and Pro Influencer you choose which videos get the attention as you go."),
+            ("Can I pick the video that gets the views?", "Yes. You can name one video when you order, and new viewers are sent there after they subscribe. What they watch and like after that is their own choice, in every package."),
             ("Do you sell 100 or 500 subscribers, or 100k?", "We don't sell fixed numbers. Real people decide whether to subscribe, so a package shows a typical range. For bigger goals, keep it running month after month."),
         ],
     },
@@ -413,16 +413,16 @@ DATA = {
         "lede": "A like on YouTube only helps when the person who gave it also watched. We don't sell likes by the thousand; our packages bring real people who subscribe and like your videos: typically 2–3 likes for every new subscriber.",
         "body": [
             ("h2", "How to buy likes on YouTube with Sterr"),
-            ("p", "Choose an influencer package, enter your channel's @handle and where your audience should come from, and pay securely online. From then on, real people discover your channel every day. Those who enjoy a video like it, and many subscribe. You see the first likes within days, never seconds."),
+            ("p", "Choose an influencer package, enter your channel's @handle and the country you want most, and pay securely online. From then on, real people discover your channel every day. Those who enjoy a video like it, and many subscribe. You see the first likes within days, never seconds."),
             ("h2", "How many likes each package brings"),
             ("ul", [
                 "Starter Creator ($79.99 a month): typically 2,000–12,000 likes.",
-                "Rising Influencer ($149.99 a month): typically 4,000–24,000 likes, on the videos you choose.",
+                "Rising Influencer ($149.99 a month): typically 4,000–24,000 likes, with stronger promotion.",
                 "Pro Influencer ($279.99 a month): typically 8,000–48,000 likes, with priority placement.",
             ]),
             ("p", "Looking for 100 YouTube likes, or a pack of 1,000? We don't sell likes by the count: every package spreads real likes across your videos all month long."),
             ("h2", "Likes on a video, a music video, a Short"),
-            ("p", "New viewers like what they enjoy, usually your latest uploads and the video that brought them in. If you want likes for one YouTube video in particular, name it when you order: new viewers are sent there first. Musicians see the same on music videos and lyric videos, where likes come from listeners who played the track."),
+            ("p", "New viewers like what they enjoy, usually your latest uploads and the video that brought them in. If you want likes for one YouTube video in particular, name it when you order: new viewers are sent there after they subscribe. Musicians see the same on music videos and lyric videos, where likes come from listeners who played the track."),
             ("h2", "YouTube community post likes"),
             ("p", "Community posts are shown to your subscribers, so community likes grow the way your subscribers do. When real people subscribe, more of them see each post, and some like it or vote in your poll. We can't send likes to a single post on order, and anyone who sells YouTube post likes by the hundred is selling clicks from accounts that never saw it."),
             ("h2", "Why not buy YouTube likes cheap?"),
@@ -443,7 +443,7 @@ DATA = {
         "lede": "Buy views on YouTube that count: views from real people who discover your channel, watch your videos and often subscribe. Views come with every influencer package.",
         "body": [
             ("h2", "How to buy YouTube video views with Sterr"),
-            ("p", "Pick a package, enter your channel's @handle and target location, and pay online. If you want to buy views for a YouTube video in particular, name it when you order: new viewers subscribe first, then watch that video. Real people start arriving within days, and every view is someone who actually pressed play."),
+            ("p", "Pick a package, enter your channel's @handle and the country you want most, and pay online. If you want to buy views for a YouTube video in particular, name it when you order: new viewers subscribe first, then watch that video. Real people start arriving within days, and every view is someone who actually pressed play."),
             ("h2", "High retention YouTube views"),
             ("p", "Sellers list high retention views as a product. Retention is how much of a video a viewer watches, and the viewer decides that, not the seller. Bot views that pretend to watch are exactly what YouTube's systems look for. Views with retention come from people who stay because the video holds them, so we don't promise a retention figure or watch hours: we bring the people, and your video does the rest."),
             ("h2", "Non drop views"),
@@ -489,7 +489,7 @@ DATA = {
             ("ul", [
                 "Real people discover your channel, and Shorts are often the first thing they play.",
                 "They watch, like and often subscribe, so the next Short starts stronger.",
-                "Name one Short when you order and new viewers are sent to it first.",
+                "Name one Short when you order and new viewers are sent there after they subscribe.",
             ]),
             ("h2", "Buy YouTube Shorts views cheap? Read this first"),
             ("p", "Offers to buy YouTube views for Shorts at a few cents per thousand are bots, whether the site calls them Shorts views or YouTube reel views. A cheap count costs you the one thing that matters: the Short being shown to people who would have watched it."),
@@ -502,7 +502,7 @@ DATA = {
         "faqs": [
             ("How many Shorts views will I get?", "It depends on your Shorts and your package. We don't count views in advance: every viewer is a real person."),
             ("Do likes on Shorts come too?", "Yes: the same people like, comment and subscribe."),
-            ("Can I target viewers by country?", "Yes, or by city or region."),
+            ("Can I target viewers by country?", "You can name the country you want most, and we try there first. It isn't a promise that everyone comes from one place."),
             ("Do Shorts views count toward monetization?", "YouTube has its own rules for which Shorts views count, and it reviews every channel itself. We don't promise monetization."),
         ],
     },
@@ -517,7 +517,7 @@ DATA = {
             ("h2", "How many comments each package brings"),
             ("ul", [
                 "Starter Creator: typically 100–400 comments a month.",
-                "Rising Influencer: typically 200–800 comments a month, on the videos you choose.",
+                "Rising Influencer: typically 200–800 comments a month, with stronger promotion.",
                 "Pro Influencer: typically 400–1,600 comments a month.",
             ]),
             ("h2", "YouTube comment likes"),
@@ -534,7 +534,7 @@ DATA = {
         ],
         "faqs": [
             ("Do you write the comments?", "No. Real people write their own comments, which is why they sound real."),
-            ("Can I choose the videos?", "Yes, with Rising Influencer and Pro Influencer."),
+            ("Can I choose the videos?", "No. Viewers comment on what interests them, usually your newest videos and the one you named when you ordered."),
             ("Will every video get comments?", "No number is promised: real people choose what to comment on. Typically one in 10 new subscribers comments."),
             ("Can you send likes to one comment?", "No. Viewers decide which comments deserve a like, yours included."),
         ],

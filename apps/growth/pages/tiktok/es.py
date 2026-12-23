@@ -352,7 +352,7 @@ DATA = {
         ],
         "body": [
             ("h2", "La mejor página para comprar seguidores envía personas"),
-            ("p", "La mayoría de webs que venden seguidores de TikTok venden bots: miles en una hora por unos pocos dólares. Si quieres comprar seguidores TikTok online sin dañar tu cuenta, solo importa una cosa: quién hay detrás de cada follow. Nuestra plataforma para comprar seguidores envía personas reales de la zona que elijas, y nada más."),
+            ("p", "La mayoría de webs que venden seguidores de TikTok venden bots: miles en una hora por unos pocos dólares. Si quieres comprar seguidores TikTok online sin dañar tu cuenta, solo importa una cosa: quién hay detrás de cada follow. Nuestra plataforma para comprar seguidores envía personas reales, y nada más."),
             ("h2", "Lo que trae un mes de Starter Creator"),
             ("ul", [
                 "Normalmente 1.000–4.000 seguidores nuevos.",
@@ -363,7 +363,7 @@ DATA = {
             ("p", "Rising Influencer suele traer más o menos el doble, y Pro Influencer unas cuatro veces más. Son estimaciones basadas en lo que hacen de verdad las personas reales. Cada seguidor es alguien que decidió seguirte, así que unos meses traen más y otros menos. TikTok observa cómo se comporta tu público; un crecimiento real y constante es lo que mantiene tus vídeos en el feed Para ti."),
             ("h2", "Cómo comprar seguidores de TikTok con Sterr"),
             ("ul", [
-                "Escribe tu usuario y la zona objetivo, por país o por ciudad: seguidores italianos, alemanes, estadounidenses o de cualquier otro lugar. Mantén tu cuenta pública.",
+                "Escribe tu usuario y la zona que más te interesa, por país o por ciudad: seguidores italianos, alemanes o estadounidenses, por ejemplo. Lo intentamos primero allí. Mantén tu cuenta pública.",
                 "Elige un paquete y paga cada mes con tarjeta, Apple Pay o Google Pay.",
                 "Sigue tus seguidores, likes y comentarios desde tu cuenta.",
                 "Cancela cuando quieras desde tu cuenta.",
@@ -376,33 +376,33 @@ DATA = {
             ("¿Los seguidores son reales?", "Sí, cada uno es una persona real. Por eso el crecimiento se reparte a lo largo del mes en lugar de llegar en un minuto."),
             ("¿Cuántos seguidores recibo?", "Normalmente 1.000–4.000 al mes con Starter Creator, 2.000–8.000 con Rising Influencer y 4.000–16.000 con Pro Influencer, con 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10. Las personas reales deciden por sí mismas, así que cada mes es un poco distinto."),
             ("¿Hace falta mi contraseña?", "Nunca. Solo necesitamos tu usuario. Mantén la cuenta pública mientras el paquete esté activo."),
-            ("¿Puedo elegir de dónde vienen los seguidores?", "Sí. Indica una ciudad, una región o un país y el crecimiento se centra allí."),
+            ("¿Puedo elegir de dónde vienen los seguidores?", "Puedes decirnos la ciudad, la región o el país que más te interesa y lo intentamos primero allí. No podemos prometer que todos vengan de un mismo lugar. En el formulario de pedido ves qué idiomas habla ahora mismo la gente de nuestra red."),
             ("¿Qué hace que una web para comprar seguidores sea buena?", "Tres cosas: nunca te pide la contraseña, su crecimiento lleva días y semanas y te dice quiénes son los seguidores. Si una web promete miles en minutos, son bots."),
         ],
     },
     "real": {
         "title": "Comprar seguidores reales en TikTok: personas activas",
-        "description": "Compra seguidores reales y activos en TikTok: personas auténticas de la zona que elijas, que miran, dan like y comentan por su cuenta. Sin bots, desde $79.99 al mes.",
+        "description": "Compra seguidores reales y activos en TikTok, que miran, dan like y comentan por su cuenta. Dinos tu ciudad y lo intentamos primero allí. Sin bots, desde $79.99.",
         "h1": ("Seguidores reales y activos en TikTok. ", "Personas auténticas."),
-        "lede": "Si quieres comprar seguidores reales, la pregunta es sencilla: ¿hay una persona detrás de cada follow? Con nosotros, siempre. Seguidores reales y activos, segmentados por tu ubicación, cada día.",
+        "lede": "Si quieres comprar seguidores reales, la pregunta es sencilla: ¿hay una persona detrás de cada follow? Con nosotros, siempre. Seguidores reales y activos, cada día.",
         "body": [
             ("h2", "Qué significa real aquí"),
             ("p", "Los seguidores reales de los que hablamos son personas auténticas, con sus propias cuentas, vídeos y vidas. No solo parecen reales: lo son. Miran, dan like, algunas comentan, otras se convierten en clientes, todo por su cuenta. Eso es lo que los convierte en seguidores de calidad."),
             ("h2", "Seguidores que interactúan"),
-            ("p", "La interacción no se finge: se gana con personas. Como nuestros seguidores son auténticos y segmentados por la zona que eliges, son seguidores activos y realistas que interactúan con tus vídeos: normalmente 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10."),
+            ("p", "La interacción no se finge: se gana con personas. Como nuestros seguidores son personas auténticas que deciden seguirte por su cuenta, son seguidores activos y realistas que interactúan con tus vídeos: normalmente 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10."),
             ("h2", "Orgánicos, auténticos, segmentados"),
             ("ul", [
                 "Orgánicos: personas que eligen seguirte, seguidores que interactúan con lo que publicas.",
                 "Auténticos: perfiles reales, sin bots ni cuentas falsas.",
-                "Segmentados: de la ciudad, región o país que elijas.",
+                "Segmentados: dinos la ciudad, la región o el país que más te interesa y lo intentamos primero allí.",
                 "Graduales: cada día, nunca al instante.",
             ]),
             ("callout", "Compra seguidores reales en TikTok: paquetes de agencia con seguidores, likes y comentarios desde $79.99 al mes."),
         ],
         "faqs": [
             ("¿Los seguidores reales también me darán likes y visualizaciones?", "Sí, por su cuenta: normalmente 2–3 likes por cada seguidor nuevo, y miran tus vídeos. No vendemos likes ni visualizaciones por separado, porque los comprados son una señal falsa; personas reales mirando y dando like es la señal de verdad."),
-            ("¿Qué los convierte en seguidores de calidad?", "Son personas reales de la zona que eliges, que encontraron tu perfil y decidieron seguirte. La calidad está en quién es el seguidor, no en lo rápido que llega."),
-            ("¿Puedo elegir una ciudad concreta?", "Sí. Dinos la ciudad, la región o el país y el crecimiento se centra allí."),
+            ("¿Qué los convierte en seguidores de calidad?", "Son personas reales que encontraron tu perfil y decidieron seguirte. La calidad está en quién es el seguidor, no en lo rápido que llega."),
+            ("¿Puedo elegir una ciudad concreta?", "Puedes decirnos la ciudad, la región o el país que más te interesa y lo intentamos primero allí. No podemos prometer que todos vengan de un mismo lugar."),
         ],
     },
     "pricing": {
@@ -503,7 +503,7 @@ DATA = {
         ],
     },
     "pack_5k": {
-        "title": "Comprar 5000 seguidores TikTok: un público real y local",
+        "title": "Comprar 5000 seguidores TikTok: un público real, sin bots",
         "description": "Compra 5000 seguidores de TikTok que son personas reales, con likes y comentarios de ellas. Pro Influencer: $279.99 al mes, cancela cuando quieras.",
         "h1": ("5.000 seguidores reales en TikTok. ", "Con likes y comentarios."),
         "lede": "5k seguidores de personas reales, con likes y comentarios de esas mismas personas. Con el paquete Pro Influencer sueles llegar en uno o dos meses.",
@@ -552,9 +552,9 @@ DATA = {
     },
     "agency": {
         "title": "Agencia de crecimiento en TikTok: seguidores reales, sin bots",
-        "description": "Una agencia de crecimiento en TikTok para marcas e influencers: seguidores reales, likes y comentarios de tu zona, sin contraseña. Desde $79.99 al mes.",
+        "description": "Una agencia de crecimiento en TikTok para marcas e influencers: seguidores, likes y comentarios de personas reales, sin contraseña. Desde $79.99 al mes.",
         "h1": ("Una agencia de crecimiento en TikTok ", "que envía personas reales."),
-        "lede": "¿Buscas una agencia de TikTok para hacer crecer tu cuenta? Nosotros somos la parte del crecimiento: tú sigues haciendo vídeos y nosotros traemos de forma activa, cada día, personas reales de los lugares que elijas.",
+        "lede": "¿Buscas una agencia de TikTok para hacer crecer tu cuenta? Nosotros somos la parte del crecimiento: tú sigues haciendo vídeos y nosotros traemos de forma activa, cada día, personas reales a tu perfil.",
         "body": [
             ("h2", "Qué hacemos y qué no"),
             ("p", "Somos una agencia de crecimiento en TikTok, no una agencia de contenido: no grabamos tus vídeos ni escribimos tus ganchos, y nunca tomamos el control de tu cuenta. Como agencia de seguidores hacemos una cosa bien: traer personas reales y segmentadas a los vídeos que ya haces."),
@@ -648,7 +648,7 @@ DATA = {
                 "Desventaja: los paquetes baratos suelen desaparecer en pocas semanas.",
             ]),
             ("h2", "¿Vale la pena?"),
-            ("p", "Con bots: no. Con personas reales de tu zona objetivo: si tus seguidores pueden convertirse en clientes, un solo cliente nuevo suele cubrir el mes."),
+            ("p", "Con bots: no. Con personas reales: si tus seguidores pueden convertirse en clientes, un solo cliente nuevo suele cubrir el mes."),
             ("h2", "Cómo comprar desde iPhone o Android"),
             ("p", "No hace falta ninguna app. Abre nuestra web en el navegador de tu móvil, iPhone o Android, escribe tu usuario y paga con Apple Pay, Google Pay o tarjeta."),
             ("h2", "¿Cuántos seguidores puedes conseguir?"),
@@ -736,7 +736,7 @@ DATA = {
             ("h2", "Likes en vídeos y likes en publicaciones, una tras otra"),
             ("p", "Los likes llegan donde mira la gente real: likes en vídeos recientes, likes en publicaciones una tras otra y atención para tus vídeos fijados cuando alguien explora tu perfil."),
             ("h2", "Segmentación por país"),
-            ("p", "Dinos el país o la ciudad: públicos estadounidenses, británicos, de India, de Pakistán, de Nigeria o de cualquier otro lugar. Desde India puedes pagar en rupias con tu tarjeta; el cobro es en dólares estadounidenses y tu banco hace el cambio. Funcionan tarjeta, Apple Pay y Google Pay."),
+            ("p", "Dinos el país o la ciudad que más te interesa: públicos estadounidenses, británicos, de India, de Pakistán, de Nigeria o de cualquier otro lugar. Lo intentamos primero allí. Desde India puedes pagar en rupias con tu tarjeta; el cobro es en dólares estadounidenses y tu banco hace el cambio. Funcionan tarjeta, Apple Pay y Google Pay."),
             ("h2", "¿Por qué no comprar likes de TikTok baratos?"),
             ("p", "Los likes más baratos, como un pack por $1, vienen de bots. Si compras likes baratos, lo pagas después en alcance, porque TikTok ve likes de cuentas que nunca vuelven a interactuar. Mantenemos un precio bajo por personas reales, nunca un precio bajo por bots."),
             ("callout", "Consigue likes reales de TikTok con cada paquete: desde $79.99 al mes."),
@@ -798,7 +798,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "Comprar likes para vídeos de TikTok: personas que los ven",
-        "description": "Consigue likes en vídeos de TikTok de personas reales que de verdad los ven. Likes en tus vídeos dentro de nuestros paquetes para influencers, del país que elijas.",
+        "description": "Consigue likes en vídeos de TikTok de personas reales que de verdad los ven. Likes en tus vídeos dentro de nuestros paquetes para influencers, sin contraseña.",
         "h1": ("Likes en tus vídeos. ", "De personas que los vieron."),
         "lede": "Los vídeos se juegan su suerte en las primeras horas. Comprar likes para vídeos de TikTok al estilo de una agencia: personas reales que descubren tu perfil, miran tus vídeos y les dan like.",
         "body": [
@@ -807,7 +807,7 @@ DATA = {
             ("h2", "Por qué los likes de bots en vídeos salen caros"),
             ("p", "TikTok mide cuánto tiempo mira la gente un vídeo. Los likes sin tiempo de visualización detrás son un desajuste que el algoritmo detecta, y el vídeo deja de mostrarse. Las personas reales miran y dan like, así que las señales cuadran."),
             ("h2", "Likes en vídeos desde India y más allá"),
-            ("p", "¿Quieres likes en vídeos desde India, Estados Unidos o cualquier otro lugar? Indica el país o la ciudad y el crecimiento se centra allí."),
+            ("p", "¿Quieres likes en vídeos desde India, Estados Unidos o cualquier otro lugar? Indica el país o la ciudad y lo intentamos primero allí."),
             ("callout", "Compra likes en tus vídeos con un paquete: desde $79.99 al mes."),
         ],
         "faqs": [
@@ -831,7 +831,7 @@ DATA = {
             ("h2", "¿Visualizaciones de TikTok baratas?"),
             ("p", "Si compras visualizaciones en las webs más baratas, a precio bajo, recibes visualizaciones sin personas. No miran, no siguen ni compran. Nuestros paquetes cuestan un poco más y traen a las propias personas."),
             ("h2", "Desde India, Pakistán o cualquier lugar"),
-            ("p", "Elige el país o la ciudad de donde deben venir tus espectadores: India, Pakistán, Reino Unido, Estados Unidos o cualquier otro lugar. Paga con tarjeta, Apple Pay o Google Pay."),
+            ("p", "Dinos el país o la ciudad que más te interesa: India, Pakistán, Reino Unido, Estados Unidos o cualquier otro lugar. Lo intentamos primero allí. Paga con tarjeta, Apple Pay o Google Pay."),
             ("callout", "Conseguir más visualizaciones en TikTok, de la forma real: empieza con cualquier paquete."),
         ],
         "faqs": [
@@ -842,7 +842,7 @@ DATA = {
     },
     "views_reels": {
         "title": "Comprar visualizaciones de vídeos de TikTok: tiempo real",
-        "description": "Compra visualizaciones de vídeos de TikTok de personas reales que miran, dan like y te siguen. Dentro de nuestros paquetes, de India a EE. UU. Desde $79.99.",
+        "description": "Compra visualizaciones de vídeos de TikTok de personas reales que miran, dan like y te siguen. Dentro de nuestros paquetes, sin contraseña. Desde $79.99.",
         "h1": ("Visualizaciones de vídeos de espectadores reales. ", "Con tiempo de visualización real."),
         "lede": "Para quien crea contenido, las visualizaciones de vídeos son la cifra que más importa. Traemos personas reales que miran tus vídeos hasta el final, les dan like y te siguen, nunca cifras vacías.",
         "body": [
@@ -857,13 +857,13 @@ DATA = {
             ("h2", "¿Visualizaciones de vídeos baratas? Lee esto antes"),
             ("p", "Las ofertas para comprar reproducciones de vídeos por unos céntimos son bots. Incluso las más baratas en India o en cualquier otro sitio te cuestan lo único que importa: que el vídeo se muestre a personas reales."),
             ("h2", "Visualizaciones de vídeos de TikTok en India"),
-            ("p", "Comprar visualizaciones de vídeos en India, o visualizaciones de vídeos de TikTok en India en sus mayores ciudades, de espectadores indios reales: indica el país o la ciudad y el crecimiento se centra allí."),
+            ("p", "¿Quieres comprar visualizaciones de vídeos en India, o visualizaciones de vídeos de TikTok en India en sus mayores ciudades? Indica el país o la ciudad y lo intentamos primero allí. No podemos prometer que todos los espectadores sean indios."),
             ("callout", "Haz crecer tus vídeos con espectadores reales y compra visualizaciones de vídeos de TikTok dentro de un paquete."),
         ],
         "faqs": [
             ("¿Cuántas visualizaciones de vídeos recibiré?", "Depende de tus vídeos y de tu paquete. Cada espectador es una persona real, así que el tiempo de visualización llega con cada visualización."),
             ("¿También llegan likes?", "Sí: las mismas personas dan like, comentan y te siguen."),
-            ("¿Puedo segmentar espectadores de India?", "Sí, o de cualquier otro país o ciudad."),
+            ("¿Puedo segmentar espectadores de India?", "Puedes decirnos el país y lo intentamos primero allí. No es una promesa."),
         ],
     },
     "views_story": {
@@ -909,7 +909,7 @@ DATA = {
             ("h2", "Likes en comentarios"),
             ("p", "Los likes en comentarios llegan igual: personas reales que reaccionan a la conversación bajo tu publicación."),
             ("h2", "Desde India, Pakistán, Nigeria y más"),
-            ("p", "Indica el país o la ciudad: India, Pakistán, Nigeria o cualquier otro lugar. Desde India puedes pagar en rupias con tu tarjeta; el cobro es en dólares estadounidenses."),
+            ("p", "Dinos el país o la ciudad que más te interesa: India, Pakistán, Nigeria o cualquier otro lugar. Lo intentamos primero allí. Desde India puedes pagar en rupias con tu tarjeta; el cobro es en dólares estadounidenses."),
             ("callout", "Consigue comentarios reales con cada paquete: desde $79.99 al mes."),
         ],
         "faqs": [

@@ -1,0 +1,135 @@
+{% extends "admin/base_site.html" %}
+{% block breadcrumbs %}<div class="breadcrumbs"><a href="{% url 'admin:index' %}">Başlangıç</a> &rsaquo; Googlebot raporu</div>{% endblock %}
+{% block content %}
+<style>
+  .crawl { max-width: 1180px; }
+  .crawl nav { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0 0 14px; background: none; }
+  .crawl nav span { display: flex; flex-wrap: wrap; gap: 6px; }
+  .crawl nav a { display: inline-block; padding: 7px 12px; border: 1px solid var(--border-color, #ccc); border-radius: 4px; color: var(--body-fg); }
+  .crawl nav a[aria-current] { background: var(--link-fg, #417893); border-color: var(--link-fg, #417893); color: var(--body-bg, #fff); font-weight: 600; }
+  .crawl .quiet { color: var(--body-quiet-color, #666); }
+  .crawl .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin: 16px 0 24px; padding: 0; }
+  .crawl .tiles div { border: 1px solid var(--hairline-color, #e8e8e8); border-radius: 6px; padding: 12px 14px; }
+  .crawl .tiles dt { font-size: .8125rem; font-weight: 400; color: var(--body-quiet-color, #666); }
+  .crawl .tiles dd { margin: 4px 0 0; font-size: 1.5rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
+  .crawl h2 { margin: 30px 0 8px; }
+  .crawl .days { display: flex; align-items: flex-end; gap: 2px; height: 120px; border-bottom: 1px solid var(--border-color, #ccc); }
+  .crawl .days i { flex: 1 1 0; max-width: 34px; min-height: 1px; background: var(--link-fg, #417893); border-radius: 4px 4px 0 0; }
+  .crawl .days i:hover, .crawl .days i:focus-visible { outline: 2px solid var(--body-fg); outline-offset: 1px; }
+  .crawl .ends { display: flex; justify-content: space-between; margin: 4px 0 0; }
+  .crawl .scroll { overflow-x: auto; }
+  .crawl table { width: 100%; }
+  .crawl td, .crawl th { vertical-align: top; }
+  .crawl .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .crawl .path { word-break: break-all; min-width: 200px; }
+  .crawl .bar { display: block; width: 160px; height: 8px; margin-top: 5px; background: var(--hairline-color, #e8e8e8); border-radius: 0 4px 4px 0; }
+  .crawl .bar b { display: block; height: 8px; background: var(--link-fg, #417893); border-radius: 0 4px 4px 0; }
+  .crawl .never { font-weight: 600; color: var(--error-fg, #ba2121); }
+  .crawl .two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 0 32px; }
+  .crawl .two > div { min-width: 0; overflow-x: auto; }
+  .crawl .two .path { min-width: 0; }
+  .crawl input[type=search] { width: 100%; max-width: 420px; margin: 0 0 10px; padding: 8px; }
+</style>
+<div class="crawl">
+  <nav aria-label="Site ve dönem">
+    <span>{% for code, name in sites %}<a href="?site={{ code }}&amp;days={{ r.days|stringformat:'d' }}"{% if code == r.site %} aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}</span>
+    <span>{% for number, name in periods %}<a href="?site={{ r.site }}&amp;days={{ number|stringformat:'d' }}"{% if number == r.days %} aria-current="true"{% endif %}>{{ name }}</a>{% endfor %}</span>
+  </nav>
+
+  {% if r.first %}
+  <p class="quiet">Yalnızca IP adresi gerçekten Google'a ait olan istekler sayılır. Kayıt {{ r.first|date:"j F Y H:i" }} tarihinde başladı, 90 gün saklanır.
+    Google'ın kendi toplamı: Search Console → Ayarlar → Tarama istatistikleri.</p>
+  {% else %}
+  <p><strong>{{ domain }} için henüz kayıt yok.</strong> Botlar geldikçe burada görünür.</p>
+  {% endif %}
+
+  <dl class="tiles">
+    <div><dt>Google isteği</dt><dd>{{ r.total }}</dd></div>
+    <div><dt>Baktığı farklı adres</dt><dd>{{ r.different }}</dd></div>
+    <div><dt>Google'da kalan sayfalara giden</dt><dd>%{{ r.open_share }}</dd></div>
+    <div><dt>Boşa giden (301, 404, hata)</dt><dd>%{{ r.wasted_share }}</dd></div>
+    <div><dt>Google'da kalan sayfaların bakılanı</dt><dd>{% if r.sitemap_read %}{{ r.looked_at }} / {{ r.watched|length }}{% else %}—{% endif %}</dd></div>
+    <div><dt>Ortalama yanıt süresi</dt><dd>{% if r.average_ms is None %}—{% else %}{{ r.average_ms }} ms{% endif %}</dd></div>
+  </dl>
+
+  {% if r.calendar and r.total %}
+  <h2>Gün gün Google isteği</h2>
+  <div class="days" role="img" aria-label="Gün gün Google isteği; en yüksek gün {{ r.top }}. Sayılar alttaki tabloda.">
+    {% for d in r.calendar %}<i tabindex="0" style="height: {{ d.height|stringformat:'d' }}%" title="{{ d.day|date:'j F' }}: {{ d.n }}"></i>{% endfor %}
+  </div>
+  <p class="ends quiet"><span>{{ r.since|date:"j F" }}</span><span>en yüksek gün: {{ r.top }}</span><span>{{ r.today|date:"j F" }}</span></p>
+  <details><summary>Tablo olarak göster</summary>
+    <table style="width: auto"><thead><tr><th>Gün</th><th class="num">İstek</th></tr></thead><tbody>
+    {% for d in r.calendar reversed %}<tr><td>{{ d.day|date:"j F Y" }}</td><td class="num">{{ d.n }}</td></tr>{% endfor %}</tbody></table>
+  </details>
+  {% endif %}
+
+  {% if r.pages %}
+  <h2>Sayfa istekleri nereye gitti?</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Nereye</th><th class="num">İstek</th><th class="num">Pay</th><th></th><th>Ne demek</th></tr></thead>
+    <tbody>{% for s in r.states %}<tr><td>{{ s.name }}</td><td class="num">{{ s.n }}</td><td class="num">%{{ s.share }}</td>
+      <td><span class="bar"><b style="width: {{ s.share|stringformat:'d' }}%"></b></span></td><td class="quiet">{{ s.note }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% endif %}
+
+  <h2>Google'da kalan sayfalar: Googlebot en son ne zaman baktı?</h2>
+  {% if r.sitemap_read %}
+  <p class="quiet">Liste sitenin kendi site haritasından gelir ({{ r.watched|length }} sayfa). Hiç bakılmayanlar en üstte: onları Search Console'da “URL denetimi → Dizine eklenmesini iste” ile gönderebilirsin.</p>
+  <input type="search" id="crawl-filter" placeholder="Sayfa ya da kelime ara" aria-label="Sayfa ya da kelime ara">
+  <div class="scroll"><table id="crawl-watched">
+    <thead><tr><th>Sayfa</th><th>Hedef kelimeler</th><th>Son bakış</th><th class="num">Yanıt</th><th class="num">Toplam bakış</th></tr></thead>
+    <tbody>{% for p in r.watched %}<tr>
+      <td class="path"><a href="https://{{ domain }}{{ p.path }}" target="_blank" rel="noopener">{{ p.path }}</a></td>
+      <td class="quiet">{{ p.words|join:", "|default:"—" }}</td>
+      <td>{% if p.last %}<span title="{{ p.last|date:'j F Y H:i' }}">{{ p.last|timesince }} önce</span>{% else %}<span class="never">henüz bakmadı</span>{% endif %}</td>
+      <td class="num">{{ p.status|default_if_none:"—"|stringformat:"s" }}</td><td class="num">{{ p.n }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% else %}<p>{{ domain }} site haritası şu an okunamadı. Birkaç dakika sonra yeniden dene.</p>{% endif %}
+
+  {% if r.addresses %}
+  <h2>En çok baktığı adresler</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>Adres</th><th>Durum</th><th class="num">Yanıt</th><th class="num">Kaç kez</th><th>Son bakış</th></tr></thead>
+    <tbody>{% for a in r.addresses %}<tr><td class="path">{{ a.path }}</td><td>{{ a.state_name }}</td><td class="num">{{ a.status|stringformat:"d" }}</td>
+      <td class="num">{{ a.n }}</td><td>{{ a.last|date:"j M H:i" }}</td></tr>{% endfor %}</tbody>
+  </table></div>
+  {% if r.addresses_more %}<p class="quiet">{{ r.addresses_more }} adres daha var: <a href="{% url 'admin:crawl_crawlhit_changelist' %}?site__exact={{ r.site }}&amp;group__exact=google">tek tek liste</a></p>{% endif %}
+
+  <h2>Boşa giden istekler</h2>
+  {% if r.wasted %}<div class="scroll"><table>
+    <thead><tr><th>Adres</th><th class="num">Yanıt</th><th class="num">Kaç kez</th><th>Son bakış</th></tr></thead>
+    <tbody>{% for a in r.wasted %}<tr><td class="path">{{ a.path }}</td><td class="num">{{ a.status|stringformat:"d" }}</td><td class="num">{{ a.n }}</td><td>{{ a.last|date:"j M H:i" }}</td></tr>{% endfor %}</tbody>
+  </table></div>{% else %}<p>Bu dönemde yok.</p>{% endif %}
+
+  <div class="two">
+    <div><h2>Bölümler</h2>
+      <table><thead><tr><th>Bölüm</th><th class="num">İstek</th><th class="num">Pay</th></tr></thead>
+      <tbody>{% for s in r.sections %}<tr><td class="path">{{ s.name }}</td><td class="num">{{ s.n }}</td><td class="num">%{{ s.share }}</td></tr>{% endfor %}</tbody></table></div>
+    <div><h2>Hangi Google botu</h2>
+      <table><thead><tr><th>Bot</th><th class="num">İstek</th><th class="num">Pay</th></tr></thead>
+      <tbody>{% for b in r.bots %}<tr><td>{{ b.name }}</td><td class="num">{{ b.n }}</td><td class="num">%{{ b.share }}</td></tr>{% endfor %}</tbody></table></div>
+  </div>
+  {% endif %}
+
+  <div class="two">
+    {% if r.files %}<div><h2>robots.txt ve site haritaları</h2>
+      <table><thead><tr><th>Dosya</th><th class="num">Google kaç kez aldı</th><th>Son</th></tr></thead>
+      <tbody>{% for f in r.files %}<tr><td class="path">{{ f.path }}</td><td class="num">{{ f.n }}</td><td>{{ f.last|date:"j M H:i" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+    {% if r.others %}<div><h2>Diğer botlar</h2>
+      <table><thead><tr><th>Bot</th><th class="num">İstek</th><th>Son</th></tr></thead>
+      <tbody>{% for b in r.others %}<tr><td>{{ b.name }}{% if b.fake %} <span class="quiet">— sahte, IP'si tutmuyor</span>{% endif %}</td><td class="num">{{ b.n }}</td><td>{{ b.last|date:"j M H:i" }}</td></tr>{% endfor %}</tbody></table></div>{% endif %}
+  </div>
+</div>
+<script>
+  (function () {
+    var box = document.getElementById('crawl-filter')
+    if (!box) return
+    var rows = document.querySelectorAll('#crawl-watched tbody tr')
+    box.addEventListener('input', function () {
+      var wanted = box.value.toLocaleLowerCase('tr').trim()
+      rows.forEach(function (row) { row.hidden = wanted !== '' && row.textContent.toLocaleLowerCase('tr').indexOf(wanted) < 0 })
+    })
+  })()
+</script>
+{% endblock %}

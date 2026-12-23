@@ -232,7 +232,7 @@ DATA = {
         "lede": "Hesabınız üçün agentlik paketləri: profilinizi hər gün fəal şəkildə real insanlara göstəririk, onlar da sizi izləyir, videolarınızı bəyənir və şərh yazır, hamısı öz istəyi ilə. Adətən ayda 1.000–4.000 yeni izləyici. Bot yox, şifrə yox, istənilən vaxt ləğv edin.",
         "steps": [
             ("Paketinizi seçin", "Starter Creator, Rising Influencer və ya Pro Influencer, ayda $79.99-dan. İzləyici, bəyənmə, baxış və şərhlər birlikdə, eyni real insanlardan gəlir."),
-            ("Haradan olsun, deyin", "TikTok istifadəçi adınız və auditoriyanızın gələcəyi şəhər, bölgə və ya ölkə. Şifrənizi heç vaxt istəmirik."),
+            ("Haradan olsun, deyin", "TikTok istifadəçi adınız və ən çox istədiyiniz şəhər, bölgə və ya ölkə. Şifrənizi heç vaxt istəmirik."),
             ("Real insanlar sizi tapır", "Hər gün böyüməniz üzərində işləyirik. Gördüyünü bəyənənlər sizi izləyir, bəyənir və şərh yazır. Rəqəmləri hesabınızda görürsünüz."),
         ],
         "compare_rows": [
@@ -244,7 +244,7 @@ DATA = {
         ],
         "body": [
             ("h2", "TikTok izləyici almaq üçün ən yaxşı sayt insan göndərir"),
-            ("p", "TikTok izləyici satan saytların çoxu bot satır: bir neçə dollara bir saatda minlərlə. Hesabınıza zərər vermədən onlayn TikTok izləyici almaq istəyirsinizsə, yalnız bir şey önəmlidir: hər izləmənin arxasında kimin olduğu. TikTok izləyici satın almaq üçün platformamız seçdiyiniz məkandan yalnız real insanlar göndərir, başqa heç nə."),
+            ("p", "TikTok izləyici satan saytların çoxu bot satır: bir neçə dollara bir saatda minlərlə. Hesabınıza zərər vermədən onlayn TikTok izləyici almaq istəyirsinizsə, yalnız bir şey önəmlidir: hər izləmənin arxasında kimin olduğu. TikTok izləyici satın almaq üçün platformamız yalnız real insanlar göndərir, başqa heç nə."),
             ("h2", "Starter Creator ilə bir ay nə gətirir?"),
             ("ul", [
                 "Adətən 1.000–4.000 yeni izləyici.",
@@ -255,7 +255,7 @@ DATA = {
             ("p", "Rising Influencer adətən bunun təxminən iki qatını, Pro Influencer isə dörd qatını gətirir. Bunlar real insanların əslində etdiklərinə əsaslanan təxminlərdir. Hər izləyici sizi izləməyi özü seçən insandır, ona görə bəzi aylar çox, bəzi aylar az olur. TikTok auditoriyanızın necə davrandığını izləyir; videolarınızı \"Sizin üçün\" lentində saxlayan da real, sabit böyümədir."),
             ("h2", "Sterr ilə TikTok izləyici almaq: addım-addım"),
             ("ul", [
-                "İstifadəçi adınızı və hədəf məkanı ölkə və ya şəhər üzrə daxil edin: İtaliya, Almaniya, ABŞ və ya istənilən yer. Hesabınızı açıq saxlayın.",
+                "İstifadəçi adınızı və ən çox istədiyiniz ölkəni və ya şəhəri daxil edin: məsələn, İtaliya, Almaniya və ya ABŞ. Əvvəlcə oradan izləyici gətirməyə çalışırıq. Hesabınızı açıq saxlayın.",
                 "Paket seçin və kart, Apple Pay və ya Google Pay ilə aylıq ödəyin.",
                 "İzləyiciləri, bəyənmə və şərhləri hesabınızda izləyin.",
                 "İstənilən vaxt hesabınızdan ləğv edin.",
@@ -268,33 +268,33 @@ DATA = {
             ("İzləyicilər realdırmı?", "Bəli, hər biri real insandır. Böyümənin bir dəqiqəyə yox, bütün aya yayılmasının səbəbi də budur."),
             ("Neçə izləyici alıram?", "Adətən Starter Creator ilə ayda 1.000–4.000, Rising Influencer ilə 2.000–8.000, Pro Influencer ilə 4.000–16.000; hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh. Real insanlar özləri qərar verir, ona görə hər ay bir az fərqli olur."),
             ("Şifrəm lazımdır?", "Heç vaxt. Yalnız istifadəçi adınız lazımdır. Paket davam edərkən hesabınızı açıq saxlayın."),
-            ("İzləyicilərin haradan gələcəyini seçə bilərəmmi?", "Bəli. Şəhər, bölgə və ya ölkə deyin, böyümə ora yönələcək."),
+            ("İzləyicilərin haradan gələcəyini seçə bilərəmmi?", "Ən çox istədiyiniz şəhəri, bölgəni və ya ölkəni bizə deyə bilərsiniz, əvvəlcə oradan izləyici gətirməyə çalışırıq. Hamının bir yerdən gələcəyini vəd edə bilmərik. Şəbəkəmizdəki insanların hazırda hansı dillərdə danışdığını sifariş formasında görürsünüz."),
             ("İzləyici almaq üçün yaxşı saytı necə tanımaq olar?", "Üç şeydən: şifrənizi heç vaxt istəmir, böyümə günlər və həftələr çəkir və izləyicilərin kim olduğunu açıq deyir. Sayt dəqiqələr ərzində minlərlə izləyici vəd edirsə, onlar botdur."),
         ],
     },
     "real": {
         "title": "Real TikTok izləyici al: aktiv, həqiqi insanlar",
-        "description": "Real, aktiv TikTok izləyiciləri alın: seçdiyiniz məkandan, öz istəyi ilə baxan, bəyənən və şərh yazan həqiqi insanlar. Bot yox, ayda $79.99-dan.",
+        "description": "Real, aktiv TikTok izləyiciləri alın: baxan, bəyənən və şərh yazan həqiqi insanlar. Şəhərinizi deyin, əvvəlcə oradan izləyici gətirməyə çalışırıq. Ayda $79.99-dan.",
         "h1": ("Real, aktiv TikTok izləyiciləri. ", "Həqiqi insanlar."),
-        "lede": "Real TikTok izləyici almaq istəyirsinizsə, sual sadədir: hər izləmənin arxasında insan varmı? Bizdə həmişə var. Məkanınıza görə hədəflənmiş real aktiv TikTok izləyiciləri, hər gün.",
+        "lede": "Real TikTok izləyici almaq istəyirsinizsə, sual sadədir: hər izləmənin arxasında insan varmı? Bizdə həmişə var. Real aktiv TikTok izləyiciləri, hər gün.",
         "body": [
             ("h2", "Burada real nə deməkdir?"),
             ("p", "Real aktiv izləyicilər öz hesabı, videoları və həyatı olan həqiqi insanlardır. Onlar sadəcə real görünmür, realdırlar. Baxırlar, bəyənirlər, bəziləri şərh yazır, bəziləri müştəriniz olur, hamısı öz istəyi ilə. Onları keyfiyyətli TikTok izləyiciləri edən də budur."),
             ("h2", "Aktivlik göstərən TikTok izləyiciləri"),
-            ("p", "Aktivliyi saxtalaşdırmaq olmur, onu yalnız insanlardan qazanmaq olar. İzləyicilərimiz həqiqi və seçdiyiniz yerə görə hədəfli olduğu üçün videolarınızla maraqlanan aktiv TikTok izləyiciləridir: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
+            ("p", "Aktivliyi saxtalaşdırmaq olmur, onu yalnız insanlardan qazanmaq olar. İzləyicilərimiz sizi izləməyi özü seçən həqiqi insanlar olduğu üçün videolarınızla maraqlanan aktiv TikTok izləyiciləridir: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
             ("h2", "Orqanik, həqiqi, hədəfli"),
             ("ul", [
                 "Orqanik: sizi izləməyi özü seçən, paylaşımlarınızla əlaqəyə girən real insanlar.",
                 "Həqiqi: real profillər, bot yox, saxta hesab yox.",
-                "Hədəfli: seçdiyiniz şəhər, bölgə və ya ölkədən; azərbaycanlı izləyicilər üçün sadəcə Azərbaycanı seçin.",
+                "Hədəfli: ən çox istədiyiniz şəhəri, bölgəni və ya ölkəni deyin, əvvəlcə oradan izləyici gətirməyə çalışırıq. Azərbaycanlı izləyicilər istəyirsinizsə, Azərbaycanı yazın.",
                 "Tədrici: hər gün, heç vaxt dərhal yox.",
             ]),
             ("callout", "Real, aktiv izləyici alın: izləyici, bəyənmə və şərhlərlə agentlik paketləri, ayda $79.99-dan."),
         ],
         "faqs": [
             ("Real izləyicilər bəyənmə və baxış da gətirir?", "Bəli, öz istəkləri ilə: adətən hər yeni izləyiciyə 2–3 bəyənmə, üstəlik videolarınıza baxırlar. Bəyənmə və baxışı ayrıca satmırıq, çünki alınmış olanlar saxta siqnaldır; real insanların baxıb bəyənməsi isə əsl siqnaldır."),
-            ("Bunları keyfiyyətli TikTok izləyiciləri edən nədir?", "Seçdiyiniz məkandan profilinizi tapıb sizi izləməyi seçən real insanlar olmaları. Keyfiyyət izləyicinin nə qədər tez gəlməsi deyil, kim olmasıdır."),
-            ("Konkret şəhəri hədəfləyə bilərəmmi?", "Bəli. Şəhəri, bölgəni və ya ölkəni deyin, böyümə ora yönələcək."),
+            ("Bunları keyfiyyətli TikTok izləyiciləri edən nədir?", "Profilinizi tapıb sizi izləməyi seçən real insanlar olmaları. Keyfiyyət izləyicinin nə qədər tez gəlməsi deyil, kim olmasıdır."),
+            ("Konkret şəhəri hədəfləyə bilərəmmi?", "Ən çox istədiyiniz şəhəri, bölgəni və ya ölkəni bizə deyə bilərsiniz, əvvəlcə oradan izləyici gətirməyə çalışırıq. Hamının bir yerdən gələcəyini vəd edə bilmərik."),
         ],
     },
     "pricing": {
@@ -444,9 +444,9 @@ DATA = {
     },
     "agency": {
         "title": "TikTok böyütmə agentliyi: bot yox, real izləyicilər",
-        "description": "Brendlər və kontent yaradıcıları üçün TikTok böyütmə agentliyi: hədəf məkanınızdan real izləyici, bəyənmə və şərhlər, şifrə yox. Ayda $79.99-dan.",
+        "description": "Brendlər və kontent yaradıcıları üçün TikTok böyütmə agentliyi: real insanlardan izləmə, bəyənmə və şərhlər, şifrə yox. Ayda $79.99-dan.",
         "h1": ("Real insan göndərən ", "TikTok böyütmə agentliyi."),
-        "lede": "Hesabınızı böyütmək üçün TikTok agentliyi axtarırsınız? Biz böyümə tərəfiyik: siz video çəkməyə davam edin, biz hər gün seçdiyiniz yerlərdən fəal şəkildə real insanlar gətirək.",
+        "lede": "Hesabınızı böyütmək üçün TikTok agentliyi axtarırsınız? Biz böyümə tərəfiyik: siz video çəkməyə davam edin, biz hər gün profilinizə fəal şəkildə real insanlar gətirək.",
         "body": [
             ("h2", "Nə edirik, nə etmirik"),
             ("p", "Biz TikTok böyütmə agentliyiyik, kontent agentliyi deyilik: videolarınızı çəkmirik, girişlərinizi (hook) yazmırıq və hesabınızı heç vaxt ələ keçirmirik. TikTok izləyici agentliyi kimi bir işi yaxşı görürük: artıq çəkdiyiniz videolara real, hədəfli insanlar gətirmək."),
@@ -540,7 +540,7 @@ DATA = {
                 "Mənfi: ucuz paketlər çox vaxt bir neçə həftəyə yox olur.",
             ]),
             ("h2", "Dəyərmi?"),
-            ("p", "Botlar: xeyr. Hədəf məkanınızdan real insanlar: izləyiciləriniz müştəriyə çevrilə bilirsə, adətən bir yeni müştəri ayın xərcini ödəyir."),
+            ("p", "Botlar: xeyr. Real insanlar: izləyiciləriniz müştəriyə çevrilə bilirsə, adətən bir yeni müştəri ayın xərcini ödəyir."),
             ("h2", "iPhone və ya Android-dən necə almaq olar?"),
             ("p", "Tətbiq lazım deyil. Saytımızı iPhone və ya Android telefonunuzun brauzerində açın, istifadəçi adınızı daxil edin və Apple Pay, Google Pay və ya kartla ödəyin."),
             ("h2", "Neçə izləyici almaq olar?"),
@@ -615,7 +615,7 @@ DATA = {
         "lede": "TikTok bəyənmə yalnız hər birinin arxasında real insan olanda kömək edir. Minlərlə bəyənmə satmırıq; paketlərimiz sizi izləyən və paylaşımlarınızı bəyənən real insanlar gətirir: adətən hər yeni izləyiciyə 2–3 bəyənmə.",
         "body": [
             ("h2", "Sterr ilə onlayn TikTok bəyənmə al: necə işləyir?"),
-            ("p", "İnfluenser paketi seçin, istifadəçi adınızı və auditoriyanızın haradan gələcəyini daxil edin və onlayn təhlükəsiz ödəyin. Bundan sonra real insanlar hər gün profilinizi kəşf edir. Bəyənənlər sizi izləyir və paylaşımlarınızı bəyənir. TikTok bəyənmə indi al və ilklərini saniyələrə yox, bir neçə günə görün."),
+            ("p", "İnfluenser paketi seçin, istifadəçi adınızı və ən çox istədiyiniz ölkəni və ya şəhəri daxil edin və onlayn təhlükəsiz ödəyin. Bundan sonra real insanlar hər gün profilinizi kəşf edir. Bəyənənlər sizi izləyir və paylaşımlarınızı bəyənir. TikTok bəyənmə indi al və ilklərini saniyələrə yox, bir neçə günə görün."),
             ("h2", "Hər paket neçə bəyənmə gətirir?"),
             ("ul", [
                 "Starter Creator (ayda $79.99): adətən 2.000–12.000 bəyənmə.",
@@ -628,7 +628,7 @@ DATA = {
             ("h2", "Video bəyənmələri və paylaşımdan paylaşıma bəyənmə"),
             ("p", "Bəyənmələr real insanların baxdığı yerə düşür: ən yeni videolarınızda video bəyənmələri, paylaşıma bəyənmə bir-birinin ardınca və ziyarətçilər profilinizi gəzəndə sabitlənmiş videolarınıza diqqət."),
             ("h2", "Ölkəyə görə hədəfləmə"),
-            ("p", "Ölkəni və ya şəhəri deyin: amerikalı, britaniyalı, hindistanlı, pakistanlı, nigeriyalı auditoriya və ya istənilən başqa yer. Hindistandan kartınızla rupi ilə ödəyə bilərsiniz; hesab ABŞ dolları ilə çıxarılır və bankınız onu çevirir. Kart, Apple Pay və Google Pay işləyir."),
+            ("p", "Ən çox istədiyiniz ölkəni və ya şəhəri deyin, məsələn, amerikalı, britaniyalı, hindistanlı, pakistanlı və ya nigeriyalı auditoriya üçün. Əvvəlcə oradan insan gətirməyə çalışırıq. Hindistandan kartınızla rupi ilə ödəyə bilərsiniz; hesab ABŞ dolları ilə çıxarılır və bankınız onu çevirir. Kart, Apple Pay və Google Pay işləyir."),
             ("h2", "Niyə ucuz TikTok bəyənmə almayasınız?"),
             ("p", "Ən ucuz bəyənmələr, məsələn $1-lıq paket, botlardan gəlir. Ucuz qiymətə TikTok bəyənmə alsanız, əvəzini sonra əhatə ilə ödəyirsiniz, çünki TikTok bir daha heç vaxt aktivlik göstərməyən hesablardan gələn bəyənmələri görür. Biz real insanlar üçün aşağı qiymət saxlayırıq, botlar üçün yox. Doğru qiymət budur."),
             ("callout", "Hər paketlə real TikTok bəyənmələri əldə edin: ayda $79.99-dan."),
@@ -690,7 +690,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "Videolar üçün TikTok bəyənmə al: baxan real insanlardan",
-        "description": "TikTok videolarına bəyənmə onlara həqiqətən baxan real insanlardan. Video bəyənmələri influenser paketlərimizin içində, seçdiyiniz ölkədən.",
+        "description": "TikTok videolarına bəyənmə onlara həqiqətən baxan real insanlardan. Video bəyənmələri influenser paketlərimizin içində. Bot yox, şifrə yox.",
         "h1": ("Videolarınıza bəyənmə. ", "Onlara baxan insanlardan."),
         "lede": "Videonun taleyi ilk saatlarda həll olunur. Videolar üçün TikTok bəyənmə al, amma agentlik yolu ilə: profilinizi kəşf edən, videolarınıza baxan və onları bəyənən real insanlar.",
         "body": [
@@ -699,7 +699,7 @@ DATA = {
             ("h2", "Videolara bot bəyənmələri niyə əks təsir edir?"),
             ("p", "TikTok insanların videoya nə qədər baxdığını ölçür. Arxasında baxış müddəti olmayan bəyənmələr alqoritmin gördüyü uyğunsuzluqdur və video göstərilməyi dayandırır. Real insanlar baxır və bəyənir, ona görə siqnallar uyğun gəlir."),
             ("h2", "Hindistandan və başqa ölkələrdən video bəyənmələri"),
-            ("p", "Hindistandan video bəyənmələri, ABŞ-dan və ya istənilən başqa yerdən istəyirsiniz? Ölkəni və ya şəhəri deyin, böyümə ora yönələcək."),
+            ("p", "Hindistandan video bəyənmələri, ABŞ-dan və ya istənilən başqa yerdən istəyirsiniz? Ölkəni və ya şəhəri deyin, əvvəlcə oradan insan gətirməyə çalışırıq."),
             ("callout", "Videolarınıza bəyənməni paketlə alın: ayda $79.99-dan."),
         ],
         "faqs": [
@@ -723,7 +723,7 @@ DATA = {
             ("h2", "Ucuz TikTok baxış?"),
             ("p", "Ən ucuz saytlardan aşağı qiymətə ucuz TikTok baxış alsanız, insansız baxışlar alırsınız. Onlar baxmır, izləmir, alış etmir. Paketlərimiz bir az baha başa gəlir, amma insanların özünü gətirir. Bu sayt baxış yox, insan satır."),
             ("h2", "Hindistan, Pakistan və ya istənilən yerdən"),
-            ("p", "Baxanlarınızın gələcəyi ölkəni və ya şəhəri seçin: Hindistan, Pakistan, Böyük Britaniya, ABŞ və ya istənilən başqa yer. Kart, Apple Pay və ya Google Pay ilə ödəyin."),
+            ("p", "Ən çox istədiyiniz ölkəni və ya şəhəri deyin: Hindistan, Pakistan, Böyük Britaniya, ABŞ və ya istənilən başqa yer. Əvvəlcə oradan baxan gətirməyə çalışırıq. Kart, Apple Pay və ya Google Pay ilə ödəyin."),
             ("callout", "TikTok-da daha çox baxış, real yolla: istənilən paketlə başlayın."),
         ],
         "faqs": [
@@ -734,7 +734,7 @@ DATA = {
     },
     "views_reels": {
         "title": "TikTok video baxışı al: real baxanlar, real baxış müddəti",
-        "description": "TikTok video baxışı alın: baxan, bəyənən və izləyən real insanlardan. Video baxışları influenser paketlərimizdə, Hindistandan ABŞ-a. $79.99-dan.",
+        "description": "TikTok video baxışı alın: baxan, bəyənən və izləyən real insanlardan. Video baxışları influenser paketlərimizdə. Bot yox, şifrə yox. $79.99-dan.",
         "h1": ("Real baxanlardan video baxışları. ", "Real baxış müddəti ilə."),
         "lede": "Yaradıcılar üçün ən önəmli rəqəm video baxışlarıdır. Biz videolarınıza sona qədər baxan, onları bəyənən və sizi izləyən real insanlar gətiririk, heç vaxt boş baxış sayları yox.",
         "body": [
@@ -749,13 +749,13 @@ DATA = {
             ("h2", "Ucuz TikTok video baxışı? Əvvəlcə bunu oxuyun"),
             ("p", "Bir neçə sentə videolar üçün TikTok baxış al təklifləri botdur. Hətta Hindistanda ən ucuz təkliflər və ya başqa yerdəki ucuzlar da sizə yeganə önəmli şeyi itirtdirir: videonun real insanlara göstərilməsini."),
             ("h2", "Hindistandan TikTok video baxışları"),
-            ("p", "Hindistanda TikTok videolarına baxış alın və ya Hindistanın böyük şəhərlərində real hindistanlı baxanlardan Hindistanda TikTok video baxışı əldə edin: ölkəni və ya şəhəri deyin, böyümə ora yönələcək. TikTok video baxışı al axtaranlar üçün qayda eynidir: real insanlar."),
+            ("p", "Hindistanda TikTok videolarına baxış toplamaq istəyirsiniz? Hindistanda TikTok video baxışı üçün ölkəni və ya böyük şəhərlərindən birini deyin, əvvəlcə oradan baxan gətirməyə çalışırıq. Baxanların hamısının Hindistandan olacağını vəd edə bilmərik. TikTok video baxışı al axtaranlar üçün qayda eynidir: real insanlar."),
             ("callout", "Videolarınızı real baxanlarla böyüdün: paket seçin."),
         ],
         "faqs": [
             ("Neçə video baxışı alacağam?", "Videolarınızdan və paketinizdən asılıdır. Hər baxan real insandır, ona görə hər baxışla baxış müddəti də gəlir."),
             ("Bəyənmələr də gəlir?", "Bəli: eyni insanlar bəyənir, şərh yazır və izləyir."),
-            ("Hindistanlı baxanları hədəfləyə bilərəmmi?", "Bəli, ya da istənilən başqa ölkəni və ya şəhəri."),
+            ("Hindistanlı baxanları hədəfləyə bilərəmmi?", "Ölkəni bizə deyə bilərsiniz, əvvəlcə oradan baxan gətirməyə çalışırıq. Amma bu, vəd deyil."),
         ],
     },
     "views_story": {
@@ -801,7 +801,7 @@ DATA = {
             ("h2", "Şərhlərə bəyənmə"),
             ("p", "Şərhlərə bəyənmə də eyni yolla gəlir: paylaşımınızın altındakı söhbətə reaksiya verən real insanlardan."),
             ("h2", "Hindistan, Pakistan, Nigeriya və başqa ölkələrdən"),
-            ("p", "Ölkəni və ya şəhəri deyin: Hindistan, Pakistan, Nigeriya və ya istənilən başqa yer. Hindistandan kartınızla rupi ilə ödəyə bilərsiniz; hesab ABŞ dolları ilə çıxarılır."),
+            ("p", "Ən çox istədiyiniz ölkəni və ya şəhəri deyin: Hindistan, Pakistan, Nigeriya və ya istənilən başqa yer. Əvvəlcə oradan insan gətirməyə çalışırıq. Hindistandan kartınızla rupi ilə ödəyə bilərsiniz; hesab ABŞ dolları ilə çıxarılır."),
             ("callout", "Hər paketlə real şərhlər: ayda $79.99-dan. TikTok şərh al, amma real insanlardan."),
         ],
         "faqs": [

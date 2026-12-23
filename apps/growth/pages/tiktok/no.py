@@ -247,7 +247,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Det beste stedet å kjøpe TikTok-følgere sender mennesker"),
-            ("p", "De fleste sider som selger TikTok-følgere, selger bots: tusenvis på en time for noen få dollar. Vil du kjøpe TikTok-følgere på nett uten å skade kontoen din, er det bare én ting som teller: hvem som står bak hver følger. Vår plattform for å kjøpe TikTok-følgere sender ekte mennesker fra stedet du velger, og ingenting annet."),
+            ("p", "De fleste sider som selger TikTok-følgere, selger bots: tusenvis på en time for noen få dollar. Vil du kjøpe TikTok-følgere på nett uten å skade kontoen din, er det bare én ting som teller: hvem som står bak hver følger. Vår plattform for å kjøpe TikTok-følgere sender ekte mennesker, og ingenting annet."),
             ("h2", "Dette gir én måned med Starter Creator"),
             ("ul", [
                 "Vanligvis 1000–4000 nye følgere.",
@@ -258,7 +258,7 @@ DATA = {
             ("p", "Rising Influencer gir vanligvis omtrent det dobbelte, Pro Influencer omtrent fire ganger så mye. Dette er anslag basert på hva ekte mennesker faktisk gjør. Hver følger er et menneske som har valgt å følge deg, så noen måneder gir mer og andre mindre. TikTok følger med på hvordan publikummet ditt oppfører seg; ekte, jevn vekst er det som holder videoene dine i «For deg»-feeden."),
             ("h2", "Slik kan du kjøpe følgere på TikTok hos Sterr"),
             ("ul", [
-                "Skriv inn brukernavnet ditt og målområdet, per land eller by: italienske, tyske, amerikanske eller norske følgere, eller hvor som helst ellers. Hold kontoen offentlig.",
+                "Skriv inn brukernavnet ditt og stedet du helst vil nå, per land eller by, for eksempel for italienske, tyske, amerikanske eller norske følgere. Vi prøver der først. Hold kontoen offentlig.",
                 "Velg en pakke og betal månedlig med kort, Apple Pay eller Google Pay.",
                 "Følg følgerne, likes og kommentarer på kontoen din hos oss.",
                 "Si opp når du vil fra kontoen din.",
@@ -271,33 +271,33 @@ DATA = {
             ("Er følgerne ekte?", "Ja, hver eneste en er et ekte menneske. Derfor er veksten fordelt over måneden i stedet for å komme på ett minutt."),
             ("Hvor mange følgere får jeg?", "Vanligvis 1000–4000 i måneden med Starter Creator, 2000–8000 med Rising Influencer og 4000–16 000 med Pro Influencer, med 2–3 likes per ny følger og omtrent én kommentar per 10. Ekte mennesker bestemmer selv, så hver måned blir litt forskjellig."),
             ("Trenger dere passordet mitt?", "Aldri. Vi trenger bare brukernavnet ditt. Hold kontoen offentlig mens pakken løper."),
-            ("Kan jeg velge hvor følgerne kommer fra?", "Ja. Oppgi en by, en region eller et land, så fokuseres veksten der."),
+            ("Kan jeg velge hvor følgerne kommer fra?", "Du kan oppgi byen, regionen eller landet som er viktigst for deg, så prøver vi der først. Vi kan ikke love at alle kommer fra ett sted. I bestillingsskjemaet ser du hvilke språk menneskene i nettverket vårt snakker akkurat nå."),
             ("Hva kjennetegner en god nettside for å kjøpe følgere?", "Tre ting: den ber aldri om passordet ditt, veksten tar dager og uker, og den forteller deg hvem følgerne er. Lover en nettside tusenvis på minutter, er det bots."),
         ],
     },
     "real": {
         "title": "Kjøp ekte TikTok-følgere: aktive mennesker som engasjerer seg",
-        "description": "Kjøp ekte, aktive TikTok-følgere: virkelige mennesker fra stedet du velger, som ser, liker og kommenterer helt av seg selv. Ingen bots, fra $79.99 i måneden.",
+        "description": "Kjøp ekte, aktive TikTok-følgere: mennesker som ser, liker og kommenterer av seg selv. Oppgi byen din, så prøver vi der først. Ingen bots, fra $79.99 i måneden.",
         "h1": ("Ekte, aktive TikTok-følgere. ", "Mennesker av kjøtt og blod."),
-        "lede": "Vil du kjøpe ekte TikTok-følgere, er spørsmålet enkelt: står det et menneske bak hver følger? Hos oss gjør det alltid det. Ekte aktive TikTok-følgere, målrettede mot stedet ditt, hver dag.",
+        "lede": "Vil du kjøpe ekte TikTok-følgere, er spørsmålet enkelt: står det et menneske bak hver følger? Hos oss gjør det alltid det. Ekte aktive TikTok-følgere, hver dag.",
         "body": [
             ("h2", "Hva ekte betyr her"),
             ("p", "Ekte aktive TikTok-følgere er virkelige mennesker med egne kontoer, videoer og liv. Det er ikke nok at de ser ekte ut: de er ekte. De ser på, de liker, noen kommenterer, noen blir kunder, helt av seg selv. Det er det som gjør dem til TikTok-følgere av høy kvalitet."),
             ("h2", "TikTok-følgere som engasjerer seg"),
-            ("p", "Engasjement kan ikke forfalskes, bare fortjenes av mennesker. Fordi følgerne våre er autentiske og målrettede mot stedet du velger, er de realistiske, aktive TikTok-følgere som engasjerer seg i videoene dine: vanligvis 2–3 likes per ny følger og omtrent én kommentar per 10."),
+            ("p", "Engasjement kan ikke forfalskes, bare fortjenes av mennesker. Fordi følgerne våre er autentiske mennesker som selv velger å følge deg, er de realistiske, aktive TikTok-følgere som engasjerer seg i videoene dine: vanligvis 2–3 likes per ny følger og omtrent én kommentar per 10."),
             ("h2", "Organisk, autentisk, målrettet"),
             ("ul", [
                 "Organisk: mennesker som selv velger å følge deg, og som reagerer på det du poster.",
                 "Autentisk: ekte profiler, ingen bots, ingen falske kontoer.",
-                "Målrettet: fra byen, regionen eller landet du velger.",
+                "Målrettede følgere: oppgi byen, regionen eller landet som er viktigst for deg, så prøver vi der først.",
                 "Gradvis: hver dag, aldri umiddelbart.",
             ]),
             ("callout", "Kjøp ekte følgere på TikTok: byråpakker med følgere, likes og kommentarer, fra $79.99 i måneden."),
         ],
         "faqs": [
             ("Gir ekte følgere meg også likes og visninger?", "Ja, helt av seg selv: vanligvis 2–3 likes per ny følger, og de ser videoene dine. Vi selger ikke likes eller visninger separat, fordi kjøpte er et falskt signal; ekte mennesker som ser og liker, er det ekte signalet."),
-            ("Hva gjør disse til TikTok-følgere av høy kvalitet?", "De er ekte mennesker fra stedet du velger, som har funnet profilen din og valgt å følge deg. Kvalitet handler om hvem følgeren er, ikke hvor fort følgerne kommer."),
-            ("Kan jeg målrette mot en bestemt by?", "Ja. Fortell oss byen, regionen eller landet, så fokuseres veksten der."),
+            ("Hva gjør disse til TikTok-følgere av høy kvalitet?", "De er ekte mennesker som har funnet profilen din og valgt å følge deg. Kvalitet handler om hvem følgeren er, ikke hvor fort følgerne kommer."),
+            ("Kan jeg målrette mot en bestemt by?", "Du kan oppgi byen, regionen eller landet som er viktigst for deg, så prøver vi der først. Vi kan ikke love at alle kommer fra ett sted."),
         ],
     },
     "pricing": {
@@ -447,9 +447,9 @@ DATA = {
     },
     "agency": {
         "title": "Vekstbyrå for TikTok: ekte følgere, ikke bots",
-        "description": "Et TikTok-byrå for vekst, for merkevarer og innholdsskapere: ekte følgere, likes og kommentarer fra målområdet ditt, uten passord. Fra $79.99 i måneden.",
+        "description": "Et TikTok-byrå for vekst, for merkevarer og innholdsskapere: følgere, likes og kommentarer fra ekte mennesker, uten passord. Fra $79.99 i måneden.",
         "h1": ("Et vekstbyrå for TikTok ", "som sender ekte mennesker."),
-        "lede": "Leter du etter et TikTok-byrå som kan få kontoen din til å vokse? Vi er vekstdelen: du fortsetter å lage videoer, vi bringer aktivt ekte mennesker fra stedene du velger, hver dag.",
+        "lede": "Leter du etter et TikTok-byrå som kan få kontoen din til å vokse? Vi er vekstdelen: du fortsetter å lage videoer, vi bringer aktivt ekte mennesker til profilen din, hver dag.",
         "body": [
             ("h2", "Hva vi gjør, og hva vi ikke gjør"),
             ("p", "Vi er et vekstbyrå for TikTok, ikke et innholdsbyrå eller et klassisk byrå for sosiale medier: vi filmer ikke videoene dine eller skriver hookene dine, og vi tar aldri over kontoen din. Som byrå for TikTok-følgere gjør vi én ting godt: vi bringer ekte, målrettede mennesker til videoene du allerede lager."),
@@ -543,7 +543,7 @@ DATA = {
                 "Ulempe: billige pakker forsvinner ofte i løpet av uker.",
             ]),
             ("h2", "Er det verdt det?"),
-            ("p", "Bots: nei. Ekte mennesker fra målområdet ditt: hvis følgerne dine kan bli kunder, dekker én ny kunde som regel hele måneden."),
+            ("p", "Bots: nei. Ekte mennesker: hvis følgerne dine kan bli kunder, dekker én ny kunde som regel hele måneden."),
             ("h2", "Slik kjøper du på iPhone eller Android"),
             ("p", "Du trenger ingen app. Åpne nettsiden vår i nettleseren på iPhone eller Android, skriv inn brukernavnet ditt og betal med Apple Pay, Google Pay eller kort."),
             ("h2", "Hvor mange følgere kan du få?"),
@@ -631,7 +631,7 @@ DATA = {
             ("h2", "Likes på video og likes på innlegg etter innlegg"),
             ("p", "Likes havner der ekte mennesker ser: likes på video på de nyeste videoene dine, likes på innlegg etter innlegg, og oppmerksomhet rundt festede videoer når besøkende utforsker profilen din."),
             ("h2", "Målretting per land"),
-            ("p", "Fortell oss landet eller byen: amerikanske, britiske, indiske, pakistanske, nigerianske eller norske følgere, eller hvor som helst ellers. Fra India kan du betale i rupi med kortet ditt; du faktureres i amerikanske dollar, og banken din veksler beløpet. Kort, Apple Pay og Google Pay fungerer alle."),
+            ("p", "Fortell oss hvilket land eller hvilken by som er viktigst for deg, for eksempel hvis du ønsker deg amerikanske, britiske, indiske, pakistanske, nigerianske eller norske følgere. Vi prøver der først. Fra India kan du betale i rupi med kortet ditt; du faktureres i amerikanske dollar, og banken din veksler beløpet. Kort, Apple Pay og Google Pay fungerer alle."),
             ("h2", "Hvorfor ikke kjøpe billige TikTok-likes?"),
             ("p", "De billigste likes, som en pakke til $1, kommer fra bots. Kjøper du billige likes på TikTok, betaler du senere i rekkevidde, fordi TikTok ser likes fra kontoer som aldri engasjerer seg igjen. Vi holder lav pris for ekte mennesker, aldri lav pris for bots."),
             ("callout", "Få ekte TikTok-likes med hver pakke: fra $79.99 i måneden."),
@@ -693,7 +693,7 @@ DATA = {
     },
     "likes_reels": {
         "title": "Kjøp TikTok-likes til videoer: ekte mennesker som ser dem",
-        "description": "Få TikTok-likes på videoer fra ekte mennesker som faktisk ser dem. Videolikes i influencerpakkene våre, fra landet du velger.",
+        "description": "Få TikTok-likes på videoer fra ekte mennesker som faktisk ser dem. Videolikes i influencerpakkene våre, uten bots og uten passord.",
         "h1": ("Likes på videoene dine. ", "Fra folk som har sett dem."),
         "lede": "Videoer lever og dør i de første timene. Kjøpe TikTok-likes til videoer på byråmåten: ekte mennesker som oppdager profilen din, ser videoene dine og liker dem.",
         "body": [
@@ -702,7 +702,7 @@ DATA = {
             ("h2", "Hvorfor bot-likes på videoer slår tilbake"),
             ("p", "TikTok måler hvor lenge folk ser på en video. Likes uten seertid bak er et misforhold algoritmen legger merke til, og videoen slutter å bli vist. Ekte mennesker ser og liker, så signalene stemmer."),
             ("h2", "Videolikes fra India og resten av verden"),
-            ("p", "Vil du ha videolikes fra India, USA, Norge eller hvor som helst ellers? Oppgi landet eller byen, så fokuseres veksten der."),
+            ("p", "Vil du ha videolikes fra India, USA, Norge eller hvor som helst ellers? Oppgi landet eller byen, så prøver vi der først."),
             ("callout", "Kjøp TikTok-likes på videoer med en pakke: fra $79.99 i måneden."),
         ],
         "faqs": [
@@ -726,7 +726,7 @@ DATA = {
             ("h2", "Billige TikTok-visninger?"),
             ("p", "Hvis du vil kjøpe TikTok-visninger billig, fra de billigste sidene til lav pris, får du visninger uten mennesker. Billige TikTok-visninger ser ikke, følger ikke og kjøper ikke. Pakkene våre koster litt mer og gir deg selve menneskene."),
             ("h2", "Fra India, Pakistan eller hvor som helst"),
-            ("p", "Velg landet eller byen seerne dine skal komme fra: India, Pakistan, Storbritannia, USA, Norge eller hvor som helst ellers. Betal med kort, Apple Pay eller Google Pay."),
+            ("p", "Oppgi landet eller byen som er viktigst for deg: India, Pakistan, Storbritannia, USA, Norge eller et annet land. Vi prøver der først. Betal med kort, Apple Pay eller Google Pay."),
             ("callout", "Flere visninger på TikTok på den ekte måten: start med hvilken som helst pakke."),
         ],
         "faqs": [
@@ -737,7 +737,7 @@ DATA = {
     },
     "views_reels": {
         "title": "Kjøp TikTok-videovisninger: ekte seere, ekte seertid",
-        "description": "Kjøpe TikTok-videovisninger fra ekte mennesker som ser, liker og følger. Videovisninger i influencerpakkene våre, fra India til USA. Fra $79.99.",
+        "description": "Kjøpe TikTok-videovisninger fra ekte mennesker som ser, liker og følger. Videovisninger i influencerpakkene våre, uten bots. Fra $79.99.",
         "h1": ("Videovisninger fra ekte seere. ", "Med ekte seertid."),
         "lede": "For innholdsskapere er videovisninger tallet som betyr mest. Vi bringer ekte mennesker som ser videoene dine til slutten, liker dem og følger deg, aldri tomme visningstall.",
         "body": [
@@ -752,13 +752,13 @@ DATA = {
             ("h2", "Billige TikTok-videovisninger? Les dette først"),
             ("p", "Tilbud om å kjøpe TikTok-visninger til videoer for noen få øre er bots. Selv det billigst i India eller andre steder koster deg det eneste som teller: at videoen blir vist til ekte mennesker."),
             ("h2", "TikTok-videovisninger i India"),
-            ("p", "Vil du ha visninger på TikTok-videoer i India, eller TikTok-videovisninger i India sine største byer, fra ekte indiske seere? Oppgi landet eller byen, så fokuseres veksten der."),
+            ("p", "Vil du ha visninger på TikTok-videoer i India, eller TikTok-videovisninger i India sine største byer? Oppgi landet eller byen, så prøver vi der først. Vi kan ikke love at alle seerne er indiske."),
             ("callout", "Få videoene dine til å vokse med ekte seere: velg en pakke."),
         ],
         "faqs": [
             ("Hvor mange videovisninger får jeg?", "Det avhenger av videoene dine og pakken din. Hver seer er et ekte menneske, så seertid følger med hver visning."),
             ("Kommer det likes også?", "Ja: de samme menneskene liker, kommenterer og følger."),
-            ("Kan jeg målrette mot indiske seere?", "Ja, eller mot et hvilket som helst annet land eller en annen by."),
+            ("Kan jeg målrette mot indiske seere?", "Du kan oppgi India, så prøver vi der først. Vi kan ikke love at alle seerne er indiske."),
         ],
     },
     "views_story": {
@@ -804,7 +804,7 @@ DATA = {
             ("h2", "Likes på kommentarer"),
             ("p", "Likes på kommentarer kommer på samme måte: ekte mennesker som reagerer på samtalen under innlegget ditt."),
             ("h2", "Fra India, Pakistan, Nigeria og flere land"),
-            ("p", "Oppgi landet eller byen: India, Pakistan, Nigeria, Norge eller hvor som helst ellers. Fra India kan du betale i rupi med kortet ditt; du faktureres i amerikanske dollar."),
+            ("p", "Oppgi landet eller byen som er viktigst for deg: India, Pakistan, Nigeria, Norge eller et annet land. Vi prøver der først. Fra India kan du betale i rupi med kortet ditt; du faktureres i amerikanske dollar."),
             ("callout", "Få ekte kommentarer med hver pakke: fra $79.99 i måneden."),
         ],
         "faqs": [

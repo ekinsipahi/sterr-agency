@@ -63,7 +63,7 @@ CLUSTERS = [
         h1="{city} Dijital Pazarlama Ajansı",
         intros=(
             "{loc} dijital pazarlama ajansı seçerken sorulacak tek soru var: bu ajans bana kaç müşteri getirecek? Sterr Agency olarak reklamı ve içerik üretimini ayrı ayrı satmıyoruz; hepsini {gen} pazarına göre kurgulanmış tek bir büyüme sistemine bağlıyoruz.",
-            "{city} merkezli ya da {loc} müşterisi olan işletmeler için çalışıyoruz. Amacımız takipçi sayısını değil, telefonunuzun kaç kez çaldığını artırmak. Reklam, arama motoru optimizasyonu ve özel içerik ekibimiz aynı hedef için çalışır.",
+            "{city} merkezli ya da {loc} müşterisi olan işletmeler için çalışıyoruz. Amacımız takipçi sayısını değil, telefonunuzun kaç kez çaldığını artırmak. Reklam ve özel içerik ekibimiz aynı hedef için çalışır.",
             "Bir dijital pazarlama ajansının işi rapor süslemek değil, müşteri getirmektir. {abl} gelen talepleri ölçüyor, fiyat odaklı kitleyi eliyor ve size yalnızca satın almaya hazır kişileri yönlendiriyoruz.",
         ),
         national_intro="Türkiye'nin 81 ilinde işletmelere reklam, sosyal medya ve AI destekli içerik yayılımını tek bir büyüme sisteminde sunuyoruz. Konumunuz fark etmez; hedefimiz her ay ölçülebilir yeni müşteri.",
@@ -125,7 +125,7 @@ CLUSTERS = [
         ),
         faqs=(
             ("{loc} sosyal medya ajansı fiyatları ne kadar?", "Sosyal medya dahil paketlerimiz aylık 38.499 ₺'den başlar. İçerik prodüksiyonu, reklam yönetimi ve raporlama pakete dahildir; reklam bütçesi ayrıca planlanır."),
-            ("İçerik çekimi için {city} işletmeme gelir misiniz?", "Evet. İçeriğiniz yoksa özel içerik ekibimiz Türkiye'nin 81 ilinde yerinde çekim planlar."),
+            ("İçerik çekimi için {city} işletmeme gelir misiniz?", "Evet. İvme paketinden itibaren ayda bir çekim günü fiyatın içindedir; özel içerik ekibimiz bunun için Türkiye'nin 81 ilinde işletmenize gelir."),
             ("Hangi platformları yönetiyorsunuz?", "Instagram, Facebook, TikTok, YouTube ve LinkedIn. Sektörünüze göre en çok müşteri getiren kanala odaklanırız."),
             ("Sözleşme süresi ne kadar?", "Aylık abonelik modeliyle çalışıyoruz: ödeme her ayın başında peşin alınır, sonuçlar her ay raporlanır."),
         ),

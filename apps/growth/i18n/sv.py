@@ -64,7 +64,7 @@ UI = {
     "submit": "Starta prenumerationen",
     "secure_note": "Säker betalning via Stripe: kort, Apple Pay och Google Pay. Debiteras månadsvis, säg upp när du vill.",
     "submit_request": "Skicka min förfrågan",
-    "request_note": "Ingen betalning nu. Vi mejlar dig inom 24 timmar så att du kan komma igång.",
+    "request_note": "Ingen betalning nu. Vi mejlar dig så att du kan komma igång.",
     "policy": "Debiteras månadsvis, säg upp när du vill i ditt konto. En uppsägning stoppar nästa betalning; månaden du redan har betalat för löper till sitt slut och återbetalas inte.",
     "public_warning": "Ditt konto måste vara offentligt, inte privat. Vi kan inte få ett privat konto att växa: håll det offentligt så länge paketet löper.",
     "country_notice": "Just nu talar de flesta följare språken nedan, oavsett vilken plats du anger.",
@@ -96,7 +96,7 @@ UI = {
     "success_title": "Betalningen är mottagen. Din tillväxt har börjat.",
     "success_text": "Ditt paket {package} för @{handle} är aktivt. Riktiga människor börjar hitta din profil nu, och du ser dina följare, likes och kommentarer i ditt konto. Ett kvitto är på väg till din inkorg.",
     "pending_title": "Tack, vi har tagit emot din förfrågan.",
-    "pending_text": "Din förfrågan om paketet {package} för @{handle} har kommit in. Vi mejlar dig inom 24 timmar så att du kan komma igång. Du kan följa den i ditt konto.",
+    "pending_text": "Din förfrågan om paketet {package} för @{handle} har kommit in. Vi mejlar dig så att du kan komma igång. Du kan följa den i ditt konto.",
     "to_account": "Till mitt konto",
     # Account
     "acc_title": "Ditt konto",

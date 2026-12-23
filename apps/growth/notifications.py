@@ -28,7 +28,7 @@ SIGNUP_VERIFY_BODY = (
 REQUEST_SUBJECT = "We received your request: {package} for @{handle} on {platform}"
 REQUEST_BODY = (
     "Thanks! We've received your request for the {package} package for @{handle} on {platform} ({location}).\n\n"
-    "We'll email you within 24 hours to get you started. We will never ask for your password.\n\n"
+    "We'll email you to get you started. We will never ask for your password.\n\n"
     "Your account: {account}\n\n"
     "Questions? Message us on WhatsApp: {whatsapp}"
 )

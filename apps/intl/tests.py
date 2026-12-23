@@ -14,8 +14,9 @@ from .pricing import fmt, nice_round, price_for
 
 
 def shape(value):
+    """The structure every language shares. A guide's "body" is free: English answers more searches there."""
     if isinstance(value, dict):
-        return {k: shape(v) for k, v in value.items()}
+        return {k: "blocks" if k == "body" and isinstance(v, (list, tuple)) and v else shape(v) for k, v in value.items()}
     if isinstance(value, (list, tuple)):
         return [shape(v) for v in value]
     return type(value).__name__

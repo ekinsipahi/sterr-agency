@@ -1,16 +1,17 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "kurumsal", "page_type": "pricing"}{% endblock %}
-{% block meta %}{% include "partials/meta.html" with title="Paketler ve Fiyatlar | Aylık 38.499 ₺'den — Sterr Agency" description="Kıvılcım, İvme ve Hakimiyet: aylık 38.499 ₺'den başlayan dijital pazarlama paketleri. Reklam, içerik ve funnel tek sistemde. Aylık abonelik." %}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title="Dijital Pazarlama Paketleri | Aylık 38.499 ₺'den — Sterr Agency" description="Kıvılcım, İvme ve Hakimiyet: aylık 38.499 ₺'den başlayan dijital pazarlama paketleri. Reklam, içerik ve funnel tek sistemde. Aylık abonelik." %}{% endblock %}
 {% block schema %}{% include "partials/faq_schema.html" %}{% endblock %}
 {% block content %}
 <section class="page-hero">
   <div class="container center">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">Paketler</p>
-    <h1 class="h1 reveal">Bir maliyet değil, <span class="serif">bir sistem.</span></h1>
+    <h1 class="h1 reveal">Dijital pazarlama paketleri: bir maliyet değil, <span class="serif">bir sistem.</span></h1>
     <p class="lede reveal" style="margin-left:auto;margin-right:auto">Paketlerimiz aylık 38.499 ₺'den başlar. Ödeme her ayın başında peşin alınır; müşterilerinizi takip ediyor, her ay raporluyoruz.</p>
   </div>
 </section>
-<section class="section--tight"><div class="container">{% include "partials/packages.html" %}</div></section>
+<section class="section--tight"><div class="container">{% include "partials/packages.html" with level="h2" %}</div></section>
 
 <section class="section section--line">
   <div class="container">
@@ -30,8 +31,8 @@
       <ul>
         <li><b>Reklam bütçesi.</b> Google'a, Meta'ya ya da TikTok'a siz ödersiniz. Ne kadar olacağını bir müşterinin size kazandırdığı tutara bakarak birlikte belirleriz.</li>
         <li><b>KDV.</b> Yukarıdaki fiyatlara ayrıca eklenir.</li>
-        <li><b>Yeni bir web sitesi.</b> Kıvılcım ve İvme'de var olan sitenizle çalışırız. Siteniz yoksa ya da müşteri getirmiyorsa <a href="{{ website_url }}">web sitesi ve müşteri kazanımı paketlerine</a> bakın.</li>
       </ul>
+      <p>Web siteniz yoksa kurulumu üç pakette de fiyatın içindedir. Neleri kapsadığını <a href="{% url 'intl:offer_tr_cost' %}">web sitesi fiyatları</a> sayfasında tek tek yazdık.</p>
       <p>Yalnızca Instagram ya da TikTok hesabınızı büyütmek istiyorsanız bu paketler size fazla gelir. Onun için çok daha küçük bütçeli <a href="{% url 'growth:instagram_tr_main' %}">aylık takipçi paketlerimiz</a> var.</p>
     </div>
   </div>

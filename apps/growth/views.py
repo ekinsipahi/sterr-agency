@@ -87,7 +87,9 @@ def _hub(code, platform, kind, gu, path, landing):
     def link(k):
         return {"key": k, "url": page_path(code, k, platform), "p": data[k], "here": k == kind}
 
-    cards = [link(k) for k in ("main", "real", "pricing", "packages", "likes") if k in shown and k != kind][:2 if kind == "main" else 3]
+    # A subject Google gets on another page has its card there (Instagram likes in English).
+    subjects = dict.fromkeys(answered_by(code, k, platform) for k in ("main", "real", "pricing", "packages", "likes"))
+    cards = [link(k) for k in subjects if k in shown and k != kind][:2 if kind == "main" else 3]
     groups = []
     for group, keys in GROUPS.items():
         if group == "followers" and kind != "main":
@@ -128,6 +130,9 @@ def _context(request, code, page, platform="instagram", form=None):
         "lang_links": lang_links(page, platform),
         "alternates": alternates(page, platform),
         "canonical_url": settings.SITE_URL + page_path(code, page, platform),
+        # Breadcrumbs on every page under the platform's main page.
+        "crumbs": [(data["nav"], page_path(code, "main", platform)), ("".join(p["h1"]).strip().rstrip("."), None)] if kind != "main" else None,
+        "crumbs_short": True,
         "landing": landing,
         "hub": cards,
         "hub_groups": hub_groups,
@@ -136,12 +141,16 @@ def _context(request, code, page, platform="instagram", form=None):
                             "label": ui_for(code, q)["other_platform"]} for q in other],
         "creators_link": ({"url": creator_path(code, "main"), "p": CREATORS[code]["main"], "label": CREATORS[code]["nav"]}
                           if code in CREATORS and is_public(code) else None),
+        "creator_guides": [("".join(CREATORS[code][k]["h1"]).split(".")[0].strip(), creator_path(code, k)) for k in CREATOR_PAGES
+                           if not closed(creator_path(code, k))]
+                          if kind in ("agency", "blog_views_money") and code in CREATORS and is_public(code) else [],
         # The promotion page of this platform in this language: a link from every follower page.
         "promo_link": ({"url": promo.path(code, platform), "p": promo.page(code, platform)[1], "label": promo.PROMO[code][platform]["nav"]}
                        if promo.has(code, platform) else None),
-        # Said once, on the pages people buy on: every other page would repeat the same 250 words.
+        # Among the pages Google gets, only the ones people buy on say this: the others would repeat the same 250
+        # words. Closed pages keep it, for visitors from ChatGPT and Bing.
         "blocks": [(gu["engagement_title"], gu["engagement_text"]), (gu["instant_title"], gu["instant_text"]),
-                   (gu["bots_title"], gu["bots_text"])] if landing else [],
+                   (gu["bots_title"], gu["bots_text"])] if landing or closed(request.path) else [],
         "signed_in": gu["signed_in_as"].replace("{email}", request.user.email) if request.user.is_authenticated else "",
         "account_nav": ACCOUNT_NAV.get(code, ACCOUNT_NAV["en"]),
         "is_guide": kind in GUIDES,
@@ -166,6 +175,7 @@ def _promo_context(request, code, platform, form=None):
     other = [q for q in promo.PROMO_PLATFORMS if q != platform and promo.has(code, q)]
     ctx.update({
         "page": "promo", "kind": "promo", "p": p, "pu": ui, "faqs": p["faqs"],
+        "crumbs": None,
         "robots": "" if promo.indexed(code) else "noindex,follow",
         "lang_links": promo.lang_links(platform),
         "alternates": promo.alternates(platform) if promo.indexed(code) else [],
@@ -195,6 +205,8 @@ def creators(request, lang, page):
     ctx.update({
         "page": page, "kind": page, "p": p, "g": data, "gu": gu, "faqs": p.get("faqs"), "is_guide": page != "main",
         "followers_active": True,
+        "crumbs": [(data["nav"], creator_path(lang, "main")), ("".join(p["h1"]).strip().rstrip("."), None)] if page != "main" else None,
+        "crumbs_short": True,
         "lang_links": creator_lang_links(page),
         "alternates": creator_alternates(page),
         "canonical_url": settings.SITE_URL + creator_path(lang, page),

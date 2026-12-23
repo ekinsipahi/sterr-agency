@@ -1,11 +1,12 @@
 {% extends "base.html" %}
 {% block ga_page %}{"content_group": "calismalar", "page_type": "case_list"}{% endblock %}
-{% block meta %}{% include "partials/meta.html" with title="Çalışmalarımız | Kurduğumuz ve Yönettiğimiz Siteler — Sterr Agency" description="Kurduğumuz ve yönettiğimiz siteler: 16 dilde bir diş turizmi platformu ve klinik siteleri. Hepsi yayında; açıp inceleyin, referanslarımıza sorun." %}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title="Çalışmalarımız | Kurduğumuz ve Yönettiğimiz Siteler · Sterr" description="Kurduğumuz ve yönettiğimiz siteler: 16 dilde bir diş turizmi platformu ve klinik siteleri. Hepsi yayında; açıp inceleyin, referanslarımıza sorun." %}{% endblock %}
 {% block content %}
 <section class="page-hero">
   <div class="container">
+    {% if crumbs %}{% include "partials/breadcrumbs.html" %}{% endif %}
     <p class="eyebrow reveal">Çalışmalarımız</p>
-    <h1 class="h1 reveal" style="max-width:900px">Söz değil, <span class="serif">yayındaki işler.</span></h1>
+    <h1 class="h1 reveal" style="max-width:900px">Çalışmalarımız: söz değil, <span class="serif">yayındaki işler.</span></h1>
     <p class="lede reveal">Bunlar kurduğumuz ve bugün de yönettiğimiz siteler. Açın, telefonunuzda gezin, formunu ve WhatsApp butonunu deneyin. İsterseniz referanslarımızla da görüşün: bizimle çalışmanın nasıl olduğunu onlardan dinleyin.</p>
     <div class="btn-row mt-m reveal"><a class="btn btn--signal" href="{{ whatsapp_url }}" target="_blank" rel="noopener" data-loc="works_hero">{% include "partials/icons/whatsapp.svg" %} Referans isteyin</a><a class="btn btn--ghost" href="{{ company.google_profile }}" target="_blank" rel="noopener">Google yorumlarımızı okuyun</a></div>
   </div>
@@ -14,7 +15,7 @@
 <section class="section section--line" id="{{ case.slug }}">
   <div class="container split">
     <div class="case__media reveal" style="border-radius:var(--radius);border:1px solid var(--line)">
-      {% if case.cover %}<img src="{{ case.cover.url }}" alt="{{ case.title }}"{% if not forloop.first %} loading="lazy"{% endif %}>{% elif case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata"></video>{% endif %}
+      {% if case.cover %}<img src="{{ case.cover.url }}" alt="{{ case.title }}" width="1280" height="800"{% if not forloop.first %} loading="lazy"{% endif %}>{% elif case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata"></video>{% endif %}
     </div>
     <div class="reveal">
       <p class="eyebrow">{{ case.sector }}{% if case.city %} · {{ case.city }}{% endif %}</p>

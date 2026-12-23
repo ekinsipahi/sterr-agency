@@ -16,5 +16,6 @@
 {% include "partials/sector_sections.html" with pains_title="Tanıdık geldi mi?" system_title="Müşteriyi nasıl getiriyoruz?" %}
 {% include "partials/hub_blocks.html" %}
 {% include "partials/hub_faq.html" %}
+<section class="section section--line"><div class="container reveal"><p class="eyebrow">Hizmetler</p><div class="chips">{% for c in clusters %}<a class="chip" href="{% url 'seo:cluster' c.slug %}">{{ c.name }}</a>{% endfor %}<a class="chip" href="{{ website_url }}">Web sitesi yaptırmak</a><a class="chip" href="{% url 'core:packages' %}">Paketler ve fiyatlar</a></div></div></section>
 {% include "partials/cta.html" %}
 {% endblock %}
