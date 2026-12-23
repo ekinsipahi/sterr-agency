@@ -55,14 +55,21 @@ def open_pages(site):
     paths = cache.get(key)
     if paths is None:
         try:
-            request = urllib.request.Request(SITEMAPS[site], headers={"User-Agent": "Mozilla/5.0 (compatible; crawl report)"})
-            with urllib.request.urlopen(request, timeout=8) as answer:
-                paths = sitemap_paths(answer.read())
+            xml = _fetch(SITEMAPS[site])
+            # A sitemap index: its first list holds the pages for Google, the others the pages closed to it
+            first = ET.fromstring(xml).findtext("{*}sitemap/{*}loc")
+            paths = sitemap_paths(_fetch(first.strip()) if first else xml)
         except Exception as error:  # noqa: BLE001
             logger.warning("crawl report: %s: %s", SITEMAPS[site], error)
             return None
         cache.set(key, paths, SITEMAP_SECONDS)
     return paths
+
+
+def _fetch(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; crawl report)"})
+    with urllib.request.urlopen(request, timeout=8) as answer:
+        return answer.read()
 
 
 def sitemap_paths(xml):

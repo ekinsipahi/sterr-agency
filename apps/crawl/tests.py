@@ -272,6 +272,17 @@ class PageListTests(Base):
         self.assertEqual(report.sitemap_paths(xml), ["/", "/buy-proxies"])
         with patch("urllib.request.urlopen", side_effect=OSError("away")), self.assertLogs("apps.crawl", "WARNING"):
             self.assertIsNone(report.open_pages("ipsterr"))
+        with patch.object(report, "_fetch", return_value=xml):
+            self.assertEqual(report.open_pages("ipsterr"), ["/", "/buy-proxies"])
+
+    def test_a_sitemap_index_leads_to_its_first_list(self):
+        site = "https://proxysterr.com"
+        namespace = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+        files = {f"{site}/sitemap.xml": f"<sitemapindex {namespace}><sitemap><loc> {site}/sitemap-main.xml </loc></sitemap>"
+                                        f"<sitemap><loc>{site}/sitemap-more.xml</loc></sitemap></sitemapindex>",
+                 f"{site}/sitemap-main.xml": f"<urlset {namespace}><url><loc>{site}/</loc></url><url><loc>{site}/pricing</loc></url></urlset>"}
+        with patch.object(report, "_fetch", side_effect=files.__getitem__):
+            self.assertEqual(report.open_pages("proxysterr"), ["/", "/pricing"])
 
     def test_own_pages_are_the_ones_google_gets(self):
         from apps.core import google
