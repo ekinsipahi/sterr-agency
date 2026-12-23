@@ -25,20 +25,20 @@ DATA = {
         "h1": ("Een influencer bureau voor creators. ", "We laten u groeien met echte mensen."),
         "lede": "U bent de creator. Wij zijn de groei. Sterr is een social media bureau voor influencers dat uw publiek op Instagram en TikTok opbouwt met echte mensen, zodat merken u om de juiste redenen opmerken.",
         "platforms": [
-            ("Instagram", "Influencer bureau Instagram, zonder bots: echte volgers uit de plaatsen die u kiest, geleidelijk geleverd. Zo groeien Instagram-creators met ons."),
-            ("TikTok", "Influencer bureau TikTok, zonder wachtwoord: actieve, echte groei zodat uw video's steeds nieuwe mensen bereiken. Uw gebruikersnaam is genoeg."),
+            ("Instagram", "Influencer bureau Instagram, zonder bots: echte volgers, geleidelijk geleverd. Zo groeien Instagram-creators met ons."),
+            ("TikTok", "Influencer bureau TikTok, zonder wachtwoord: actieve, echte groei met mensen die uw video's kunnen bekijken en liken en erop kunnen reageren. Uw gebruikersnaam is genoeg."),
             ("YouTube", "Nog niet. We verkopen alleen wat we met echte mensen kunnen leveren, en dat zijn vandaag Instagram en TikTok."),
-            ("Gaming", "Gamingcreators groeien met ons via hun clips op Instagram en TikTok, gericht op de landen waar hun kijkers spelen."),
+            ("Gaming", "Gamingcreators groeien met ons via hun clips op Instagram en TikTok. Noem het land waar uw kijkers spelen, en we proberen het daar eerst."),
         ],
         "body": [
             ("h2", "Waarom creators een influencer bureau zoeken"),
             ("p", "De meeste creators zoeken een influencer bureau (of influencer agency) omdat de groei stokt, merken niet terugschrijven of de cijfers het werk niet weerspiegelen. Een influencer bureau voor kleine creators hoort het eerste probleem eerlijk op te lossen: meer echte mensen die zien wat u maakt."),
             ("h2", "Echte groei maakt u klaar voor merken"),
-            ("p", "Merken controleren uw publiek voordat ze betalen. Bots vallen op in elke analysetool, en de verborgen algoritmestraf die ze meebrengen, ziet u terug in uw bereik. Echte volgers geven u allebei: cijfers die een controle doorstaan, en content die mensen blijft bereiken."),
+            ("p", "Merken controleren uw publiek voordat ze betalen. Bots vallen op in elke analysetool, en de verborgen algoritmestraf die ze meebrengen, ziet u terug in uw bereik. Echte volgers geven u allebei: cijfers die een controle doorstaan, en een publiek dat kan kijken, liken en reageren."),
             ("h2", "Talentbureau, managementbureau of groeibureau?"),
             ("p", "Een influencer talentbureau of influencer management bureau tekent creators en onderhandelt over merkdeals. Wij onderhandelen geen deals voor u. Wij zijn het social media influencer bureau dat het publiek opbouwt waar die deals van afhangen, en we vragen nooit om uw wachtwoord."),
             ("h2", "Wereldwijd, gevestigd in Turkije"),
-            ("p", "We werken wereldwijd, met een team verspreid over Europa. Vertel ons waar uw publiek moet zitten, van Amsterdam tot Dubai, en we laten u daar groeien."),
+            ("p", "We werken wereldwijd, met een team verspreid over Europa. Vertel ons waar uw publiek moet zitten, van Amsterdam tot Dubai, en we proberen het daar eerst."),
             ("callout", "Het beste influencer bureau voor u is er een dat echte mensen brengt. Begin op Instagram of TikTok."),
         ],
         "faqs": [
@@ -122,7 +122,7 @@ DATA = {
             ("h2", "Waarom het publiek echt moet zijn"),
             ("p", "Bureaus en merken doen audits. Botvolgers vallen meteen op en beëindigen het gesprek. Een kleiner, echt publiek wint het altijd van een groter, nep publiek."),
             ("h2", "Sneller klaar voor merken"),
-            ("p", "Blijf creëren, post regelmatig, en laat uw publiek groeien met echte mensen in de markten waar u wilt werken. Bij dat laatste helpen wij."),
+            ("p", "Blijf creëren, post regelmatig, en laat uw publiek groeien met echte mensen. Bij dat laatste helpen wij: noem het land waar u wilt werken, en we proberen het daar eerst."),
             ("callout", "Word klaar voor merken met echte volgers op Instagram of TikTok."),
         ],
         "faqs": [
@@ -146,7 +146,7 @@ DATA = {
             ("ul", [
                 "Kies een niche en blijf erbij.",
                 "Post regelmatig.",
-                "Groei met echte mensen in de markten die u wilt.",
+                "Groei met echte mensen.",
                 "Benader bureaus zodra uw publiek echt is en groeit.",
             ]),
         ],

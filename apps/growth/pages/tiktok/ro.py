@@ -227,11 +227,11 @@ DATA = {
         "title": "Cumpără urmăritori TikTok | Oameni reali, like-uri, comentarii",
         "description": "Cumpără urmăritori TikTok care sunt oameni reali: 1.000–4.000 pe lună, cu like-uri, vizualizări și comentarii de la aceiași oameni. De la $79.99 pe lună.",
         "h1": ("Cumpără urmăritori TikTok. ", "Oameni reali, like-uri și comentarii."),
-        "lede": "Pachete de agenție pentru contul tău: în fiecare zi îți punem activ profilul în fața unor oameni reali, iar ei te urmăresc, îți dau like la videoclipuri și comentează, toți din proprie inițiativă. De obicei 1.000–4.000 de urmăritori noi pe lună. Fără boți, fără parolă, anulezi oricând.",
+        "lede": "Pachete de agenție pentru contul tău: în fiecare zi arătăm profilul tău unor vizitatori reali ai rețelei noastre și îi rugăm să te urmărească, să dea like la cel mai nou videoclip al tău și să comenteze. Fiecare decide singur. De obicei 1.000–4.000 de urmăritori noi pe lună. Fără boți, fără parolă, anulezi oricând.",
         "steps": [
             ("Alegi pachetul", "Starter Creator, Rising Influencer sau Pro Influencer, de la $79.99 pe lună. Urmăritorii, like-urile, vizualizările și comentariile vin împreună, de la aceiași oameni reali."),
             ("Ne spui de unde", "Numele tău de utilizator TikTok și orașul, regiunea sau țara care contează cel mai mult pentru tine. Nu îți cerem niciodată parola."),
-            ("Oameni reali te găsesc", "Lucrăm zilnic la creșterea ta. Cei cărora le place ce văd te urmăresc, dau like și comentează. Cifrele le vezi în contul tău."),
+            ("Te văd oameni reali", "În fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. Fiecare decide singur. Cifrele le vezi în contul tău."),
         ],
         "compare_rows": [
             ("Cine sunt", "Boți și profiluri false", "Oameni reali"),
@@ -248,9 +248,9 @@ DATA = {
                 "De obicei 1.000–4.000 de urmăritori noi.",
                 "2–3 like-uri de la fiecare urmăritor nou: de obicei 2.000–12.000 de like-uri.",
                 "Cam un comentariu la fiecare 10 urmăritori noi: de obicei 100–400 de comentarii.",
-                "Vizualizări de la aceiași oameni, care se uită din proprie inițiativă.",
+                "Vizualizări de la aceiași oameni; pentru ele nu dăm cifre.",
             ]),
-            ("p", "Rising Influencer aduce de obicei cam dublu, Pro Influencer cam de patru ori mai mult. Sunt estimări bazate pe ce fac oamenii reali în realitate. Fiecare urmăritor este un om care a ales să te urmărească, așa că unele luni aduc mai mult, altele mai puțin. TikTok urmărește cum se comportă publicul tău; o creștere reală și constantă îți ține videoclipurile în feedul For You."),
+            ("p", "Rising Influencer aduce de obicei cam dublu, Pro Influencer cam de patru ori mai mult. Sunt estimări bazate pe ce fac oamenii reali în realitate. Fiecare urmăritor este un om care a ales să te urmărească, așa că unele luni aduc mai mult, altele mai puțin. TikTok urmărește cum se comportă publicul tău: oamenii reali pot privi, aprecia și comenta, un bot nu poate."),
             ("h2", "Cum cumperi urmăritori pe TikTok cu Sterr"),
             ("ul", [
                 "Introduci numele de utilizator și locul care contează cel mai mult pentru tine, după țară sau oraș: urmăritori italieni, germani sau americani, de exemplu. Încercăm mai întâi acolo. Păstrezi contul public.",
@@ -277,12 +277,12 @@ DATA = {
         "lede": "Dacă vrei urmaritori TikTok reali, întrebarea este simplă: există un om în spatele fiecărei urmăriri? La noi, mereu. Urmăritori TikTok reali și activi, în fiecare zi.",
         "body": [
             ("h2", "Ce înseamnă „real” aici"),
-            ("p", "Urmăritorii TikTok reali și activi sunt oameni autentici, cu propriile conturi, videoclipuri și vieți. Nu doar par reali, chiar sunt. Se uită, dau like, unii comentează, alții devin clienți, toți din proprie inițiativă. Asta îi face urmăritori TikTok de calitate."),
+            ("p", "Urmăritorii TikTok reali și activi sunt oameni autentici, cu propriile conturi, videoclipuri și vieți. Nu doar par reali, chiar sunt. Asta îi face urmăritori TikTok de calitate. Le arătăm profilul tău și îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău, să îi dea like și să comenteze; fiecare decide singur. Unii pot deveni și clienți."),
             ("h2", "Urmăritori TikTok care interacționează"),
             ("p", "Interacțiunea nu se falsifică, se câștigă de la oameni. Pentru că urmăritorii noștri sunt oameni autentici, care aleg singuri să te urmărească, sunt urmăritori TikTok activi și realiști, care interacționează cu videoclipurile tale: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10."),
             ("h2", "Organic, autentic, țintit"),
             ("ul", [
-                "Organic: oameni care aleg să te urmărească și interacționează cu ce postezi.",
+                "Organic: butonul de urmărire îl apasă un om real, nu un script. Îi arătăm profilul tău și îl rugăm să te urmărească; decizia e a lui.",
                 "Autentic: profiluri reale, fără boți, fără conturi false.",
                 "Țintit: dacă vrei urmăritori țintiți, spune-ne orașul, regiunea sau țara care contează cel mai mult pentru tine și încercăm mai întâi acolo.",
                 "Treptat: în fiecare zi, niciodată instant.",
@@ -290,8 +290,8 @@ DATA = {
             ("callout", "Cumpără urmăritori TikTok reali: pachete de agenție cu urmăritori, like-uri și comentarii, de la $79.99 pe lună."),
         ],
         "faqs": [
-            ("Urmăritorii reali îmi vor da și like-uri și vizualizări?", "Da, din proprie inițiativă: de obicei 2–3 like-uri de la fiecare urmăritor nou, iar videoclipurile tale le privesc. Nu vindem separat like-uri sau vizualizări, pentru că cele cumpărate sunt un semnal fals; oamenii reali care se uită și apreciază sunt semnalul adevărat."),
-            ("Ce îi face urmăritori TikTok de calitate?", "Sunt oameni reali care ți-au găsit profilul și au ales să te urmărească. Calitatea ține de cine este urmăritorul, nu de cât de repede vine."),
+            ("Urmăritorii reali îmi vor da și like-uri și vizualizări?", "Da. Îi rugăm să se uite și la cel mai nou videoclip al tău, să îi dea like și să lase un comentariu: de obicei 2–3 like-uri de la fiecare urmăritor nou. Nu vindem separat like-uri sau vizualizări, pentru că cifrele fără un om în spate sunt un semnal fals."),
+            ("Ce îi face urmăritori TikTok de calitate?", "Sunt oameni reali care ți-au văzut profilul și au ales să te urmărească. Calitatea ține de cine este urmăritorul, nu de cât de repede vine."),
             ("Pot ținti un anumit oraș?", "Ne poți spune orașul, regiunea sau țara care contează cel mai mult pentru tine și încercăm mai întâi acolo. Nu putem promite că toți vin dintr-un singur loc."),
         ],
     },
@@ -328,7 +328,7 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Afaceri noi, creatori la început de drum și oricine vrea să cumpere 1000 de urmăritori TikTok ca să vadă cum se simte o creștere reală. Dacă ai căutat „cumpara 1000 urmaritori tiktok”, de aici pornești."),
             ("h2", "Cum ajungi la 1.000"),
-            ("p", "Nu vindem un pachet fix de 1.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: profilul tău este arătat zilnic unor oameni reali, iar cei cărora le place te urmăresc, fiecare lăsând 2–3 like-uri, cu cam un comentariu la fiecare 10. Cu Starter Creator ajungi de obicei la 1.000 în prima lună."),
+            ("p", "Nu vindem un pachet fix de 1.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Starter Creator ajungi de obicei la 1.000 în prima lună."),
             ("ul", [
                 "Primele zile: primii urmăritori reali, like-uri și comentarii.",
                 "Săptămânile 2–4: încă câțiva în fiecare zi.",
@@ -353,7 +353,7 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Conturile care vor să cumpere 2000 de urmăritori TikTok ca să pară consacrate în ochii celor care le descoperă, cu un public care chiar interacționează. Exact ce caută cine scrie „cumpara 2000 urmaritori tiktok”."),
             ("h2", "Cum ajungi la 2.000"),
-            ("p", "Nu vindem un pachet fix de 2.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: profilul tău este arătat zilnic unor oameni reali, iar cei cărora le place te urmăresc, fiecare lăsând 2–3 like-uri, cu cam un comentariu la fiecare 10. Cu Rising Influencer ajungi de obicei la 2.000 în prima lună."),
+            ("p", "Nu vindem un pachet fix de 2.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Rising Influencer ajungi de obicei la 2.000 în prima lună."),
             ("ul", [
                 "Prima săptămână: primii urmăritori reali, like-uri și comentarii.",
                 "Prima lună cu Rising Influencer: de obicei 2.000–8.000 de urmăritori noi.",
@@ -377,7 +377,7 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Afaceri și creatori care vor să cumpere 3000 de urmăritori TikTok: pragul de la care un profil începe să inspire încredere de la prima vedere. Cine caută „cumpara 3000 urmaritori tiktok” ajunge cel mai des aici."),
             ("h2", "Cum ajungi la 3.000"),
-            ("p", "Nu vindem un pachet fix de 3.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: profilul tău este arătat zilnic unor oameni reali, iar cei cărora le place te urmăresc, fiecare lăsând 2–3 like-uri, cu cam un comentariu la fiecare 10. Cu Rising Influencer ajungi de obicei la 3.000 în una până la două luni."),
+            ("p", "Nu vindem un pachet fix de 3.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Rising Influencer ajungi de obicei la 3.000 în una până la două luni."),
             ("ul", [
                 "Prima lună: de obicei 2.000–8.000 de urmăritori noi.",
                 "În ritmul acesta, 3.000 durează cel mult două luni.",
@@ -399,9 +399,9 @@ DATA = {
         "lede": "5k urmăritori TikTok de la oameni reali, cu like-uri și comentarii de la aceiași oameni. Cu pachetul Pro Influencer ajungi acolo de obicei în una până la două luni.",
         "body": [
             ("h2", "Pentru cine este"),
-            ("p", "Branduri și creatori care vor să cumpere 5000 de urmăritori TikTok și să construiască, lună de lună, un public real într-un oraș sau o țară. Dacă ai căutat „cumpara 5000 urmaritori tiktok”, acesta este pachetul."),
+            ("p", "Branduri și creatori care vor să cumpere 5000 de urmăritori TikTok și să construiască, lună de lună, un public real. Dacă ai căutat „cumpara 5000 urmaritori tiktok”, acesta este pachetul."),
             ("h2", "Cum ajungi la 5.000"),
-            ("p", "Nu vindem un pachet fix de 5.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: profilul tău este arătat zilnic unor oameni reali, iar cei cărora le place te urmăresc, fiecare lăsând 2–3 like-uri, cu cam un comentariu la fiecare 10. Cu Pro Influencer ajungi de obicei la 5.000 în una până la două luni."),
+            ("p", "Nu vindem un pachet fix de 5.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Pro Influencer ajungi de obicei la 5.000 în una până la două luni."),
             ("ul", [
                 "Prima lună cu Pro Influencer: de obicei 4.000–16.000 de urmăritori noi.",
                 "Cu Rising Influencer: de obicei una până la trei luni.",
@@ -425,7 +425,7 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Conturile care vor să cumpere 10k urmăritori TikTok și să treacă pragul cu un public care chiar există: branduri, creatori și afaceri care joacă pe termen lung."),
             ("h2", "Cum ajungi la 10.000"),
-            ("p", "Nu vindem un pachet fix de 10.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: profilul tău este arătat zilnic unor oameni reali, iar cei cărora le place te urmăresc, fiecare lăsând 2–3 like-uri, cu cam un comentariu la fiecare 10. Cu Pro Influencer ajungi de obicei la 10.000 de urmăritori TikTok în una până la trei luni."),
+            ("p", "Nu vindem un pachet fix de 10.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Pro Influencer ajungi de obicei la 10.000 de urmăritori TikTok în una până la trei luni."),
             ("ul", [
                 "Prima lună: de obicei 4.000–16.000 de urmăritori noi.",
                 "Lunile a doua și a treia: publicul continuă să crească în fiecare zi.",
@@ -447,7 +447,7 @@ DATA = {
         "lede": "Cauți o agenție TikTok care să îți crească contul? Noi suntem partea de creștere: tu continui să faci videoclipuri, noi aducem activ, zilnic, oameni reali pe profilul tău.",
         "body": [
             ("h2", "Ce facem și ce nu facem"),
-            ("p", "Suntem o agenție de creștere TikTok, nu o agenție de conținut: nu îți filmăm videoclipurile, nu îți scriem hook-urile și nu preluăm niciodată contul. Ca agenție de urmăritori TikTok facem un singur lucru bine: aducem oameni reali, țintiți, la videoclipurile pe care le faci deja."),
+            ("p", "Suntem o agenție de creștere TikTok, nu o agenție de conținut: nu îți filmăm videoclipurile, nu îți scriem hook-urile și nu preluăm niciodată contul. Ca agenție de urmăritori TikTok facem un singur lucru bine: aducem oameni reali la videoclipurile pe care le faci deja."),
             ("h2", "Agenție de management TikTok sau agenție de creștere?"),
             ("p", "O agenție de management TikTok îți administrează contul și are nevoie de parola ta. Noi nu o cerem niciodată. Dacă vrei promovare fără să cedezi controlul, o agenție de promovare TikTok care lucrează doar cu numele de utilizator este alegerea mai sigură. Când cauți „agentie tiktok”, întreabă mai întâi ce acces cere."),
             ("h2", "Cine lucrează cu noi"),
@@ -460,7 +460,7 @@ DATA = {
             ("callout", "Crește cu o agenție de creștere TikTok reală: de la 1.000–4.000 de urmăritori reali pe lună, cu like-uri și comentarii."),
         ],
         "faqs": [
-            ("Faceți videoclipuri pentru mine?", "Nu. Tu creezi, noi creștem. Continuă să postezi videoclipuri: oamenii reali care găsesc conținut proaspăt te urmăresc, dau like și comentează."),
+            ("Faceți videoclipuri pentru mine?", "Nu. Tu creezi, noi creștem. Continuă să postezi videoclipuri: conținutul proaspăt le dă oamenilor pe care îi aducem un motiv să te urmărească, să dea like și să comenteze."),
             ("Aveți nevoie de acces la contul meu?", "Niciodată. Ne trebuie doar numele de utilizator."),
             ("Lucrați cu influenceri?", "Da. Creatorii sunt o mare parte din cei pe care îi creștem, de la conturi mici la conturi consacrate."),
         ],
@@ -527,7 +527,7 @@ DATA = {
         "minutes": 5,
         "body": [
             ("h2", "Poți lua ban dacă cumperi urmăritori TikTok?"),
-            ("p", "Dacă cumperi boți, da. Regulile TikTok interzic interacțiunea falsă, iar conturile care o folosesc pot fi limitate, pot pierde acoperire sau, în cazuri repetate, pot primi ban. Oamenii reali care te urmăresc înseamnă pur și simplu creștere; nu ai pentru ce să primești ban. Așa crești fără ban: niciun risc nu vine din faptul că oamenii aleg să te urmărească."),
+            ("p", "Dacă cumperi boți, da. Regulile TikTok interzic interacțiunea falsă, iar conturile care o folosesc pot fi limitate, pot pierde acoperire sau, în cazuri repetate, pot primi ban. Oamenii reali care te urmăresc înseamnă pur și simplu creștere, iar nimic automatizat nu îți atinge contul. Asta e ideea când vrei să crești fără ban: oameni, nu scripturi."),
             ("h2", "Este legal?"),
             ("p", "În majoritatea țărilor, cumpărarea de urmăritori nu este ilegală, dar boții încalcă termenii TikTok și îți pot induce clienții în eroare. Urmăritorii reali, nu."),
             ("h2", "Avantaje și dezavantaje"),
@@ -592,7 +592,7 @@ DATA = {
                 "Rising Influencer, $149.99 pe lună: de obicei 2.000–8.000 de urmăritori noi, 4.000–24.000 de like-uri, 200–800 de comentarii, plus vizualizări, cu o promovare mai puternică.",
                 "Pro Influencer, $279.99 pe lună: de obicei 4.000–16.000 de urmăritori noi, 8.000–48.000 de like-uri, 400–1.600 de comentarii, plus vizualizări, prioritate la afișare și o linie directă pe WhatsApp.",
             ]),
-            ("p", "Toate trei împart livrarea pe 30 de zile și se reînnoiesc lunar până anulezi. Vrei like-uri și distribuiri? Distribuirile și salvările vin la fel: de la oameni reali cărora le place ce văd."),
+            ("p", "Toate trei împart livrarea pe 30 de zile și se reînnoiesc lunar până anulezi. Vrei like-uri și distribuiri? Distribuirile și salvările pot veni de la aceiași oameni; nu le cerem asta vizitatorilor, așa că nu dăm cifre."),
             ("h2", "De ce pachete TikTok și nu servicii separate"),
             ("p", "Dacă vrei să cumperi comentarii și like-uri TikTok separat, sau iei urmăritori și vizualizări TikTok din locuri diferite, cifrele nu se potrivesc: 10.000 de like-uri la o postare a unui cont cu 800 de urmăritori este un semnal de alarmă pentru algoritm. Într-un pachet, like-urile, vizualizările și comentariile cresc în pas cu urmăritorii, exact cum arată creșterea reală."),
             ("h2", "Vrei like-uri și vizualizări TikTok ieftine?"),
@@ -601,7 +601,7 @@ DATA = {
         ],
         "faqs": [
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
-            ("Ce conține fiecare pachet?", "Urmăritori reali, like-uri, vizualizări și comentarii de la aceiași oameni, pe parcursul a 30 de zile. Cu cât pachetul e mai mare, cu atât mai mulți oameni îți descoperă profilul."),
+            ("Ce conține fiecare pachet?", "Urmăritori reali, like-uri, vizualizări și comentarii de la aceiași oameni, pe parcursul a 30 de zile. Cu cât pachetul e mai mare, cu atât mai mulți oameni îți văd profilul."),
             ("Pot cumpăra doar vizualizări și like-uri TikTok?", "Nu. Suntem o agenție și vindem creșterea sub formă de pachete, pentru că like-urile și vizualizările care nu se potrivesc cu urmăritorii sunt un semnal fals."),
             ("Cifrele sunt fixe?", "Sunt intervale lunare obișnuite. Oamenii reali aleg să te urmărească și să dea like, așa că fiecare lună e puțin diferită."),
         ],
@@ -613,18 +613,18 @@ DATA = {
         "lede": "Like-urile TikTok ajută doar când în spatele fiecăruia se află un om real. Nu vindem like-uri cu miile; pachetele noastre aduc oameni reali care te urmăresc și îți dau like la postări: de obicei 2–3 like-uri de la fiecare urmăritor nou.",
         "body": [
             ("h2", "Cum cumperi like-uri TikTok online cu Sterr"),
-            ("p", "Alegi un pachet pentru influenceri, introduci numele de utilizator și locul care contează cel mai mult pentru tine, apoi plătești online, în siguranță. De atunci, oameni reali îți descoperă profilul în fiecare zi. Cei cărora le place te urmăresc și îți dau like la postări. Cumpără like-uri TikTok acum și vezi primele în câteva zile, niciodată în câteva secunde."),
+            ("p", "Alegi un pachet pentru influenceri, introduci numele de utilizator și locul care contează cel mai mult pentru tine, apoi plătești online, în siguranță. Din acel moment, arătăm în fiecare zi profilul tău unor oameni reali și îi rugăm să te urmărească și să dea like la cel mai nou videoclip al tău. Fiecare decide singur. Cumpără like-uri TikTok acum și vezi primele în câteva zile, niciodată în câteva secunde."),
             ("h2", "Câte like-uri aduce fiecare pachet"),
             ("ul", [
                 "Starter Creator ($79.99 pe lună): de obicei 2.000–12.000 de like-uri.",
                 "Rising Influencer ($149.99 pe lună): de obicei 4.000–24.000 de like-uri, cu o promovare mai puternică.",
                 "Pro Influencer ($279.99 pe lună): de obicei 8.000–48.000 de like-uri, cu prioritate la afișare.",
             ]),
-            ("p", "Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem pachete cu o cantitate mică: fiecare pachet împarte like-uri reale pe postările tale toată luna."),
+            ("p", "Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem pachete cu o cantitate mică: fiecare pachet aduce oameni reali toată luna, iar noi îi rugăm să dea like la cel mai nou videoclip al tău."),
             ("h2", "Oameni reali, conturi reale, like-uri autentice"),
             ("p", "Like-uri TikTok reale, care vin cu interacțiune: like-uri autentice și organice de la conturi reale, care par reale pentru că sunt. De calitate înseamnă un om care ți-a văzut postarea și a apăsat like, nu un script. Like-urile lăsate de oameni reali sunt realiste ca număr și ca ritm, așa că nu par niciodată cumpărate."),
             ("h2", "Like-uri la video și like-uri la postări, una după alta"),
-            ("p", "Like-urile apar acolo unde se uită oamenii reali: like-uri la video pe cele mai noi videoclipuri, like-uri la postări, una după alta, și atenție pentru videoclipurile fixate când vizitatorii îți explorează profilul."),
+            ("p", "Îi rugăm pe vizitatori să dea like la cel mai nou videoclip al tău, așa că cele mai multe like-uri ajung la videoclipurile noi. În rest, fie că e vorba de like-uri la postări mai vechi, fie de o privire la videoclipurile fixate, ei decid."),
             ("h2", "Țintire după țară"),
             ("p", "Spune-ne țara sau orașul care contează cel mai mult pentru tine, de exemplu dacă vrei like-uri de la americani, britanici, indieni, pakistanezi sau nigerieni. Încercăm mai întâi acolo. Din India poți plăti în rupii cu cardul; facturarea se face în dolari americani, iar banca ta face conversia. Merg cardul, Apple Pay și Google Pay."),
             ("h2", "De ce să nu iei like-uri TikTok ieftine?"),
@@ -639,14 +639,14 @@ DATA = {
     },
     "likes_monthly": {
         "title": "Cumpără like-uri TikTok lunar: automate, de la oameni reali",
-        "description": "Like-uri TikTok lunare de la oameni reali: fiecare pachet se reînnoiește lunar și aduce like-uri la fiecare postare nouă. Fără boți, anulezi oricând.",
+        "description": "Like-uri TikTok lunare de la oameni reali: pachetul tău se reînnoiește lunar, iar fiecărui videoclip nou îi vine rândul. Fără boți, anulezi oricând.",
         "h1": ("Like-uri TikTok lunare. ", "La fiecare postare nouă, în fiecare lună."),
-        "lede": "Like-uri automate pe TikTok, în stil de agenție: pachetul tău se reînnoiește în fiecare lună, iar oamenii reali continuă să îți descopere profilul și să dea like la ce postezi.",
+        "lede": "Like-uri automate pe TikTok, în stil de agenție: pachetul tău se reînnoiește în fiecare lună, iar noi continuăm să arătăm profilul tău unor oameni reali și să îi rugăm să dea like la cel mai nou videoclip al tău.",
         "body": [
             ("h2", "Auto likes, fără boți"),
-            ("p", "Majoritatea serviciilor de auto likes îți urmăresc contul și trimit like-uri de la boți în secunda în care postezi. Noi lucrăm altfel: în fiecare lună, oameni reali noi îți găsesc profilul, te urmăresc și îți dau like la postări. Fiecare postare nouă primește like-uri de la oameni care chiar au văzut-o."),
+            ("p", "Majoritatea serviciilor de auto likes îți urmăresc contul și trimit like-uri de la boți în secunda în care postezi. Noi lucrăm altfel: în fiecare lună arătăm profilul tău altor oameni reali și îi rugăm să te urmărească și să dea like la cel mai nou videoclip al tău. Like-urile vin de la oameni care chiar ți-au deschis profilul."),
             ("h2", "De ce se potrivește un abonament lunar"),
-            ("p", "Creșterea nu se face o singură dată. Un abonament păstrează atenția reală pe contul tău lună de lună, așa că postările noi nu ajung niciodată într-o cameră goală. Poți anula oricând; luna deja plătită continuă până la final."),
+            ("p", "Creșterea nu se face o singură dată. Cu un abonament, profilul tău ajunge lună de lună în fața unor oameni noi, iar fiecare videoclip nou devine cel la care îi rugăm să dea like. Poți anula oricând; luna deja plătită continuă până la final."),
             ("ul", [
                 "Starter Creator: de obicei 2.000–12.000 de like-uri pe lună.",
                 "Rising Influencer: de obicei 4.000–24.000 de like-uri pe lună, cu o promovare mai puternică.",
@@ -657,9 +657,9 @@ DATA = {
             ("callout", "Cumpără like-uri TikTok lunar, cu un pachet care se reînnoiește singur."),
         ],
         "faqs": [
-            ("Vin like-uri la fiecare postare nouă?", "Oamenii reali care te urmăresc îți văd și îți apreciază postările noi, iar vizitatori noi continuă să vină toată luna."),
+            ("Vin like-uri la fiecare postare nouă?", "Toată luna îi rugăm pe vizitatorii noi să dea like la cel mai nou videoclip al tău, așa că fiecărui videoclip nou îi vine rândul. Oamenii care te urmăresc deja îl pot vedea și îi pot da like și ei."),
             ("Pot face pauză sau anula?", "Anulezi oricând din contul tău. Anularea oprește plata următoare."),
-            ("Este un abonament?", "Da, lunar. Asta face ca like-urile să fie automate."),
+            ("Este un abonament?", "Da, lunar. Pachetul se reînnoiește automat, iar like-urile vin de la oameni reali."),
         ],
     },
     "likes_gradual": {
@@ -672,7 +672,7 @@ DATA = {
             ("p", "O postare care sare de la 40 la 4.000 de like-uri în zece minute nu pare populară; pare cumpărată. TikTok știe cum adună like-uri postările reale: puține la început, mai multe pe măsură ce oamenii le descoperă. Like-urile venite încet, de la oameni reali, urmează exact această curbă."),
             ("h2", "Like-uri în timp, în fiecare zi"),
             ("ul", [
-                "Zilele 1–3: primii oameni reali îți găsesc profilul.",
+                "Zilele 1–3: primii oameni reali îți văd profilul.",
                 "Săptămânile 1–2: like-urile cresc zilnic, pe măsură ce vin urmăritori noi.",
                 "Ziua 30: de obicei 2.000–12.000 de like-uri cu Starter Creator, mai multe cu pachetele mari.",
             ]),
@@ -690,10 +690,10 @@ DATA = {
         "title": "Cumpără like-uri pentru videoclipuri TikTok: oameni care privesc",
         "description": "Like-uri TikTok la videoclipuri de la oameni reali care chiar le privesc. Like-uri la video în pachetele noastre pentru influenceri, fără boți și fără parolă.",
         "h1": ("Like-uri la videoclipurile tale. ", "De la oameni care le-au privit."),
-        "lede": "Videoclipurile se joacă în primele ore. Cumpără like-uri pentru videoclipuri TikTok în stil de agenție: oameni reali care îți descoperă profilul, îți privesc videoclipurile și le dau like.",
+        "lede": "Videoclipurile se joacă în primele ore. Cumpără like-uri pentru videoclipuri TikTok în stil de agenție: oameni reali care îți văd profilul, îți privesc videoclipurile și le dau like.",
         "body": [
             ("h2", "Cum obții like-uri TikTok la videoclipuri"),
-            ("p", "Fiecare pachet trimite oameni reali pe profilul tău, iar videoclipurile sunt primul lucru pe care îl privesc. Cei cărora le plac le dau like, te urmăresc și revin pentru următorul. Rising Influencer și Pro Influencer aduc mai mulți oameni și o promovare mai puternică; ce privesc și la ce dau like este alegerea lor."),
+            ("p", "Fiecare pachet trimite oameni reali pe profilul tău. Îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău și să îi dea like. Rising Influencer și Pro Influencer aduc mai mulți oameni și o promovare mai puternică; ce privesc și la ce dau like este alegerea lor."),
             ("h2", "De ce like-urile de la boți la videoclipuri se întorc împotriva ta"),
             ("p", "TikTok măsoară cât timp se uită oamenii la un videoclip. Like-urile fără timp de vizionare în spate sunt o nepotrivire pe care algoritmul o observă, iar videoclipul nu mai este arătat. Oamenii reali privesc și dau like, așa că semnalele se potrivesc."),
             ("h2", "Like-uri la videoclipuri din India și de oriunde"),
@@ -701,21 +701,21 @@ DATA = {
             ("callout", "Cumpără like-uri la videoclipuri cu un pachet: de la $79.99 pe lună."),
         ],
         "faqs": [
-            ("Pot alege ce videoclipuri primesc like-uri?", "Nu. Vizitatorii interacționează cu ce îi interesează, de obicei cu cele mai noi videoclipuri ale tale. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
+            ("Pot alege ce videoclipuri primesc like-uri?", "Nu. Îi rugăm pe vizitatori să dea like la cel mai nou videoclip al tău; în rest, ei decid la ce dau like. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
             ("Oamenii mă și urmăresc?", "Mulți, da: like-urile și urmăririle vin de la aceiași oameni reali."),
-            ("Câte like-uri primește un videoclip?", "Depinde de videoclip și de pachet; oamenii reali dau like la ce le place."),
+            ("Câte like-uri primește un videoclip?", "Depinde de videoclip și de pachet; fiecare vizitator decide singur la ce dă like."),
         ],
     },
     "views": {
         "title": "Cumpără vizualizări TikTok de la oameni reali | Pachete",
         "description": "Cumpără vizualizări TikTok de la oameni reali: videoclipuri, postări și vizualizări de profil în pachetele noastre. Fără boți, fără salturi instant. De la $79.99.",
         "h1": ("Vizualizări TikTok de la oameni reali. ", "Nu boți de vizualizări."),
-        "lede": "Cumpără vizualizări TikTok care contează: vizualizări de la oameni reali care îți descoperă profilul, îți privesc videoclipurile și postările și adesea te urmăresc. Vizualizările vin cu fiecare pachet pentru influenceri.",
+        "lede": "Cumpără vizualizări TikTok care contează: vizualizări de la oameni reali care îți văd profilul, îți privesc videoclipurile și postările și adesea te urmăresc. Vizualizările vin cu fiecare pachet pentru influenceri.",
         "body": [
             ("h2", "Cum cumperi vizualizări TikTok online cu Sterr"),
-            ("p", "Alegi un pachet, introduci numele de utilizator și locația țintă și plătești online. Oamenii reali încep să îți viziteze profilul și să îți privească conținutul în câteva zile. Când cumperi vizualizări pe TikTok așa, fiecare vizualizare este un om care chiar s-a uitat."),
+            ("p", "Alegi un pachet, introduci numele de utilizator și locația țintă și plătești online. În câteva zile, oameni reali încep să îți deschidă profilul, iar noi îi rugăm să se uite la cel mai nou videoclip al tău. Când cumperi vizualizări pe TikTok așa, fiecare vizualizare este un om care chiar s-a uitat."),
             ("h2", "Vizualizări la fiecare postare, la videoclipuri și pe profil"),
-            ("p", "Vizualizările ajung la fiecare postare pe care oamenii o deschid, la videoclipuri și pe profilul tău. Vizualizările de profil sunt locul de unde începe creșterea: un vizitator căruia îi place ce vede te urmărește, dă like și comentează."),
+            ("p", "Vizualizările ajung la fiecare postare pe care oamenii o deschid, la videoclipuri și pe profilul tău. Vizualizările de profil sunt locul de unde începe creșterea. Îl rugăm pe fiecare vizitator să te urmărească, să dea like la cel mai nou videoclip al tău și să comenteze; decizia e a lui."),
             ("h2", "Vizualizări TikTok în 2026: ce s-a schimbat"),
             ("p", "În 2026, TikTok pune mai mult ca oricând accent pe timpul de vizionare. Numerele de vizualizări fără timp de vizionare sunt ușor de recunoscut, de aceea pachetele de vizualizări instant nu mai funcționează. Oamenii reali se uită, așa că vizualizările lor contează."),
             ("h2", "Vizualizări TikTok ieftine?"),
@@ -725,7 +725,7 @@ DATA = {
             ("callout", "Mai multe vizualizări pe TikTok, pe calea reală: începe cu oricare pachet."),
         ],
         "faqs": [
-            ("Cum obțin vizualizări la postări pe TikTok?", "Oamenii reali care îți descoperă profilul îți deschid postările. Pachetele noastre îi aduc în fiecare zi."),
+            ("Cum obțin vizualizări la postări pe TikTok?", "Oamenii reali îți deschid profilul și îți văd postările. Pachetele noastre îi aduc în fiecare zi."),
             ("Vindeți vizualizări separat?", "Nu. Vindem pachete, așa că vizualizările vin mereu cu urmăritori reali, like-uri și comentarii."),
             ("Care este cel mai bun site de unde să cumperi vizualizări?", "Unul care trimite oameni reali care privesc, nu numere de vizualizări."),
         ],
@@ -734,14 +734,14 @@ DATA = {
         "title": "Cumpără vizualizări la videoclipuri TikTok: spectatori reali",
         "description": "Cumpără vizualizări la videoclipuri TikTok de la oameni reali care privesc, dau like și te urmăresc. În pachetele pentru influenceri, fără boți și fără parolă.",
         "h1": ("Vizualizări la videoclipuri de la oameni reali. ", "Cu timp real de vizionare."),
-        "lede": "Pentru creatori, vizualizările la videoclipuri sunt cifra care contează cel mai mult. Aducem oameni reali care îți privesc videoclipurile până la capăt, le dau like și te urmăresc, niciodată numere goale.",
+        "lede": "Pentru creatori, vizualizările la videoclipuri sunt cifra care contează cel mai mult. Aducem pe profilul tău oameni reali, niciodată numere goale, și îi invităm să îți privească cel mai nou videoclip, să îi dea like și să te urmărească.",
         "body": [
             ("h2", "De ce vizualizările la videoclipuri TikTok au nevoie de oameni reali"),
             ("p", "TikTok arată un videoclip la mai mulți oameni în feedul For You când primii spectatori îl privesc până la capăt, îl revăd și reacționează. Vizualizările de la boți adaugă un număr și nimic altceva, așa că videoclipul ajunge marcat ca unul pe care nu îl termină nimeni. Oamenii reali fac exact opusul."),
             ("h2", "Cum îți cresc pachetele noastre videoclipurile"),
             ("ul", [
-                "Oamenii reali îți descoperă profilul și încep cu videoclipurile.",
-                "Privesc, dau like și adesea te urmăresc, așa că următorul videoclip pornește mai puternic.",
+                "Oamenii reali îți deschid profilul și îți văd videoclipurile.",
+                "Îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău și să îi dea like; cei care te urmăresc îl pot vedea și pe următorul.",
                 "Rising Influencer și Pro Influencer aduc mai mulți oameni și o promovare mai puternică.",
             ]),
             ("h2", "Vizualizări la videoclipuri ieftine? Citește asta întâi"),
@@ -752,18 +752,18 @@ DATA = {
         ],
         "faqs": [
             ("Câte vizualizări la videoclipuri voi primi?", "Depinde de videoclipurile tale și de pachet. Fiecare spectator este un om real, așa că fiecare vizualizare vine cu timp de vizionare."),
-            ("Vin și like-uri?", "Da: aceiași oameni dau like, comentează și te urmăresc."),
+            ("Vin și like-uri?", "Da: îi rugăm pe aceiași oameni să te urmărească, să dea like și să comenteze."),
             ("Pot ținti spectatori din India?", "Ne poți spune țara și încercăm mai întâi acolo. Nu este însă o promisiune."),
         ],
     },
     "views_story": {
         "title": "Cumpără vizualizări la story TikTok de la urmăritori reali",
-        "description": "Vizualizări story TikTok de la oameni reali: fiecare urmăritor nou îți vede stories. Vizualizări care vin cu o creștere reală, niciodată de la boți. De la $79.99.",
+        "description": "Vizualizări story TikTok de la oameni reali: vin cu o creștere reală, niciodată de la boți, iar fiecare urmăritor nou îți poate vedea stories. De la $79.99.",
         "h1": ("Vizualizări la story pe TikTok. ", "De la oamenii care te urmăresc."),
         "lede": "Stories pe TikTok sunt văzute mai ales de urmăritorii tăi. Așa că singurul mod real de a cumpăra vizualizări la story TikTok este să crești publicul care le privește, iar asta fac pachetele noastre.",
         "body": [
             ("h2", "Cum cresc vizualizările story"),
-            ("p", "Fiecare om real care te urmărește prin pachetele noastre îți vede stories în feed. Mai mulți urmăritori reali înseamnă mai multe vizualizări la story după story, de la oameni care pot răspunde, reacționa sau cumpăra."),
+            ("p", "Fiecare om real care te urmărește prin pachetele noastre îți poate vedea stories în feed. Mai mulți urmăritori reali pot însemna mai multe vizualizări la story după story, de la oameni care pot răspunde, reacționa sau cumpăra."),
             ("h2", "De ce boții de vizualizări story nu au sens"),
             ("p", "Vizualizările story de la boți apar în lista ta de spectatori drept conturi pe care nu le cunoaște nimeni. Urmăritorii reali văd asta, iar TikTok îți ordonează stories după cum reacționează urmăritorii reali, nu după un număr."),
             ("h2", "Fă stories care merită privite"),
@@ -775,8 +775,8 @@ DATA = {
             ("callout", "Crește publicul care îți privește stories: alege un pachet."),
         ],
         "faqs": [
-            ("Vindeți vizualizări story separat?", "Nu. Vizualizările story vin de la urmăritori reali, așa că vin cu fiecare pachet."),
-            ("Urmăritorii noi îmi vor vedea stories?", "Da, stories apar pentru oamenii care te urmăresc."),
+            ("Vindeți vizualizări story separat?", "Nu. Vizualizările story vin de la urmăritorii tăi, așa că pot crește cu fiecare pachet."),
+            ("Urmăritorii noi îmi vor vedea stories?", "Le pot vedea: stories apar pentru oamenii care te urmăresc."),
             ("Am nevoie de un cont public?", "Da, păstrează-l public cât timp pachetul este activ."),
         ],
     },
@@ -787,7 +787,7 @@ DATA = {
         "lede": "Dacă cumperi comentarii TikTok de la un serviciu cu boți, primești aceleași cinci fraze la fiecare postare. Pachetele noastre aduc oameni reali, iar unii dintre ei comentează: de obicei unul la fiecare 10 urmăritori noi.",
         "body": [
             ("h2", "Cum obții comentarii TikTok care contează"),
-            ("p", "Comentarii TikTok în stil de agenție: oamenii reali îți descoperă profilul, te urmăresc, îți dau like la postări, iar unii lasă un comentariu cu propriile cuvinte. Așa obții comentarii la postări TikTok care pornesc conversații."),
+            ("p", "Comentarii TikTok în stil de agenție: arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like la cel mai nou videoclip al tău și să lase un comentariu. Unii o fac, cu propriile cuvinte. Așa obții comentarii la postări TikTok care pornesc conversații."),
             ("h2", "Câte comentarii aduce fiecare pachet"),
             ("ul", [
                 "Starter Creator: de obicei 100–400 de comentarii pe lună.",
@@ -797,15 +797,15 @@ DATA = {
             ("h2", "Vrei să cumperi comentarii? Iată de ce nu le vindem separat"),
             ("p", "Când cumperi comentarii pe TikTok de la servicii instant, comentariile vin de la conturi fără urmăritori și fără istoric. TikTok recunoaște tiparul, la fel și vizitatorii tăi reali. Comentariile ajută doar când vin de la oameni care chiar sunt acolo."),
             ("h2", "Like-uri la comentarii"),
-            ("p", "Like-urile la comentarii vin la fel: oameni reali care reacționează la conversația de sub postarea ta."),
+            ("p", "Like-urile la comentarii vin de la oameni reali care reacționează la conversația de sub postarea ta. Nu le cerem asta vizitatorilor, așa că nu dăm cifre."),
             ("h2", "Din India, Pakistan, Nigeria și nu numai"),
             ("p", "Spune-ne țara sau orașul care contează cel mai mult pentru tine: India, Pakistan, Nigeria sau oricare alt loc. Încercăm mai întâi acolo. Din India poți plăti în rupii cu cardul; facturarea se face în dolari americani."),
             ("callout", "Primești comentarii reale cu fiecare pachet: de la $79.99 pe lună."),
         ],
         "faqs": [
             ("Voi scrieți comentariile?", "Nu. Oamenii reali își scriu singuri comentariile, de aceea sună real."),
-            ("Pot alege postările?", "Nu. Vizitatorii interacționează cu ce îi interesează, de obicei cu cele mai noi postări ale tale. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
-            ("Fiecare postare va primi comentarii?", "Nu promitem un număr: oamenii reali aleg unde comentează. De obicei comentează unul din 10 urmăritori noi."),
+            ("Pot alege postările?", "Nu. Îi rugăm pe vizitatori să comenteze la cel mai nou videoclip al tău. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
+            ("Fiecare postare va primi comentarii?", "Nu promitem un număr: fiecare vizitator decide dacă scrie ceva sau nu. De obicei comentează unul din 10 urmăritori noi."),
         ],
     },
     "comments_custom": {
@@ -822,7 +822,7 @@ DATA = {
             ("ul", [
                 "Încheie descrierea cu o întrebare.",
                 "Răspunde la fiecare comentariu în prima oră.",
-                "Postează des: vizitatorii noi comentează la ce văd mai întâi, de obicei la cele mai noi postări ale tale.",
+                "Postează des: îi rugăm pe vizitatorii noi să comenteze la cel mai nou videoclip al tău, așa că dă-le un motiv să răspundă.",
             ]),
             ("callout", "Primești comentarii personalizate reale, de la oameni reali: alege un pachet."),
         ],
@@ -851,7 +851,7 @@ DATA = {
             ("h2", "Comentarii instant și urmăritori instant"),
             ("p", "Dacă iei comentarii TikTok instant, vin ca fraze scurte și generice. Dacă iei urmăritori TikTok instant, nu se uită, nu dau like și nu cumpără. Amândouă fac cifrele mai mari și contul mai slab."),
             ("h2", "Creștere treptată de la oameni reali"),
-            ("p", "Suntem o agenție, nu un serviciu instant. Pachetele noastre aduc oameni reali în fiecare zi, pe parcursul a 30 de zile: te urmăresc, dau like, privesc și comentează în ritmul lor. Merge mai încet decât „rapid”, și tocmai de aceea e sigur."),
+            ("p", "Suntem o agenție, nu un serviciu instant. Pachetele noastre aduc oameni reali în fiecare zi, pe parcursul a 30 de zile: îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău, să îi dea like și să comenteze, iar fiecare decide singur. Merge mai încet decât „rapid”, și tocmai de aceea e sigur."),
             ("callout", "Alege o creștere reală, venită treptat: Starter Creator, Rising Influencer sau Pro Influencer."),
         ],
         "faqs": [
@@ -903,7 +903,7 @@ DATA = {
             ("h2", "De ce contează vizualizările reale pentru colaborări cu branduri"),
             ("p", "Brandurile se uită la cine privește, nu doar la câți. Un creator ale cărui vizualizări vin de la oameni reali dintr-o locație clară obține colaborări mai bune decât unul cu cifre mari și fără interacțiune."),
             ("h2", "Cum crești vizualizări care aduc bani"),
-            ("p", "Postează videoclipuri constant, prinde-i pe spectatori din prima secundă și construiește un public real. Pachetele noastre pentru influenceri aduc spectatori reali care privesc, dau like și te urmăresc."),
+            ("p", "Postează videoclipuri constant, prinde-i pe spectatori din prima secundă și construiește un public real. La ultima parte te ajută pachetele noastre pentru influenceri: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău, să îi dea like și să comenteze."),
             ("callout", "Crește publicul real pentru care plătesc brandurile: alege un pachet."),
         ],
         "faqs": [
@@ -924,7 +924,7 @@ DATA = {
             ("p", "Da, dar comentariile de la boți sunt cel mai ușor de recunoscut semnal fals: scurte, generice și de la conturi goale. Comentariile funcționează doar când le scriu oameni reali."),
             ("h2", "Ce mai funcționează"),
             ("ul", [
-                "Oameni reali care îți descoperă profilul.",
+                "Oameni reali care îți văd profilul.",
                 "Like-uri, vizualizări și comentarii care se potrivesc cu urmăritorii tăi.",
                 "Creștere treptată, în fiecare zi, în loc de salturi.",
             ]),
@@ -959,7 +959,7 @@ DATA = {
         "title": "TikTok: mai multe vizualizări la videoclipuri în 10 moduri",
         "description": "Mai multe vizualizări pe TikTok: 10 moduri de a crește vizualizările la videoclipuri și de a primi like-uri TikTok la postare după postare.",
         "h1": ("10 moduri de a avea mai multe vizualizări pe TikTok. ", "Și mai multe like-uri la fiecare postare."),
-        "lede": "Vrei ca TikTok să îți arate videoclipurile la mai mulți oameni în feedul For You? Aceste 10 obiceiuri ajută, iar oamenii reali care îți descoperă profilul ajută și mai mult.",
+        "lede": "Vrei ca TikTok să îți arate videoclipurile la mai mulți oameni în feedul For You? Aceste 10 obiceiuri ajută, la fel ca promovarea profilului în fața mai multor oameni reali.",
         "minutes": 5,
         "body": [
             ("h2", "10 moduri de a obține mai multe vizualizări"),
@@ -976,7 +976,7 @@ DATA = {
                 "Construiește un public real în locația ta.",
             ]),
             ("h2", "Cum primești like-uri TikTok la postare după postare"),
-            ("p", "Like-urile urmează vizualizările: cu cât privesc mai mulți oameni reali, cu atât mai mulți dau like. De aceea pachetele noastre aduc oameni reali care mai întâi privesc și apoi dau like."),
+            ("p", "Like-urile urmează vizualizările: cu cât privesc mai mulți oameni reali, cu atât mai mulți dau like. De aceea pachetele noastre aduc oameni reali, iar noi îi rugăm să se uite mai întâi la cel mai nou videoclip al tău și apoi să îi dea like."),
             ("callout", "Primești mai multe vizualizări la videoclipuri de la oameni reali: alege un pachet."),
         ],
         "faqs": [

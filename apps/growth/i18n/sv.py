@@ -87,14 +87,14 @@ UI = {
     "canceled": "Betalningen avbröts. Din prenumeration är sparad i ditt konto och du kan starta den när du vill.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes och kommentarer ingår. ", "Från samma riktiga människor."),
-    "engagement_text": "Vi säljer inte likes, visningar eller kommentarer separat. Allt som inte sker naturligt straffas av {platform}s algoritm: du kanske inte märker det, men algoritmen har redan satt ett värde på ditt konto, så skapa inte ett värde som inte är äkta. I våra paket kommer likes och kommentarer från de riktiga människor som följer dig: oftast 2–3 likes per ny följare och ungefär en kommentar per 10. Så ser verkligt engagemang ut.",
+    "engagement_text": "Vi säljer inte likes, visningar eller kommentarer separat. Likes som ingen människa står bakom straffas av {platform}s algoritm: du kanske inte märker det, men algoritmen har redan satt ett värde på ditt konto, så skapa inte ett värde som inte är äkta. I våra paket ber vi samma riktiga människor som följer dig att gilla det senaste du har publicerat och lämna en kommentar: oftast 2–3 likes per ny följare och ungefär en kommentar per 10. Om de gör det är upp till dem.",
     "instant_title": ("Direkt betyder inte kvalitet. ", "Det betyder bottar."),
     "instant_text": "Ingen riktig människa följer ett konto sekunder efter en betalning. När följare dyker upp direkt är det bottar. Vår tillväxt sprids ut över månaden eftersom varje följare är en riktig människa som har sett din profil och valt att följa dig.",
     "bots_title": ("Det dolda straffet ", "för falska följare."),
     "bots_text": "Bottar tittar inte, gillar inte och köper inte. Varje bott drar ner andelen av din publik som engagerar sig, och {platform} tolkar det som innehåll som ingen vill ha. Du får ingen varning: dina inlägg når bara färre människor, i tysthet. Bottkonton raderas dessutom i vågor, så siffran sjunker, men skadan på kontots ställning består. Riktiga människor är de enda följare som aldrig kostar dig det.",
     # Success page
     "success_title": "Betalningen är mottagen. Din tillväxt har börjat.",
-    "success_text": "Ditt paket {package} för @{handle} är aktivt. Riktiga människor börjar hitta din profil nu, och du ser dina nya följare och profilbesök i ditt konto. Ett kvitto är på väg till din inkorg.",
+    "success_text": "Ditt paket {package} för @{handle} är aktivt. Från och med nu visar vi din profil för riktiga människor, och du ser dina nya följare och profilbesök i ditt konto. Ett kvitto är på väg till din inkorg.",
     "pending_title": "Tack, vi har tagit emot din förfrågan.",
     "pending_text": "Din förfrågan om paketet {package} för @{handle} har kommit in. Vi mejlar dig så att du kan komma igång. Du kan följa den i ditt konto.",
     "to_account": "Till mitt konto",

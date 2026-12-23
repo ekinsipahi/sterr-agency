@@ -25,20 +25,20 @@ DATA = {
         "h1": ("Et influencerbyrå for innholdsskapere. ", "Vi får deg til å vokse med ekte mennesker."),
         "lede": "Du er innholdsskaperen. Vi er veksten. Sterr er et byrå for influencere som bygger publikummet ditt på Instagram og TikTok med ekte mennesker, så merkevarer legger merke til deg av de riktige grunnene.",
         "platforms": [
-            ("Instagram", "Ekte følgere fra stedene du velger, levert gradvis. Et influencerbyrå Instagram-skapere bruker for å vokse uten bots."),
-            ("TikTok", "Aktiv, ekte vekst, så videoene dine fortsetter å nå nye mennesker. Et influencerbyrå TikTok-skapere kan stole på med bare et brukernavn."),
+            ("Instagram", "Ekte følgere, levert gradvis. Et influencerbyrå Instagram-skapere bruker for å vokse uten bots."),
+            ("TikTok", "Aktiv, ekte vekst med mennesker som kan se, like og kommentere videoene dine. Et influencerbyrå TikTok-skapere kan stole på med bare et brukernavn."),
             ("YouTube", "Ikke ennå. Vi selger bare det vi kan levere med ekte mennesker, og i dag er det Instagram og TikTok."),
-            ("Gaming", "Gaming-skapere vokser med oss gjennom klippene sine på Instagram og TikTok, målrettet mot landene der seerne deres spiller."),
+            ("Gaming", "Gaming-skapere vokser med oss gjennom klippene sine på Instagram og TikTok. Oppgi landet der seerne dine spiller, så prøver vi der først."),
         ],
         "body": [
             ("h2", "Hvorfor innholdsskapere ser etter et influencerbyrå"),
             ("p", "De fleste innholdsskapere leter etter et influencerbyrå fordi veksten har stoppet opp, merkevarer ikke svarer, eller tallene ikke gjenspeiler innsatsen. Et influencerbyrå for små innholdsskapere bør løse det første problemet på en ærlig måte: flere ekte mennesker som ser det du lager."),
             ("h2", "Ekte vekst gjør deg klar for merkevaresamarbeid"),
-            ("p", "Merkevarer sjekker publikummet ditt før de betaler. Bots dukker opp i alle analyseverktøy, og den skjulte algoritmestraffen de fører med seg, viser seg i rekkevidden din. Ekte følgere gir deg begge deler: tall som holder, og innhold som fortsetter å nå mennesker."),
+            ("p", "Merkevarer sjekker publikummet ditt før de betaler. Bots dukker opp i alle analyseverktøy, og den skjulte algoritmestraffen de fører med seg, viser seg i rekkevidden din. Ekte følgere gir deg tall som holder, og et publikum som kan se på, like og legge igjen kommentarer."),
             ("h2", "Talentbyrå, management eller vekstbyrå?"),
             ("p", "Et talentbyrå for influencere eller et byrå for influencer management signerer innholdsskapere og forhandler fram samarbeidsavtaler. Vi forhandler ikke avtaler for deg. Vi er byrået som bygger publikummet disse avtalene avhenger av, og vi ber aldri om passordet ditt."),
             ("h2", "Over hele verden, med base i Tyrkia"),
-            ("p", "Vi jobber over hele verden, med et team rundt om i Europa. Fortell oss hvor publikummet ditt skal være, fra Oslo til Dubai, så får vi deg til å vokse der."),
+            ("p", "Vi jobber over hele verden, med et team rundt om i Europa. Fortell oss hvor publikummet ditt skal være, fra Oslo til Dubai, så prøver vi der først."),
             ("callout", "Det beste influencerbyrået for deg er et som får deg til å vokse med ekte mennesker. Start på Instagram eller TikTok."),
         ],
         "faqs": [
@@ -122,7 +122,7 @@ DATA = {
             ("h2", "Hvorfor publikummet må være ekte"),
             ("p", "Byråer og merkevarer gjennomfører analyser. Bot-følgere avsløres umiddelbart og avslutter samtalen. Et mindre, ekte publikum slår et større, falskt publikum hver gang."),
             ("h2", "Bli klar for merkevaresamarbeid raskere"),
-            ("p", "Fortsett å skape, post jevnlig, og la publikummet ditt vokse med ekte mennesker i markedene du vil jobbe i. Det siste er det vi hjelper deg med."),
+            ("p", "Fortsett å skape, post jevnlig, og la publikummet ditt vokse med ekte mennesker i markedene du vil jobbe i. Det siste hjelper vi deg med: oppgi landet, så prøver vi der først."),
             ("callout", "Bli klar for merkevaresamarbeid med ekte følgere på Instagram eller TikTok."),
         ],
         "faqs": [
@@ -146,7 +146,7 @@ DATA = {
             ("ul", [
                 "Velg en nisje og hold deg til den.",
                 "Post jevnlig.",
-                "Voks med ekte mennesker i markedene du ønsker.",
+                "Voks med ekte mennesker.",
                 "Ta kontakt med byråer når publikummet ditt er ekte og i vekst.",
             ]),
         ],

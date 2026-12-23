@@ -25,20 +25,20 @@ DATA = {
         "h1": ("Una agencia de influencers para creadores de contenido. ", "Te hacemos crecer con personas reales."),
         "lede": "Tú pones el contenido. Nosotros, el crecimiento. Sterr es una agencia de redes sociales para influencers que construye tu público en Instagram y TikTok con personas reales, para que las marcas se fijen en ti por los motivos correctos.",
         "platforms": [
-            ("Instagram", "Seguidores reales de los lugares que elijas, entregados poco a poco. La agencia de influencers en Instagram para crecer sin bots."),
-            ("TikTok", "Crecimiento activo y real para que tus vídeos sigan llegando a gente nueva. Una agencia de influencers en TikTok a la que basta con darle tu usuario."),
+            ("Instagram", "Seguidores reales, entregados poco a poco. La agencia de influencers en Instagram para crecer sin bots."),
+            ("TikTok", "Crecimiento activo y real: personas que pueden mirar tus vídeos, dar like y comentar. Una agencia de influencers en TikTok a la que basta con darle tu usuario."),
             ("YouTube", "Todavía no. Solo vendemos lo que podemos entregar con personas reales, y hoy eso es Instagram y TikTok."),
-            ("Gaming", "Las cuentas de gaming crecen con nosotros a través de sus clips en Instagram y TikTok, segmentados por los países donde juega su público."),
+            ("Gaming", "Las cuentas de gaming crecen con nosotros a través de sus clips en Instagram y TikTok. Dinos en qué país juega tu público y lo intentamos primero allí."),
         ],
         "body": [
             ("h2", "Por qué se busca una agencia de influencers"),
             ("p", "Casi siempre se busca una agencia de influencers porque el crecimiento se ha estancado, las marcas no responden o los números no reflejan el trabajo. Una agencia de influencers para principiantes debería resolver lo primero con honestidad: que más personas reales vean lo que haces."),
             ("h2", "El crecimiento real te deja la cuenta lista para marcas"),
-            ("p", "Las marcas revisan tu público antes de pagar. Los bots aparecen en cualquier herramienta de auditoría, y la penalización oculta del algoritmo que traen se nota en tu alcance. Los seguidores reales te dan las dos cosas: números que se sostienen y contenido que sigue llegando a la gente."),
+            ("p", "Las marcas revisan tu público antes de pagar. Los bots aparecen en cualquier herramienta de auditoría, y la penalización oculta del algoritmo que traen se nota en tu alcance. Los seguidores reales te dan números que se sostienen y un público que puede ver lo que publicas, dar like y comentar."),
             ("h2", "¿Agencia de talentos, de representación o de crecimiento?"),
             ("p", "Una agencia de talentos o una agencia de representación de influencers ficha perfiles y negocia acuerdos con marcas. Nosotros no negociamos acuerdos. Somos la agencia de redes sociales que hace crecer el público del que dependen esos acuerdos, y nunca te pedimos la contraseña. Tampoco somos una agencia de marketing de influencers: esas trabajan para las marcas."),
             ("h2", "Para todo el mundo, con sede en Türkiye"),
-            ("p", "Trabajamos con cuentas de todo el mundo y tenemos equipo en toda Europa. Dinos dónde debería estar tu público, de Madrid a Ciudad de México o Dubái, y te hacemos crecer allí."),
+            ("p", "Trabajamos con cuentas de todo el mundo y tenemos equipo en toda Europa. Dinos dónde debería estar tu público, de Madrid a Ciudad de México o Dubái, y lo intentamos primero allí."),
             ("callout", "La mejor agencia de influencers para ti es la que te hace crecer con personas reales. Empieza en Instagram o TikTok."),
         ],
         "faqs": [
@@ -122,7 +122,7 @@ DATA = {
             ("h2", "Por qué el público tiene que ser real"),
             ("p", "Agencias y marcas hacen auditorías. Los seguidores bot aparecen al instante y cierran la conversación. Un público más pequeño y real gana siempre a uno más grande y falso."),
             ("h2", "Tener la cuenta lista para marcas antes"),
-            ("p", "Sigue creando, publica con constancia y haz crecer tu público con personas reales en los mercados donde quieres trabajar. En esa última parte es donde te ayudamos."),
+            ("p", "Sigue creando, publica con constancia y haz crecer tu público con personas reales en los mercados donde quieres trabajar. En esa última parte es donde te ayudamos: dinos qué mercado te interesa más y lo intentamos primero allí."),
             ("callout", "Deja tu cuenta lista para marcas con seguidores reales en Instagram o TikTok."),
         ],
         "faqs": [
@@ -146,7 +146,7 @@ DATA = {
             ("ul", [
                 "Elige un nicho y mantenlo.",
                 "Publica con constancia.",
-                "Crece con personas reales en los mercados que quieres.",
+                "Crece con personas reales.",
                 "Acércate a las agencias cuando tu público sea real y esté creciendo.",
             ]),
         ],

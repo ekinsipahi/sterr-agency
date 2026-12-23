@@ -87,14 +87,14 @@ UI = {
     "canceled": "Le paiement a été annulé. Votre abonnement est enregistré dans votre compte : vous pouvez le démarrer à tout moment.",
     # Shared blocks on the money pages
     "engagement_title": ("Les likes et commentaires sont inclus. ", "Venant des mêmes vraies personnes."),
-    "engagement_text": "Nous ne vendons pas de likes, de vues ni de commentaires à part. Tout ce qui n'arrive pas naturellement est pénalisé par l'algorithme de {platform} : vous ne le sentez peut-être pas, mais l'algorithme a déjà attribué une valeur à votre compte, alors ne créez pas une valeur qui n'est pas réelle. Dans nos packs, les likes et les commentaires viennent des vraies personnes qui vous suivent : en général 2 à 3 likes par nouvel abonné et environ un commentaire pour 10. Voilà à quoi ressemble un vrai engagement.",
+    "engagement_text": "Nous ne vendons pas de likes, de vues ni de commentaires à part. Des likes sans personne derrière sont pénalisés par l'algorithme {platform} : vous ne le sentez peut-être pas, mais l'algorithme a déjà attribué une valeur à votre compte, alors ne créez pas une valeur qui n'est pas réelle. Dans nos packs, nous demandons aux vraies personnes qui vous suivent d'aimer aussi votre contenu le plus récent et de laisser un commentaire : en général 2 à 3 likes par nouvel abonné et environ un commentaire pour 10. Qu'elles le fassent ou non, c'est leur choix.",
     "instant_title": ("Instantané ne veut pas dire qualité. ", "Ça veut dire bots."),
     "instant_text": "Aucune vraie personne ne suit un compte quelques secondes après un paiement. Quand des abonnés arrivent instantanément, ce sont des bots. Notre croissance s'étale sur le mois, parce que chaque abonné est une vraie personne qui a vu votre profil et a choisi de vous suivre.",
     "bots_title": ("La pénalité cachée ", "des faux abonnés."),
     "bots_text": "Les bots ne regardent pas, n'aiment pas, n'achètent pas. Chacun d'eux fait baisser la part de votre audience qui interagit, et {platform} y lit un contenu dont personne ne veut. Il ne vous prévient pas : vos publications touchent simplement moins de monde, en silence. Les comptes bots sont aussi supprimés par vagues : le chiffre baisse, mais les dégâts sur la réputation de votre compte restent. Les vraies personnes sont les seuls abonnés qui ne vous coûtent jamais cela.",
     # Success page
     "success_title": "Paiement reçu. Votre croissance a commencé.",
-    "success_text": "Votre pack {package} pour @{handle} est actif. De vraies personnes commencent dès maintenant à découvrir votre profil ; vous verrez vos nouveaux abonnés et les visites de votre profil dans votre compte. Un reçu est en route vers votre boîte mail.",
+    "success_text": "Votre pack {package} pour @{handle} est actif. Dès maintenant, nous montrons votre profil à de vraies personnes ; vous verrez vos nouveaux abonnés et les visites de votre profil dans votre compte. Un reçu est en route vers votre boîte mail.",
     "pending_title": "Merci, nous avons bien reçu votre demande.",
     "pending_text": "Votre demande de pack {package} pour @{handle} est enregistrée. Nous vous écrivons pour lancer votre croissance. Vous pouvez la suivre dans votre compte.",
     "to_account": "Aller à mon compte",

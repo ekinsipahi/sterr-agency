@@ -87,14 +87,14 @@ UI = {
     "canceled": "Plata a fost anulată. Abonamentul este salvat în contul tău; îl poți porni oricând.",
     # Shared blocks on the money pages
     "engagement_title": ("Like-urile și comentariile sunt incluse. ", "De la aceiași oameni reali."),
-    "engagement_text": "Nu vindem separat aprecieri, vizualizări sau comentarii. Tot ce nu se întâmplă natural este penalizat de algoritmul {platform}: poate nu simți, dar algoritmul a pus deja o valoare pe contul tău, așa că nu crea o valoare care nu este reală. În pachetele noastre, like-urile și comentariile vin de la oamenii reali care te urmăresc: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Așa arată interacțiunea reală.",
+    "engagement_text": "Nu vindem separat aprecieri, vizualizări sau comentarii. Like-urile fără un om în spate sunt penalizate de algoritmul {platform}: poate nu simți, dar algoritmul a pus deja o valoare pe contul tău, așa că nu crea o valoare care nu este reală. În pachetele noastre, îi rugăm pe oamenii reali care te urmăresc să dea like și la cea mai nouă postare a ta și să lase un comentariu: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Fiecare decide singur.",
     "instant_title": ("Instant nu înseamnă calitate. ", "Înseamnă boți."),
     "instant_text": "Niciun om real nu urmărește un cont la câteva secunde după o plată. Când urmăritorii apar instant, sunt boți. Creșterea noastră se întinde pe toată luna, pentru că fiecare urmăritor este un om real care ți-a văzut profilul și a ales să te urmărească.",
     "bots_title": ("Penalizarea ascunsă ", "a urmăritorilor falși."),
     "bots_text": "Boții nu se uită, nu apreciază și nu cumpără. Fiecare boț scade procentul din publicul tău care interacționează, iar {platform} citește asta ca pe un conținut pe care nu îl vrea nimeni. Nu te anunță: postările tale ajung pur și simplu la mai puțini oameni, pe tăcute. Conturile de boți sunt șterse în valuri, așa că numărul scade, dar paguba făcută reputației contului rămâne. Oamenii reali sunt singurii urmăritori care nu te costă asta.",
     # Success page
     "success_title": "Plata a fost primită. Creșterea a început.",
-    "success_text": "Pachetul {package} pentru @{handle} este activ. Oameni reali încep acum să îți descopere profilul; urmăritorii noi și vizitele pe profil le vezi în contul tău. Chitanța este pe drum spre e-mailul tău.",
+    "success_text": "Pachetul {package} pentru @{handle} este activ. De acum arătăm profilul tău unor oameni reali; urmăritorii noi și vizitele pe profil le vezi în contul tău. Chitanța este pe drum spre e-mailul tău.",
     "pending_title": "Mulțumim, am primit cererea.",
     "pending_text": "Cererea ta pentru pachetul {package} pentru @{handle} a ajuns la noi. Îți scriem ca să pornim. O poți urmări în contul tău.",
     "to_account": "Mergi la contul meu",

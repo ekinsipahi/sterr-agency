@@ -21,6 +21,27 @@ FORBIDDEN = re.compile(r"\bSEO\b|guarantee|garanti|garan[țt]|gwaranc|гаран
 STALE = re.compile(r"34[.,]99|59[.,]99|124[.,]99|229[.,]99|\b(?:7|14|24|30|60)[–-](?:14|24|36|60|120)\b")
 
 
+# Our network shows the profile to its visitors and asks them to follow, like and comment; each one decides
+# (owner, 2026-12-23). So no page says that people find the profile by themselves or act unprompted.
+UNPROMPTED = {code: re.compile(pattern, re.I) for code, pattern in {
+    "en": r"all on their own|(?:discover|discovering|find|finds) your (?:profile|channel)",
+    "tr": r"kendi iste(?:ği|kleri)yle|kendiliğinden (?:beğen|izle|takip|yorum)|profilinizi (?:her gün )?(?:keşfe|bulur|bulup)",
+    "ar": r"من تلقاء أنفسهم|يكتشف أشخاص|اكتشاف ملفك|يجدون ملفك",
+    "az": r"öz istə(?:yi|kləri) ilə|profilinizi (?:kəşf|tap)",
+    "da": r"helt af sig selv|(?:opdager|opdage|finder) (?:din|jeres) profil",
+    "de": r"ganz von selbst|(?:entdecken|finden) (?:jeden Tag |weiter )?Ihr Profil",
+    "es": r"por su cuenta|(?:descubren|descubriendo|encuentran) tu perfil",
+    "fr": r"d['’](?:eux|elles)-mêmes|(?:découvrent|découvrir|trouvent) votre profil",
+    "it": r"di loro iniziativa|(?:scoprono|scoprire|trovano) il tuo profilo",
+    "nl": r"uit zichzelf|(?:ontdekken|vinden) (?:elke dag )?uw profiel|uw profiel ontdekken",
+    "no": r"helt av seg selv|(?:oppdager|oppdage|finner) profilen din",
+    "pl": r"z własnej (?:woli|inicjatywy)|z ich własnej|(?:odkrywają|znajdują) Twój profil",
+    "ro": r"din proprie inițiativă|îți (?:descoperă|descopere|găsesc) profilul",
+    "ru": r"по собственному желанию|сами по себе|(?:находят|находить|открывают для себя) ваш профиль",
+    "sv": r"av egen vilja|(?:hittar|hitta|upptäcker) din profil",
+    "uk": r"з власної (?:волі|ініціативи)|(?:знаходять|знаходити|відкривають для себе) ваш профіль",
+}.items()}
+
 # A page of one platform must not talk about the others (each has its own section).
 OTHER_PLATFORMS = {"instagram": ("tiktok",), "tiktok": ("instagram",), "youtube": ("instagram", "tiktok")}
 
@@ -88,6 +109,8 @@ def check(code):
     everything = json.dumps([ui, extras, pages], ensure_ascii=False)
     for stale in STALE.findall(everything):
         problems.append(f"{code}: left over from the one-time packages: {stale!r}")
+    for claim in sorted({m.group(0) for m in UNPROMPTED[code].finditer(everything)}):
+        problems.append(f"{code}: says people act unprompted ({claim!r}); we show the profile and ask, they decide")
     if FORBIDDEN.search(json.dumps([ui, extras], ensure_ascii=False)):
         problems.append(f"{code} UI: forbidden word {FORBIDDEN.search(json.dumps([ui, extras], ensure_ascii=False)).group(0)!r}")
 
@@ -168,7 +191,7 @@ def check_promo(code):
             if key in ui and ph not in json.dumps(ui[key], ensure_ascii=False):
                 problems.append(f"{code} promo ui[{key!r}] lost placeholder {ph}")
     ui_text = json.dumps(ui, ensure_ascii=False)
-    for rule in (FORBIDDEN, PROMO_FORBIDDEN):
+    for rule in (FORBIDDEN, PROMO_FORBIDDEN, UNPROMPTED[code]):
         if rule.search(ui_text):
             problems.append(f"{code} promo ui: forbidden word {rule.search(ui_text).group(0)!r}")
     for platform in ("instagram", "tiktok"):
@@ -198,7 +221,7 @@ def check_promo(code):
         if len(filled["description"]) > DESCRIPTION_MAX:
             problems.append(f"{where}: description {len(filled['description'])} > {DESCRIPTION_MAX}")
         text = page_text(filled)
-        for rule in (FORBIDDEN, STALE, PROMO_FORBIDDEN):
+        for rule in (FORBIDDEN, STALE, PROMO_FORBIDDEN, UNPROMPTED[code]):
             if rule.search(text):
                 problems.append(f"{where}: forbidden word {rule.search(text).group(0)!r}")
         if re.search(r"\{[a-z_]+\}", text):

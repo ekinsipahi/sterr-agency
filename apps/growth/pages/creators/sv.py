@@ -24,20 +24,20 @@ DATA = {
         "h1": ("En influencerbyrå för kreatörer. ", "Vi får dig att växa med riktiga människor."),
         "lede": "Du är kreatören. Vi är tillväxten. Sterr är en sociala medier-byrå för influencers som bygger din publik på Instagram och TikTok med riktiga människor, så att varumärken lägger märke till dig av rätt skäl.",
         "platforms": [
-            ("Instagram", "Äkta följare från platserna du väljer, levererade gradvis. Den influencerbyrå för Instagram som kreatörer använder för att växa utan bottar."),
-            ("TikTok", "Aktiv, äkta tillväxt så att dina videor fortsätter nå nya människor. En influencerbyrå för TikTok som du kan lita på med bara ditt användarnamn."),
+            ("Instagram", "Äkta följare, levererade gradvis. Den influencerbyrå för Instagram som kreatörer använder för att växa utan bottar."),
+            ("TikTok", "Aktiv, äkta tillväxt: vi visar din profil för riktiga människor. En influencerbyrå för TikTok som du kan lita på med bara ditt användarnamn."),
             ("YouTube", "Inte än. Vi säljer bara det vi kan leverera med riktiga människor, och i dag är det Instagram och TikTok."),
-            ("Gaming", "Kreatörer inom gaming växer med oss genom sina klipp på Instagram och TikTok, riktade mot länderna där deras tittare spelar."),
+            ("Gaming", "Kreatörer inom gaming växer med oss genom sina klipp på Instagram och TikTok. De kan ange landet där deras tittare spelar, så försöker vi där först."),
         ],
         "body": [
             ("h2", "Varför kreatörer letar efter en influencerbyrå"),
             ("p", "De flesta kreatörer letar efter en influencerbyrå för att tillväxten har stannat av, varumärken inte svarar eller siffrorna inte speglar jobbet de lägger ner. En influencerbyrå för små kreatörer borde lösa det första problemet ärligt: fler riktiga människor som ser det du gör."),
             ("h2", "Äkta tillväxt gör dig redo för varumärkessamarbeten"),
-            ("p", "Varumärken granskar din publik innan de betalar. Bottar syns i alla analysverktyg, och det dolda straff från algoritmen som de för med sig syns i din räckvidd. Äkta följare ger dig båda: siffror som håller vid granskning, och innehåll som fortsätter nå människor."),
+            ("p", "Varumärken granskar din publik innan de betalar. Bottar syns i alla analysverktyg, och det dolda straff från algoritmen som de för med sig syns i din räckvidd. Äkta följare ger dig siffror som håller vid granskning, och en publik som kan titta, gilla och kommentera."),
             ("h2", "Talangbyrå, management eller tillväxtbyrå?"),
             ("p", "En talangbyrå eller en byrå för influencer management skriver kontrakt med kreatörer och förhandlar fram samarbeten med varumärken. Vi förhandlar inte fram avtal åt dig. Vi är byrån för influencers som får publiken att växa, den publik som de avtalen bygger på, och vi ber aldrig om ditt lösenord."),
             ("h2", "Över hela världen, med bas i Turkiet"),
-            ("p", "Vi arbetar över hela världen, med ett team runt om i Europa. Berätta var din publik ska finnas, från Stockholm till Dubai, så får vi dig att växa där."),
+            ("p", "Vi arbetar över hela världen, med ett team runt om i Europa. Berätta var din publik ska finnas, från Stockholm till Dubai, så försöker vi där först."),
             ("callout", "Den bästa influencerbyrån för dig är en som ger dig riktiga människor. Börja på Instagram eller TikTok."),
         ],
         "faqs": [
@@ -121,7 +121,7 @@ DATA = {
             ("h2", "Varför publiken måste vara äkta"),
             ("p", "Byråer och varumärken granskar konton. Bottföljare syns direkt och avslutar samtalet. En mindre, äkta publik slår en större falsk publik varje gång."),
             ("h2", "Bli redo för varumärkessamarbeten snabbare"),
-            ("p", "Fortsätt skapa, publicera regelbundet och låt din publik växa med riktiga människor på de marknader du vill arbeta på. Det sista är det vi hjälper till med."),
+            ("p", "Fortsätt skapa, publicera regelbundet och låt din publik växa med riktiga människor på de marknader du vill arbeta på. Det sista hjälper vi till med: ange landet eller staden som är viktigast för dig, så försöker vi där först."),
             ("callout", "Bli redo för varumärkessamarbeten med äkta följare på Instagram eller TikTok."),
         ],
         "faqs": [
@@ -145,7 +145,7 @@ DATA = {
             ("ul", [
                 "Välj en nisch och håll fast vid den.",
                 "Publicera regelbundet.",
-                "Väx med riktiga människor på de marknader du vill nå.",
+                "Väx med riktiga människor.",
                 "Kontakta byråer när din publik är äkta och växer.",
             ]),
         ],

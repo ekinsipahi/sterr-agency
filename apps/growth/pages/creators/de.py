@@ -25,20 +25,20 @@ DATA = {
         "h1": ("Eine Influencer Agentur für Creator. ", "Wir lassen Sie mit echten Menschen wachsen."),
         "lede": "Sie machen die Inhalte. Wir sorgen für das Wachstum. Sterr ist eine Social Media Agentur für Influencer, die Ihr Publikum auf Instagram und TikTok mit echten Menschen aufbaut, damit Marken Sie aus den richtigen Gründen bemerken.",
         "platforms": [
-            ("Instagram", "Influencer Agentur Instagram, ganz ohne Bots: echte Follower aus den Orten Ihrer Wahl, nach und nach geliefert. So wachsen Instagram-Creator mit uns."),
-            ("TikTok", "Influencer Agentur TikTok, ganz ohne Passwort: aktives, echtes Wachstum, damit Ihre Videos immer neue Menschen erreichen. Ihr Benutzername reicht."),
+            ("Instagram", "Influencer Agentur Instagram, ganz ohne Bots: echte Follower, nach und nach geliefert. So wachsen Instagram-Creator mit uns."),
+            ("TikTok", "Influencer Agentur TikTok, ganz ohne Passwort: aktives, echtes Wachstum mit Menschen, die Ihre Videos anschauen, liken und kommentieren können. Ihr Benutzername reicht."),
             ("YouTube", "Noch nicht. Wir verkaufen nur, was wir mit echten Menschen liefern können, und das sind heute Instagram und TikTok."),
-            ("Gaming", "Gaming-Creator wachsen mit uns über ihre Clips auf Instagram und TikTok, gezielt in den Ländern, in denen ihre Zuschauer spielen."),
+            ("Gaming", "Gaming-Creator wachsen mit uns über ihre Clips auf Instagram und TikTok. Nennen Sie uns das Land, in dem Ihre Zuschauer spielen, und wir versuchen es dort zuerst."),
         ],
         "body": [
             ("h2", "Warum Creator eine Influencer Agentur suchen"),
             ("p", "Die meisten Creator suchen eine Influencer Agentur, weil das Wachstum stockt, Marken nicht antworten oder die Zahlen die Arbeit nicht widerspiegeln. Eine Influencer Agentur für kleine Creator sollte das erste Problem ehrlich lösen: mehr echte Menschen, die sehen, was Sie machen."),
             ("h2", "Echtes Wachstum macht Sie bereit für Marken"),
-            ("p", "Marken prüfen Ihr Publikum, bevor sie zahlen. Bots fallen in jedem Analyse-Tool auf, und die versteckte Algorithmus-Strafe, die sie mitbringen, zeigt sich in Ihrer Reichweite. Echte Follower geben Ihnen beides: Zahlen, die einer Prüfung standhalten, und Inhalte, die weiter Menschen erreichen."),
+            ("p", "Marken prüfen Ihr Publikum, bevor sie zahlen. Bots fallen in jedem Analyse-Tool auf, und die versteckte Algorithmus-Strafe, die sie mitbringen, zeigt sich in Ihrer Reichweite. Echte Follower geben Ihnen beides: Zahlen, die einer Prüfung standhalten, und ein Publikum, das zuschauen, liken und kommentieren kann."),
             ("h2", "Talentagentur, Management Agentur oder Wachstumsagentur?"),
             ("p", "Eine Influencer Talentagentur oder Influencer Management Agentur nimmt Creator unter Vertrag und verhandelt Markendeals. Wir verhandeln keine Deals für Sie. Wir sind die Influencer Social Media Agentur, die das Publikum aufbaut, von dem diese Deals abhängen, und wir fragen nie nach Ihrem Passwort. Als Social Media Influencer Agentur konzentrieren wir uns auf eines: echtes Wachstum."),
             ("h2", "Weltweit, mit Sitz in der Türkei"),
-            ("p", "Wir arbeiten weltweit, mit einem Team in ganz Europa. Sagen Sie uns, wo Ihr Publikum sein soll, von Berlin bis Dubai, und wir lassen Sie dort wachsen."),
+            ("p", "Wir arbeiten weltweit, mit einem Team in ganz Europa. Sagen Sie uns, wo Ihr Publikum sein soll, von Berlin bis Dubai, und wir versuchen es dort zuerst."),
             ("callout", "Die beste Influencer Agentur für Sie ist eine, die echte Menschen bringt. Starten Sie auf Instagram oder TikTok."),
         ],
         "faqs": [
@@ -122,7 +122,7 @@ DATA = {
             ("h2", "Warum das Publikum echt sein muss"),
             ("p", "Agenturen und Marken machen Audits. Bot-Follower fallen sofort auf und beenden das Gespräch. Ein kleineres, echtes Publikum schlägt ein größeres, gefälschtes jedes Mal."),
             ("h2", "Schneller bereit für Marken"),
-            ("p", "Erstellen Sie weiter Inhalte, posten Sie regelmäßig und lassen Sie Ihr Publikum mit echten Menschen in den Märkten wachsen, in denen Sie arbeiten wollen. Beim letzten Punkt helfen wir."),
+            ("p", "Erstellen Sie weiter Inhalte, posten Sie regelmäßig und lassen Sie Ihr Publikum mit echten Menschen wachsen. Beim letzten Punkt helfen wir: Nennen Sie uns das Land, in dem Sie arbeiten wollen, und wir versuchen es dort zuerst."),
             ("callout", "Werden Sie bereit für Marken, mit echten Followern auf Instagram oder TikTok."),
         ],
         "faqs": [
@@ -146,7 +146,7 @@ DATA = {
             ("ul", [
                 "Eine Nische wählen und dabei bleiben.",
                 "Regelmäßig posten.",
-                "Mit echten Menschen in den Märkten wachsen, die Sie wollen.",
+                "Mit echten Menschen wachsen.",
                 "Agenturen ansprechen, sobald Ihr Publikum echt ist und wächst.",
             ]),
         ],

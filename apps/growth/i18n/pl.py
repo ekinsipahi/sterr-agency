@@ -22,7 +22,7 @@ UI = {
     "compare_cols": ("", "Natychmiastowi obserwujący / boty", "Prawdziwi obserwujący Sterr"),
     # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
     "packages_title": ("Pakiety dla influencerów. ", "Obserwujący, polubienia, wyświetlenia i komentarze w jednym."),
-    "packages_lead": "Sprzedajemy wzrost w pakietach, tak jak działa agencja. Każdy pakiet to prawdziwi ludzie, którzy Cię obserwują, lajkują, oglądają i komentują, rozłożeni na 30 dni. Płatność miesięczna, rezygnacja w dowolnym momencie.",
+    "packages_lead": "Sprzedajemy wzrost w pakietach, tak jak działa agencja. Każdy pakiet to prawdziwi ludzie, którzy Cię obserwują, lajkują, oglądają i komentują, a wszystko rozkłada się na 30 dni. Płatność miesięczna, rezygnacja w dowolnym momencie.",
     "plan_label": "Pakiet dla influencerów",
     "plan_starter": "Starter Creator",
     "plan_starter_for": "Dla nowych i małych kont",
@@ -90,14 +90,14 @@ UI = {
     "canceled": "Płatność została anulowana. Subskrypcja jest zapisana na Twoim koncie; możesz ją rozpocząć w dowolnym momencie.",
     # Shared blocks on the money pages
     "engagement_title": ("Polubienia i komentarze w pakiecie. ", "Od tych samych prawdziwych ludzi."),
-    "engagement_text": "Nie sprzedajemy osobno polubień, wyświetleń ani komentarzy. Algorytm {platform} karze wszystko, co nie dzieje się naturalnie: możesz tego nie odczuwać, ale algorytm już wycenił Twoje konto, więc nie twórz wartości, która nie jest prawdziwa. W naszych pakietach polubienia i komentarze pochodzą od prawdziwych ludzi, którzy Cię obserwują: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Tak wygląda prawdziwe zaangażowanie.",
+    "engagement_text": "Nie sprzedajemy osobno polubień, wyświetleń ani komentarzy. Algorytm {platform} karze polubienia, za którymi nie stoi żaden człowiek: możesz tego nie odczuwać, ale algorytm już wycenił Twoje konto, więc nie twórz wartości, która nie jest prawdziwa. W naszych pakietach o polubienie najnowszej publikacji i komentarz prosimy tych samych prawdziwych ludzi, którzy Cię obserwują: zwykle to 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Decyzja zawsze należy do nich.",
     "instant_title": ("„Natychmiast” nie znaczy jakość. ", "Znaczy boty."),
     "instant_text": "Żadna prawdziwa osoba nie zaczyna obserwować konta kilka sekund po płatności. Jeśli obserwujący pojawiają się natychmiast, to są boty. Nasz wzrost rozkłada się na cały miesiąc, bo każdy obserwujący to prawdziwa osoba, która zobaczyła Twój profil i sama zdecydowała się Cię obserwować.",
     "bots_title": ("Ukryta kara ", "za fałszywych obserwujących."),
     "bots_text": "Boty nie oglądają, nie lajkują i nic nie kupują. Każdy z nich obniża odsetek odbiorców, którzy reagują, a algorytm {platform} odczytuje to jako treści, których nikt nie chce. Nikt Cię o tym nie informuje: Twoje posty po prostu po cichu docierają do mniejszej liczby osób. Konta botów są usuwane falami, więc liczba spada, ale szkoda dla pozycji konta zostaje. Tylko prawdziwi ludzie nigdy nie narażą Cię na taki koszt.",
     # Success page
     "success_title": "Płatność otrzymana. Wzrost ruszył.",
-    "success_text": "Pakiet {package} dla @{handle} jest aktywny. Prawdziwi ludzie zaczynają właśnie odkrywać Twój profil; nowych obserwujących i wizyty na profilu zobaczysz na swoim koncie. Potwierdzenie płatności jest już w drodze na Twoją skrzynkę.",
+    "success_text": "Pakiet {package} dla @{handle} jest aktywny. Od teraz pokazujemy Twój profil prawdziwym ludziom; nowych obserwujących i wizyty na profilu zobaczysz na swoim koncie. Potwierdzenie płatności jest już w drodze na Twoją skrzynkę.",
     "pending_title": "Dziękujemy, zgłoszenie dotarło.",
     "pending_text": "Zgłoszenie na pakiet {package} dla @{handle} dotarło. Napiszemy e-mail, żeby wszystko uruchomić. Status sprawdzisz na swoim koncie.",
     "to_account": "Przejdź do mojego konta",

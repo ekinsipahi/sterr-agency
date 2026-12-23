@@ -26,20 +26,20 @@ DATA = {
         "h1": ("Kontent yaradıcıları üçün influencer agentliyi. ", "Sizi real insanlarla böyüdürük."),
         "lede": "Kontenti siz yaradırsınız, böyüməni biz gətiririk. Sterr influencerlər üçün sosial media agentliyidir: auditoriyanızı Instagram və TikTok-da real insanlarla böyüdür ki, brendlər sizi düzgün səbəblərə görə görsün.",
         "platforms": [
-            ("Instagram", "Seçdiyiniz yerlərdən, tədricən gələn real izləyicilər. Botsuz böyümək istəyən yaradıcıların istifadə etdiyi Instagram influencer agentliyi."),
-            ("TikTok", "Videolarınız yeni insanlara çatmağa davam etsin deyə aktiv, real böyümə. Yalnız istifadəçi adınızla etibar edə biləcəyiniz TikTok influencer agentliyi."),
+            ("Instagram", "Tədricən gələn real izləyicilər. Botsuz böyümək istəyən yaradıcıların istifadə etdiyi Instagram influencer agentliyi."),
+            ("TikTok", "Aktiv, real böyümə: videolarınıza baxa, onları bəyənə və şərh yaza bilən insanlar. Yalnız istifadəçi adınızla etibar edə biləcəyiniz TikTok influencer agentliyi."),
             ("YouTube", "Hələ yox. Yalnız real insanlarla təqdim edə bildiyimiz şeyi satırıq, bu gün isə bu, Instagram və TikTok-dur."),
-            ("Gaming", "Gaming yaradıcıları Instagram və TikTok klipləri ilə, tamaşaçılarının oyun oynadığı ölkələrə hədəflənərək bizimlə böyüyür."),
+            ("Gaming", "Gaming yaradıcıları Instagram və TikTok klipləri ilə bizimlə böyüyür. Tamaşaçılarının oyun oynadığı ölkəni deyə bilərlər, əvvəlcə oradan izləyici gətirməyə çalışırıq."),
         ],
         "body": [
             ("h2", "Yaradıcılar niyə influencer agentliyi axtarır?"),
             ("p", "Əksər kontent yaradıcıları influencer agentliyi böyümə dayandığı, brendlər cavab vermədiyi və ya rəqəmlər zəhməti əks etdirmədiyi üçün axtarır. Kiçik kontent yaradıcıları üçün influencer agentliyi ilk problemi dürüst həll etməlidir: yaratdığınızı daha çox real insanın görməsi. Bəziləri bunu sadəcə bloqer agentliyi kimi axtarır; ehtiyac eynidir."),
             ("h2", "Real böyümə sizi brendlərə hazır edir"),
-            ("p", "Brendlər ödəniş etməzdən əvvəl auditoriyanızı yoxlayır. Botlar hər analiz alətində görünür, gətirdikləri gizli alqoritm cəzası isə əhatənizdə. Real izləyicilər hər ikisini verir: yoxlamadan keçən rəqəmlər və insanlara çatmağa davam edən kontent."),
+            ("p", "Brendlər ödəniş etməzdən əvvəl auditoriyanızı yoxlayır. Botlar hər analiz alətində görünür, gətirdikləri gizli alqoritm cəzası isə əhatənizdə. Real izləyicilər sizə həm yoxlamadan keçən rəqəmlər, həm də baxa, bəyənə və şərh yaza bilən auditoriya verir."),
             ("h2", "İstedad agentliyi, idarəetmə agentliyi, yoxsa böyütmə agentliyi?"),
             ("p", "Influencer istedad agentliyi və ya influencer idarəetmə agentliyi yaradıcılarla müqavilə bağlayır və brend sövdələşmələrini danışır. Biz sizin adınıza sövdələşmə aparmırıq. Biz həmin sövdələşmələrin dayandığı auditoriyanı böyüdən influencer sosial media agentliyiyik və şifrənizi heç vaxt istəmirik."),
             ("h2", "Bütün dünyada, mərkəzimiz Türkiyədə"),
-            ("p", "Bütün dünyada, Avropa boyunca fəaliyyət göstərən komanda ilə işləyirik. Auditoriyanızın harada olmalı olduğunu deyin, Londondan Dubaya qədər, sizi orada böyüdək."),
+            ("p", "Bütün dünyada, Avropa boyunca fəaliyyət göstərən komanda ilə işləyirik. Auditoriyanızın harada olmalı olduğunu deyin, Londondan Dubaya qədər, əvvəlcə oradan izləyici gətirməyə çalışırıq."),
             ("callout", "Sizin üçün ən yaxşı influencer agentliyi real insanlarla böyüdən agentlikdir. Instagram və ya TikTok-da başlayın."),
         ],
         "faqs": [
@@ -123,7 +123,7 @@ DATA = {
             ("h2", "Auditoriya niyə real olmalıdır?"),
             ("p", "Agentliklər və brendlər yoxlama aparır. Bot izləyicilər dərhal üzə çıxır və söhbəti bitirir. Kiçik, amma real auditoriya böyük, amma saxta auditoriyanı həmişə üstələyir."),
             ("h2", "Brendlərə hazır olmağı sürətləndirmək"),
-            ("p", "Yaratmağa davam edin, müntəzəm paylaşın və auditoriyanızı işləmək istədiyiniz bazarlardakı real insanlarla böyüdün. Son hissədə biz kömək edirik."),
+            ("p", "Yaratmağa davam edin, müntəzəm paylaşın və auditoriyanızı real insanlarla böyüdün. Son hissədə biz kömək edirik: ən çox istədiyiniz ölkəni deyin, əvvəlcə oradan izləyici gətirməyə çalışırıq."),
             ("callout", "Instagram və ya TikTok-da real izləyicilərlə brendlərə hazır olun."),
         ],
         "faqs": [
@@ -147,7 +147,7 @@ DATA = {
             ("ul", [
                 "Niş seçin və ondan ayrılmayın.",
                 "Müntəzəm paylaşın.",
-                "İstədiyiniz bazarlardakı real insanlarla böyüyün.",
+                "Real insanlarla böyüyün.",
                 "Auditoriyanız real və böyüyən olanda agentliklərə müraciət edin.",
             ]),
         ],

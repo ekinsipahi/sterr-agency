@@ -14,6 +14,15 @@ WORDS = {
 }
 
 
+# What visitors of our network are asked to do with a customer's profile; whether they do it is up to them.
+# One place for the start mail ("mail") and the dispute evidence ("short"); the pages and Terms 2a say the same.
+ASKED = {
+    "instagram": {"mail": "follow you, like your latest post and leave a comment", "short": "follow, like and comment"},
+    "tiktok": {"mail": "follow you, watch your latest video, like it and leave a comment", "short": "follow, watch, like and comment"},
+    "youtube": {"mail": "subscribe, watch {video}, like it and leave a comment", "short": "subscribe, watch, like and comment"},
+}
+
+
 def words(platform):
     """{audience, one, follow, profile, account} as this platform calls them, in English."""
     return WORDS[AUDIENCE[platform]]
@@ -79,4 +88,4 @@ ACCOUNT_NAV = {
 }
 
 # Version of the terms a customer accepts on the order form (Terms 2a); bump it when 2a changes.
-TERMS_VERSION = "2026-11-24"
+TERMS_VERSION = "2026-12-23"

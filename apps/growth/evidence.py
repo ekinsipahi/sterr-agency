@@ -5,7 +5,7 @@ follows the platform (sub.words): followers and a profile, or subscribers and a 
 from django.conf import settings
 from django.urls import reverse
 
-from .constants import PROFILE_URL
+from .constants import ASKED, PROFILE_URL
 from .models import AccountActivity
 from .plan import PLAN_BY_KEY
 
@@ -98,13 +98,12 @@ def build(sub):
     carryover = carryover_record(sub)
     policy = carryover_policy(sub)
     w = sub.words
-    joins = "subscribe, watch, like and comment" if w["audience"] == "subscribers" else "follow, like and comment"
 
     product = (
         f"Sterr Agency {sub.get_plan_display()}: a monthly growth-agency subscription (${sub.amount:.2f} a month) for the "
         f"customer's {sub.platform_name} account @{sub.handle} ({profile}), target audience: {sub.location}. "
-        f"During every 30-day period we promote the customer's public {w['profile']} to real people through our partner "
-        f"network; people who like it {joins} on their own (typically {low:,}-{high:,} new {w['audience']} a month, "
+        f"During every 30-day period we show the customer's public {w['profile']} to real visitors of our own network of "
+        f"websites and ask them to {ASKED[sub.platform]['short']}; each person decides whether to do so (typically {low:,}-{high:,} new {w['audience']} a month, "
         f"described on the site as a typical range, not a fixed count). It is a digital service delivered every day "
         f"from the first payment; no password or account access is needed. The customer follows the results day by day "
         f"in their account dashboard at {settings.SITE_URL}{reverse('growth:account')}."

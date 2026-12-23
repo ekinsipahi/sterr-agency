@@ -87,14 +87,14 @@ UI = {
     "canceled": "Ödəniş ləğv edildi. Abunəliyiniz hesabınızda saxlanılıb; istədiyiniz vaxt başlaya bilərsiniz.",
     # Shared blocks on the money pages
     "engagement_title": ("Bəyənmə və şərhlər paketə daxildir. ", "Eyni real insanlardan."),
-    "engagement_text": "Bəyənmə, baxış və şərhi ayrıca satmırıq. Təbii şəkildə baş verməyən hər şey {platform} alqoritmi tərəfindən cəzalandırılır: siz hiss etməsəniz də, alqoritm hesabınıza artıq bir dəyər verib, ona görə real olmayan dəyər yaratmayın. Paketlərimizdə bəyənmə və şərhlər sizi izləyən real insanlardan gəlir: adətən hər yeni izləyicidən 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh. Real aktivlik belə görünür.",
+    "engagement_text": "Bəyənmə, baxış və şərhi ayrıca satmırıq. Arxasında insan olmayan bəyənmələr {platform} alqoritmi tərəfindən cəzalandırılır: siz hiss etməsəniz də, alqoritm hesabınıza artıq bir dəyər verib, ona görə real olmayan dəyər yaratmayın. Paketlərimizdə sizi izləyən real insanlardan son paylaşımınızı bəyənmələrini və şərh yazmalarını da xahiş edirik. Adətən hər yeni izləyicidən 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh gəlir. Bəyənmək və ya şərh yazmaq isə hər kəsin öz qərarıdır.",
     "instant_title": ("Dərhal keyfiyyət demək deyil. ", "Bot deməkdir."),
     "instant_text": "Heç bir real insan ödənişdən saniyələr sonra hesabı izləməyə başlamır. İzləyicilər dərhal gəlirsə, onlar botdur. Bizdə böyümə bütün aya yayılır, çünki hər izləyici profilinizi görüb sizi izləməyi seçən real insandır.",
     "bots_title": ("Saxta izləyicilərin ", "gizli cəzası."),
     "bots_text": "Botlar baxmır, bəyənmir, alış etmir. Onların hər biri auditoriyanızın aktiv hissəsinin payını aşağı salır və {platform} bunu heç kimin istəmədiyi məzmun kimi oxuyur. Bunu sizə demir: paylaşımlarınız sadəcə səssizcə daha az insana çatır. Bot hesablar dalğa-dalğa silinir; rəqəm azalır, amma hesabınızın nüfuzuna dəyən zərər qalır. Sizə bu bədəli heç vaxt ödətməyən yeganə izləyicilər real insanlardır.",
     # Success page
     "success_title": "Ödəniş alındı. Böyüməniz başladı.",
-    "success_text": "@{handle} üçün {package} paketiniz aktivdir. Real insanlar artıq profilinizi kəşf etməyə başlayır; yeni izləyiciləri və profil ziyarətlərini hesabınızda görəcəksiniz. Qəbz e-poçtunuza göndərilir.",
+    "success_text": "@{handle} üçün {package} paketiniz aktivdir. Profilinizi artıq real insanlara göstəririk; yeni izləyiciləri və profil ziyarətlərini hesabınızda görəcəksiniz. Qəbz e-poçtunuza göndərilir.",
     "pending_title": "Təşəkkürlər, müraciətinizi aldıq.",
     "pending_text": "@{handle} üçün {package} paketi müraciətiniz bizə çatdı. Başlamaq üçün sizə e-poçt yazacağıq. Müraciəti hesabınızda izləyə bilərsiniz.",
     "to_account": "Hesabıma keç",

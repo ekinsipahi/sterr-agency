@@ -1,6 +1,7 @@
 """Emails for the influencer packages and accounts: Turkish notes to the team, English for the
 customer whatever language the page was in. Failures are logged, never raised. {audience},
-{one}, {profile}, {acct} and {joins} are the platform's words (followers, or subscribers on YouTube)."""
+{one}, {profile} and {acct} are the platform's words (followers, or subscribers on YouTube); {asked} is
+what we ask the visitors of our network to do (constants.ASKED)."""
 import logging
 import math
 
@@ -10,7 +11,7 @@ from django.urls import reverse
 from django.utils import formats, timezone, translation
 
 from . import plan
-from .constants import PROFILE_URL
+from .constants import ASKED, PROFILE_URL
 
 logger = logging.getLogger(__name__)
 
@@ -36,8 +37,8 @@ PAID_SUBJECT = "Your campaign has started: {package} for @{handle} on {platform}
 PAID_BODY = (
     "Thanks for starting the {package} package for @{handle} on {platform} ({location}). We've received your "
     "payment of ${amount}, and your campaign has started.\n\n"
-    "From today, real people discover your {profile} every day. Those who like it {joins}, "
-    "all on their own. Your package is spread over every 30 days; a typical month brings {followers} new {audience}, 2-3 likes for every "
+    "From today we show your {profile} to real people every day and ask them to {asked}. "
+    "Each of them decides. Your package is spread over every 30 days; a typical month brings {followers} new {audience}, 2-3 likes for every "
     "new {one} and about one comment for every 10. Every {one} is a real person, so every month is a "
     "little different, and nothing arrives instantly: instant {audience} are bots.\n\n"
     "You'll see your numbers in your account. We will never ask for your password; keep your {acct} public "
@@ -132,15 +133,12 @@ def _date(value):
         return formats.date_format(value, "F j, Y")
 
 
-JOINS = {"followers": "follow you, like your posts and comment",
-         "subscribers": "subscribe, watch your videos, like them and comment"}
-
-
 def _values(sub):
     w = sub.words
+    asked = ASKED[sub.platform]["mail"].replace("{video}", "the video you named" if sub.video_url else "your latest video")
     return {"platform": sub.platform_name, "handle": sub.handle, "location": sub.location, "amount": f"{sub.amount:.2f}",
             "package": sub.get_plan_display(),
-            "audience": w["audience"], "one": w["one"], "profile": w["profile"], "acct": w["account"], "joins": JOINS[w["audience"]],
+            "audience": w["audience"], "one": w["one"], "profile": w["profile"], "acct": w["account"], "asked": asked,
             "followers": "{:,}-{:,}".format(*plan.PLAN_BY_KEY[sub.plan]["followers"]),
             "renews": _date(sub.current_period_end) if sub.current_period_end else "the same day next month",
             "account": f"{settings.SITE_URL}{reverse('growth:account')}?lang={sub.lang}",

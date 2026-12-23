@@ -1,6 +1,6 @@
 import json
 import re
-from datetime import timedelta
+from datetime import date, timedelta
 from io import StringIO
 from types import SimpleNamespace
 from unittest import mock
@@ -13,14 +13,14 @@ from django.core import mail
 from django.core.management import call_command
 from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
-from django.utils import timezone
+from django.utils import formats, timezone, translation
 
 from apps.core import google
 from apps.core.languages import LANGS
 from apps.intl.content import company_page
 
 from . import billing, linksterr
-from . import evidence
+from . import evidence, notifications
 from .content import CONTENT, CREATORS, PAGES, PLATFORMS, UI, alternates, followers_menu, page_path, routes, ui_for
 from .forms import clean_handle, clean_video_url, valid_handle
 from .models import AccountActivity, AgencySubscription, Customer, Dispute, StripeEvent, SubscriptionStat
@@ -632,6 +632,8 @@ class WebhookTests(TestCase):
         insta = next(m for m in mail.outbox if m.subject.startswith("Your campaign has started"))
         self.assertIn("a typical month brings 2,000-8,000 new followers, 2-3 likes for every new follower", insta.body)
         self.assertIn("keep your account public while the package runs", insta.body)
+        self.assertIn("we show your profile to real people every day and ask them to follow you, like your latest post", insta.body)
+        self.assertNotIn("watch", insta.body)  # Instagram visitors are not asked to watch anything
         self.assertNotIn("{", insta.body)
         mail.outbox.clear()
         AgencySubscription.objects.filter(pk=self.sub.pk).update(platform="youtube", handle="my-channel", status="pending",
@@ -640,13 +642,25 @@ class WebhookTests(TestCase):
                                                           "client_reference_id": str(self.sub.pk), "subscription": "sub_1"})
         you = next(m for m in mail.outbox if m.subject.startswith("Your campaign has started"))
         self.assertIn("for @my-channel on YouTube", you.subject)
-        self.assertIn("real people discover your channel every day. Those who like it subscribe, watch your videos", you.body)
+        self.assertIn("we show your channel to real people every day and ask them to subscribe, watch your latest video, like it", you.body)
         self.assertIn("2,000-8,000 new subscribers, 2-3 likes for every new subscriber", you.body)
         self.assertIn("instant subscribers are bots", you.body)
         self.assertIn("keep your channel public while the package runs", you.body)
         self.assertNotIn("follower", you.body)
         self.assertNotIn("{", you.body)
         self.assertIn("YouTube influencer paketi (ödendi)", self.team("paketi (ödendi)")[0].subject)
+
+    def test_start_mail_says_what_visitors_are_asked(self):
+        # TikTok visitors watch the latest video, YouTube visitors the video the customer named, if there is one.
+        self.sub.refresh_from_db()
+        for platform, video, asked in (
+                ("tiktok", "", "follow you, watch your latest video, like it and leave a comment. Each of them decides."),
+                ("youtube", "https://www.youtube.com/watch?v=dQw4w9WgXcQ", "subscribe, watch the video you named, like it and leave a comment.")):
+            mail.outbox.clear()
+            self.sub.platform, self.sub.video_url = platform, video
+            notifications.confirm_payment(self.sub)
+            self.assertIn(f"every day and ask them to {asked}", mail.outbox[0].body)
+            self.assertNotIn("{", mail.outbox[0].body)
 
     def test_another_sites_checkout_is_skipped(self):
         # Other sites share the Stripe account: a numeric reference that happens to match our id is not ours.
@@ -869,7 +883,7 @@ class DisputeTests(FreshCache, TestCase):
         self.sub.refresh_from_db()
         text = " ".join(evidence.build(self.sub).values())
         for part in ("YouTube account @my-channel (https://www.youtube.com/@my-channel)", "customer's public channel",
-                     "subscribe, watch, like and comment on their own (typically 2,000-8,000 new subscribers a month",
+                     "real visitors of our own network of websites and ask them to subscribe, watch, like and comment; each person decides whether to do so (typically 2,000-8,000 new subscribers a month",
                      "subscribe step shown 1,200 times", "310 visited the channel", "140 new subscribers (estimated)",
                      "for example 1,000 subscribers", "Outstanding subscriber balance"):
             self.assertIn(part, text)
@@ -925,7 +939,11 @@ class DisputeTests(FreshCache, TestCase):
         response = self.client.get(reverse("core:terms"))
         self.assertContains(response, "Devreden büyüme ve iptal sonrası tamamlama")
         self.assertContains(response, "you do not need to subscribe again or make another payment")
-        self.assertContains(response, "13 Kasım 2026")
+        # The date on the page is the version customers accept (TERMS_VERSION); 2a says what visitors are asked.
+        with translation.override("tr"):
+            shown = formats.date_format(date.fromisoformat(TERMS_VERSION), "j F Y")
+        self.assertContains(response, f"Son güncelleme: {shown}")
+        self.assertContains(response, "Bunu yapıp yapmamaya her ziyaretçi kendisi karar verir.")
 
     def test_another_sites_dispute_is_skipped(self):
         stage = self.dispute("evt_d3", traced=("sub_x", "cus_x"))

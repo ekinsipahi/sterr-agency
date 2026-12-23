@@ -87,14 +87,14 @@ UI = {
     "canceled": "El pago se canceló. Tu suscripción queda guardada en tu cuenta; puedes empezarla cuando quieras.",
     # Shared blocks on the money pages
     "engagement_title": ("Los likes y comentarios vienen incluidos. ", "De las mismas personas reales."),
-    "engagement_text": "No vendemos likes, visualizaciones ni comentarios por separado. Todo lo que no ocurre de forma natural lo penaliza el algoritmo de {platform}: puede que no lo notes, pero el algoritmo ya le ha puesto un valor a tu cuenta, así que no crees un valor que no es real. En nuestros paquetes, los likes y comentarios vienen de las personas reales que te siguen: normalmente 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10. Así se ve la interacción real.",
+    "engagement_text": "No vendemos likes, visualizaciones ni comentarios por separado. El algoritmo de {platform} penaliza los likes que no tienen a nadie detrás: puede que no lo notes, pero ya le ha puesto un valor a tu cuenta, así que no crees un valor que no es real. En nuestros paquetes pedimos a las mismas personas reales que te siguen que den like a tu contenido más reciente y dejen un comentario: normalmente 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10. Que lo hagan o no depende de cada persona.",
     "instant_title": ("Instantáneo no significa calidad. ", "Significa bots."),
     "instant_text": "Ninguna persona real sigue una cuenta segundos después de un pago. Cuando los seguidores llegan al instante, son bots. Nuestro crecimiento se reparte a lo largo del mes porque cada seguidor es una persona real que vio tu perfil y decidió seguirte.",
     "bots_title": ("La penalización oculta ", "de los seguidores falsos."),
-    "bots_text": "Los bots no miran, no dan like ni compran. Cada uno hunde la parte de tu público que interactúa, y {platform} lo interpreta como contenido que nadie quiere. No te avisa: tus publicaciones simplemente llegan a menos gente, en silencio. Además, las cuentas bot se eliminan en oleadas, así que el número baja, pero el daño a la reputación de tu cuenta se queda. Las personas reales son los únicos seguidores que nunca te cuestan eso.",
+    "bots_text": "Los bots no miran, no dan like ni compran. Cada uno hunde la parte de tu público que interactúa, y eso {platform} lo interpreta como contenido que nadie quiere. No te avisa: tus publicaciones simplemente llegan a menos gente, en silencio. Además, las cuentas bot se eliminan en oleadas, así que el número baja, pero el daño a la reputación de tu cuenta se queda. Las personas reales son los únicos seguidores que nunca te cuestan eso.",
     # Success page
     "success_title": "Pago recibido. Tu crecimiento ha empezado.",
-    "success_text": "Tu paquete {package} para @{handle} está activo. Personas reales empiezan a descubrir tu perfil desde ahora; verás tus nuevos seguidores y las visitas a tu perfil en tu cuenta. El recibo va de camino a tu bandeja de entrada.",
+    "success_text": "Tu paquete {package} para @{handle} está activo. Desde ahora mostramos tu perfil a personas reales; verás tus nuevos seguidores y las visitas a tu perfil en tu cuenta. El recibo va de camino a tu bandeja de entrada.",
     "pending_title": "Gracias, hemos recibido tu solicitud.",
     "pending_text": "Tu solicitud del paquete {package} para @{handle} está registrada. Te escribimos para ponerlo en marcha. Puedes seguirla desde tu cuenta.",
     "to_account": "Ir a mi cuenta",

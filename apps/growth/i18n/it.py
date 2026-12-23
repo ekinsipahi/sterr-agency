@@ -87,14 +87,14 @@ UI = {
     "canceled": "Il pagamento è stato annullato. Il tuo abbonamento è salvato nel tuo account: puoi attivarlo quando vuoi.",
     # Shared blocks on the money pages
     "engagement_title": ("Like e commenti sono inclusi. ", "Dalle stesse persone reali."),
-    "engagement_text": "Non vendiamo like, visualizzazioni o commenti a parte. Tutto ciò che non succede in modo naturale viene penalizzato dall'algoritmo di {platform}: magari non te ne accorgi, ma l'algoritmo ha già dato un valore al tuo account, quindi non creare un valore che non è reale. Nei nostri pacchetti like e commenti arrivano dalle persone reali che ti seguono: di solito 2–3 like per ogni nuovo follower e circa un commento ogni 10. Ecco com'è l'interazione reale.",
+    "engagement_text": "Non vendiamo like, visualizzazioni o commenti a parte. I like senza una persona dietro vengono penalizzati dall'algoritmo di {platform}: magari non te ne accorgi, ma l'algoritmo ha già dato un valore al tuo account, quindi non creare un valore che non è reale. Nei nostri pacchetti chiediamo alle stesse persone reali che ti seguono di mettere like al tuo contenuto più recente e di lasciare un commento: di solito 2–3 like per ogni nuovo follower e circa un commento ogni 10. Ognuno decide per sé.",
     "instant_title": ("Istantaneo non significa qualità. ", "Significa bot."),
     "instant_text": "Nessuna persona reale segue un account pochi secondi dopo un pagamento. Quando i follower arrivano all'istante, sono bot. La nostra crescita si distribuisce lungo tutto il mese perché ogni follower è una persona reale che ha visto il tuo profilo e ha scelto di seguirti.",
     "bots_title": ("La penalizzazione nascosta ", "dei follower falsi."),
     "bots_text": "I bot non guardano, non mettono like e non comprano. Ognuno di loro abbassa la quota del tuo pubblico che interagisce, e {platform} lo legge come un contenuto che non interessa a nessuno. Non te lo dice: i tuoi post raggiungono semplicemente meno persone, in silenzio. Gli account bot vengono anche eliminati a ondate, quindi il numero scende, ma il danno alla reputazione del tuo account resta. Le persone reali sono gli unici follower che non ti costano mai questo prezzo.",
     # Success page
     "success_title": "Pagamento ricevuto. La tua crescita è partita.",
-    "success_text": "Il tuo pacchetto {package} per @{handle} è attivo. Da ora persone reali iniziano a scoprire il tuo profilo; vedrai i nuovi follower e le visite al profilo nel tuo account. Una ricevuta è in arrivo nella tua casella email.",
+    "success_text": "Il tuo pacchetto {package} per @{handle} è attivo. Da ora mostriamo il tuo profilo a persone reali; vedrai i nuovi follower e le visite al profilo nel tuo account. Una ricevuta è in arrivo nella tua casella email.",
     "pending_title": "Grazie, abbiamo ricevuto la tua richiesta.",
     "pending_text": "La tua richiesta del pacchetto {package} per @{handle} è arrivata. Ti scriviamo per farti partire. Puoi seguirla dal tuo account.",
     "to_account": "Vai al mio account",

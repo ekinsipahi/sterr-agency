@@ -26,20 +26,20 @@ DATA = {
         "h1": ("Une agence d'influenceurs pour créateurs de contenu. ", "Nous vous faisons grandir avec de vraies personnes."),
         "lede": "Vous créez. Nous faisons grandir. Sterr est une agence social media pour influenceurs qui construit votre audience sur Instagram et TikTok avec de vraies personnes, pour que les marques vous remarquent pour les bonnes raisons.",
         "platforms": [
-            ("Instagram", "De vrais abonnés des zones que vous choisissez, livrés progressivement. L'agence d'influenceurs Instagram pour grandir sans bots."),
-            ("TikTok", "Une croissance active et réelle, pour que vos vidéos continuent de toucher de nouvelles personnes. Une agence d'influenceurs TikTok à qui il suffit de donner un nom d'utilisateur."),
+            ("Instagram", "De vrais abonnés, livrés progressivement. L'agence d'influenceurs Instagram pour grandir sans bots."),
+            ("TikTok", "Une croissance active et réelle, avec de vraies personnes qui peuvent regarder, aimer et commenter vos vidéos. Une agence d'influenceurs TikTok à qui il suffit de donner un nom d'utilisateur."),
             ("YouTube", "Pas encore. Nous ne vendons que ce que nous pouvons livrer avec de vraies personnes, et aujourd'hui, c'est Instagram et TikTok."),
-            ("Gaming", "Les comptes gaming grandissent avec nous grâce à leurs clips Instagram et TikTok, ciblés sur les pays où joue leur public."),
+            ("Gaming", "Les comptes gaming grandissent avec nous grâce à leurs clips Instagram et TikTok, et peuvent indiquer le pays où joue leur public : c'est là que nous essayons d'abord."),
         ],
         "body": [
             ("h2", "Pourquoi chercher une agence d'influenceurs"),
             ("p", "On cherche souvent une agence d'influence parce que la croissance stagne, que les marques ne répondent pas, ou que les chiffres ne reflètent pas le travail fourni. Une agence d'influence pour petits comptes devrait d'abord régler honnêtement le premier problème : plus de vraies personnes qui voient ce que vous créez."),
             ("h2", "Une vraie croissance rend votre compte prêt pour les marques"),
-            ("p", "Les marques vérifient votre audience avant de payer. Les bots apparaissent dans tous les outils d'audit, et la pénalité algorithmique cachée qu'ils entraînent se voit dans votre portée. De vrais abonnés vous apportent les deux : des chiffres qui tiennent, et un contenu qui continue de toucher du monde."),
+            ("p", "Les marques vérifient votre audience avant de payer. Les bots apparaissent dans tous les outils d'audit, et la pénalité algorithmique cachée qu'ils entraînent se voit dans votre portée. De vrais abonnés vous apportent des chiffres qui tiennent, et un public qui peut vraiment voir ce que vous publiez, l'aimer et le commenter."),
             ("h2", "Agence de talents, agence de management ou agence de croissance ?"),
             ("p", "Une agence de talents ou une agence de management d'influenceurs signe des créateurs et négocie les partenariats avec les marques. Nous ne négocions pas de contrats à votre place. Nous sommes l'agence social media qui fait grandir l'audience dont ces partenariats dépendent, et nous ne demandons jamais votre mot de passe."),
             ("h2", "Dans le monde entier, depuis la Turquie"),
-            ("p", "Nous travaillons dans le monde entier, avec une équipe à travers l'Europe. Dites-nous où doit se trouver votre audience, de Paris à Dubaï, et nous vous y faisons grandir."),
+            ("p", "Nous travaillons dans le monde entier, avec une équipe à travers l'Europe. Dites-nous où doit se trouver votre audience, de Paris à Dubaï : c'est là que nous essayons d'abord."),
             ("callout", "La meilleure agence d'influenceurs pour vous, c'est celle qui vous fait grandir avec de vraies personnes. Commencez sur Instagram ou TikTok."),
         ],
         "faqs": [
@@ -123,7 +123,7 @@ DATA = {
             ("h2", "Pourquoi l'audience doit être réelle"),
             ("p", "Les agences et les marques font des audits. Les faux abonnés se voient immédiatement et mettent fin à la discussion. Une audience plus petite mais réelle bat toujours une audience plus grande mais fausse."),
             ("h2", "Un compte prêt pour les marques, plus vite"),
-            ("p", "Continuez à créer, publiez régulièrement, et faites grandir votre audience avec de vraies personnes sur les marchés où vous voulez travailler. C'est sur ce dernier point que nous vous aidons."),
+            ("p", "Continuez à créer, publiez régulièrement, et faites grandir votre audience avec de vraies personnes sur les marchés où vous voulez travailler. C'est sur ce dernier point que nous vous aidons : indiquez-nous le marché, et c'est là que nous essayons d'abord."),
             ("callout", "Rendez votre compte prêt pour les marques avec de vrais abonnés sur Instagram ou TikTok."),
         ],
         "faqs": [
@@ -147,7 +147,7 @@ DATA = {
             ("ul", [
                 "Choisissez une niche et tenez-vous-y.",
                 "Publiez régulièrement.",
-                "Grandissez avec de vraies personnes sur les marchés que vous visez.",
+                "Grandissez avec de vraies personnes. Indiquez le marché qui compte le plus pour vous, et c'est là que nous essayons d'abord.",
                 "Contactez les agences une fois votre audience réelle et en croissance.",
             ]),
         ],

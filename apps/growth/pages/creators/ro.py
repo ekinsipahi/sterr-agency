@@ -26,20 +26,20 @@ DATA = {
         "h1": ("O agenție de influenceri pentru creatori. ", "Te creștem cu oameni reali."),
         "lede": "Tu creezi. Noi aducem creșterea. Sterr este o agenție de social media pentru influenceri care îți construiește publicul pe Instagram și TikTok cu oameni reali, ca brandurile să te observe din motivele potrivite.",
         "platforms": [
-            ("Instagram", "Urmăritori reali din locurile pe care le alegi, livrați treptat. O agenție de influenceri Instagram cu care creatorii cresc fără boți."),
-            ("TikTok", "Creștere activă și reală, ca videoclipurile tale să ajungă mereu la oameni noi. O agenție de influenceri TikTok căreia îi dai doar numele de utilizator."),
+            ("Instagram", "Urmăritori reali, livrați treptat. O agenție de influenceri Instagram cu care creatorii cresc fără boți."),
+            ("TikTok", "Creștere activă și reală, cu oameni care îți pot privi videoclipurile, pot da like și pot comenta. O agenție de influenceri TikTok căreia îi dai doar numele de utilizator."),
             ("YouTube", "Încă nu. Vindem doar ce putem livra cu oameni reali, iar azi asta înseamnă Instagram și TikTok."),
-            ("Gaming", "Creatorii de gaming cresc cu noi prin clipurile de pe Instagram și TikTok, țintite pe țările în care se joacă publicul lor."),
+            ("Gaming", "Creatorii de gaming cresc cu noi prin clipurile de pe Instagram și TikTok. Spune-ne țara în care se joacă publicul tău și încercăm mai întâi acolo."),
         ],
         "body": [
             ("h2", "De ce caută creatorii o agenție de influenceri"),
             ("p", "Cei mai mulți creatori caută „agentie de influenceri” pentru că creșterea s-a oprit, brandurile nu răspund sau cifrele nu reflectă munca. O agenție de influenceri pentru creatori mici ar trebui să rezolve onest prima problemă: mai mulți oameni reali care văd ce faci."),
             ("h2", "Cu o creștere reală, ești gata pentru branduri"),
-            ("p", "Brandurile îți verifică publicul înainte să plătească. Boții apar în orice instrument de audit, iar penalizarea ascunsă a algoritmului pe care o aduc se vede în acoperire. Urmăritorii reali îți dau ambele: cifre care rezistă și conținut care ajunge în continuare la oameni."),
+            ("p", "Brandurile îți verifică publicul înainte să plătească. Boții apar în orice instrument de audit, iar penalizarea ascunsă a algoritmului pe care o aduc se vede în acoperire. Urmăritorii reali îți dau cifre care rezistă și un public care chiar îți poate vedea, aprecia și comenta conținutul."),
             ("h2", "Agenție de talente, agenție de management sau agenție de creștere?"),
             ("p", "O agenție de talente pentru influenceri sau o agenție de management semnează contracte cu creatori și negociază colaborările cu brandurile. Noi nu negociem colaborări pentru tine. Suntem agenția de social media care crește publicul de care depind acele colaborări și nu îți cerem niciodată parola."),
             ("h2", "În toată lumea, cu sediul în Turcia"),
-            ("p", "Lucrăm în toată lumea, cu o echipă în Europa. Spune-ne unde ar trebui să fie publicul tău, de la București la Dubai, și te creștem acolo."),
+            ("p", "Lucrăm în toată lumea, cu o echipă în Europa. Spune-ne unde ar trebui să fie publicul tău, de la București la Dubai, și încercăm mai întâi acolo."),
             ("callout", "Cea mai bună agenție de influenceri pentru tine este cea care te crește cu oameni reali. Începe pe Instagram sau TikTok."),
         ],
         "faqs": [
@@ -123,7 +123,7 @@ DATA = {
             ("h2", "De ce publicul trebuie să fie real"),
             ("p", "Agențiile și brandurile fac audituri. Urmăritorii boți se văd imediat și închid discuția. Un public mai mic, dar real, bate de fiecare dată unul mai mare și fals."),
             ("h2", "Cum ajungi mai repede gata pentru branduri"),
-            ("p", "Continuă să creezi, postează constant și crește-ți publicul cu oameni reali în piețele în care vrei să lucrezi. La ultima parte te ajutăm noi."),
+            ("p", "Continuă să creezi, postează constant și crește-ți publicul cu oameni reali în piețele în care vrei să lucrezi. La ultima parte te ajutăm noi: spune-ne piața și încercăm mai întâi acolo."),
             ("callout", "Ajungi gata pentru branduri cu urmăritori reali pe Instagram sau TikTok."),
         ],
         "faqs": [
@@ -147,7 +147,7 @@ DATA = {
             ("ul", [
                 "Alege o nișă și rămâi la ea.",
                 "Postează constant.",
-                "Crește cu oameni reali în piețele pe care le vrei.",
+                "Crește cu oameni reali. Spune-ne piața care contează cel mai mult pentru tine și încercăm mai întâi acolo.",
                 "Contactează agențiile când publicul tău este real și în creștere.",
             ]),
         ],

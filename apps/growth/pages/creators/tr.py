@@ -29,7 +29,7 @@ DATA = {
         "lede": "İçeriği siz üretirsiniz, büyümeyi biz getiririz. Sterr, influencer'lar için sosyal medya ajansı olarak kitlenizi Instagram ve TikTok'ta gerçek insanlarla büyütür; böylece markalar sizi doğru sebeplerle fark eder.",
         "platforms": [
             ("Instagram", "Kademeli gelen gerçek takipçiler. Botsuz büyümek isteyen içerik üreticilerinin kullandığı Instagram influencer ajansı."),
-            ("TikTok", "Videolarınız yeni insanlara ulaşmaya devam etsin diye aktif, gerçek büyüme. Yalnızca kullanıcı adınızla çalışan bir TikTok influencer ajansı."),
+            ("TikTok", "Videolarınızı gerçekten izleyebilecek insanlarla aktif, gerçek büyüme. Yalnızca kullanıcı adınızla çalışan bir TikTok influencer ajansı."),
             ("YouTube", "Kanalınıza gerçek aboneler: izleyen, beğenen ve yorum yapan insanlar. YouTube paketlerimiz şimdilik İngilizce sayfada."),
             ("Gaming", "Gaming içerik üreticileri, Instagram ve TikTok klipleriyle bizimle büyür."),
         ],
@@ -37,11 +37,11 @@ DATA = {
             ("h2", "İçerik üreticileri neden influencer ajansı arar?"),
             ("p", "Çoğu içerik üreticisi büyüme durduğu, markalar geri dönmediği ya da rakamlar emeği yansıtmadığı için influencer ajansı arar. Küçük içerik üreticileri için influencer ajansı dediğimiz şey, ilk sorunu dürüstçe çözmeli: ürettiğinizi daha çok gerçek insanın görmesi."),
             ("h2", "Gerçek büyüme sizi markalara hazır yapar"),
-            ("p", "Markalar ödeme yapmadan önce kitlenizi kontrol eder. Botlar her analiz aracında görünür; getirdikleri gizli algoritma cezası da erişiminizde. Gerçek takipçiler ikisini birden verir: sağlam rakamlar ve insanlara ulaşmaya devam eden içerik."),
+            ("p", "Markalar ödeme yapmadan önce kitlenizi kontrol eder. Botlar her analiz aracında görünür; getirdikleri gizli algoritma cezası da erişiminizde. Gerçek takipçiler ikisini birden verir: sağlam rakamlar ve içeriğinizi gerçekten izleyebilecek bir kitle."),
             ("h2", "Yetenek ajansı mı, menajerlik ajansı mı, büyütme ajansı mı?"),
             ("p", "Bir influencer yetenek ajansı ya da influencer menajerlik ajansı içerik üreticileriyle anlaşır ve marka iş birliklerinin pazarlığını yapar. Biz sizin adınıza anlaşma pazarlığı yapmayız. Biz, o anlaşmaların dayandığı kitleyi büyüten influencer sosyal medya ajansıyız ve şifrenizi asla istemeyiz."),
             ("h2", "Küçük bir influencer olarak ajansa ihtiyacım var mı?"),
-            ("p", "Menajerlik ajansına genellikle hayır. Kitleniz küçükken pazarlığı yapılacak az anlaşma vardır, sizinle şimdi anlaşan bir ajans kendi bulacağınız anlaşmalardan pay alabilir. Küçük bir içerik üreticisinin önce insana ihtiyacı vardır: işini gören daha çok insana."),
+            ("p", "Menajerlik ajansına genellikle hayır. Kitleniz küçükken pazarlığı yapılacak az anlaşma vardır, sizinle şimdi anlaşan bir ajans kendi bulacağınız anlaşmalardan pay alabilir. Küçük bir içerik üreticisinin önce insana ihtiyacı vardır: ürettiğini gören daha çok insana."),
             ("ul", [
                 "Bir niş seçin ve onunla tanınacak kadar uzun süre orada kalın.",
                 "Her hafta paylaşın, kötü geçen haftalarda da.",
@@ -55,7 +55,7 @@ DATA = {
         "faqs": [
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
             ("Küçük içerik üreticileriyle çalışıyor musunuz?", "Evet. Tam da küçük içerik üreticileri için varız: gerçek büyüme en çok yeni başlarken önemlidir."),
-            ("Bana marka anlaşması buluyor musunuz?", "Hayır, menajeriniz olarak çalışmıyoruz. Markaların sizinle çalışmak istemesini sağlayan gerçek kitleyi büyütüyoruz."),
+            ("Bana marka anlaşması buluyor musunuz?", "Hayır, menajeriniz olarak çalışmıyoruz. Biz gerçek insanlardan oluşan bir kitle büyütüyoruz; markaların aradığı da budur."),
             ("Sözleşme imzalamam gerekiyor mu?", "Hayır. Ajans paketi aylıktır ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
             ("Şifremi istiyor musunuz?", "Asla. Sadece kullanıcı adınızı."),
             ("1.000 takipçi bir ajans için çok mu az?", "Menajerlik ajansı için genellikle evet. Büyüme için ise başlamanın tam zamanı."),
@@ -107,7 +107,7 @@ DATA = {
                 "Ne zaman ödeme alacağınıza dair net bir tarih olmaması.",
             ]),
             ("h2", "Ödenmeyen ücretler"),
-            ("p", "Bir influencer ajansından ödenmeyen ücretlerinin peşine düşen içerik üreticileri sık duyulan bir hikâye. Ödemelerin size nasıl ve ne zaman ulaşacağını sorun, yazılı alın ve ajansın zaten çalıştığı içerik üreticileriyle konuşun."),
+            ("p", "Ücretini influencer ajansından alamayan içerik üreticilerinin hikâyesi sık duyulur. Ödemelerin size nasıl ve ne zaman ulaşacağını sorun, yazılı alın ve ajansın zaten çalıştığı içerik üreticileriyle konuşun."),
             ("h2", "Büyümedeki uyarı işaretleri"),
             ("ul", [
                 "Şifrenizi istemek.",
@@ -151,7 +151,7 @@ DATA = {
                 "Bir gecede binlerce takipçi vaadi. Botlar gönderilerinizin daha az kişiye ulaşmasına yol açar.",
             ]),
             ("h2", "Ödenmeyen ücretler"),
-            ("p", "Bir influencer ajansından ödenmeyen ücretlerinin peşine düşen içerik üreticileri sık duyulan bir hikâye. İmzalamadan önce ödemenin size nasıl ve ne zaman ulaşacağını sorun, yazılı alın ve ajansın zaten çalıştığı içerik üreticileriyle konuşun. Para gecikmişse borcun yazılı dökümünü isteyin ve her mesajı saklayın. Yine ödenmezse ülkenizde hukuki destek alın."),
+            ("p", "Ücretini influencer ajansından alamayan içerik üreticilerinin hikâyesi sık duyulur. İmzalamadan önce ödemenin size nasıl ve ne zaman ulaşacağını sorun, yazılı alın ve ajansın zaten çalıştığı içerik üreticileriyle konuşun. Para gecikmişse borcun yazılı dökümünü isteyin ve her mesajı saklayın. Yine ödenmezse ülkenizde hukuki destek alın."),
             ("h2", "Markalara hazır hale daha hızlı gelmek"),
             ("p", "Üretmeye devam edin, düzenli paylaşın ve kitlenizi gerçek insanlarla büyütün. Bu son kısımda biz yardımcı oluyoruz: en çok istediğiniz ülkeyi söyleyin, önce orayı deneriz."),
             ("callout", "Instagram ya da TikTok'ta gerçek takipçilerle markalara hazır olun."),
@@ -174,7 +174,7 @@ DATA = {
             ("h2", "Menajerlik ajansı ne zaman yardımcı olmaz?"),
             ("p", "Kitleniz küçükken pazarlığı yapılacak az anlaşma vardır. Sizinle şimdi anlaşan bir ajans, kendi bulacağınız anlaşmalardan pay alabilir."),
             ("h2", "Bir ajans ne zaman yardımcı olur?"),
-            ("p", "Tek başınıza yapamayacağınız bir şey verdiğinde. Küçük bir içerik üreticisi için bu genellikle büyümedir: işinizi gören daha çok gerçek insan."),
+            ("p", "Tek başınıza yapamayacağınız bir şey verdiğinde. Küçük bir içerik üreticisi için bu genellikle büyümedir: ürettiğinizi gören daha çok gerçek insan."),
             ("h2", "İlk olarak ne yapmalı?"),
             ("ul", [
                 "Bir niş seçin ve ona bağlı kalın.",

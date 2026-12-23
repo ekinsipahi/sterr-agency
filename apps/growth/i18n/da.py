@@ -87,14 +87,14 @@ UI = {
     "canceled": "Betalingen blev annulleret. Dit abonnement er gemt på din konto, og du kan starte det når som helst.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes og kommentarer følger med. ", "Fra de samme rigtige mennesker."),
-    "engagement_text": "Vi sælger ikke likes, visninger eller kommentarer for sig. Alt, hvad der ikke sker naturligt, bliver straffet af {platform}s algoritme: du mærker det måske ikke, men algoritmen har allerede sat en værdi på din konto, så skab ikke en værdi, der ikke er ægte. I vores pakker kommer likes og kommentarer fra de rigtige mennesker, der følger dig: typisk 2–3 likes pr. ny følger og cirka én kommentar pr. 10. Sådan ser ægte engagement ud.",
+    "engagement_text": "Vi sælger ikke likes, visninger eller kommentarer for sig. Likes uden et menneske bag bliver straffet af {platform}s algoritme: du mærker det måske ikke, men algoritmen har allerede sat en værdi på din konto, så skab ikke en værdi, der ikke er ægte. I vores pakker beder vi de samme rigtige mennesker, der følger dig, om at like og kommentere det nyeste, du har postet: typisk 2–3 likes pr. ny følger og cirka én kommentar pr. 10. Hver enkelt bestemmer selv.",
     "instant_title": ("Øjeblikkeligt betyder ikke kvalitet. ", "Det betyder bots."),
     "instant_text": "Intet rigtigt menneske følger en konto sekunder efter en betaling. Når følgere dukker op med det samme, er det bots. Vores vækst er fordelt over hele måneden, fordi hver følger er et rigtigt menneske, der har set din profil og valgt at følge dig.",
     "bots_title": ("Den skjulte straf ", "for falske følgere."),
     "bots_text": "Bots ser ikke, liker ikke og køber ikke. Hver eneste af dem trækker andelen af dit publikum, der engagerer sig, ned, og {platform} læser det som indhold, ingen vil have. Du får ingen besked: dine opslag når bare færre mennesker, stille og roligt. Botkonti bliver desuden slettet i bølger, så tallet falder, men skaden på din kontos status bliver hængende. Rigtige mennesker er de eneste følgere, der aldrig koster dig det.",
     # Success page
     "success_title": "Betalingen er modtaget. Din vækst er i gang.",
-    "success_text": "Din pakke {package} til @{handle} er aktiv. Rigtige mennesker begynder at opdage din profil nu, og du kan se dine nye følgere og profilbesøg på din konto. En kvittering er på vej til din indbakke.",
+    "success_text": "Din pakke {package} til @{handle} er aktiv. Fra nu af viser vi din profil for rigtige mennesker, og du kan se dine nye følgere og profilbesøg på din konto. En kvittering er på vej til din indbakke.",
     "pending_title": "Tak, vi har modtaget din forespørgsel.",
     "pending_text": "Din forespørgsel på pakken {package} til @{handle} er modtaget. Vi skriver til dig, så du kan komme i gang. Du kan følge den på din konto.",
     "to_account": "Gå til min konto",

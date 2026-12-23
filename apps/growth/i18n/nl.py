@@ -92,14 +92,14 @@ UI = {
     "canceled": "De betaling is geannuleerd. Uw abonnement staat opgeslagen in uw account; u kunt het op elk moment starten.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes en reacties horen erbij. ", "Van dezelfde echte mensen."),
-    "engagement_text": "We verkopen geen losse likes, views of reacties. Alles wat niet natuurlijk gebeurt, wordt door het algoritme van {platform} bestraft: u merkt het misschien niet, maar het algoritme heeft al een waarde aan uw account gegeven, dus creëer geen waarde die niet echt is. In onze pakketten komen likes en reacties van de echte mensen die u volgen: meestal 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Zo ziet echte betrokkenheid eruit.",
+    "engagement_text": "We verkopen geen losse likes, views of reacties. Likes waar geen mens achter zit, worden door het algoritme van {platform} bestraft: u merkt het misschien niet, maar het algoritme heeft al een waarde aan uw account gegeven, dus creëer geen waarde die niet echt is. In onze pakketten vragen we dezelfde echte mensen die u volgen om ook uw nieuwste post of video te liken en een reactie achter te laten: meestal 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Of ze dat doen, beslissen ze zelf.",
     "instant_title": ("Direct betekent geen kwaliteit. ", "Direct betekent bots."),
     "instant_text": "Geen echt mens volgt een account een paar seconden na een betaling. Komen volgers direct binnen, dan zijn het bots. Onze groei is over de maand verspreid, omdat elke volger een echt mens is die uw profiel zag en ervoor koos u te volgen.",
     "bots_title": ("De verborgen straf ", "voor nepvolgers."),
     "bots_text": "Bots kijken niet, liken niet en kopen niet. Elke bot verlaagt het deel van uw publiek dat reageert, en {platform} leest dat als content die niemand wil zien. Dat krijgt u niet te horen: uw posts bereiken gewoon stilletjes minder mensen. Botaccounts worden bovendien in golven verwijderd. Het aantal daalt, maar de schade aan de reputatie van uw account blijft. Alleen echte mensen kosten u dat nooit.",
     # Success page
     "success_title": "Betaling ontvangen. Uw groei is gestart.",
-    "success_text": "Uw {package}-pakket voor @{handle} is actief. Echte mensen beginnen nu uw profiel te ontdekken; uw nieuwe volgers en profielbezoeken ziet u in uw account. Een betaalbewijs is onderweg naar uw inbox.",
+    "success_text": "Uw {package}-pakket voor @{handle} is actief. Vanaf nu laten we uw profiel aan echte mensen zien; uw nieuwe volgers en profielbezoeken ziet u in uw account. Een betaalbewijs is onderweg naar uw inbox.",
     "pending_title": "Bedankt, we hebben uw aanvraag.",
     "pending_text": "Uw aanvraag voor het {package}-pakket voor @{handle} is binnen. We mailen u om van start te gaan. U kunt alles volgen in uw account.",
     "to_account": "Naar mijn account",

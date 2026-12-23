@@ -67,8 +67,8 @@ Büyüme yalnızca **paket** olarak satılır (ajans modeli). Tek başına beğe
 | Paket | Aylık | Takipçi / ay (tipik) | Beğeni / ay | Yorum / ay | Ek |
 |---|---|---|---|---|---|
 | Starter Creator | $79.99 | 1.000–4.000 | 2.000–12.000 | 100–400 | |
-| Rising Influencer (en popüler) | $149.99 | 2.000–8.000 | 4.000–24.000 | 200–800 | Hangi gönderilerin öne çıkacağını müşteri seçer |
-| Pro Influencer | $279.99 | 4.000–16.000 | 8.000–48.000 | 400–1.600 | Gönderi seçimi + öncelikli yerleşim + doğrudan WhatsApp |
+| Rising Influencer (önerilen) | $149.99 | 2.000–8.000 | 4.000–24.000 | 200–800 | Daha güçlü tanıtım |
+| Pro Influencer | $279.99 | 4.000–16.000 | 8.000–48.000 | 400–1.600 | Öncelikli yerleşim + doğrudan WhatsApp |
 
 Rakamlar sözü verilen sayılar değil, tipik aralıklardır. Oranlar: yeni takipçi başına 2–3 beğeni, her 10 takipçide yaklaşık 1 yorum. Başlangıç paketi 1.000–4.000 takipçi/ay alındı; diğer paketler bunun 2 ve 4 katı.
 
@@ -91,6 +91,7 @@ Bir sayfa bir dilde henüz yoksa o dil için yayına çıkmaz: route, hreflang, 
 - `apps/growth/i18n/<dil>.py`: arayüz metinleri (paket kartları, form, hesap, ortak bloklar; `{platform}` yer tutucusu; `YOUTUBE = {...}` o platformda değişen metinler)
 - `apps/growth/pages/instagram|tiktok|youtube|creators/<dil>.py`: slug'lar (`/` ile başlayan değer üst seviye adres demek), sayfa metinleri ve her sayfanın `keywords` listesi
 - Bir dili kontrol etmek için `python manage.py check_growth_copy de` kullanılır. Kontrol edilenler: yapı, meta uzunlukları, yasak kelimeler, eski tek seferlik fiyatların kalmaması ve keyword'lerin sayfada geçmesi. Gövde bölümleri, SSS sayısı ve keyword listesi dile özeldir (İngilizce sayfalarda yalnız İngilizce aramalar için ek bölümler var). Testler 16 dilin hepsini bu kontrolden geçirir.
+- **Teslimatı anlatan tek mesaj (owner onayı, 23 Aralık 2026):** profili kendi ağımızdaki gerçek ziyaretçilere gösterir, takip etmelerini, en yeni gönderiyi beğenmelerini ve yorum yapmalarını rica ederiz; kararı kendileri verir. "Kendi istekleriyle", "profilinizi keşfeder" gibi cümleler 16 dilde kontrolden geçmez (`validate.UNPROMPTED`). Paylaşım, kaydetme, hikaye izleme ve yorum beğenisi rica edilmez, bunlar için rakam yazılmaz. TikTok ve YouTube'da videoyu izlemeleri de rica edilir, Instagram'da edilmez. Başlangıç maili ve dispute kanıtı bunu `constants.ASKED`'dan okur; Koşullar 2a aynı şeyi söyler, 2a değişirse `constants.TERMS_VERSION` da değişir. "15.000+ ziyaretçi" ağın büyüklüğüdür, tek bir profili görenlerin sayısı diye yazılmaz.
 - Keyword planı: [`keywords/FOLLOWERS_KEYWORDS.md`](keywords/FOLLOWERS_KEYWORDS.md). Growsterr'dan taşınan keyword'ler: [`keywords/GROWSTERR_HARVEST.md`](keywords/GROWSTERR_HARVEST.md) (243'ü sayfalara yazıldı; kayıt `keywords/growsterr_added.csv`)
 
 **Hesaplar ve abonelikler:**
