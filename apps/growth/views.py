@@ -17,8 +17,8 @@ from django.views.decorators.http import require_POST
 
 from apps.core.google import answered_by, closed
 from apps.core.languages import DEFAULT, LANG_BY_CODE, is_public
+from apps.core.visitor import client_ip, limit_key
 from apps.leads.ga4 import hashed_user_data
-from apps.leads.views import _client_ip
 
 from . import billing, evidence, linksterr, promo
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
@@ -262,8 +262,7 @@ def order(request):
     form = OrderForm(request.POST, ui=gu, user=request.user, account_fields=not via_google, platform=platform)
     if form.is_spam():
         return redirect(f"{reverse('growth:success')}?lang={code}&platform={platform}")
-    ip = _client_ip(request)
-    rate_key = f"growth-rate:{ip}"
+    rate_key = f"growth-rate:{limit_key(request)}"
     if cache.get(rate_key, 0) >= RATE_LIMIT:
         form.add_error(None, gu["err_rate"])
 
@@ -283,7 +282,7 @@ def order(request):
         return _order_page(request, code, page_key, platform, form, 400)
     cache.set(rate_key, cache.get(rate_key, 0) + 1, RATE_WINDOW)
 
-    pending = {"platform": platform, "lang": code, "page": page_key, "ip": ip,
+    pending = {"platform": platform, "lang": code, "page": page_key, "ip": client_ip(request),
                "terms_at": timezone.now().isoformat(), "terms_version": TERMS_VERSION, "user_agent": request.META.get("HTTP_USER_AGENT", "")[:300],
                **{f: form.cleaned_data[f] for f in ORDER_FIELDS}, "video_url": form.cleaned_data.get("video_url", ""),
                **{f: request.POST.get(f, "")[:300 if f == "source_page" else 150] for f in SOURCE_FIELDS}}

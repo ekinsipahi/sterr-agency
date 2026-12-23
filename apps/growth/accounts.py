@@ -22,7 +22,7 @@ from django.utils.http import url_has_allowed_host_and_scheme, urlsafe_base64_de
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_POST
 
-from apps.leads.views import _client_ip
+from apps.core.visitor import limit_key
 
 from . import activity, billing, linksterr
 from .content import CONTENT, PLATFORM_NAMES, PLATFORMS, UI, page_path, platform_home, ui_for
@@ -50,7 +50,7 @@ def _lang(request):
 
 
 def _limited(request, what):
-    key = f"growth-{what}:{_client_ip(request)}"
+    key = f"growth-{what}:{limit_key(request)}"
     if cache.get(key, 0) >= TRIES:
         return True
     cache.set(key, cache.get(key, 0) + 1, TRIES_WINDOW)

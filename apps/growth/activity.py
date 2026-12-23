@@ -4,7 +4,7 @@ from django.contrib.auth.signals import user_logged_in
 from django.core.cache import cache
 from django.dispatch import receiver
 
-from apps.leads.views import _client_ip
+from apps.core.visitor import client_ip
 
 from .models import AccountActivity
 
@@ -17,7 +17,7 @@ def record(request, user, kind):
         if cache.get(key):
             return
         cache.set(key, 1, 60 * 60)
-    AccountActivity.objects.create(user=user, kind=kind, ip=_client_ip(request) or None,
+    AccountActivity.objects.create(user=user, kind=kind, ip=client_ip(request),
                                    user_agent=request.META.get("HTTP_USER_AGENT", "")[:300])
 
 

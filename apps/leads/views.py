@@ -4,6 +4,7 @@ from django.urls import reverse
 from django.views.decorators.http import require_POST
 
 from apps.core.models import Package
+from apps.core.visitor import client_ip, limit_key
 from apps.seo.cities import CITY_BY_SLUG
 
 from .forms import LeadForm
@@ -12,11 +13,6 @@ from .notifications import notify_new_lead
 
 RATE_LIMIT = 5          # submissions
 RATE_WINDOW = 60 * 60   # per hour per IP
-
-
-def _client_ip(request):
-    fwd = request.META.get("HTTP_X_FORWARDED_FOR")
-    return fwd.split(",")[0].strip() if fwd else request.META.get("REMOTE_ADDR")
 
 
 def apply(request):
@@ -36,18 +32,17 @@ def apply(request):
 @require_POST
 def submit(request):
     form = LeadForm(request.POST)
-    ip = _client_ip(request)
 
     if form.is_spam():
         return redirect("leads:thanks")
 
-    key = f"lead-rate:{ip}"
+    key = f"lead-rate:{limit_key(request)}"
     if cache.get(key, 0) >= RATE_LIMIT:
         form.add_error(None, "Çok fazla deneme yapıldı. Lütfen WhatsApp üzerinden bize ulaşın.")
 
     if not form.errors and form.is_valid():
         lead = form.save(commit=False)
-        lead.ip = ip
+        lead.ip = client_ip(request)
         lead.user_agent = request.META.get("HTTP_USER_AGENT", "")[:300]
         lead.source_page = request.POST.get("source_page", "")[:300]
         for field in ("utm_source", "utm_medium", "utm_campaign", "utm_term", "gclid"):

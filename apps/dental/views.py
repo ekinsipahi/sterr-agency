@@ -9,11 +9,11 @@ from django.utils import translation
 from django.views.decorators.http import require_POST
 
 from apps.core.models import Testimonial
+from apps.core.visitor import client_ip, limit_key
 from apps.intl.content import company_page
 from apps.intl.content import is_active as agency_active
 from apps.intl.content import page_path as agency_path
 from apps.leads.ga4 import hashed_user_data
-from apps.leads.views import _client_ip
 
 from .forms import InquiryForm
 from .languages import CONTENT, DEFAULT, LANG_BY_CODE, PAGES, alternates, is_public, page_path, public_langs, resolve
@@ -94,14 +94,13 @@ def send(request):
         form = InquiryForm(request.POST).localize(ui)
         if form.is_spam():
             return redirect(thanks)
-        ip = _client_ip(request)
-        key = f"dental-rate:{ip}"
+        key = f"dental-rate:{limit_key(request)}"
         if cache.get(key, 0) >= RATE_LIMIT:
             form.add_error(None, ui["err_rate"])
         if not form.errors and form.is_valid():
             inquiry = form.save(commit=False)
             inquiry.lang = code
-            inquiry.ip = ip
+            inquiry.ip = client_ip(request)
             inquiry.source_page = request.POST.get("source_page", "")[:300]
             for field in ("utm_source", "utm_medium", "utm_campaign", "gclid"):
                 setattr(inquiry, field, request.POST.get(field, "")[:150])

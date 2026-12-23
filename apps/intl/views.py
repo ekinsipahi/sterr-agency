@@ -12,12 +12,12 @@ from django.views.decorators.http import require_POST
 from apps.core.google import closed
 from apps.core.languages import DEFAULT, LANG_BY_CODE
 from apps.core.models import Testimonial
+from apps.core.visitor import client_ip, limit_key
 from apps.dental.languages import page_path as dental_path
 from apps.growth.content import CONTENT as GROWTH_CONTENT
 from apps.growth.content import FOLLOWERS_NAV, followers_menu
 from apps.growth.content import page_path as growth_path
 from apps.leads.ga4 import hashed_user_data
-from apps.leads.views import _client_ip
 
 from .about import FOUNDER_INSTAGRAM
 from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, company_page, fill, is_active,
@@ -227,15 +227,14 @@ def send(request):
         form = IntlLeadForm(request.POST).localize(ui)
         if form.is_spam():
             return redirect(thanks)
-        ip = _client_ip(request)
-        rate_key = f"intl-rate:{ip}"
+        rate_key = f"intl-rate:{limit_key(request)}"
         if cache.get(rate_key, 0) >= RATE_LIMIT:
             form.add_error(None, ui["err_rate"])
         if not form.errors and form.is_valid():
             price = price_for(code)
             lead = form.save(commit=False)
             lead.lang = code
-            lead.ip = ip
+            lead.ip = client_ip(request)
             lead.quoted_price = price["display"]
             lead.usd_price = price["usd"]
             lead.source_page = request.POST.get("source_page", "")[:300]
