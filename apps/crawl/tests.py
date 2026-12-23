@@ -92,8 +92,9 @@ class OwnSiteTests(Base):
         self.assertEqual(CrawlHit.objects.get().verified, "n")
 
     def test_test_agent_is_answered_and_not_stored(self):
-        answer = self.visit("/", ua="crawl-log-test")
-        self.assertEqual(answer["X-Crawl-Log"], "on; ip from x-forwarded-for")
+        with self.settings(RELEASE="a1b2c3d"):
+            answer = self.visit("/", ua="crawl-log-test")
+        self.assertEqual(answer["X-Crawl-Log"], "on; ip from x-forwarded-for; release a1b2c3d")
         self.assertEqual(recorder.flush(), 0)
         self.assertNotIn("X-Crawl-Log", self.visit("/", ua=PERSON))
 

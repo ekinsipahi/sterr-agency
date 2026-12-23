@@ -226,6 +226,7 @@ CRAWL_LOG = "manual" if "test" in sys.argv[1:2] else "off" if DEBUG else "on"
 # Optional shared key: set the same CRAWL_KEY here and on the Netlify sites of the proxy storefronts, and only
 # they can report visits.
 CRAWL_KEY = "" if "test" in sys.argv[1:2] else env("CRAWL_KEY", default="")
+RELEASE = env("RENDER_GIT_COMMIT", default="")[:7]   # set by Render; the crawl log test answers with it, so we can see which version is live
 
 # Serve uploaded media through Django in production (fine for a small site;
 # put media behind nginx/S3 when traffic grows).

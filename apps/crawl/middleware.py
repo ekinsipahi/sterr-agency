@@ -1,6 +1,8 @@
 import logging
 import time
 
+from django.conf import settings
+
 from . import bots, recorder
 
 logger = logging.getLogger(__name__)
@@ -35,7 +37,7 @@ class CrawlLogMiddleware:
         agent = request.META.get("HTTP_USER_AGENT", "")
         if TEST_AGENT in agent:
             response = self.get_response(request)
-            response["X-Crawl-Log"] = f"on; ip from {client_ip(request.META)[1]}"
+            response["X-Crawl-Log"] = f"on; ip from {client_ip(request.META)[1]}; release {settings.RELEASE or 'local'}"
             return response
         if bots.classify(agent) is None:
             return self.get_response(request)
