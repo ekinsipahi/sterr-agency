@@ -6,6 +6,7 @@ from django.test import TestCase, override_settings
 from django.utils.html import escape
 
 from apps.core.google import closed
+from apps.core.testing import closing
 from apps.core.languages import INTL_CODES
 from apps.growth.content import page_path as growth_path
 
@@ -105,8 +106,11 @@ class PageTests(TestCase):
                     self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', html)), 0 if closed(url) else 3)
                     self.assertNotIn("{price}", html)
 
-    def test_the_industries_are_one_full_page(self):
-        """Each industry is a section of the industries page, in both languages, and the links lead there."""
+    def test_the_industries_page_is_full_and_each_industry_has_its_page(self):
+        """Each industry is a section of the industries page, in both languages. Its own page is open to Google again
+        (2026-12-24) and the lists link to it; with the closing on they lead to the section."""
+        from django.urls import reverse
+
         from apps.seo.sectors import SECTORS
         html = self.client.get(page_path("en", "sectors")).content.decode()
         for key in SECTOR_KEYS:
@@ -115,12 +119,17 @@ class PageTests(TestCase):
             self.assertIn(escape(s["lede"]), html)
             for question, answer in s["faqs"]:
                 self.assertIn(escape(answer), html)
-        self.assertIn(f'href="{page_path("en", "sectors")}#{CONTENT["en"]["sectors"][SECTOR_KEYS[0]]["slug"]}"', self.client.get("/").content.decode())
+        first = CONTENT["en"]["sectors"][SECTOR_KEYS[0]]["slug"]
+        self.assertIn(f'href="{page_path("en", f"sector:{SECTOR_KEYS[0]}")}"', self.client.get("/").content.decode())
         turkish = self.client.get("/sektorler/").content.decode()
         for s in SECTORS:
             self.assertIn(f'id="{s.slug}"', turkish)
             self.assertIn(escape(s.lede), turkish)
-            self.assertIn(f'href="/sektorler/#{s.slug}"', self.client.get("/hizmetler/").content.decode())
+            self.assertIn(f'href="{reverse("seo:sector", args=[s.slug])}"', self.client.get("/hizmetler/").content.decode())
+        with closing():
+            self.assertIn(f'href="{page_path("en", "sectors")}#{first}"', self.client.get("/").content.decode())
+            for s in SECTORS:
+                self.assertIn(f'href="/sektorler/#{s.slug}"', self.client.get("/hizmetler/").content.decode())
 
     def test_retired_languages_redirect_to_the_english_page(self):
         retired = [code for code in INTL_CODES if code not in active_codes()]
@@ -136,12 +145,18 @@ class PageTests(TestCase):
         self.assertEqual(r["Location"], "/?utm_source=x")
 
     def test_a_language_can_be_brought_back(self):
-        """AGENCY_LANGS opens its pages for people; Google gets them once it is in google.OPEN_LANGS too."""
+        """AGENCY_LANGS opens its pages, for people and for Google. With the closing on (apps/core/google.py), Google
+        gets them only once the language is in google.OPEN_LANGS too."""
         with override_settings(AGENCY_LANGS=["en", "de"]):
             r = self.client.get(page_path("de", "cluster:sosyal-medya-ajansi"))
             self.assertEqual(r.status_code, 200)
-            self.assertEqual(r["X-Robots-Tag"], "googlebot: noindex")
-            self.assertEqual(re.findall(r'<link rel="alternate" hreflang="([^"]+)"', r.content.decode()).count("de"), 0)
+            self.assertNotIn("X-Robots-Tag", r)
+            self.assertEqual(re.findall(r'<link rel="alternate" hreflang="([^"]+)"', r.content.decode()).count("de"), 1)
+            with closing():
+                r = self.client.get(page_path("de", "cluster:sosyal-medya-ajansi"))
+                self.assertEqual(r.status_code, 200)
+                self.assertEqual(r["X-Robots-Tag"], "googlebot: noindex")
+                self.assertEqual(re.findall(r'<link rel="alternate" hreflang="([^"]+)"', r.content.decode()).count("de"), 0)
 
     def test_follower_pages_of_a_retired_language_do_not_link_to_its_agency_pages(self):
         from apps.growth.content import page_path as growth_path
@@ -198,7 +213,9 @@ class PageTests(TestCase):
     def test_sitemap_has_intl_pages(self):
         body = self.client.get("/sitemaps/agency.xml").content.decode()
         self.assertIn(f"{page_path('en', 'guide:sosyal-medya-ajans-sozlesmesi')}</loc>", body)
-        self.assertEqual(body.count("<loc>"), len(PAGE_KEYS) - len(SECTOR_KEYS))   # English only; the industries are one page
+        self.assertEqual(body.count("<loc>"), len(PAGE_KEYS))                      # English only, with each industry's page
+        with closing():     # the rule of 2026-12-22: the industries are one page
+            self.assertEqual(self.client.get("/sitemaps/agency.xml").content.decode().count("<loc>"), len(PAGE_KEYS) - len(SECTOR_KEYS))
         for code in INTL_CODES:
             if code != "en":
                 self.assertNotIn(f"/{code}/", body)                            # no retired language, in loc or hreflang
@@ -257,7 +274,9 @@ class OfferTests(TestCase):
             for key in offers.PAGE_KEYS:
                 self.assertEqual(self.client.get(offers.path(code, key)).status_code, 200)
         sitemap = self.client.get("/sitemaps/website.xml").content.decode()
-        self.assertEqual(sitemap.count("<url>"), 7)      # four English, three Turkish; the lead generation text is on the main page
+        self.assertEqual(sitemap.count("<url>"), 9)      # five English, four Turkish
+        with closing():     # the rule of 2026-12-22: the lead generation text is on the main page
+            self.assertEqual(self.client.get("/sitemaps/website.xml").content.decode().count("<url>"), 7)
         trades = self.client.get(offers.path("en", "trades")).content.decode()
         self.assertIn('<span class="px" data-gbp="£599" data-usd="$749">£599</span>', trades)
         self.assertIn('data-cur="usd"', trades)

@@ -166,9 +166,11 @@ def _url(site, path, prio, alts=None, lastmod=""):
     return f"<url><loc>{site}{path}</loc>{stamp}<priority>{prio}</priority>{links}</url>"
 
 
-# The pages kept out of Google (apps/core/google.py) have a sitemap of their own, with the date they changed.
-# Google recrawls them sooner and sees the noindex; Search Console reports them as "submitted URL marked
-# noindex": expected. Bing and ChatGPT, which keep sending visitors to these pages, find them here: do not remove it.
+# While the closing is on (apps/core/google.py, off since 2026-12-24), the pages kept out of Google have a sitemap of
+# their own, with the date they changed. Google recrawls them sooner and sees the noindex; Search Console reports them
+# as "submitted URL marked noindex": expected. Bing and ChatGPT, which keep sending visitors to these pages, find them
+# there. With the closing off that list is empty and leaves the index; the pages are in the regular sitemaps again,
+# stamped with the day they were reopened.
 REMOVED_SECTION = "removed-from-google"
 REMOVED_ON = "2026-12-23"
 # The day the texts of the open pages last changed (all of them, compared with the live site before the release),
@@ -178,13 +180,20 @@ CHANGED_ON = "2026-12-23"
 
 
 def _sections():
-    """Sitemap sections, one file each, so Search Console reports them separately. The pages kept out of
-    Google are only in REMOVED_SECTION."""
+    """Sitemap sections, one file each, so Search Console reports them separately. While the closing is on, the
+    pages kept out of Google are only in REMOVED_SECTION."""
     sections = _all_sections()
     out = {name: (lambda rows=rows: [row for row in rows() if not google.closed(row[0])]) for name, rows in sections.items()}
-    out[REMOVED_SECTION] = lambda: [(row[0], row[1], None) for rows in sections.values()
-                                    for row in rows() if google.closed(row[0])]
+    if google.CLOSING:
+        out[REMOVED_SECTION] = lambda: [(row[0], row[1], None) for rows in sections.values()
+                                        for row in rows() if google.closed(row[0])]
     return out
+
+
+def _lastmod(name, path):
+    if name == REMOVED_SECTION:
+        return REMOVED_ON
+    return google.REOPENED_ON if not google.CLOSING and google.was_closed(path) else CHANGED_ON
 
 
 def open_paths():
@@ -224,7 +233,7 @@ def sitemap_section(request, name):
     if rows is None:
         raise Http404
     site = settings.SITE_URL
-    body = "".join(_url(site, row[0], row[1], row[2], REMOVED_ON if name == REMOVED_SECTION else CHANGED_ON) for row in rows())
+    body = "".join(_url(site, row[0], row[1], row[2], _lastmod(name, row[0])) for row in rows())
     xml = ('<?xml version="1.0" encoding="UTF-8"?>'
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">'
            f"{body}</urlset>")

@@ -17,6 +17,7 @@ from django.utils import formats, timezone, translation
 
 from apps.core import google
 from apps.core.languages import LANGS
+from apps.core.testing import closing
 from apps.intl.content import company_page
 
 from . import billing, linksterr
@@ -149,22 +150,38 @@ class PageTests(TestCase):
                 if page != "main":
                     self.assertIn(f'href="{page_path(code, "main", platform)}"', html)
 
-    def test_main_page_links_to_every_page_but_the_merged_ones(self):
-        """A page whose subject moved into a fuller one gets no link from a page Google gets (apps/core/google.py);
-        the packs keep theirs for visitors from Bing and ChatGPT. A language out of Google lists all its pages."""
+    def test_main_page_links_to_every_page(self):
+        """Every page is open to Google again (2026-12-24), so the main page lists them all, in every language."""
         for platform in PLATFORMS:
             html = self.client.get(page_path("en", "main", platform)).content.decode()
             for page in pages_for(platform)[1:]:
-                self.assertEqual(f'href="{page_path("en", page, platform)}"' in html, page not in google.MERGED["en", platform], (platform, page))
+                self.assertIn(f'href="{page_path("en", page, platform)}"', html, (platform, page))
         german = self.client.get(page_path("de", "main", "tiktok")).content.decode()
         for page in pages_for("tiktok")[1:]:
             self.assertIn(f'href="{page_path("de", page, "tiktok")}"', german)
 
-    def test_language_menu_leads_to_the_page_that_answers_now(self):
+    def test_with_the_closing_on_the_main_page_skips_the_merged_pages(self):
+        """The rule of 2026-12-22: a page whose subject moved into a fuller one gets no link from a page Google gets
+        (apps/core/google.py); the packs keep theirs for visitors from Bing and ChatGPT. A language out of Google
+        lists all its pages."""
+        with closing():
+            for platform in PLATFORMS:
+                html = self.client.get(page_path("en", "main", platform)).content.decode()
+                for page in pages_for(platform)[1:]:
+                    self.assertEqual(f'href="{page_path("en", page, platform)}"' in html, page not in google.MERGED["en", platform], (platform, page))
+            german = self.client.get(page_path("de", "main", "tiktok")).content.decode()
+            for page in pages_for("tiktok")[1:]:
+                self.assertIn(f'href="{page_path("de", page, "tiktok")}"', german)
+
+    def test_language_menu_leads_to_the_same_page_in_the_other_language(self):
         html = self.client.get(page_path("en", "pricing", "instagram")).content.decode()
-        self.assertIn(f'href="{page_path("tr", "packages", "instagram")}"', html)      # Turkish prices are on the packages page
-        self.assertNotIn(f'href="{page_path("tr", "pricing", "instagram")}"', html)
+        self.assertIn(f'href="{page_path("tr", "pricing", "instagram")}"', html)
         self.assertIn(f'href="{page_path("de", "pricing", "instagram")}"', html)
+        with closing():     # the rule of 2026-12-22: Turkish prices are on the packages page
+            html = self.client.get(page_path("en", "pricing", "instagram")).content.decode()
+            self.assertIn(f'href="{page_path("tr", "packages", "instagram")}"', html)
+            self.assertNotIn(f'href="{page_path("tr", "pricing", "instagram")}"', html)
+            self.assertIn(f'href="{page_path("de", "pricing", "instagram")}"', html)
 
     def test_creators_hub_renders_and_links_both_platforms(self):
         from .content import CREATOR_PAGES, creator_path, creator_routes
@@ -189,7 +206,10 @@ class PageTests(TestCase):
             self.assertEqual(len(re.findall(r'<link rel="alternate" hreflang=', html)), 3)   # tr, en, x-default
             self.assertNotIn('hreflang="de"', html)
         body = self.client.get("/sitemaps/creators.xml").content.decode()
-        self.assertEqual(body.count("<loc>"), 2 * (len(CREATOR_PAGES) - len(google.CREATORS_MERGED)))
+        self.assertEqual(body.count("<loc>"), 2 * len(CREATOR_PAGES))                # every page, in English and Turkish
+        with closing():
+            body = self.client.get("/sitemaps/creators.xml").content.decode()
+            self.assertEqual(body.count("<loc>"), 2 * (len(CREATOR_PAGES) - len(google.CREATORS_MERGED)))
         self.assertNotIn(creator_path("de", "main"), body)
         german = self.client.get(page_path("de", "main")).content.decode()
         self.assertNotIn(f'href="{creator_path("de", "main")}"', german)
@@ -203,22 +223,33 @@ class PageTests(TestCase):
         for section in ("instagram-followers", "tiktok-followers", "youtube-subscribers", "creators"):
             self.assertIn(f"/sitemaps/{section}.xml</loc>", index)
         youtube = self.client.get("/sitemaps/youtube-subscribers.xml").content.decode()
-        gone = len(google.MERGED["en", "youtube"]) + 2                               # merged pages and the two pack pages
-        self.assertEqual(youtube.count("<url>"), 15 - gone)
-        self.assertEqual(len(re.findall(r"<loc>https?://[^/]+/en/", youtube)), 15 - gone)   # English only
+        self.assertEqual(youtube.count("<url>"), 15)
+        self.assertEqual(len(re.findall(r"<loc>https?://[^/]+/en/", youtube)), 15)   # English only
         self.assertIn("/en/youtube-subscribers/</loc>", youtube)
         body = self.client.get("/sitemaps/tiktok-followers.xml").content.decode()
-        # English and Turkish, without the pack pages and the pages that moved into a fuller one: the rest is kept
-        # out of Google (apps/core/google.py)
-        merged = sum(len(google.MERGED[code, "tiktok"]) for code in google.OPEN_LANGS)
-        self.assertEqual(body.count("<url>"), 2 * (len(PAGES) - 5) - merged)    # five pack pages
-        self.assertNotIn(page_path("tr", "pack_3k", "tiktok"), body)
-        self.assertNotIn(page_path("de", "views_reels", "tiktok"), body)
-        self.assertNotIn(page_path("tr", "views_reels", "tiktok"), body)       # answered on the views page
-        self.assertIn(page_path("en", "views_reels", "tiktok"), body)
+        # every page of every language again (2026-12-24), with the packs and the countries
+        self.assertEqual(body.count("<url>"), sum(platform == "tiktok" for route, code, page, platform in routes()))
+        for path in (page_path("tr", "pack_3k", "tiktok"), page_path("de", "views_reels", "tiktok"),
+                     page_path("tr", "views_reels", "tiktok"), page_path("en", "views_reels", "tiktok")):
+            self.assertIn(f"{path}</loc>", body)
         self.assertIn('hreflang="x-default"', body)
+        self.assertIn('hreflang="de"', body)
         self.assertFalse(any("instagram" in loc for loc in re.findall(r"<loc>([^<]+)</loc>", body)))
         self.assertIn("Disallow: /account/", self.client.get("/robots.txt").content.decode())
+
+    def test_with_the_closing_on_the_follower_sections_shrink(self):
+        with closing():
+            youtube = self.client.get("/sitemaps/youtube-subscribers.xml").content.decode()
+            gone = len(google.MERGED["en", "youtube"]) + 2                               # merged pages and the two pack pages
+            self.assertEqual(youtube.count("<url>"), 15 - gone)
+            body = self.client.get("/sitemaps/tiktok-followers.xml").content.decode()
+            # English and Turkish, without the pack pages and the pages that moved into a fuller one
+            merged = sum(len(google.MERGED[code, "tiktok"]) for code in google.OPEN_LANGS)
+            self.assertEqual(body.count("<url>"), 2 * (len(PAGES) - 5) - merged)    # five pack pages
+            self.assertNotIn(page_path("tr", "pack_3k", "tiktok"), body)
+            self.assertNotIn(page_path("de", "views_reels", "tiktok"), body)
+            self.assertNotIn(page_path("tr", "views_reels", "tiktok"), body)       # answered on the views page
+            self.assertIn(page_path("en", "views_reels", "tiktok"), body)
 
     def test_hero_shows_every_package_price(self):
         for page in ("guide_buy", "likes", "comments_custom"):

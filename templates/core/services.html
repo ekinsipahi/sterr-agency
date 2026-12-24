@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load google %}
 {% block ga_page %}{"content_group": "kurumsal", "page_type": "services"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title="Hizmetler | Reklam, Sosyal Medya ve Marka — Sterr Agency" description="Google & Meta reklam, sosyal medya yönetimi, içerik prodüksiyonu ve AI destekli yayılım. Hepsi tek hedef için: müşteri." %}{% endblock %}
 {% block content %}
@@ -46,7 +47,7 @@
 <section class="section section--line">
   <div class="container">
     <div class="section-head reveal"><p class="eyebrow">Sektörler</p><h2 class="h2">Uzmanlaştığımız <span class="serif">sektörler</span></h2></div>
-    <div class="chips reveal">{% for s in sectors %}<a class="chip" href="{% url 'seo:sectors' %}#{{ s.slug }}">{{ s.name }}</a>{% endfor %}</div>
+    <div class="chips reveal">{% for s in sectors %}{% url 'seo:sector' s.slug as sector_page %}<a class="chip" href="{% if sector_page|kept_out_of_google %}{% url 'seo:sectors' %}#{{ s.slug }}{% else %}{{ sector_page }}{% endif %}">{{ s.name }}</a>{% endfor %}</div>
   </div>
 </section>
 {% include "partials/cta.html" %}

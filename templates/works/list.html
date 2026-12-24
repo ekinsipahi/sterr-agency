@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% load google %}
 {% block ga_page %}{"content_group": "calismalar", "page_type": "case_list"}{% endblock %}
 {% block meta %}{% include "partials/meta.html" with title="Çalışmalarımız | Kurduğumuz ve Yönettiğimiz Siteler · Sterr" description="Kurduğumuz ve yönettiğimiz siteler: 16 dilde bir diş turizmi platformu ve klinik siteleri. Hepsi yayında; açıp inceleyin, referanslarımıza sorun." %}{% endblock %}
 {% block content %}
@@ -23,7 +24,7 @@
       <p class="lede mt-s">{{ case.summary }}</p>
       {% if case.metrics.all %}<div class="case__metrics">{% for m in case.metrics.all|slice:":3" %}<div><b>{{ m.value }}</b><small>{{ m.label }}</small></div>{% endfor %}</div>{% endif %}
       <div class="btn-row mt-m">
-        {% if case.has_story %}<a class="btn btn--signal" href="{{ case.get_absolute_url }}">Sorun, çözüm, sonuç {% include "partials/icons/arrow.svg" %}</a>{% endif %}
+        {% if case.has_story %}<a class="btn btn--signal" href="{{ case.get_absolute_url }}">Sorun, çözüm, sonuç {% include "partials/icons/arrow.svg" %}</a>{% elif not case.get_absolute_url|kept_out_of_google %}<a class="btn btn--ghost" href="{{ case.get_absolute_url }}">Çalışmanın sayfası {% include "partials/icons/arrow.svg" %}</a>{% endif %}
         {% if case.website_url %}<a class="btn btn--ghost" href="{{ case.website_url }}" target="_blank" rel="noopener">Canlı siteyi gör {% include "partials/icons/arrow.svg" %}</a>{% endif %}
       </div>
     </div>

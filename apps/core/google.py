@@ -1,7 +1,12 @@
-"""Which pages Google gets (the owner, 2026-12-22): English and Turkish only, and one full page per question
-instead of several that say nearly the same.
+"""Which pages Google gets.
 
-Out of Google:
+Since 2026-12-24 (the owner: "hepsini geri al"): every page, in every language. Search Console showed that Google
+kept showing many of the pages closed two days earlier and that they had brought most of the clicks (the week
+before the first drop, 106 of 133). CLOSING below is therefore off: no page sends a googlebot noindex, the regular
+sitemaps and the hreflang sets are complete again, and links go to the pages themselves.
+
+The rule of 2026-12-22 is kept underneath and comes back with CLOSING = True (one full page per question, English
+and Turkish only). What it kept out of Google:
 - every page of the 14 other languages (/<code>/...): the follower, promotion and creators pages;
 - the Turkish city pages (4 services x 81 provinces) and the list of provinces; the four service pages stay
   and now carry what the city pages said (apps/seo/hubs.py);
@@ -23,6 +28,11 @@ import re
 from functools import lru_cache
 
 from .languages import INTL_CODES
+
+# False: Google gets every page (owner, 2026-12-24). True: the rule of 2026-12-22 described above applies again.
+CLOSING = False
+# The day the pages were reopened: their <lastmod> in the sitemaps, so that Google comes back and sees the noindex gone.
+REOPENED_ON = "2026-12-24"
 
 OPEN_LANGS = ("en", "tr")
 _CLOSED_LANG = re.compile(r"^/(?:%s)/" % "|".join(code for code in INTL_CODES if code not in OPEN_LANGS))
@@ -66,13 +76,19 @@ WEBSITE_MERGED = {"leads": "main"}                                              
 _CASE = re.compile(r"^/calismalarimiz/([-\w]+)/$")
 
 
-def answered_by(code, page, platform):
-    """The follower page Google gets for this page's searches: the page itself unless it was merged."""
+def merged_into(code, page, platform):
+    """Rule of 2026-12-22: the follower page that answers this page's searches while the page is kept out of Google."""
     from apps.growth.constants import PACKAGE_PAGES
 
     if page in PACKAGE_PAGES or page.startswith("geo:"):
         return "main"
     return MERGED.get((code, platform), {}).get(page, page)
+
+
+def answered_by(code, page, platform):
+    """The follower page Google gets for this page's searches: the page itself, unless the closing is on and the
+    page was merged into another one."""
+    return merged_into(code, page, platform) if CLOSING else page
 
 
 @lru_cache(maxsize=1)
@@ -87,7 +103,7 @@ def _closed_paths():
     from apps.seo.sectors import SECTORS
     from apps.seo.services import CLUSTERS
 
-    paths = {"/" + route for route, code, page, platform in routes() if answered_by(code, page, platform) != page}
+    paths = {"/" + route for route, code, page, platform in routes() if merged_into(code, page, platform) != page}
     paths |= {creator_path(code, page) for code in OPEN_LANGS for page in CREATORS_MERGED}
     paths |= {offers.path(code, key) for code in OPEN_LANGS for key in WEBSITE_MERGED}
     paths |= {reverse("seo:city", args=[cluster.slug, city.slug]) for cluster in CLUSTERS for city in CITIES_ALPHA}
@@ -108,9 +124,14 @@ def _bare_case(path):
     return case is not None and not case.has_story
 
 
-def closed(path):
-    """Whether this page is kept out of Google."""
+def was_closed(path):
+    """Whether the rule of 2026-12-22 keeps this page out of Google (it did until 2026-12-24)."""
     return bool(_CLOSED_LANG.match(path)) or path in _closed_paths() or _bare_case(path)
+
+
+def closed(path):
+    """Whether this page is kept out of Google today: none is while CLOSING is off."""
+    return CLOSING and was_closed(path)
 
 
 def open_alternates(alternates):

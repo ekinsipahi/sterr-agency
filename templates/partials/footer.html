@@ -1,4 +1,4 @@
-<footer class="footer">
+{% load google %}<footer class="footer">
   <div class="container">
     <p class="footer__big">Müşterinizin ne istediğini<br><span class="serif">size biz anlatırız.</span></p>
     <div class="footer__grid">
@@ -31,6 +31,7 @@
           <li><a href="{% url 'seo:cluster' 'sosyal-medya-yonetimi-ajansi' %}">Sosyal medya yönetimi</a></li>
           <li><a href="{% url 'seo:cluster' 'dijital-pazarlama-uzmani' %}">Dijital pazarlama uzmanı</a></li>
           <li><a href="{% url 'seo:sectors' %}">Sektörler</a></li>
+          {% url 'seo:regions' as regions_page %}{% if not regions_page|kept_out_of_google %}<li><a href="{{ regions_page }}">Tüm 81 il →</a></li>{% endif %}
         </ul>
       </div>
       <div>

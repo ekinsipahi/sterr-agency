@@ -1,4 +1,4 @@
-<a class="case reveal" href="{% if case.has_story %}{{ case.get_absolute_url }}{% else %}{% url 'works:list' %}#{{ case.slug }}{% endif %}">
+{% load google %}<a class="case reveal" href="{% if case.get_absolute_url|kept_out_of_google %}{% url 'works:list' %}#{{ case.slug }}{% else %}{{ case.get_absolute_url }}{% endif %}">
   <div class="case__media">
     {% if case.cover %}<img src="{{ case.cover.url }}" alt="{{ case.title }}" width="1280" height="800" loading="lazy">{% elif case.video %}<video src="{{ case.video.url }}" muted playsinline preload="metadata"></video>{% endif %}
   </div>

@@ -73,8 +73,11 @@ class OwnSiteTests(Base):
     def test_closed_pages_redirects_and_missing_pages_are_told_apart(self):
         from apps.core import google
 
+        from apps.core.testing import closing
+
         closed = next(path for path in sorted(google._closed_paths()) if path.startswith("/") and "/calismalarimiz/" not in path)
-        self.visit(closed)
+        with closing():     # the rule of 2026-12-22 switched on: the page tells Googlebot to stay away
+            self.visit(closed)
         self.visit("/no-such-page/")
         self.visit("/robots.txt")
         recorder.flush()

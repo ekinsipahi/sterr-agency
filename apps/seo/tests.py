@@ -4,7 +4,7 @@ from django.test import TestCase
 from django.urls import reverse
 from django.utils.html import escape
 
-from .cities import CITIES
+from .cities import CITIES, CITIES_ALPHA
 from .hubs import HUBS
 from .services import CLUSTERS, city_page
 from .turkish import genitive, locative, slugify_tr
@@ -50,9 +50,17 @@ class ProgrammaticSeoTests(TestCase):
         resp = self.client.get("/sosyal-medya-ajansi/atlantis/")
         self.assertEqual(resp.status_code, 404)
 
-    def test_sitemap_lists_the_service_page_and_no_city_page(self):
+    def test_sitemap_lists_the_service_page_and_its_city_pages(self):
+        from django.core.cache import cache
+
+        from apps.core.testing import closing
+
+        cache.clear()
         body = self.client.get("/sitemaps/pages.xml").content.decode()
-        self.assertEqual(len(re.findall(r"<loc>[^<]*/dijital-pazarlama-ajansi/", body)), 1)   # the hub; cities are kept out of Google
+        self.assertEqual(len(re.findall(r"<loc>[^<]*/dijital-pazarlama-ajansi/", body)), 1 + len(CITIES_ALPHA))   # the hub and 81 provinces
+        with closing():     # the rule of 2026-12-22: cities are kept out of Google
+            body = self.client.get("/sitemaps/pages.xml").content.decode()
+            self.assertEqual(len(re.findall(r"<loc>[^<]*/dijital-pazarlama-ajansi/", body)), 1)
 
 
 class ServicePageTests(TestCase):

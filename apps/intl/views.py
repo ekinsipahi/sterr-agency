@@ -91,8 +91,9 @@ def _base_context(code, key, form=None):
             "dental": dental_path(code, "hub"),
             "website": _website(code),
             "clusters": [(data["clusters"][k], page_path(code, f"cluster:{k}")) for k in CLUSTER_KEYS],
-            # One page for all industries (apps/core/google.py): each is a section of it.
-            "sector_list": [(data["sectors"][k], f"{page_path(code, 'sectors')}#{data['sectors'][k]['slug']}") for k in SECTOR_KEYS],
+            # Each industry's own page; while it is kept out of Google (apps/core/google.py), its section of the industries page.
+            "sector_list": [(data["sectors"][k], f"{page_path(code, 'sectors')}#{data['sectors'][k]['slug']}"
+                             if closed(page_path(code, f"sector:{k}")) else page_path(code, f"sector:{k}")) for k in SECTOR_KEYS],
             "guide_list": [(data["guides"][k], page_path(code, f"guide:{k}")) for k in GUIDE_KEYS],
         },
         "tiers": [(n, t, f, amount, key) for (n, t, f), amount, key in zip(ui["tiers"], price["tiers"], TIER_KEYS)],

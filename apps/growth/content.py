@@ -107,13 +107,13 @@ def alternates(page, platform="instagram"):
 
 
 def lang_links(page, platform="instagram"):
-    """Language menu rows (Lang, url). A page whose subject moved into a fuller page of that language
-    (apps/core/google.py) is linked there."""
-    from apps.core.google import MERGED
+    """Language menu rows (Lang, url). While the closing is on (apps/core/google.py), a page whose subject moved
+    into a fuller page of that language is linked there."""
+    from apps.core.google import CLOSING, MERGED
 
     target = "main" if page.startswith("geo:") else page
-    return [(lang, page_path(lang.code, MERGED.get((lang.code, platform), {}).get(target, target)
-                             if has_page(lang.code, target, platform) else "main", platform))
+    merged = (lambda code: MERGED.get((code, platform), {}).get(target, target)) if CLOSING else (lambda code: target)
+    return [(lang, page_path(lang.code, merged(lang.code) if has_page(lang.code, target, platform) else "main", platform))
             for lang in LANGS if lang.code in CONTENT[platform]]
 
 
