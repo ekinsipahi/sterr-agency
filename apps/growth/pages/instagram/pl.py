@@ -125,6 +125,7 @@ DATA = {
             "na zawsze",
             "przestać obserwować",
             "spadki",
+            "obserwujący instagram z usa",
         ],
         "guide_speed": ["jak zdobyć obserwujących na instagramie", 
             "natychmiastowi obserwujący",
@@ -144,6 +145,7 @@ DATA = {
             "android",
             "ilu obserwujących",
             "prywatne konto",
+            "jak kupić obserwacje na instagramie",
         ],
         "packages": [
             "kup obserwujących, polubienia i wyświetlenia na instagramie",
@@ -580,6 +582,7 @@ DATA = {
             ("Czy stracę obserwujących, jeśli zrezygnuję?", "Nie falami. Ludzie, którzy zaczęli Cię obserwować, zostają; z czasem kilka osób może przestać obserwować, jak na każdym koncie."),
             ("Od czego zależy, czy obserwujący zostają?", "Od tego, czy są prawdziwi i czy znajdują treści, dla których warto zostać."),
             ("Dlaczego inne strony oferują uzupełnienia?", "Bo boty są usuwane, a „uzupełnienie” zastępuje je nowymi botami. Przy prawdziwych ludziach nie ma czystki, którą trzeba by uzupełniać."),
+            ("Obserwujący Instagram z USA – czy to możliwe?", "Możesz wskazać USA, stan lub miasto, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą stamtąd, bo każdy sam decyduje, czy zaobserwować Twój profil."),
         ],
     },
     "guide_speed": {
@@ -640,6 +643,7 @@ DATA = {
             ("Czy kupowanie obserwujących pomaga?", "Prawdziwi mogą pomóc: konto wygląda wiarygodnie, a część z nich lajkuje i komentuje. Boty zmieniają tylko liczbę i zabierają zasięg."),
             ("Czy mogę kupić obserwujących na prywatne konto?", "Dopóki pakiet działa, ustaw konto jako publiczne. Prawdziwi ludzie nie mogą obserwować prywatnego konta bez Twojej zgody."),
             ("Czy ludzie się zorientują?", "W oczy rzuca się liczba obserwujących, która skacze w jedną noc, i profile bez zdjęć i postów. Prawdziwi obserwujący nie zostawiają takich śladów: przybywa ich po trochu, część lajkuje i komentuje, a za każdym profilem stoi człowiek."),
+            ("Jak kupić obserwacje na Instagramie?", "Wybierz pakiet miesięczny, podaj nazwę użytkownika (bez hasła) i zapłać kartą, Apple Pay lub Google Pay. Pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali, a każdy decyduje sam. Zrezygnować możesz w dowolnym momencie."),
         ],
     },
     "legit": {
@@ -1114,3 +1118,9 @@ DATA = {
         },
     },
 }
+
+# The UK page asks one question more than the main page.
+DATA["geo"]["uk"]["faqs"] = DATA["main"]["faqs"] + [
+    ("Instagram: obserwujący zagraniczni – czy to możliwe?",
+     "Tak, nasza sieć jest międzynarodowa, więc mogą to być także osoby spoza Twojego kraju. Możesz wskazać Wielką Brytanię lub miasto i najpierw spróbujemy tam, ale niczego nie obiecujemy."),
+]

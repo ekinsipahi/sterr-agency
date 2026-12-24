@@ -200,14 +200,37 @@ HUBS = {
                     "Rate card: a price per post, per video or per hour. Easy to compare between agencies, but it says nothing about results.",
                 )),
                 ("p", "We charge a monthly fee. When you compare offers, put them all into the same form first: what you pay in a month, what you get for it, and what comes on top."),
+                ("p", "A fee structure is simply the rule that turns the agency's work into your bill. Check which one each offer uses before you compare pricing for digital marketing services."),
+            ),
+            "faqs": (
+                ("What does a digital marketing agency cost per month?", "Prices range from a few hundred to tens of thousands per month, because agencies do very different work. The number of channels, content production, seniority, strategy and reporting set the price. Our own monthly plans are listed in this guide, and ad spend is paid directly to the platforms."),
             ),
         },
         "guide:sosyal-medya-ajans-sozlesmesi": {
+            "blocks": (
+                ("p", "Social media agency contracts differ in wording, but the ten points above belong in every one of them."),
+                ("p", "Some agencies keep their standard rules in a second document, so read those marketing agency terms and conditions together with the contract."),
+            ),
             "faqs": (
                 ("Are a marketing agency's terms and conditions the same as the contract?", "No. Terms and conditions are the standard rules an agency uses for every client. The contract says what you get: scope, price, ownership and notice. Read both, and have the contract say which one counts when they differ."),
             ),
         },
+        "guide:sosyal-medya-ajansi-fiyatlari": {
+            "faqs": (
+                ("How much do social media agencies charge?", "From a few hundred to several thousand a month, because social media marketing companies' pricing covers very different work. Compare what is included: content, ads, messages and reporting. Our own monthly plans are listed in this guide, and ad spend is paid directly to the platform."),
+            ),
+        },
+        "guide:sosyal-medya-ajansi-nedir": {
+            "blocks": (
+                ("h2", "The term in one sentence"),
+                ("p", "The shortest social media agency definition: the team a brand hires to plan, produce and publish its social media and to run the ads around it. Such a team is also called a social agency."),
+            ),
+        },
         "guide:dijital-pazarlama-uzmani-nedir": {
+            "blocks": (
+                ("h2", "Not every specialist does the same job"),
+                ("p", "Digital marketing specialists differ in what they know best. Digital ads specialists, for example, spend their days on campaigns."),
+            ),
             "faqs": (
                 ("Is a digital marketing expert the same as a specialist?", "In job ads the two words mean nearly the same. A specialist usually runs the channels every day; an expert has more years behind them and also decides the strategy. Ask what they achieved for a business like yours, not what the title says."),
             ),

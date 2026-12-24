@@ -65,7 +65,7 @@ DATA = {
         "blog_choose_likes": [
             "hvordan kjøper man tiktok-likes",
             "likes-pakke",
-            "velge",
+            "velge", "kjøp tiktok-likes",
         ],
         "blog_comment_limit": [
             "finnes det en kommentargrense på tiktok",
@@ -880,6 +880,7 @@ DATA = {
             ("p", "En seriøs tjeneste ber om brukernavnet ditt, aldri om passordet."),
             ("h2", "4. Se etter følgere i pakken"),
             ("p", "Likes som kommer uten følgere, stemmer ikke med kontoen din. Velg en pakke der de samme menneskene følger, liker og kommenterer."),
+            ("p", "Søker du på «kjøp TikTok-likes», så velg en månedspakke der likes kommer sammen med følgere og kommentarer; hos oss selges likes aldri alene."),
             ("h2", "5. Sjekk hvordan du betaler"),
             ("p", "Kort, Apple Pay eller Google Pay via en kjent betalingsleverandør. Unngå tjenester som bare tar imot overføringer."),
             ("callout", "Pakkene våre består alle sjekkene: ekte mennesker, fordelt over 30 dager, uten passord."),

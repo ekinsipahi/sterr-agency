@@ -74,7 +74,7 @@ DATA = {
             "flere visninger på tiktok",
             "tiktok-likes på dine opslag",
             "videovisninger",
-            "10 måder",
+            "10 måder", "køb tiktok-visninger",
         ],
         "blog_still_buy": [
             "kan man stadig købe tiktok-likes",
@@ -185,7 +185,7 @@ DATA = {
             "starter creator",
             "rising influencer",
             "pro influencer",
-            "30 dage",
+            "30 dage", "køb følgere på tiktok",
         ],
         "views": [
             "køb visninger på tiktok",
@@ -591,6 +591,7 @@ DATA = {
                 "Pro Influencer, $279.99 om måneden: typisk 4.000–16.000 nye følgere, 8.000–48.000 likes, 400–1.600 kommentarer, plus visninger, prioriteret placering og en direkte linje på WhatsApp.",
             ]),
             ("p", "Alle tre fordeler leveringen over 30 dage og fornyes hver måned, indtil du opsiger. Vil du købe TikTok-likes og delinger? Delinger og gemte videoer kan komme fra de samme mennesker, men det beder vi ikke om, og derfor oplyser vi ingen tal."),
+            ("p", "Søger du på »køb følgere på TikTok«? Hos os får du følgerne som en del af en månedspakke, og rigtige mennesker vælger selv, om de vil følge dig."),
             ("h2", "Hvorfor pakker og ikke enkelte ydelser"),
             ("p", "Hvis du køber TikTok-kommentarer og likes hver for sig, eller køber følgere og visninger forskellige steder, passer tallene ikke sammen: 10.000 likes på et opslag fra en konto med 800 følgere er et advarselstegn for algoritmen. I en pakke vokser likes, visninger og kommentarer i takt med dine følgere, sådan som ægte vækst ser ud."),
             ("h2", "Vil du købe billige TikTok-likes og visninger?"),
@@ -975,6 +976,7 @@ DATA = {
             ]),
             ("h2", "Sådan får du TikTok-likes på dine opslag, opslag efter opslag"),
             ("p", "Likes følger visninger: jo flere rigtige mennesker, der ser med, jo flere liker. Derfor bringer vores pakker rigtige mennesker til din profil, og vi beder dem om først at se din nyeste video og derefter like den."),
+            ("p", "Søger du på »køb TikTok-visninger«? Vi sælger ikke et antal: i vores pakker beder vi rigtige mennesker om at se din nyeste video, og de bestemmer selv."),
             ("callout", "Få flere videovisninger fra rigtige mennesker: vælg en pakke."),
         ],
         "faqs": [

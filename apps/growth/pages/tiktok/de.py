@@ -46,7 +46,7 @@ DATA = {
                  "likes", "kommentare", "agenturpaket", "nach land", "italienische", "deutsche"],
         "real": ["echte tiktok follower kaufen", "echte follower kaufen", "echte aktive tiktok follower",
                  "aktive tiktok follower", "deutsche follower", "echte menschen", "authentisch", "organisch", "gezielt",
-                 "hochwertige tiktok follower", "echt aussehen", "likes", "die interagieren", "realistisch"],
+                 "hochwertige tiktok follower", "echt aussehen", "likes", "die interagieren", "realistisch", "auf tiktok echte follower kaufen"],
         "pricing": ["tiktok follower günstig", "günstige tiktok follower", "billige tiktok follower",
                     "tiktok follower günstig kaufen", "am günstigsten", "niedriger preis", "debitkarte", "apple pay", "$5",
                     "monatlich", "kündigen"],
@@ -61,7 +61,7 @@ DATA = {
         "guide_speed": ["tiktok follower sofort", "sofortige lieferung", "schnelle lieferung", "schrittweise lieferung",
                         "drip feed", "täglich"],
         "guide_buy": ["kann man tiktok follower kaufen", "gesperrt", "legal", "lohnt sich", "sinnvoll", "vor- und nachteile",
-                      "iphone", "android", "wie viele follower", "privates konto"],
+                      "iphone", "android", "wie viele follower", "privates konto", "tiktok follower kaufen seriös", "tiktok abonnenten kaufen", "follower auf tiktok kaufen", "follower tik tok kaufen", "followers"],
         "blog_choose_likes": [
             "wie kauft man tiktok likes",
             "likes-paket",
@@ -153,7 +153,7 @@ DATA = {
             "deutsche likes",
             "indien",
             "in rupien",
-            "apple pay",
+            "apple pay", "tik tok likes kaufen",
         ],
         "likes_gradual": [
             "tiktok likes mit schrittweiser lieferung",
@@ -297,6 +297,8 @@ DATA = {
             ("Bringen echte Follower auch Likes und Views?", "Meistens ja, aber das entscheidet jeder für sich. Wir bitten sie auch, Ihr neuestes Video anzuschauen, zu liken und zu kommentieren: typischerweise 2–3 Likes pro neuem Follower. Wir verkaufen weder Likes noch Views einzeln, weil Zahlen ohne Menschen dahinter ein falsches Signal sind."),
             ("Was sind hochwertige TikTok Follower?", "Es sind echte Menschen, die Ihr Profil gesehen und sich fürs Folgen entschieden haben. Qualität ist, wer hinter dem Follow steht, nicht wie schnell es geht."),
             ("Kann ich eine bestimmte Stadt wählen?", "Sie können die Stadt, die Region oder das Land nennen, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst. Dass alle aus einem Ort kommen, können wir nicht versprechen."),
+            ("Kann man auf TikTok echte Follower kaufen?",
+             "Ja, wenn hinter jedem Follow ein Mensch steht, der selbst entscheidet. Wir zeigen echten Menschen Ihr Profil und bitten sie, Ihnen zu folgen. Die Follower kommen nach und nach, nie sofort."),
         ],
     },
     "pricing": {
@@ -532,6 +534,7 @@ DATA = {
         "body": [
             ("h2", "Kann man TikTok Follower kaufen, ohne gesperrt zu werden?"),
             ("p", "Wer Bots kauft, kann gesperrt werden. TikToks Regeln verbieten gefälschte Interaktionen, und Konten, die sie nutzen, können eingeschränkt werden, Reichweite verlieren oder in wiederholten Fällen gesperrt werden. Wir bringen echte Menschen und arbeiten ganz ohne Bots und automatische Tools. Was mit einem Konto geschieht, entscheidet allein TikTok."),
+            ("p", "Wer Follower auf TikTok kaufen möchte, sollte deshalb zuerst klären, wer bei TikTok am Ende folgt: Menschen oder Bots."),
             ("h2", "Ist das legal?"),
             ("p", "In den meisten Ländern ist der Kauf von Followern nicht illegal, aber Bots verstoßen gegen TikToks Nutzungsbedingungen und können Ihre Kundschaft täuschen. Unsere Pakete bringen Menschen, keine Fake-Konten. Wenn Sie mit Ihren Zahlen werben, lohnt sich auch ein Blick auf die Regeln in Ihrem Land."),
             ("h2", "Vor- und Nachteile"),
@@ -543,6 +546,7 @@ DATA = {
             ]),
             ("h2", "Lohnt sich das?"),
             ("p", "Bots: nein. Echte Menschen: Wenn Ihre Follower zu Ihrer Kundschaft werden können, reicht vielleicht schon ein einziger neuer Auftrag, um die Kosten für den Monat zu decken."),
+            ("p", "Manche nennen Follower auch Abonnenten und suchen nach „TikTok Abonnenten kaufen“, andere tippen „Follower Tik Tok kaufen“ oder „Followers“ mit s. Die Prüfung bleibt in allen Fällen dieselbe: Wer steht hinter dem Konto?"),
             ("h2", "So kaufen Sie auf iPhone oder Android"),
             ("p", "Keine App nötig. Öffnen Sie unsere Seite im Browser Ihres iPhone oder Android-Handys, geben Sie Ihren Benutzernamen ein und zahlen Sie mit Apple Pay, Google Pay oder Karte."),
             ("h2", "Wie viele Follower kann man bekommen?"),
@@ -552,6 +556,8 @@ DATA = {
             ("Bringt es etwas, Follower zu kaufen?", "Echte können etwas bringen: Sie lassen Ihr Konto vertrauenswürdig wirken, und manche schauen, liken und kommentieren Ihre Videos. Bots ändern nur eine Zahl und kosten Sie Views."),
             ("Kann ich Follower für ein privates Konto kaufen?", "Stellen Sie das Konto auf öffentlich, solange das Paket läuft. Echte Menschen können einem privaten Konto nicht ohne Ihre Zustimmung folgen."),
             ("Merken andere das?", "Bots fallen auf: Tausende über Nacht, Konten ohne Videos, kaum Views. Bei echten Followern fehlen diese Anzeichen. Sie kommen nach und nach, manche schauen zu und kommentieren, und hinter jedem Konto steckt ein Mensch."),
+            ("Ist TikTok Follower kaufen seriös möglich?",
+             "Ja, wenn der Anbieter echte Menschen bringt und keine Bots. Achten Sie darauf, dass er nie nach Ihrem Passwort fragt, keine Tausende in Minuten verspricht und offen sagt, wer die Follower sind. Bei einem seriösen Angebot entscheidet jeder selbst, ob er folgt."),
         ],
     },
     "legit": {
@@ -618,6 +624,7 @@ DATA = {
         "body": [
             ("h2", "TikTok Likes online kaufen bei Sterr: so geht's"),
             ("p", "Wählen Sie ein Influencer-Paket, geben Sie Ihren Benutzernamen und den Herkunftsort Ihres Publikums ein und zahlen Sie sicher online. Ab dann zeigen wir Ihr Profil jeden Tag echten Menschen und bitten sie, Ihnen zu folgen und Ihr neuestes Video zu liken. Jeder entscheidet selbst. Sie können jetzt TikTok Likes kaufen und sehen die ersten nach wenigen Tagen, nie nach Sekunden."),
+            ("p", "Viele schreiben den Namen der Plattform getrennt und suchen nach „Tik Tok Likes kaufen“; bei uns kommen diese Likes immer in einem Monatspaket."),
             ("h2", "Wie viele Likes jedes Paket bringt"),
             ("ul", [
                 "Starter Creator ($79.99 im Monat): typischerweise 2.000–12.000 Likes.",

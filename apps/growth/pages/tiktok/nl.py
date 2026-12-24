@@ -45,10 +45,10 @@ DATA = {
                  "platform", "website", "likes", "reacties", "bureaupakket", "per land", "belgische", "duitse"],
         "real": ["echte tiktok volgers kopen", "echte volgers kopen", "echte actieve tiktok volgers",
                  "actieve tiktok volgers", "nederlandse volgers", "echte mensen", "authentiek", "organisch", "gericht",
-                 "kwalitatieve tiktok volgers", "echt lijken", "likes", "realistisch"],
+                 "kwalitatieve tiktok volgers", "echt lijken", "likes", "realistisch", "tiktok volgers kopen betrouwbaar"],
         "pricing": ["goedkope tiktok volgers", "tiktok volgers goedkoop", "goedkoop tiktok volgers kopen", "goedkoopste",
                     "lage prijs", "lage kosten", "debitcard", "apple pay", "$5", "maandelijks", "opzeggen"],
-        "pack_1k": ["1000 tiktok volgers kopen", "1k tiktok volgers", "1.000"],
+        "pack_1k": ["1000 tiktok volgers kopen", "1k tiktok volgers", "1.000", "1000 volgers kopen op tiktok"],
         "pack_2k": ["2000 tiktok volgers kopen", "2k tiktok volgers", "2.000"],
         "pack_3k": ["3000 tiktok volgers kopen", "3k tiktok volgers", "3.000"],
         "pack_5k": ["5000 tiktok volgers kopen", "5k tiktok volgers", "5.000"],
@@ -185,7 +185,7 @@ DATA = {
             "starter creator",
             "rising influencer",
             "pro influencer",
-            "30 dagen",
+            "30 dagen", "veel volgers op tiktok",
         ],
         "views": [
             "views kopen op tiktok",
@@ -291,6 +291,8 @@ DATA = {
             ("Geven echte volgers mij ook likes en views?", "Meestal wel, maar die keuze maken ze zelf. We vragen ze ook om uw nieuwste video te bekijken, te liken en een reactie achter te laten: meestal 2–3 likes per nieuwe volger. We verkopen geen losse likes of views, omdat aantallen zonder mensen erachter een nepsignaal zijn."),
             ("Wat zijn kwalitatieve TikTok volgers?", "Echte mensen die uw profiel zagen en ervoor kozen u te volgen. Kwaliteit gaat over wie de volger is, niet over hoe snel hij binnenkomt."),
             ("Kan ik op een specifieke stad richten?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt."),
+            ("Is TikTok volgers kopen betrouwbaar?",
+             "Dat hangt ervan af wie er volgt. Bij ons zijn het echte mensen: we laten ze uw profiel zien en vragen of ze u willen volgen, en iedereen beslist zelf. Let bij elke aanbieder op dat er geen bots worden gebruikt en dat de groei geleidelijk komt, niet direct."),
         ],
     },
     "pricing": {
@@ -325,6 +327,7 @@ DATA = {
         "body": [
             ("h2", "Voor wie het is"),
             ("p", "Nieuwe bedrijven, beginnende creators en iedereen die 1000 TikTok volgers kopen wil om te voelen hoe echte groei is."),
+            ("p", "Wilt u 1000 volgers kopen op TikTok? Dat gaat bij ons met een maandpakket, niet als los pakket van precies 1.000."),
             ("h2", "Zo komt u aan 1.000"),
             ("p", "We verkopen geen vast pakket van 1.000, omdat echte mensen zelf beslissen of ze volgen. We verkopen groei als bureaupakketten: elke dag laten we uw profiel aan echte mensen zien en vragen we of ze willen volgen, liken en reageren. Meestal laat elke nieuwe volger 2–3 likes achter, en ongeveer één op de 10 schrijft een reactie. Met Starter Creator haalt u de 1.000 meestal in de eerste maand."),
             ("ul", [
@@ -602,6 +605,8 @@ DATA = {
             ("Wat zit er in elk pakket?", "Echte volgers, likes, views en reacties van dezelfde mensen, verspreid over 30 dagen. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
             ("Kan ik TikTok views en likes los kopen?", "Nee. We zijn een bureau en verkopen groei in pakketten, omdat likes en views die niet bij uw volgers passen een nepsignaal zijn."),
             ("Liggen de aantallen vast?", "Het zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen en liken, dus elke maand is net iets anders."),
+            ("Hoe krijgt u veel volgers op TikTok?",
+             "Door regelmatig video's te plaatsen en door nieuwe mensen uw profiel te laten zien. Met elk pakket laten we uw profiel aan echte bezoekers zien en vragen we of ze u willen volgen; iedereen beslist zelf. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
         ],
     },
     "likes": {

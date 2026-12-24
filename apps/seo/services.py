@@ -79,6 +79,7 @@ CLUSTERS = [
             ("Dijital pazarlama ajansı fiyatları {loc} ne kadar?", "Paketlerimiz aylık 38.499 ₺'den başlar. Ödeme her ayın başında peşin alınır. Reklam bütçesi hizmet bedelinden ayrıdır."),
             ("Ne kadar sürede sonuç alırım?", "Reklam kanalında ilk nitelikli talepler genellikle ilk haftalarda gelir. Marka yayılımı ise 3–6 ay içinde birikerek büyür; bu yüzden ikisini birlikte kurgularız."),
             ("Hangi sektörlerle çalışıyorsunuz?", "Özel ders öğretmenlerinden e-ticaret markalarına, kliniklerden profesyonel hizmetlere kadar talebin ölçülebildiği her sektörle çalışıyoruz."),
+            ("{city} reklam ajansı ile {city} dijital ajans arasında ne fark var?", "Klasik bir reklam ajansı kampanyanın yaratıcı işlerini üretir; dijital ajans ise Google ve Meta reklamlarını, içeriği ve ölçümü birlikte yürütür. Sterr Agency ikinci türdendir: {city} dijital reklam ajansı arayan işletmeler için reklamı ve içeriği tek sistemde kurarız, her ay kaç başvuru geldiğini raporlarız."),
         ),
         pricing_heading="{city} dijital pazarlama ajansı fiyatları",
         related_guides=("dijital-pazarlama-ajansi-ne-is-yapar", "dijital-pazarlama-ajansi-fiyatlari"),
@@ -128,6 +129,7 @@ CLUSTERS = [
             ("İçerik çekimi için {city} işletmeme gelir misiniz?", "Evet. İvme paketinden itibaren ayda bir çekim günü fiyatın içindedir; özel içerik ekibimiz bunun için Türkiye'nin 81 ilinde işletmenize gelir."),
             ("Hangi platformları yönetiyorsunuz?", "Instagram, Facebook, TikTok, YouTube ve LinkedIn. Sektörünüze göre en çok müşteri getiren kanala odaklanırız."),
             ("Sözleşme süresi ne kadar?", "Aylık abonelik modeliyle çalışıyoruz: ödeme her ayın başında peşin alınır, sonuçlar her ay raporlanır."),
+            ("{loc} en iyi sosyal medya ajansı hangisi?", "Bir ajansın bunu kendisi için söylemesi bir şey ifade etmez; ölçüyü müşteri koyar. Karar verirken gerçek müşteri örneklerine, raporda mesaj, randevu ve satışların görünüp görünmediğine ve hesapların sizde kalıp kalmadığına bakın."),
         ),
         pricing_heading="{city} sosyal medya ajansı fiyatları",
         related_guides=("sosyal-medya-ajansi-nedir", "sosyal-medya-ajansi-fiyatlari", "sosyal-medya-ajans-sozlesmesi"),
@@ -238,9 +240,9 @@ TIER_COPY = {
 
 # Closing paragraph that works the secondary keyword variants in naturally.
 CLOSING = {
-    "dijital-pazarlama-ajansi": "{city} dijital pazarlama ajansları arasında karar verirken portföye, raporlama şeffaflığına ve müşteri getirme sistemine bakın. Dijital pazarlama ajansı fiyatları {loc} kapsamına göre değişir; biz her paketin içeriğini açıkça yazıyor ve her ay ne getirdiğimizi raporluyoruz.",
-    "sosyal-medya-ajansi": "{city} sosyal medya ajansları çoğunlukla paylaşım adedi satar. Biz ise içerik, reklam ve mesaj yönetimini tek bir satış akışına bağlarız. Sosyal medya ajansı fiyatları {loc} kapsamına göre değişir; paketlerimizin neleri içerdiğini aşağıda açıkça görebilirsiniz.",
-    "sosyal-medya-yonetimi-ajansi": "{loc} sosyal medya yönetimi hizmeti alırken hesapların sizde kalmasına, içerik onay sürecine ve raporlamanın satış odaklı olmasına dikkat edin. Sosyal medya yönetimi ajansı olarak bu üçünü sözleşmemize yazıyoruz.",
+    "dijital-pazarlama-ajansi": "{city} dijital pazarlama ajansları arasında karar verirken portföye, raporlama şeffaflığına ve müşteri getirme sistemine bakın. Dijital pazarlama ajansı fiyatları {loc} kapsamına göre değişir; biz her paketin içeriğini açıkça yazıyor ve her ay ne getirdiğimizi raporluyoruz. İster {city} reklam ajansları listesine bakın, ister bir {city} internet ajansı arayın, sorulacak soru aynı: kim neyi ölçüyor ve size ne raporlanıyor? {city} performans pazarlaması çalışmalarında da ölçü aynıdır: dijital reklamcılık için harcadığınız her liranın kaç talebe dönüştüğünü gösteriyoruz.",
+    "sosyal-medya-ajansi": "{city} sosyal medya ajansları çoğunlukla paylaşım adedi satar. Biz ise içerik, reklam ve mesaj yönetimini tek bir satış akışına bağlarız. Sosyal medya ajansı fiyatları {loc} kapsamına göre değişir; paketlerimizin neleri içerdiğini aşağıda açıkça görebilirsiniz. {city} sosyal medya danışmanlığı arayan işletmeler için ilk adım, müşteriyi hangi kanalın getireceğine birlikte karar verdiğimiz strateji görüşmesidir.",
+    "sosyal-medya-yonetimi-ajansi": "{loc} sosyal medya yönetimi hizmeti alırken hesapların sizde kalmasına, içerik onay sürecine ve raporlamanın satış odaklı olmasına dikkat edin. Sosyal medya yönetimi ajansı olarak bu üçünü sözleşmemize yazıyoruz. {city} sosyal medya yönetim ajansı da deseniz, {city} sosyal medya hesap yönetimi de deseniz iş aynıdır: plan, çekim, paylaşım ve mesajlar tek ekipte. {city} sosyal medya hizmetleri arasından size hangilerinin uyduğuna ilk görüşmede birlikte karar veririz.",
     "dijital-pazarlama-uzmani": "{city} dijital pazarlama uzmanları arasında seçim yapmak yerine, farklı alanlarda uzmanlaşmış bir ekiple çalışın. Dijital pazarlama uzmanlığı gerektiren her işi — reklam, içerik, analiz — tek bir aylık bedelle yönetiyoruz.",
 }
 

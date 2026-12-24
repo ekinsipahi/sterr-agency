@@ -17,10 +17,12 @@ DATA = {
             "influencer talent agency", "influencer management agency", "youtube", "gaming", "worldwide", "best influencer agency",
             "micro influencers", "fashion", "global influencer agency", "do i need an agency as a small influencer", "tiktok talent agency",
             "tiktok creator management", "small creator",
+                                         "content creator agent", "tiktokers agency",
         ],
         "guide_what": [
             "what does an influencer marketing agency do", "influencer agency", "revenue", "what is an influencer marketing agency",
             "content creator agent", "influencer agent", "how do influencer marketing agencies make money",
+                                                         "how do influencer marketing agencies get paid",
         ],
         "guide_red_flags": ["unpaid fees", "red flags", "influencer agency"],
         "guide_signed": ["how to get signed by an influencer agency", "brand-ready", "apply", "influencer recruitment agency", "influencer marketing gigs", "red flags", "unpaid fees"],
@@ -53,7 +55,7 @@ DATA = {
                 "Write to management agencies once your audience is real and growing.",
             ]),
             ("h2", "Talent agency or creator management for TikTok"),
-            ("p", "On TikTok the word agency means several things. A TikTok talent agency signs creators and sells campaigns to brands. TikTok creator management means someone plans your content and answers your inbox. What we do is narrower and comes before both: we bring real people to your profile, so the next video can start with an audience."),
+            ("p", "On TikTok the word agency means several things. A TikTok talent agency signs creators and sells campaigns to brands. TikTok creator management means someone plans your content and answers your inbox. What we do is narrower and comes before both: we bring real people to your profile, so the next video can start with an audience. A TikTokers agency can be any of the three, so ask which job is on offer before you agree to anything."),
             ("h2", "Micro influencers, fashion, gaming: every niche"),
             ("p", "You don't need a big account to start. Micro influencers, with a few thousand followers and a clear niche, are who many brands look for, because a small real audience trusts the creator it follows. Fashion and beauty creators grow with us through their looks and Reels, gaming creators through their clips, local creators through the city they post from. Whatever the niche, the work is the same: more real people who see what you make."),
             ("h2", "A global influencer agency, based in Türkiye"),
@@ -68,6 +70,7 @@ DATA = {
             ("Do you need my password?", "Never. The username is all we need from your account."),
             ("Is 1,000 followers too small for an agency?", "For a management agency, usually yes. For growth, it's a good time to start."),
             ("Can a small influencer earn from brands?", "Yes, especially from local brands that value a real, nearby audience."),
+            ("Is Sterr a content creator agent?", "No. An agent brings you deals and negotiates them, and we don't negotiate deals for you. We are a growth agency: we show your profile to real people and ask them to follow you, and each one decides."),
         ],
     },
     "guide_what": {
@@ -98,6 +101,7 @@ DATA = {
             ("Do influencer marketing agencies pay creators?", "Brands pay; the agency runs the campaign and pays creators from the budget. Terms vary, so read them before you agree."),
             ("Should a creator pay an agency?", "For growth, yes, if the growth is real. For representation, most talent agencies take a commission instead of a fee."),
             ("Can I work with more than one agency?", "Often yes: a growth agency and a management agency do different jobs."),
+            ("How do influencer marketing agencies get paid?", "They are paid by brands, through a fee or a margin on the campaign budget. Talent and management agencies take a commission on the deals they negotiate. A growth agency like ours charges the creator a flat monthly fee."),
         ],
     },
     "guide_red_flags": {

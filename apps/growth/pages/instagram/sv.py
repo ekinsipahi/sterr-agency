@@ -116,7 +116,7 @@ DATA = {
             "auto likes",
             "trustpilot",
             "varje nytt inlägg",
-            "prenumeration",
+            "prenumeration", "köpa likes på instagram",
         ],
         "likes_gradual": [
             "instagram likes med gradvis leverans",
@@ -163,7 +163,7 @@ DATA = {
             "köpa instagram-visningar på story",
             "visningar på story",
             "story-visningar",
-            "stories",
+            "stories", "story views",
         ],
         "comments": [
             "köpa instagram-kommentarer",
@@ -662,6 +662,8 @@ DATA = {
             ("Kommer det likes på varje nytt inlägg?", "Hela månaden ber vi nya besökare gilla ditt senaste inlägg, så varje nytt inlägg får sin tur. De som redan följer dig kan också se det och gilla det."),
             ("Kan jag pausa eller säga upp?", "Säg upp när du vill i ditt konto. En uppsägning stoppar nästa betalning."),
             ("Är det en prenumeration?", "Ja, månadsvis. Paketet förnyas automatiskt, men likesen kommer från riktiga människor."),
+            ("Kan man köpa likes på Instagram?",
+             "Ja, men hos oss säljs likes aldrig för sig: de ingår i ett månadspaket. Vi visar din profil för riktiga människor och ber dem följa dig och gilla ditt senaste inlägg, och var och en bestämmer själv. Paketen börjar på $79.99 i månaden."),
         ],
     },
     "likes_gradual": {
@@ -766,6 +768,7 @@ DATA = {
         "body": [
             ("h2", "Så växer story-visningarna"),
             ("p", "Varje riktig människa som följer dig genom våra paket kan se dina stories i sitt flöde. Fler äkta följare kan ge fler visningar på story efter story, från människor som kanske svarar, reagerar eller köper."),
+            ("p", "Många skriver på engelska att de vill köpa story views. Vi säljer inget visst antal: story-visningarna kommer från dem som följer dig, så det börjar med följarna."),
             ("h2", "Varför bottar för story-visningar är meningslösa"),
             ("p", "Story-visningar från bottar dyker upp i din tittarlista som konton som ingen känner igen. Dina äkta följare kan se det, och Instagram rankar dina stories efter hur äkta följare reagerar, inte efter en siffra."),
             ("h2", "Gör stories värda att titta på"),

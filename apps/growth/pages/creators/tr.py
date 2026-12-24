@@ -16,6 +16,7 @@ DATA = {
             "instagram influencer ajansı", "tiktok influencer ajansı", "influencer yetenek ajansı", "influencer menajerlik ajansı", "youtube",
             "gaming", "dünya çapında", "en iyi influencer ajansı", "küçük bir influencer olarak ajansa ihtiyacım var mı",
             "küçük bir içerik üreticisi",
+            "instagram influencer ajansları",
         ],
         "guide_what": ["influencer pazarlama ajansı ne yapar", "influencer ajansı", "influencer marketing ajansı", "influencer reklam ajansı", "influencer olmak için ajans", "influencer ajansları"],
         "guide_red_flags": ["ödenmeyen ücretler", "uyarı işaretleri", "red flag", "influencer ajansı"],
@@ -40,6 +41,7 @@ DATA = {
             ("p", "Markalar ödeme yapmadan önce kitlenizi kontrol eder. Botlar her analiz aracında görünür; getirdikleri gizli algoritma cezası da erişiminizde. Gerçek takipçiler ikisini birden verir: sağlam rakamlar ve içeriğinizi gerçekten izleyebilecek bir kitle."),
             ("h2", "Yetenek ajansı mı, menajerlik ajansı mı, büyütme ajansı mı?"),
             ("p", "Bir influencer yetenek ajansı ya da influencer menajerlik ajansı içerik üreticileriyle anlaşır ve marka iş birliklerinin pazarlığını yapar. Biz sizin adınıza anlaşma pazarlığı yapmayız. Biz, o anlaşmaların dayandığı kitleyi büyüten influencer sosyal medya ajansıyız ve şifrenizi asla istemeyiz."),
+            ("p", "Instagram influencer ajansları arasında seçim yaparken kitlenizi gerçek insanlarla büyütüp büyütmediklerine bakın."),
             ("h2", "Küçük bir influencer olarak ajansa ihtiyacım var mı?"),
             ("p", "Menajerlik ajansına genellikle hayır. Kitleniz küçükken pazarlığı yapılacak az anlaşma vardır, sizinle şimdi anlaşan bir ajans kendi bulacağınız anlaşmalardan pay alabilir. Küçük bir içerik üreticisinin önce insana ihtiyacı vardır: ürettiğini gören daha çok insana."),
             ("ul", [

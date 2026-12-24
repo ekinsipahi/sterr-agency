@@ -43,7 +43,7 @@ DATA = {
     "keywords": {
         "main": ["instagram follower kaufen", "follower kaufen", "instagram follower", "instagram follower online kaufen",
                  "follower auf instagram kaufen", "wo instagram follower kaufen", "beste seite", "plattform", "webseite",
-                 "likes", "kommentare", "agenturpaket", "nach land", "italienische", "deutsche"],
+                 "likes", "kommentare", "agenturpaket", "nach land", "italienische", "deutsche", "instagram follower kaufen: günstig"],
         "real": ["echte instagram follower kaufen", "echte follower kaufen", "echte aktive instagram follower",
                  "aktive instagram follower", "deutsche follower", "echte menschen", "authentisch", "organisch", "gezielt",
                  "hochwertige instagram follower", "echt aussehen", "likes", "die interagieren", "realistisch"],
@@ -132,7 +132,7 @@ DATA = {
             "instagram likes für reels kaufen",
             "likes auf reels",
             "instagram likes auf reels bekommen",
-            "reel likes aus deutschland",
+            "reel likes aus deutschland", "instagram-reel-likes kaufen", "langsame",
         ],
         "views": [
             "ig views kaufen",
@@ -176,7 +176,7 @@ DATA = {
             "likes auf kommentare",
             "deutschland",
             "österreich",
-            "schweiz",
+            "schweiz", "instagram comments kaufen",
         ],
         "comments_custom": [
             "individuelle instagram kommentare kaufen",
@@ -271,6 +271,8 @@ DATA = {
             ("Brauchen Sie mein Passwort?", "Nie. Von Ihrem Instagram-Konto brauchen wir nur den Benutzernamen. Lassen Sie das Konto öffentlich, solange das Paket läuft."),
             ("Kann ich wählen, woher die Follower kommen?", "Sie können uns die Stadt, die Region oder das Land nennen, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst. Dass alle aus einem Ort kommen, können wir nicht versprechen. Welche Sprachen die Menschen in unserem Netzwerk derzeit sprechen, sehen Sie im Bestellformular."),
             ("Woran erkenne ich eine gute Webseite, um Follower zu kaufen?", "An drei Dingen: Sie fragt nie nach Ihrem Passwort, ihr Wachstum dauert Tage und Wochen, und sie sagt Ihnen, wer die Follower sind. Verspricht eine Webseite Tausende in Minuten, sind es Bots."),
+            ("Instagram Follower kaufen: günstig oder seriös?",
+             "Unsere Pakete beginnen bei $79.99 im Monat, und wir behaupten nicht, die günstigsten zu sein. Sehr niedrige Preise anderswo bedeuten meist Konten, hinter denen keine echten Menschen stehen. Seriös ist ein Angebot, das nie nach Ihrem Passwort fragt und keine Tausende in Minuten verspricht."),
         ],
     },
     "real": {
@@ -697,6 +699,7 @@ DATA = {
         "body": [
             ("h2", "So bekommen Sie Instagram Likes auf Reels"),
             ("p", "Jedes Paket schickt echte Menschen auf Ihr Profil. Wir bitten sie, Ihnen zu folgen und Ihren neuesten Beitrag zu liken; ist das ein Reel, landet der Like auf dem Reel. Rising Influencer und Pro Influencer bringen mehr Menschen und stärkere Promotion; was sie sich sonst noch ansehen und liken, entscheiden sie selbst."),
+            ("p", "Instagram-Reel-Likes kaufen heißt bei uns: Sie buchen ein Monatspaket, und die Likes kommen von echten Menschen. Wenn Sie so wollen, sind es langsame Likes: Sie kommen über den Monat verteilt und nicht in einem Schwung."),
             ("h2", "Warum Bot-Likes auf Reels nach hinten losgehen"),
             ("p", "Instagram misst, wie lange Menschen ein Reel schauen. Likes ohne Wiedergabezeit dahinter sind ein Widerspruch, den der Algorithmus bemerkt, und das Reel wird nicht mehr ausgespielt. Echte Menschen können beides, schauen und liken, und dann passen die Signale zusammen."),
             ("h2", "Reel Likes aus Deutschland und darüber hinaus"),
@@ -791,6 +794,7 @@ DATA = {
         "body": [
             ("h2", "So bekommen Sie Instagram Kommentare, die zählen"),
             ("p", "Instagram Kommentare bekommen, auf Agenturart: Wir zeigen Ihr Profil echten Menschen und bitten sie, Ihnen zu folgen, Ihren neuesten Beitrag zu liken und einen Kommentar zu hinterlassen. Manche schreiben dann etwas, in ihren eigenen Worten. So entstehen Kommentare unter Instagram Beiträgen, die Gespräche anstoßen."),
+            ("p", "Manche suchen mit dem englischen Wort und wollen „Instagram Comments kaufen“; bei uns gibt es diese Kommentare nur im Monatspaket."),
             ("h2", "Wie viele Kommentare jedes Paket bringt"),
             ("ul", [
                 "Starter Creator: typischerweise 100–400 Kommentare im Monat.",

@@ -42,6 +42,7 @@ GUIDES = [
         faqs=(
             ("Reklam bütçesi ajans ücretine dahil mi?", "Hayır. Reklam bütçesi doğrudan Google ve Meta'ya ödenir; ajans ücreti yönetim, strateji ve içerik üretimini kapsar."),
             ("Neden 38.499 ₺'den başlıyorsunuz?", "Çünkü yalnızca paylaşım ya da yalnızca reklam satmıyoruz: tek kanallı pakette bile reklam, içerik ve funnel birlikte kurulur. Bu kapsamın altında müşteri getiren bir sistem kurmak gerçekçi değil."),
+            ("Dijital pazarlama fiyatları neye göre değişir?", "Kanal sayısına, içerik prodüksiyonuna, uzmanlık seviyesine, strateji ve funnel kurulumuna ve raporlamanın türüne göre değişir. Reklam bütçesi ajans ücretinden ayrıdır ve doğrudan Google, Meta veya TikTok'a ödenir."),
         ),
     ),
     Guide(

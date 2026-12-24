@@ -63,7 +63,7 @@ HUBS = {
         ),
         "blocks": (
             ("h2", "Reklam, içerik ve mesajlar neden aynı ekipte?"),
-            ("p", "Reklamı birine, sosyal medyayı başkasına, web sitesini üçüncü kişiye verdiğinizde sonuçtan kimse sorumlu olmaz. Reklamcı talep getirdiğini, içerikçi paylaşımı yaptığını söyler, telefon yine çalmaz. Dijital pazarlama ajansı olarak üçünü aynı ekipte topluyoruz: reklamda hangi cümle çalışıyorsa içerik de onu anlatıyor, gelen mesaj da aynı yerden cevaplanıyor."),
+            ("p", "Reklamı birine, sosyal medyayı başkasına, web sitesini üçüncü kişiye verdiğinizde sonuçtan kimse sorumlu olmaz. Reklamcı talep getirdiğini, içerikçi paylaşımı yaptığını söyler, telefon yine çalmaz. Dijital pazarlama ajansı olarak üçünü aynı ekipte topluyoruz: reklamda hangi cümle çalışıyorsa içerik de onu anlatıyor, gelen mesaj da aynı yerden cevaplanıyor. Reklam, sosyal medya ve içerik işini tek sistemde yürüten böyle bir ekibe entegre pazarlama ajansı da denir."),
             ("h2", "İlk görüşmede üç soru sorarız"),
             ("ul", (
                 "Müşteriniz sizi nerede arıyor: Google'da mı, Instagram'da mı, haritada mı?",
@@ -97,7 +97,7 @@ HUBS = {
         ),
         "blocks": (
             ("h2", "Sosyal medya pazarlama ajansı ne satar, siz ne alırsınız?"),
-            ("p", "Çoğu ajans paylaşım adedi satar: ayda şu kadar gönderi, bu kadar hikâye, birkaç Reels. Adet tutar ama müşteri gelmez, çünkü o gönderilerin neye hizmet ettiğini kimse sormamıştır. Biz önce satışı konuşuruz. Hangi hizmeti satmak istiyorsunuz, müşteri kararını neye bakarak veriyor, sizden önce kime soruyor? İçerik planı bu cevaplardan çıkar."),
+            ("p", "Çoğu ajans paylaşım adedi satar: ayda şu kadar gönderi, bu kadar hikâye, birkaç Reels. Adet tutar ama müşteri gelmez, çünkü o gönderilerin neye hizmet ettiğini kimse sormamıştır. Biz önce satışı konuşuruz. Hangi hizmeti satmak istiyorsunuz, müşteri kararını neye bakarak veriyor, sizden önce kime soruyor? İçerik planı bu cevaplardan çıkar. Sosyal medya içerik ajansı olarak bu soruların cevabını almadan çekime başlamayız."),
             ("h2", "Takipçi mi, müşteri mi?"),
             ("p", "İkisi aynı şey değil. Birkaç yüz takipçili bir klinik her hafta randevu dolduruyor olabilir, on binlerce takipçili bir kafe boş kalabilir. Hesabınızı büyütürüz, ama hedefi takipçi sayısına değil, gelen mesaja ve randevuya koyarız."),
             ("h2", "Hangi platformdan başlamalı?"),
@@ -106,7 +106,7 @@ HUBS = {
                 "TikTok: gösterince ilgi çeken işler için. Yeni açılmış bir hesap da keşfedilebilir.",
                 "YouTube ve LinkedIn: kararı uzun süren, önce güven isteyen hizmetler için.",
             )),
-            ("p", "Hepsinde birden olmak zorunda değilsiniz. Bir platformu iyi kullanan işletme, dördünde idare edenden daha çok müşteri alır."),
+            ("p", "Hepsinde birden olmak zorunda değilsiniz. Bir platformu iyi kullanan işletme, dördünde idare edenden daha çok müşteri alır. Sosyal medya reklamcılığı tarafında ise kampanyaları konuma, ilgi alanına ve davranışa göre kurarız."),
             ("h2", "Sosyal medya ajansı ücretini ne belirler?"),
             ("p", "Paketlerimiz aylık 38.499 ₺'den başlar; içerik üretimi, reklam yönetimi ve rapor bu fiyatın içindedir. Reklam bütçesi ayrıca planlanır ve doğrudan platforma ödenir. Ücret 81 ilde aynıdır."),
         ),

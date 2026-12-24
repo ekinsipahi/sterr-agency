@@ -53,11 +53,11 @@ DATA = {
         "pricing": ["ucuz instagram takipçi", "ucuz instagram takipçi satın al", "ucuz takipçi", "en ucuz", "uygun fiyat",
                     "düşük fiyat", "instagram takipçi fiyatları", "banka kartı", "kredi kartı", "apple pay", "$5",
                     "aylık", "iptal"],
-        "pack_1k": ["1000 instagram takipçi satın al", "1000 takipçi satın al", "1k instagram takipçi", "1.000"],
+        "pack_1k": ["1000 instagram takipçi satın al", "1000 takipçi satın al", "1k instagram takipçi", "1.000", "instagram 1.000 takipçi"],
         "pack_2k": ["2000 instagram takipçi satın al", "2000 takipçi satın al", "2k instagram takipçi", "2.000"],
         "pack_3k": ["3000 instagram takipçi satın al", "3000 takipçi satın al", "3k instagram takipçi", "3.000"],
-        "pack_5k": ["5000 instagram takipçi satın al", "5000 takipçi satın al", "5k instagram takipçi", "5.000"],
-        "pack_10k": ["10k instagram takipçi satın al", "10.000 instagram takipçi", "10 bin takipçi", "10k"],
+        "pack_5k": ["5000 instagram takipçi satın al", "5000 takipçi satın al", "5k instagram takipçi", "5.000", "instagram 5 bin takipçi satın almak"],
+        "pack_10k": ["10k instagram takipçi satın al", "10.000 instagram takipçi", "10 bin takipçi", "10k", "10k takipçi satın al"],
         "agency": ["instagram büyütme ajansı", "instagram ajansı", "instagram yönetim ajansı", "instagram tanıtım ajansı",
                    "instagram takipçi ajansı", "sosyal medya ajansı", "reels", "içerik ajansı"],
         "non_drop": ["düşmeyen instagram takipçi", "düşmeyen takipçi", "kalıcı takipçi", "kalıcı", "takipten çık", "düş"],
@@ -283,6 +283,7 @@ DATA = {
         "body": [
             ("h2", "Kimler için?"),
             ("p", "Yeni işletmeler, yeni başlayan içerik üreticileri ve gerçek büyümenin nasıl hissettirdiğini görmek için 1000 Instagram takipçi satın almak isteyen herkes."),
+            ("p", "Instagram 1.000 takipçi hedefi için önerimiz tek seferlik bir paket değil, aylık büyümedir."),
             ("h2", "1.000 takipçiye nasıl ulaşırsınız?"),
             ("p", "Sabit bir 1.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profilinizi her gün gerçek insanlara gösterip takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz. Genellikle her yeni takipçi 2–3 beğeni bırakır ve yaklaşık her 10 takipçiden biri yorum yapar. Starter Creator ile 1.000 takipçiye genellikle ilk ay içinde ulaşırsınız."),
             ("ul", [
@@ -356,6 +357,7 @@ DATA = {
         "body": [
             ("h2", "Kimler için?"),
             ("p", "Ay ay gerçek bir kitle kurmak için 5000 Instagram takipçi satın almak isteyen markalar ve içerik üreticileri."),
+            ("p", "Instagram 5 bin takipçi satın almak, yani 5k hedefine ulaşmak isteyenler için yolumuz aylık pakettir: büyüme ay ay ilerler."),
             ("h2", "5.000 takipçiye nasıl ulaşırsınız?"),
             ("p", "Sabit bir 5.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profilinizi her gün gerçek insanlara gösterip takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz. Genellikle her yeni takipçi 2–3 beğeni bırakır ve yaklaşık her 10 takipçiden biri yorum yapar. Pro Influencer ile 5.000 takipçiye genellikle bir ila iki ay içinde ulaşırsınız."),
             ("ul", [
@@ -380,6 +382,7 @@ DATA = {
         "body": [
             ("h2", "Kimler için?"),
             ("p", "10k Instagram takipçi satın almak ve 10 bin takipçi eşiğini gerçekten orada olan bir kitleyle geçmek isteyen hesaplar: uzun vadeli düşünen markalar, içerik üreticileri ve işletmeler."),
+            ("p", "10k takipçi satın al deyince akla tek seferlik bir teslimat gelir; oysa bu sayı her gün gelen gerçek insanlarla oluşur."),
             ("h2", "10.000 takipçiye nasıl ulaşırsınız?"),
             ("p", "Sabit bir 10.000 takipçi paketi satmıyoruz, çünkü takip edip etmemeye gerçek insanlar kendileri karar verir. Büyümeyi ajans paketleri olarak satıyoruz: profilinizi her gün gerçek insanlara gösterip takip etmelerini, beğenmelerini ve yorum yapmalarını rica ediyoruz. Genellikle her yeni takipçi 2–3 beğeni bırakır ve yaklaşık her 10 takipçiden biri yorum yapar. Pro Influencer ile 10.000 takipçiye genellikle bir ila üç ayda ulaşırsınız."),
             ("ul", [

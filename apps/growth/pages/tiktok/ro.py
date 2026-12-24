@@ -48,7 +48,8 @@ DATA = {
                  "urmaritori tiktok reali", "urmăritori tiktok care interacționează", "oameni reali", "autentici",
                  "organic", "țintiți", "urmăritori tiktok de calitate", "par reali", "like-uri", "realiști"],
         "pricing": ["urmăritori tiktok ieftini", "urmaritori tiktok ieftini", "cumperi urmăritori tiktok ieftini",
-                    "cei mai ieftini", "preț mic", "cost mic", "card de debit", "apple pay", "$5", "lunar", "anulezi"],
+                    "cei mai ieftini", "preț mic", "cost mic", "card de debit", "apple pay", "$5", "lunar", "anulezi",
+                    "urmăritori tik tok"],
         "pack_1k": ["cumpără 1000 de urmăritori tiktok", "cumpara 1000 urmaritori tiktok", "1k urmăritori tiktok", "1.000"],
         "pack_2k": ["cumpără 2000 de urmăritori tiktok", "cumpara 2000 urmaritori tiktok", "2k urmăritori tiktok", "2.000"],
         "pack_3k": ["cumpără 3000 de urmăritori tiktok", "cumpara 3000 urmaritori tiktok", "3k urmăritori tiktok", "3.000"],
@@ -302,7 +303,7 @@ DATA = {
         "lede": "Cei mai ieftini urmăritori sunt boții. Pachetele noastre de agenție îți aduc oameni reali la un preț lunar mic: urmăritori, like-uri și comentarii împreună.",
         "body": [
             ("h2", "Prețurile noastre"),
-            ("p", "Trei pachete pentru influenceri, facturate lunar: Starter Creator $79.99, Rising Influencer $149.99 și Pro Influencer $279.99. O lună de Starter aduce de obicei 1.000–4.000 de urmăritori noi, Rising 2.000–8.000 și Pro 4.000–16.000, fiecare cu 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Fără extra, fără costuri în plus pentru like-uri, vizualizări sau comentarii."),
+            ("p", "Trei pachete pentru influenceri, facturate lunar: Starter Creator $79.99, Rising Influencer $149.99 și Pro Influencer $279.99. O lună de Starter aduce de obicei 1.000–4.000 de urmăritori noi, Rising 2.000–8.000 și Pro 4.000–16.000, fiecare cu 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Fără extra, fără costuri în plus pentru like-uri, vizualizări sau comentarii. Unii caută urmăritori Tik Tok, cu numele scris separat: prețurile sunt aceleași."),
             ("h2", "De ce să nu cumperi urmăritori TikTok ieftini în altă parte?"),
             ("p", "Un pachet de 10.000 de urmăritori la $5 înseamnă 10.000 de boți. Nu se uită, nu apreciază și nu cumpără, mulți sunt șterși în câteva săptămâni, iar cei care rămân îl învață pe algoritm că videoclipurile tale nu prind. Cost mic la început, cost mare mai târziu. Cine caută „urmaritori tiktok ieftini” găsește de obicei exact asta."),
             ("h2", "Lunar, anulezi oricând"),

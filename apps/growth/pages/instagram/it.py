@@ -44,7 +44,9 @@ DATA = {
                  "comprare follower instagram online", "comprare follower su instagram",
                  "miglior sito per comprare follower instagram", "dove comprare follower instagram",
                  "piattaforma per comprare follower instagram", "sito", "like", "commenti", "pacchetto agenzia",
-                 "per paese", "italiani", "tedeschi"],
+                 "per paese", "italiani", "tedeschi",
+                 "agenzia: follower instagram",
+                 "quanto costa comprare follower su instagram"],
         "real": ["comprare follower instagram reali", "follower instagram reali", "follower instagram attivi",
                  "follower italiani", "persone reali", "autentici", "organici", "mirati",
                  "follower instagram di qualità", "interazioni", "like"],
@@ -162,6 +164,7 @@ DATA = {
             "visualizzazioni sui reel instagram in india",
             "comprare visualizzazioni reel instagram in india",
             "più economiche in india",
+            "compra visualizzazioni reel",
         ],
         "views_story": [
             "comprare visualizzazioni storie instagram",
@@ -257,6 +260,7 @@ DATA = {
                 "Visualizzazioni dalle stesse persone e, a volte, qualche salvataggio; su questi non diamo numeri.",
             ]),
             ("p", "Rising Influencer porta di solito circa il doppio, Pro Influencer circa il quadruplo. Sono stime basate su ciò che le persone reali fanno davvero. Ogni follower è una persona che ha scelto di seguirti, quindi alcuni mesi portano di più e altri di meno."),
+            ("p", "Sterr è un'agenzia: follower Instagram, like e commenti arrivano dentro un pacchetto mensile."),
             ("h2", "Come comprare follower su Instagram con Sterr"),
             ("ul", [
                 "Inserisci il tuo nome utente e la zona che ti interessa di più, per paese o per città: follower italiani, tedeschi o americani, per esempio. Proviamo prima lì. Tieni il profilo pubblico.",
@@ -274,6 +278,7 @@ DATA = {
             ("Vi serve la mia password?", "Mai. Ti chiediamo il nome utente, non la password. Tieni il profilo pubblico finché il pacchetto è attivo."),
             ("Posso scegliere da dove arrivano i follower?", "Puoi indicare la città, la regione o il paese che ti interessa di più e proviamo prima lì. Non possiamo promettere che arrivino tutti da un unico posto. Nel modulo d'ordine vedi quali lingue parlano in questo momento le persone della nostra rete."),
             ("Come si riconosce un buon sito per comprare follower?", "Da tre cose: non chiede mai la password, la sua crescita richiede giorni e settimane e ti dice chi sono i follower. Se un sito promette migliaia di follower in pochi minuti, sono bot."),
+            ("Quanto costa comprare follower su Instagram?", "Starter Creator costa $79.99 al mese, Rising Influencer $149.99 e Pro Influencer $279.99. Follower, like e commenti arrivano insieme, e puoi disdire quando vuoi dal tuo account."),
         ],
     },
     "real": {
@@ -751,6 +756,7 @@ DATA = {
                 "Chiediamo loro di seguirti e di mettere like al tuo ultimo post. Ognuno decide per sé, e chi ti segue può vedere il Reel successivo.",
                 "Rising Influencer e Pro Influencer portano più persone e una promozione più forte.",
             ]),
+            ("p", "C'è chi cerca «compra visualizzazioni Reel»: noi non vendiamo un numero di visualizzazioni, ma mostriamo il tuo profilo a persone reali e chiediamo loro di seguirti. Non chiediamo di guardare i Reel: quello lo decide ognuno."),
             ("h2", "Visualizzazioni reel Instagram economiche? Leggi prima questo"),
             ("p", "Le offerte di visualizzazioni reel Instagram a pochi centesimi sono bot. Anche le più economiche in India o altrove ti costano l'unica cosa che conta: che il Reel venga mostrato a persone reali."),
             ("h2", "Visualizzazioni sui Reel Instagram in India"),

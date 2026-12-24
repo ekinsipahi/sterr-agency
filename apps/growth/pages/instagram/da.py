@@ -193,7 +193,7 @@ DATA = {
         "blog_choose_likes": [
             "hvordan køber man instagram-likes",
             "likes-pakke",
-            "vælge",
+            "vælge", "køb instagram-likes",
         ],
         "blog_views_money": [
             "penge for instagram-visninger",
@@ -873,6 +873,7 @@ DATA = {
             ("p", "En seriøs tjeneste beder om dit brugernavn, aldrig om din adgangskode."),
             ("h2", "4. Se efter følgere i pakken"),
             ("p", "Likes, der kommer uden følgere, passer ikke til din konto. Vælg en pakke, hvor de samme mennesker følger, liker og kommenterer."),
+            ("p", "Søger du på »køb Instagram-likes«, så vælg en pakke, hvor likes kommer sammen med følgere og kommentarer; hos os sælges likes aldrig alene."),
             ("h2", "5. Tjek, hvordan du betaler"),
             ("p", "Kort, Apple Pay eller Google Pay gennem en kendt betalingsudbyder. Undgå tjenester, der kun tager imod overførsler."),
             ("callout", "Vores pakker består hvert tjek: rigtige mennesker, fordelt over 30 dage, ingen adgangskode. Nemt at vælge."),

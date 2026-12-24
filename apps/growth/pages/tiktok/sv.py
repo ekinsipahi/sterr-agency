@@ -75,7 +75,7 @@ DATA = {
             "få fler visningar på tiktok",
             "få tiktok likes på inlägg",
             "videovisningar",
-            "10 sätt",
+            "10 sätt", "köp tiktok-visningar",
         ],
         "blog_still_buy": [
             "kan man fortfarande köpa tiktok likes",
@@ -980,6 +980,7 @@ DATA = {
             ]),
             ("h2", "Så får du TikTok likes på inlägg efter inlägg"),
             ("p", "Likes följer visningar: ju fler riktiga människor som tittar, desto fler gillar. I våra paket visar vi därför din profil för riktiga människor och ber dem titta på din senaste video och gilla den."),
+            ("p", "Söker du på ”köp TikTok-visningar”? Vi säljer inget antal visningar: i våra paket ber vi riktiga människor titta på din senaste video, och var och en bestämmer själv."),
             ("callout", "Få fler videovisningar från riktiga människor: välj ett paket."),
         ],
         "faqs": [

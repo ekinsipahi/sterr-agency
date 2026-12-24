@@ -51,7 +51,7 @@ DATA = {
                  "qui interagissent", "réalistes"],
         "pricing": ["abonnés tiktok pas cher", "acheter des abonnés tiktok pas cher", "le moins cher", "prix bas",
                     "petit prix", "carte bancaire", "apple pay", "$5", "mensuel", "résilier"],
-        "pack_1k": ["acheter 1000 abonnés tiktok", "1k abonnés tiktok", "1 000"],
+        "pack_1k": ["acheter 1000 abonnés tiktok", "1k abonnés tiktok", "1 000", "1000 abonnés tiktok pas cher", "1000 followers tiktok pas cher"],
         "pack_2k": ["acheter 2000 abonnés tiktok", "2k abonnés tiktok", "2 000"],
         "pack_3k": ["acheter 3000 abonnés tiktok", "3k abonnés tiktok", "3 000"],
         "pack_5k": ["acheter 5000 abonnés tiktok", "5k abonnés tiktok", "5 000"],
@@ -62,10 +62,13 @@ DATA = {
         "non_drop": ["abonnés tiktok qui ne partent pas", "abonnés qui restent", "non drop", "permanents",
                      "se désabonner", "perte d'abonnés"],
         "guide_speed": ["abonnés tiktok instantanés", "livraison instantanée", "livraison rapide",
-                        "livraison progressive", "drip feed", "chaque jour"],
+                        "livraison progressive", "drip feed", "chaque jour",
+                        "abonnés tiktok instantané"],
         "guide_buy": ["peut-on acheter des abonnés tiktok", "banni", "légal", "vaut le coup",
                       "avantages et inconvénients", "iphone", "android", "combien d'abonnés", "compte privé",
-                      "sans se faire bannir"],
+                      "sans se faire bannir",
+                      "achat d'abonnés tiktok",
+                      "abonnés tik tok"],
         "blog_choose_likes": [
             "comment acheter des likes tiktok",
             "pack de likes",
@@ -180,6 +183,7 @@ DATA = {
             "likes sur vos vidéos",
             "avoir des likes tiktok sur vos vidéos",
             "likes de vidéos depuis l'inde",
+            "achat de likes tiktok",
         ],
         "packages": [
             "acheter des abonnés, likes et vues tiktok",
@@ -350,6 +354,7 @@ DATA = {
             ("Combien de temps pour 1 000 vrais abonnés ?", "Avec Starter Creator, généralement dès le premier mois. De vraies personnes suivent à leur rythme, donc chaque mois est un peu différent."),
             ("Est-ce un pack unique de 1 000 ?", "Non. Nous vendons la croissance sous forme de packs agence mensuels ; Starter Creator coûte $79.99 par mois, résiliable à tout moment depuis votre compte."),
             ("Ai-je aussi des likes et des commentaires ?", "Oui, venant des mêmes vraies personnes : en général 2 à 3 likes par nouvel abonné et environ un commentaire pour 10."),
+            ("1000 abonnés TikTok pas cher : à quoi s'attendre ?", "Un prix très bas cache le plus souvent des comptes qui ne sont pas de vraies personnes : des bots qui n'aiment pas et ne commentent pas. Nous ne prétendons pas être les moins chers : Starter Creator coûte $79.99 par mois et permet généralement d'atteindre 1 000 abonnés dès le premier mois. Certains cherchent « 1000 followers TikTok pas cher » : la réponse est la même."),
         ],
     },
     "pack_2k": {
@@ -525,6 +530,7 @@ DATA = {
             ("La livraison en drip feed est-elle sans risque ?", "Pas avec des bots : les dégâts mettent simplement plus de temps à arriver. Quand de vraies personnes s'abonnent, étaler les arrivées est plus sûr que tout recevoir d'un coup."),
             ("Pouvez-vous aller plus vite ?", "Non. Plus vite, ce seraient des bots."),
             ("Quand verrai-je les premiers nouveaux abonnés ?", "Généralement dans les premiers jours après le paiement."),
+            ("Abonnés TikTok : instantané, est-ce possible ?", "Pas avec de vraies personnes : elles n'arrivent pas toutes en quelques minutes. Chez nous, la croissance se répartit sur le mois et rien n'arrive d'un seul coup. Les offres instantanées reposent sur des bots."),
         ],
     },
     "guide_buy": {
@@ -537,7 +543,7 @@ DATA = {
             ("h2", "Acheter des abonnés peut-il faire bannir votre compte TikTok ?"),
             ("p", "Acheter des bots, oui. Les règles de TikTok interdisent l'engagement factice, et les comptes qui y ont recours peuvent être limités, perdre de la portée ou, en cas de récidive, être bannis. Chez nous, ce sont de vraies personnes qui vous suivent, jamais des bots, et aucun outil automatisé ne touche à votre compte. C'est le point de départ pour grandir sans se faire bannir : des personnes, pas des scripts. La décision, elle, revient toujours à TikTok, au cas par cas."),
             ("h2", "Est-ce légal ?"),
-            ("p", "Dans la plupart des pays, acheter des abonnés n'est pas illégal, mais les bots enfreignent les conditions de TikTok et peuvent tromper vos clients. Les abonnés que nous apportons sont des personnes réelles, et non de faux comptes. Si vos chiffres font partie de votre publicité, renseignez-vous aussi sur les règles en vigueur là où vous vivez."),
+            ("p", "Dans la plupart des pays, acheter des abonnés n'est pas illégal, mais les bots enfreignent les conditions de TikTok et peuvent tromper vos clients. Les abonnés que nous apportons sont des personnes réelles, et non de faux comptes. Si vos chiffres font partie de votre publicité, renseignez-vous aussi sur les règles en vigueur là où vous vivez. Avant tout achat d'abonnés TikTok, posez-vous une question : qui va vous suivre ?"),
             ("h2", "Avantages et inconvénients"),
             ("ul", [
                 "Avantage : un public plus large met les nouveaux spectateurs en confiance plus vite.",
@@ -551,6 +557,7 @@ DATA = {
             ("p", "Aucune application nécessaire. Ouvrez notre site dans le navigateur de votre téléphone, sur iPhone ou Android, saisissez votre nom d'utilisateur et payez avec Apple Pay, Google Pay ou une carte."),
             ("h2", "Combien d'abonnés peut-on obtenir ?"),
             ("p", "Chez nous, en général 1 000 à 4 000 par mois avec Starter Creator et jusqu'à 4 000 à 16 000 avec Pro Influencer, avec les likes et les commentaires des mêmes personnes. Tant que le pack est actif, nous continuons de montrer votre profil à de nouvelles personnes et de leur demander de vous suivre."),
+            ("p", "Vous cherchez des « abonnés Tik Tok », avec le nom écrit en deux mots ? Il s'agit bien de la même application, et ces chiffres valent aussi pour vous."),
         ],
         "faqs": [
             ("Acheter des abonnés, est-ce que ça aide ?", "Les vrais peuvent aider : ils rendent votre compte crédible, et certains regardent, aiment et commentent vos vidéos. Les bots ne changent qu'un chiffre, et vous coûtent des vues."),
@@ -702,6 +709,7 @@ DATA = {
         "body": [
             ("h2", "Comment avoir des likes TikTok sur vos vidéos"),
             ("p", "Chaque pack envoie de vraies personnes vers votre profil. Nous leur demandons de vous suivre, de regarder votre dernière vidéo et de l'aimer. Rising Influencer et Pro Influencer amènent plus de personnes et une promotion plus forte ; ce qu'elles regardent et aiment, ce sont elles qui le choisissent."),
+            ("p", "Chez nous, l'achat de likes TikTok passe toujours par un pack mensuel : les likes arrivent avec des abonnés et des commentaires, jamais seuls."),
             ("h2", "Pourquoi les likes de bots sur les vidéos se retournent contre vous"),
             ("p", "TikTok mesure combien de temps les gens regardent une vidéo. Des likes sur vos vidéos sans temps de visionnage derrière, c'est une incohérence que l'algorithme remarque, et la vidéo cesse d'être montrée. Avec de vraies personnes, likes et temps de visionnage peuvent aller de pair."),
             ("h2", "Des likes de vidéos depuis l'Inde et ailleurs"),

@@ -61,7 +61,7 @@ DATA = {
         "guide_speed": ["instant instagram-følgere", "umiddelbare instagram-følgere", "umiddelbar levering", "rask levering",
                         "gradvis levering", "drip feed", "daglig"],
         "guide_buy": ["kan man kjøpe instagram-følgere", "utestengt", "lovlig", "verdt det", "fordeler og ulemper", "iphone", "android",
-                      "hvor mange følgere", "privat konto", "uten å bli utestengt"],
+                      "hvor mange følgere", "privat konto", "uten å bli utestengt", "kjøp følgere"],
         "packages": [
             "kjøpe instagram-følgere, likes og visninger",
             "kjøpe instagram-likes og følgere",
@@ -543,6 +543,7 @@ DATA = {
             ]),
             ("h2", "Er det verdt det?"),
             ("p", "Bots: nei. Ekte mennesker: hvis følgerne dine kan bli kunder, kan én ny kunde være nok til å dekke hele måneden."),
+            ("p", "Søker du på «kjøp følgere», er det viktigste spørsmålet hvem følgerne er: ekte mennesker som selv velger å følge deg, eller bots."),
             ("h2", "Slik kjøper du på iPhone eller Android"),
             ("p", "Du trenger ingen app. Åpne nettsiden vår i nettleseren på iPhone eller Android, skriv inn brukernavnet ditt og betal med Apple Pay, Google Pay eller kort."),
             ("h2", "Hvor mange følgere kan du få?"),
