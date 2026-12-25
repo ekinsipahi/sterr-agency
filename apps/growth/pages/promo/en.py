@@ -62,6 +62,7 @@ DATA = {
             ("p", "It's an Instagram promotion service for people who want an audience, not a number: creators, small businesses, brands launching something new, artists and musicians. If you want Instagram promotion for followers, that is part of every package: we ask visitors to follow you, and each one decides."),
             ("h2", "Instagram promotion cost"),
             ("p", "The ads inside the app are sold in an auction, per impression or per click. What you pay depends on your audience, your country and the season, and the reach stops when the budget runs out. Our Instagram promotion pricing is fixed instead: Starter Creator at $79.99, Rising Influencer at $149.99 and Pro Influencer at $279.99 a month. When you buy Instagram promotion from us, you pay by the month, not per impression."),
+            ("h2", "Instagram promotion: followers, likes and comments together"),
             ("p", "Each package brings typical monthly ranges of new followers, likes and comments, never a count we promise. Real people choose, so every month is a little different: one month brings more, the next a bit less. All three Instagram promotion packages run for 30 days."),
             ("h2", "Does Instagram promotion work?"),
             ("p", "It works when real people see your profile and like what they find. That is why the profile matters as much as the promotion: a clear bio, recent posts and a public account. A profile that looks alive turns visitors into followers; an empty one doesn't, whoever sends the traffic."),
@@ -124,6 +125,7 @@ DATA = {
             ("What do the best TikTok promotion services have in common?", "They name the company behind them, work without your password and say where your profile or video will be shown. None of them promises thousands in minutes."),
             ("Is this organic TikTok promotion?", "No ad is bought and no bots are used. People do not arrive unprompted, though: we show your profile to real visitors of our own network and ask them to follow you. Each one decides."),
             ("What is the TikTok promotion price?", "Starter Creator is $79.99, Rising Influencer $149.99 and Pro Influencer $279.99 a month. The price of each package is fixed, so there is no daily budget to set."),
+            ("TikTok promotion: followers or views?", "Followers first. We ask visitors to follow you, and also to watch your latest video, like it and comment, and each one decides. So a package has typical monthly ranges of followers, likes and comments, and no promised number of views."),
         ),
     },
 }

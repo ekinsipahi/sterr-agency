@@ -244,7 +244,7 @@ DATA = {
         "lede": "If you want to buy real TikTok followers, the question is simple: is there a person behind each follow? With us there always is. Real active TikTok followers, arriving every day for 30 days.",
         "body": [
             ("h2", "How to recognize a real TikTok follower"),
-            ("p", "Open the profile. A genuine person follows a mix of accounts, has a photo or a few videos of their own, and doesn't have a name made of random digits. A bot follows thousands of profiles and has watched none of them. You can check any new follower this way, on any day of the month."),
+            ("p", "When you buy TikTok followers, real ones are easy to check: open the profile. A genuine person follows a mix of accounts, has a photo or a few videos of their own, and doesn't have a name made of random digits. A bot follows thousands of profiles and has watched none of them. You can check any new follower this way, on any day of the month."),
             ("h2", "What active TikTok followers do for a video"),
             ("p", "TikTok shows a new video to a small first group, and some of your own followers are in it. Real active TikTok followers watch, like and sometimes comment, so the video gets a fair start. If they are bots, nothing happens in that first group. The difference shows in the numbers too: typically 2–3 likes for every new follower and about one comment for every 10. Those are TikTok followers that engage."),
             ("h2", "Are there non drop TikTok followers?"),
@@ -564,6 +564,7 @@ DATA = {
             ("h2", "Who we are"),
             ("p", "Sterr is a digital growth agency based in Türkiye, with a team across Europe. We actively grow TikTok accounts with real people, and we work under our own name."),
             ("h2", "How to tell if a site is legitimate"),
+            ("p", "Before you buy TikTok followers, legit sites are easy to tell from the rest. Run these five checks on any of them, ours included."),
             ("ul", [
                 "It never asks for your password.",
                 "Its growth takes days and weeks, not minutes.",
@@ -590,7 +591,7 @@ DATA = {
         "lede": "We're an agency, so we sell growth as packages, not as loose numbers. With every TikTok package we show your profile to real visitors of our own network and ask them to follow you, watch your latest video, like it and comment.",
         "body": [
             ("h2", "Why TikTok followers, likes and views belong together"),
-            ("p", "On TikTok a view comes first. Someone watches, maybe likes, opens your profile and then follows. Sites that sell those steps one by one break the order: 10,000 likes on a video with 3,000 views, or 5,000 new followers and not one more view. When you buy TikTok followers, likes and views as one package, they come from the same people and fit together. That is why you buy TikTok packages here, not single numbers. If you want to buy TikTok followers and likes, they come together in one package."),
+            ("p", "On TikTok a view comes first. Someone watches, maybe likes, opens your profile and then follows. Sites that sell those steps one by one break the order: 10,000 likes on a video with 3,000 views, or 5,000 new followers and not one more view. When you buy TikTok followers, likes and views as one package, they come from the same people and fit together. That is why you buy TikTok packages here, not single numbers. If you want to buy TikTok followers and likes, they come together in one package. The same goes if you want to buy TikTok followers and views: we ask the same visitors to watch your latest video, and each one decides."),
             ("h2", "Three packages for TikTok followers, every 30 days"),
             ("ul", [
                 "Starter Creator, $79.99 a month: typically 1,000–4,000 new followers, 2,000–12,000 likes, 100–400 comments, plus views.",

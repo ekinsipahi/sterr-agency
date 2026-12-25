@@ -238,8 +238,9 @@ DATA = {
             ("h2", "What real means here"),
             ("p", "Real active Instagram followers are genuine people with their own accounts, photos and lives. They don't just look real, they are real. That's what makes them high quality Instagram followers. We show them your profile and ask them to follow, like and comment, and each one decides. Some may become customers. Buying Instagram followers that are active only makes sense when there is a person behind each account."),
             ("h2", "Instagram followers that engage"),
-            ("p", "Real engagement can't be faked, only earned from people. Because our followers are authentic people who chose to follow you, they are realistic, active Instagram followers that engage: typically 2–3 likes for every new follower and about one comment for every 10. If you want to buy Instagram followers that engage, they have to be people: we ask them to like and comment, and each one decides."),
+            ("p", "Real engagement can't be faked, only earned from people. Because our followers are authentic people who chose to follow you, they are realistic, active Instagram followers that engage: typically 2–3 likes for every new follower and about one comment for every 10. If you want to buy Instagram followers that engage, they have to be people: we ask them to like and comment, and each one decides. So when you buy Instagram followers, active people are what to look for, not a big number."),
             ("h2", "Organic, authentic, targeted"),
+            ("p", "When you buy Instagram followers, organic means one thing here: we show your profile and ask, and the person decides."),
             ("ul", [
                 "Organic: people who decide to follow you when we show them your profile, followers that interact with what you post.",
                 "Authentic: real profiles, no bots, no fake accounts.",
@@ -263,8 +264,8 @@ DATA = {
         ],
         "faqs": [
             ("Will real followers also give me likes?", "Usually, yes. We also ask them to like your latest post and leave a comment: typically 2–3 likes per new follower. We don't sell likes separately, because likes without a person behind them are a fake signal."),
-            ("What makes these high quality Instagram followers?", "They are real people who saw your profile and chose to follow. Quality is who the follower is, not how fast they arrive."),
-            ("Can I target a specific city?", "You can name it, and we try there first. We can't promise that everyone comes from one city: it depends on who is in our network, and the order form shows today's mix of languages."),
+            ("What makes these high quality Instagram followers?", "They are real people who saw your profile and chose to follow. When you buy Instagram followers, high quality is about who the follower is, not how fast they arrive."),
+            ("Can I buy Instagram followers targeted to a specific city?", "You can name it, and we try there first. We can't promise that everyone comes from one city: it depends on who is in our network, and the order form shows today's mix of languages."),
             ("Will I lose followers if I cancel?", "Not in waves. The people who followed you stay your followers; only new ones stop arriving. A few may unfollow over time, as on any account."),
             ("Can I buy Instagram followers that like my posts?", "We ask the people who follow you to like your latest post and comment, and each one decides. Typically each new follower leaves 2–3 likes. Followers and likes come together in a monthly package, since we don't sell likes on their own."),
         ],

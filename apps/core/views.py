@@ -177,6 +177,30 @@ REMOVED_ON = "2026-12-23"
 # so that Google comes back for them soon. Give it a new date only after a change on most pages: a date that
 # moves without a new text teaches Google to ignore it.
 CHANGED_ON = "2026-12-23"
+# Pages whose text changed after those days: the searches people still find them with were written on them. The first
+# step (2026-12-24) is listed for the pages that never left Google only, since the others came back that day and carry
+# REOPENED_ON anyway; the second step (2026-12-25) wrote on six English pages. Add a page only when a sentence on it
+# really changed that day.
+WRITTEN_ON = {
+    **dict.fromkeys((
+        "/dijital-pazarlama-ajansi/", "/en/guides/digital-marketing-agency-pricing/",
+        "/en/guides/social-media-agency-contract/", "/en/guides/social-media-agency-pricing/",
+        "/en/guides/what-is-a-digital-marketing-specialist/", "/en/guides/what-is-a-social-media-agency/",
+        "/en/influencer-agency/", "/en/influencer-agency/what-does-an-influencer-agency-do/", "/en/instagram-followers/",
+        "/en/instagram-followers/how-much-does-instagram-pay-for-views/",
+        "/en/instagram-followers/how-to-buy-instagram-likes/", "/en/instagram-followers/instagram-growth-agency/",
+        "/en/instagram-followers/pricing/", "/en/instagram-followers/real-active-followers/",
+        "/en/instagram-followers/should-you-buy-instagram-followers/", "/en/instagram-likes-packages/gradual-delivery/",
+        "/en/instagram-packages/", "/en/instagram-promotion/", "/en/tiktok-followers/", "/en/tiktok-followers/pricing/",
+        "/en/tiktok-followers/should-you-buy-tiktok-followers/", "/en/tiktok-likes-packages/", "/en/tiktok-packages/",
+        "/en/tiktok-promotion/", "/influencer-ajansi/", "/rehber/dijital-pazarlama-ajansi-fiyatlari/",
+        "/rehber/sosyal-medya-ajansi-fiyatlari/", "/rehber/sosyal-medya-ajansi-nedir/", "/sosyal-medya-ajansi/",
+    ), "2026-12-24"),
+    **dict.fromkeys((
+        "/en/instagram-followers/real-active-followers/", "/en/tiktok-followers/real-active-followers/",
+        "/en/tiktok-followers/is-sterr-legit/", "/en/tiktok-packages/", "/en/instagram-promotion/", "/en/tiktok-promotion/",
+    ), "2026-12-25"),
+}
 
 
 def _sections():
@@ -193,6 +217,8 @@ def _sections():
 def _lastmod(name, path):
     if name == REMOVED_SECTION:
         return REMOVED_ON
+    if path in WRITTEN_ON:
+        return WRITTEN_ON[path]
     return google.REOPENED_ON if not google.CLOSING and google.was_closed(path) else CHANGED_ON
 
 
