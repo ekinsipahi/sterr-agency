@@ -10,7 +10,11 @@ Copy placeholders: {city} İstanbul · {loc} İstanbul'da · {abl} İstanbul'dan
 import hashlib
 from dataclasses import dataclass, field
 
+from django.urls import reverse
+from django.utils.safestring import mark_safe
+
 from .cities import City
+from .local import KEYS, LOCAL
 
 TITLE_MAX = 60
 DESC_MAX = 158
@@ -75,7 +79,7 @@ CLUSTERS = [
             ("Aylık performans raporu", "Harcanan her liranın kaç görüşmeye ve satışa dönüştüğünü gösteren şeffaf rapor."),
         ),
         faqs=(
-            ("{loc} dijital pazarlama ajansı ile çalışmak için ofisinize gelmem gerekiyor mu?", "Hayır. Türkiye'nin 81 ilinde uzaktan çalışıyoruz; strateji görüşmeleri online yapılır. İçerik çekimi gerektiğinde ekibimiz {city} dahil bulunduğunuz yere gelir."),
+            ("{loc} dijital pazarlama ajansı ile çalışmak için ofisinize gelmem gerekiyor mu?", "Hayır. Türkiye'nin 81 ilinde uzaktan çalışıyoruz; strateji görüşmeleri online yapılır. Bir dijital reklam ajansı {loc} ofis açmadan da reklamınızı doğru ilçelere gösterebilir. İçerik çekimi gerektiğinde ekibimiz {city} dahil bulunduğunuz yere gelir."),
             ("Dijital pazarlama ajansı fiyatları {loc} ne kadar?", "Paketlerimiz aylık 38.499 ₺'den başlar. Ödeme her ayın başında peşin alınır. Reklam bütçesi hizmet bedelinden ayrıdır."),
             ("Ne kadar sürede sonuç alırım?", "Reklam kanalında ilk nitelikli talepler genellikle ilk haftalarda gelir. Marka yayılımı ise 3–6 ay içinde birikerek büyür; bu yüzden ikisini birlikte kurgularız."),
             ("Hangi sektörlerle çalışıyorsunuz?", "Özel ders öğretmenlerinden e-ticaret markalarına, kliniklerden profesyonel hizmetlere kadar talebin ölçülebildiği her sektörle çalışıyoruz."),
@@ -176,7 +180,7 @@ CLUSTERS = [
             ("{loc} sosyal medya yönetimi hizmetine neler dahil?", "İçerik planı, prodüksiyon, paylaşım, DM/yorum yönetimi, reklam kurulumu ve aylık rapor. Paket seviyesine göre içerik adedi ve kanal sayısı değişir."),
             ("Hesaplarımın erişimi bende kalır mı?", "Evet. Tüm hesaplar ve reklam hesapları sizin mülkiyetinizde kalır; biz yetkili kullanıcı olarak çalışırız."),
             ("Paylaşımları onaylayabilir miyim?", "Evet. Aylık içerik planı yayından önce onayınıza sunulur."),
-            ("Fiyatlar nasıl belirleniyor?", "Paketlerimiz aylık 38.499 ₺'den başlar; kanal sayısı, içerik hacmi ve reklam kapsamına göre üç seviye sunuyoruz."),
+            ("Sosyal medya yönetimi {loc} nasıl fiyatlandırılıyor?", "Paketlerimiz aylık 38.499 ₺'den başlar; kanal sayısı, içerik hacmi ve reklam kapsamına göre üç seviye sunuyoruz."),
         ),
         pricing_heading="{city} sosyal medya yönetimi fiyatları",
         related_guides=("sosyal-medya-ajansi-nedir", "sosyal-medya-ajansi-fiyatlari"),
@@ -243,7 +247,7 @@ CLOSING = {
     "dijital-pazarlama-ajansi": "{city} dijital pazarlama ajansları arasında karar verirken portföye, raporlama şeffaflığına ve müşteri getirme sistemine bakın. Dijital pazarlama ajansı fiyatları {loc} kapsamına göre değişir; biz her paketin içeriğini açıkça yazıyor ve her ay ne getirdiğimizi raporluyoruz. İster {city} reklam ajansları listesine bakın, ister bir {city} internet ajansı arayın, sorulacak soru aynı: kim neyi ölçüyor ve size ne raporlanıyor? {city} performans pazarlaması çalışmalarında da ölçü aynıdır: dijital reklamcılık için harcadığınız her liranın kaç talebe dönüştüğünü gösteriyoruz.",
     "sosyal-medya-ajansi": "{city} sosyal medya ajansları çoğunlukla paylaşım adedi satar. Biz ise içerik, reklam ve mesaj yönetimini tek bir satış akışına bağlarız. Sosyal medya ajansı fiyatları {loc} kapsamına göre değişir; paketlerimizin neleri içerdiğini aşağıda açıkça görebilirsiniz. {city} sosyal medya danışmanlığı arayan işletmeler için ilk adım, müşteriyi hangi kanalın getireceğine birlikte karar verdiğimiz strateji görüşmesidir.",
     "sosyal-medya-yonetimi-ajansi": "{loc} sosyal medya yönetimi hizmeti alırken hesapların sizde kalmasına, içerik onay sürecine ve raporlamanın satış odaklı olmasına dikkat edin. Sosyal medya yönetimi ajansı olarak bu üçünü sözleşmemize yazıyoruz. {city} sosyal medya yönetim ajansı da deseniz, {city} sosyal medya hesap yönetimi de deseniz iş aynıdır: plan, çekim, paylaşım ve mesajlar tek ekipte. {city} sosyal medya hizmetleri arasından size hangilerinin uyduğuna ilk görüşmede birlikte karar veririz.",
-    "dijital-pazarlama-uzmani": "{city} dijital pazarlama uzmanları arasında seçim yapmak yerine, farklı alanlarda uzmanlaşmış bir ekiple çalışın. Dijital pazarlama uzmanlığı gerektiren her işi — reklam, içerik, analiz — tek bir aylık bedelle yönetiyoruz.",
+    "dijital-pazarlama-uzmani": "{city} dijital pazarlama uzmanları arasında seçim yapmak yerine, farklı alanlarda uzmanlaşmış bir ekiple çalışın. Dijital pazarlama uzmanlığı gerektiren her işi — reklam, içerik, analiz — tek bir aylık bedelle yönetiyoruz. Aradığınız bir {city} Google reklam uzmanı ise o da bu ekibin içindedir: kampanyanızı kurar, her gün takip eder, hesap sizin adınıza kalır.",
 }
 
 
@@ -280,17 +284,26 @@ def _rotated(templates: tuple, city: City, salt: str) -> tuple:
     return templates[h:] + templates[:h]
 
 
+def _own(cluster: Cluster, city: City) -> dict:
+    """What this page says of its own city (apps/seo/local.py): heading, paragraphs with their links in place, questions."""
+    own = LOCAL.get((cluster.slug, city.slug), {})
+    urls = {key: reverse("seo:city", args=[slug, city.slug]) for key, slug in KEYS.items()} if own else {}
+    return {"h2": own.get("h2"), "p": [mark_safe(p.format(**urls)) for p in own.get("p", ())], "faqs": own.get("faqs", ())}
+
+
 def city_page(cluster: Cluster, city: City) -> dict:
     ctx = _ctx(city)
     fmt = lambda s: s.format(**ctx)  # noqa: E731
+    own = _own(cluster, city)
     return {
+        "own": own,
         "title": _fit(cluster.titles, ctx, TITLE_MAX),
         "description": _fit(_rotated(cluster.descriptions, city, cluster.slug), ctx, DESC_MAX),
         "h1": fmt(cluster.h1),
         "intro": fmt(_pick(cluster.intros, city, cluster.slug)),
         "keywords": [fmt(k) for k in cluster.city_keywords],
         "deliverables": [(fmt(t), fmt(b)) for t, b in cluster.deliverables],
-        "faqs": [(fmt(q), fmt(a)) for q, a in cluster.faqs],
+        "faqs": [*own["faqs"], *((fmt(q), fmt(a)) for q, a in cluster.faqs)],
         "pricing_heading": fmt(cluster.pricing_heading),
         "tier_text": fmt(TIER_COPY[city.tier]),
         "closing": fmt(CLOSING[cluster.slug]),

@@ -17,6 +17,7 @@ DATA = {
             "gaming", "dünya çapında", "en iyi influencer ajansı", "küçük bir influencer olarak ajansa ihtiyacım var mı",
             "küçük bir içerik üreticisi",
             "instagram influencer ajansları",
+            "youtuber ajansı", "nano influencer ajansı", "micro influencer ajansı",
         ],
         "guide_what": ["influencer pazarlama ajansı ne yapar", "influencer ajansı", "influencer marketing ajansı", "influencer reklam ajansı", "influencer olmak için ajans", "influencer ajansları"],
         "guide_red_flags": ["ödenmeyen ücretler", "uyarı işaretleri", "red flag", "influencer ajansı"],
@@ -31,7 +32,7 @@ DATA = {
         "platforms": [
             ("Instagram", "Kademeli gelen gerçek takipçiler. Botsuz büyümek isteyen içerik üreticileri için Instagram influencer ajansı."),
             ("TikTok", "Videolarınızı gerçekten izleyebilecek insanlarla aktif, gerçek büyüme. Yalnızca kullanıcı adınızla çalışan bir TikTok influencer ajansı."),
-            ("YouTube", "Kanalınıza gerçek aboneler; onlardan izlemelerini, beğenmelerini ve yorum yapmalarını da rica ediyoruz. YouTube paketlerimiz şimdilik İngilizce sayfada."),
+            ("YouTube", "Kanalınıza gerçek aboneler; onlardan izlemelerini, beğenmelerini ve yorum yapmalarını da rica ediyoruz. YouTuber ajansı arıyorsanız YouTube paketlerimiz şimdilik İngilizce sayfada."),
             ("Gaming", "Gaming içerik üreticileri, Instagram ve TikTok klipleriyle bizimle büyüyebilir."),
         ],
         "body": [
@@ -57,6 +58,7 @@ DATA = {
         "faqs": [
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
             ("Küçük içerik üreticileriyle çalışıyor musunuz?", "Evet. Tam da küçük içerik üreticileri için varız: gerçek büyüme en çok yeni başlarken önemlidir."),
+            ("Nano influencer ajansı arıyorum, kaç takipçi yeterli?", "Bizde alt sınır yok; hesabınız herkese açık olsun ve düzenli paylaşın, yeter. Nano influencer denince genellikle birkaç bin, mikro denince on binlerce takipçisi olan hesap anlaşılır. Markalar adına çalışan bir micro influencer ajansı ise sizi ancak gerçek ve ilgili bir kitleniz olduğunda arar."),
             ("Bana marka anlaşması buluyor musunuz?", "Hayır, menajeriniz olarak çalışmıyoruz. Biz gerçek insanlardan oluşan bir kitle büyütüyoruz; markaların aradığı da budur."),
             ("Sözleşme imzalamam gerekiyor mu?", "Hayır. Ajans paketi aylıktır ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
             ("Şifremi istiyor musunuz?", "Asla. Hesabınızla ilgili tek istediğimiz kullanıcı adınız."),

@@ -47,6 +47,7 @@ DATA = {
             "creator rewards", "gerçek tiktok takipçi satın al", "aktif tiktok takipçi", "düşmeyen tiktok takipçi", "tiktok ajansı",
             "tiktok büyütme ajansı", "tiktok yönetim ajansı", "3.000 takipçi", "canlı yayın açmak için kaç takipçi gerekir", "anında tiktok takipçi",
             "hızlı teslimat", "kademeli teslimat", "drip feed", "organik", "etkileşim",
+            "tiktok bot takipçi satın al",
         ],
         "real": [
             "gerçek tiktok takipçi satın al", "gerçek takipçi", "aktif takipçi satın al", "aktif tiktok takipçi", "gerçek aktif takipçi", "etkileşim",
@@ -55,6 +56,7 @@ DATA = {
         "pricing": [
             "ucuz tiktok takipçi", "ucuz tiktok takipçi satın al", "ucuz takipçi", "en ucuz", "uygun fiyat", "düşük fiyat",
             "tiktok takipçi fiyatları", "banka kartı", "kredi kartı", "apple pay", "$5", "aylık", "iptal",
+            "tiktok takipçi satın al, ucuz", "tiktok takipçi satın al 5 tl",
         ],
         "pack_1k": ["1000 tiktok takipçi satın al", "1000 takipçi satın al", "1k tiktok takipçi", "1.000"],
         "pack_2k": ["2000 tiktok takipçi satın al", "2000 takipçi satın al", "2k tiktok takipçi", "2.000"],
@@ -86,6 +88,8 @@ DATA = {
             "gönderiye tiktok beğeni",
             "video izlenme",
             "10 yol",
+            "tiktok beğeni, izlenme", "tiktok beğeni ve izlenme", "tiktok izlenme alma", "tiktok izlenme, beğeni",
+            "tiktok izlenme hack",
         ],
         "blog_still_buy": ["tiktok beğeni hâlâ satın alınır mı", "tiktok yorum satın alabilir miyim", "2026", "hâlâ işe yarar", "tiktok beğeni ne işe yarar", "tiktok beğeni satın alma güvenilir mi"],
         "blog_views_money": [
@@ -116,6 +120,7 @@ DATA = {
             "$1", "az miktarda", "video beğenisi", "sabitlenmiş videolar", "aylık ve otomatik tiktok beğeni", "otomatik beğeni", "kademeli beğeni",
             "gizli hesap", "kademeli teslimat", "düşmeyen beğeni", "abonelik", "premium", "kaliteli", "tiktok beğeni ne işe yarar",
             "tiktok beğeni satın alma güvenilir mi", "2026", "tiktok beğeni hâlâ satın alınır mı",
+            "tiktok beğeni satın al, ucuz", "tiktok beğeni satın al 1 tl",
         ],
         "likes_gradual": [
             "kademeli teslimatlı tiktok beğeni",
@@ -192,7 +197,7 @@ DATA = {
             ("p", "TikTok sahte hesapları sildiğinde takipçi sayısı düşer; satın alınmış bir kalabalık bir gecede yok olabilir. İnsanlar ise silinmez. Zamanla birkaçı takipten çıkar, o kadar. Düşmeyen takipçi arıyorsanız aradığınız şey bir özellik değil, takipçinin kendisidir: gerçek biri mi, değil mi?"),
             ("h2", "TikTok takipçileri ne kadar hızlı gelir?"),
             ("p", "Tempoyu videolarınız belirler. İlk kişiler genellikle ödemeden sonraki ilk günlerde gelir. İyi giden bir videonun ertesi günü takip ve etkileşim artar, sakin bir haftada azalır. Ay sonunda sayıyla birlikte izlenmeniz de artmış olabilir."),
-            ("p", "Anında TikTok takipçi satan sitelerde yalnızca sayı büyür: dakikalar içinde binlerce hesap gelir, izlenme yerinde sayar. Aynı hesapları günlere yaymaya drip feed ya da kademeli teslimat deniyor. Hızlı teslimat kadar boştur, sadece daha geç fark edilir."),
+            ("p", "Anında TikTok takipçi satan sitelerde yalnızca sayı büyür: dakikalar içinde binlerce hesap gelir, izlenme yerinde sayar. “TikTok bot takipçi satın al” diye arıyorsanız onu bizde bulamazsınız; botlar oynat tuşuna basmaz. Aynı hesapları günlere yaymaya drip feed ya da kademeli teslimat deniyor. Hızlı teslimat kadar boştur, sadece daha geç fark edilir."),
             ("h2", "Sterr ile TikTok takipçi almak: adım adım"),
             ("ul", [
                 "Profili hazırlayın: hesabı gizliden çıkarın, en iyi videonuzu başa sabitleyin, biyografiye ne çektiğinizi yazın.",
@@ -267,7 +272,7 @@ DATA = {
             ("h2", "Takipçi başına ne kadar?"),
             ("p", "Tipik aralıklarda her paket takipçi başına kabaca 2 ile 8 sent arasına gelir, beğeni ve yorumlar dahil. Kesin bir rakam değildir, çünkü takip edip etmemeye insanlar karar verir. Ama başka tekliflerle karşılaştırmak için adil bir ölçüdür."),
             ("h2", "En ucuz TikTok takipçi neden pahalıya gelir?"),
-            ("p", "Ucuz TikTok takipçi satın alırsanız, mesela $5 karşılığında 10.000, asla oynat tuşuna basmayacak 10.000 hesap alırsınız. TikTok yeni videonuzu önce küçük bir grupta dener ve bu grupta kendi takipçileriniz de vardır. Orada kimse izlemezse video durur. Başta düşük fiyat ödersiniz, kalanını erişimle."),
+            ("p", "Ucuz TikTok takipçi satın alırsanız, mesela $5 karşılığında 10.000, asla oynat tuşuna basmayacak 10.000 hesap alırsınız. “TikTok takipçi satın al 5 TL” yazan ilanda da satılan şey aynıdır. TikTok yeni videonuzu önce küçük bir grupta dener ve bu grupta kendi takipçileriniz de vardır. Orada kimse izlemezse video durur. Başta düşük fiyat ödersiniz, kalanını erişimle."),
             ("h2", "Ödeme ve iptal"),
             ("p", "Kredi kartı, banka kartı, Apple Pay ya da Google Pay ile ödeyin; ödemeyi Stripe alır. Paket, siz hesabınızdan iptal edene kadar her ay yenilenir. İptal bir sonraki ödemeyi durdurur; ödemesini yaptığınız ay sonuna kadar devam eder ve iade edilmez."),
             ("callout", "Uygun fiyata gerçek takipçi, beğeni, izlenme ve yorum: aylık $79.99'dan."),
@@ -276,6 +281,7 @@ DATA = {
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
             ("Hangi paketle başlamalıyım?", "Videolarınızın yeni insanlarda nasıl karşılık bulduğunu görmek için Starter Creator yeter. Her hafta paylaşıyor ve daha fazlasını istiyorsanız bir üst pakete geçin: birini iptal edip diğerini başlatmanız yeterli."),
             ("100, 500 ya da 50 bin TikTok takipçi satıyor musunuz?", "Hayır, sabit sayı satmıyoruz. Takip edip etmemeye insanlar karar verir, bu yüzden paketler tipik bir aralık gösterir. Daha büyük bir hedef için paketi ay ay sürdürün."),
+            ("“TikTok takipçi satın al, ucuz olsun” diyorsam hangi paket bana uyar?", "Starter Creator, aylık $79.99. En ucuz site biz değiliz, çünkü gelenler insan; ama aynı fiyatın içinde beğeni, izlenme ve yorum da var. Bu bütçe şimdilik fazlaysa bot almak yerine birkaç ay düzenli paylaşın. İzlemeyen binlerce hesap, küçük ama gerçek bir kitleden daha kötü bir başlangıçtır."),
         ],
     },
     "pack_1k": {
@@ -622,7 +628,7 @@ DATA = {
             ("h2", "Kademeli beğeni, ani sıçrama değil"),
             ("p", "5.000 beğenisi ve 900 izlenmesi olan bir video, TikTok'ta fark edilmesi en kolay sahtedir, çünkü izlenme sayısı beğeninin hemen yanında durur. Kademeli teslimat ancak ortada insan varsa bir işe yarar: bizde beğeni izlenmeden sonra gelir, 30 güne yayılır ve insanların izlediği hızda, yavaş yavaş artar. Düşmeyen beğeni dedikleri de budur, çünkü TikTok'un sileceği sahte bir hesap yoktur."),
             ("h2", "Neden ucuz TikTok beğeni satın almamalı?"),
-            ("p", "En ucuz beğeniler, mesela $1'lık bir paket, hiçbir şey izlemeyen hesaplardan gelir. TikTok izlenme süresi olmayan beğeniyi görür ve videoyu daha az kişiye gösterir; düşük fiyatın kalanını erişimle ödersiniz."),
+            ("p", "En ucuz beğeniler, mesela $1'lık bir paket, hiçbir şey izlemeyen hesaplardan gelir. “TikTok beğeni satın al 1 TL” yazan teklif de bundan farklı değildir. TikTok izlenme süresi olmayan beğeniyi görür ve videoyu daha az kişiye gösterir; düşük fiyatın kalanını erişimle ödersiniz."),
             ("callout", "Gerçek TikTok beğenisi kitleyle birlikte gelir: aylık $79.99'dan başlayan her pakette var."),
         ],
         "faqs": [
@@ -630,6 +636,7 @@ DATA = {
             ("Tek bir video için TikTok beğeni satın alabilir miyim?", "Hayır. Ziyaretçilerden en yeni videonuzu beğenmelerini rica ediyoruz; başka hangisini beğeneceklerine kendileri karar verir. Sizin için en önemli olanı başa sabitleyin, ilk o görülür."),
             ("Gizli hesap için TikTok beğeni alabilir miyim?", "Hayır. Yeni insanlar gizli bir profili açamaz, dolayısıyla orada bir şey de beğenemez. Paket boyunca hesap herkese açık kalmalı."),
             ("TikTok beğeni satın almak için en iyi site hangisi?", "Beğeni tuşuna kimin bastığını söyleyebilen site. Karşınıza yalnızca bin beğeninin fiyatı çıkıyorsa tuşa yazılım basıyordur."),
+            ("“TikTok beğeni satın al, ucuz ama gerçek olsun” mümkün mü?", "Bir yere kadar. Gerçek insan getirmenin bir bedeli var, bu yüzden beğeniyi kuruşa satanların fiyatına inemeyiz. En küçük paket Starter Creator aylık $79.99'dur ve yalnızca beğeniyi değil, aynı insanlardan gelen takipçi, izlenme ve yorumu da içerir."),
         ],
     },
     "likes_monthly": {
@@ -1001,12 +1008,14 @@ DATA = {
                 "Sizi gerçekten izleyen bir kitle büyütün.",
             ]),
             ("h2", "Her gönderiye TikTok beğeni nasıl gelir?"),
-            ("p", "Beğeni izlenmeyi takip eder: ne kadar çok gerçek insan izlerse o kadar çoğu beğenir. Gönderiye TikTok beğeni ve video izlenme getirmek için profilinizi gerçek insanlara gösteriyor, en yeni videonuzu izleyip beğenmelerini rica ediyoruz."),
+            ("p", "Beğeni izlenmeyi takip eder: ne kadar çok gerçek insan izlerse o kadar çoğu beğenir. TikTok beğeni, izlenme ve takip aynı kişiden gelirse sayılar birbirini tutar. Gönderiye TikTok beğeni ve video izlenme getirmek için profilinizi gerçek insanlara gösteriyor, en yeni videonuzu izleyip beğenmelerini rica ediyoruz. Haftada bir TikTok izlenme, beğeni ve yorum sayılarınızı yan yana yazın; insanları hangi videonun durdurduğunu en çabuk böyle görürsünüz."),
             ("callout", "Gerçek insanlardan daha fazla video izlenmesi alın: bir paket seçin."),
         ],
         "faqs": [
             ("Bir TikTok videosu ne kadar uzun olmalı?", "Tek bir fikri anlatacak kadar uzun, tekrar izlenecek kadar kısa. Creator Rewards'taysanız bir dakikadan uzun."),
             ("Hashtag hâlâ işe yarıyor mu?", "Birkaç alakalı hashtag insanların sizi bulmasına yardım eder; ama izlenme süresinden daha az önemlidir."),
+            ("TikTok beğeni ve izlenme birbirini nasıl etkiler?", "Önce izlenme gelir, sonra beğeni. TikTok yeni bir videoyu küçük bir gruba gösterir; sonuna kadar izleyen ve beğenen çoksa daha büyük bir gruba geçer. Beğenisi çok, izlenmesi az bir video ise satın alınmış görünür."),
+            ("TikTok izlenme alma siteleri işe yarar mı?", "Sayıyı büyütür, videoyu değil. “TikTok izlenme hack” diye satılan araçlar da aynı şeyi yapar: videoyu açıp kapatan bir yazılım çalışır, izleyen kimse yoktur. Video bu yüzden ilk grupta kalır."),
         ],
     },
 }

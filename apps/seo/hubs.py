@@ -72,7 +72,7 @@ HUBS = {
             )),
             ("p", "Üçüncü soru en önemlisi. Bir müşteriden 2.000 ₺ kazanan işletmeyle 50.000 ₺ kazanan işletme aynı reklamı aynı bütçeyle veremez. Hesap tutmuyorsa bunu başlamadan söyleriz."),
             ("h2", "Dijital pazarlama ajansı ücretini ne belirler?"),
-            ("p", "Paketlerimiz aylık 38.499 ₺'den başlar, ödeme ayın başında alınır. Fiyatı yönetilen kanal sayısı, üretilen içerik miktarı ve reklamın kapsamı belirler; hangi ilde olduğunuz değiştirmez. Reklam bütçesi ayrıdır ve doğrudan Google'a ya da Meta'ya ödenir."),
+            ("p", "Paketlerimiz aylık 38.499 ₺'den başlar, ödeme ayın başında alınır. Fiyatı yönetilen kanal sayısı, üretilen içerik miktarı ve reklamın kapsamı belirler; hangi ilde olduğunuz değiştirmez. Reklam bütçesi ayrıdır ve doğrudan Google'a ya da Meta'ya ödenir. Bir dijital reklam ajansı size tek bir rakam söylüyorsa, reklam bütçesinin bunun içinde olup olmadığını sorun."),
         ),
         "cities_title": "Dijital pazarlamada şehir neyi değiştirir?",
         "cities": (
@@ -83,7 +83,8 @@ HUBS = {
             ("Ajansla çalışmak için ofisinize gelmem gerekiyor mu?", "Hayır. Görüşmeler ve raporlar online yürür, çekim gerektiğinde ekibimiz işletmenize gelir. Türkiye'nin 81 ilinde böyle çalışıyoruz."),
             ("Sonucu ne zaman görürüm?", "Reklamda ilk nitelikli talepler genellikle ilk haftalarda gelir. İçerik ve marka tarafı daha yavaştır, etkisini 3–6 ayda gösterir. Bu yüzden ikisini birlikte yürütürüz."),
             ("Hangi sektörlerle çalışıyorsunuz?", "En iyi bildiğimiz alanlar özel ders öğretmenleri, e-ticaret markaları, klinikler ve profesyonel hizmetler; her birinde nasıl çalıştığımızı sektörler sayfamızda anlatıyoruz. Talebin ölçülebildiği her işle çalışabiliriz; size uygun değilsek baştan söyleriz."),
-            ("Reklam hesapları kimin adına açılır?", "Sizin. Hesaplar ve içindeki veriler, çalışmayı bıraksak da sizde kalır."),
+            ("Reklam hesapları kimin adına açılır?", "Sizin. Hesaplar ve içindeki veriler, çalışmayı bıraksak da sizde kalır. Hangi internet reklam ajansı ile çalışırsanız çalışın, bunu baştan yazılı isteyin."),
+            ("Google reklam ajansı mı aramalıyım, dijital pazarlama ajansı mı?", "Siteniz, içeriğiniz ve gelen talebe cevap verecek biri hazırsa yalnızca reklamı yöneten bir ekip yetebilir. Reklama tıklayan aradığını bulamıyor ya da mesajı cevapsız kalıyorsa sorun reklamda değildir; o zaman reklamı, içeriği ve başvuru akışını birlikte kuran bir ekip gerekir. Biz Google Ads ve Meta reklamlarını bu bütünün içinde yönetiyoruz."),
         ),
     },
     "sosyal-medya-ajansi": {
@@ -106,7 +107,7 @@ HUBS = {
                 "TikTok: gösterince ilgi çeken işler için. Yeni açılmış bir hesap da keşfedilebilir.",
                 "YouTube ve LinkedIn: kararı uzun süren, önce güven isteyen hizmetler için.",
             )),
-            ("p", "Hepsinde birden olmak zorunda değilsiniz. Bir platformu iyi kullanan işletme, dördünde idare edenden daha çok müşteri alır. Sosyal medya reklamcılığı tarafında ise kampanyaları konuma, ilgi alanına ve davranışa göre kurarız."),
+            ("p", "Hepsinde birden olmak zorunda değilsiniz. Bir platformu iyi kullanan işletme, dördünde idare edenden daha çok müşteri alır. Bir sosyal medya reklamcılığı ajansı olarak da kampanyaları konuma, ilgi alanına ve davranışa göre kurarız."),
             ("h2", "Sosyal medya ajansı ücretini ne belirler?"),
             ("p", "Paketlerimiz aylık 38.499 ₺'den başlar; içerik üretimi, reklam yönetimi ve rapor bu fiyatın içindedir. Reklam bütçesi ayrıca planlanır ve doğrudan platforma ödenir. Ücret 81 ilde aynıdır."),
         ),
@@ -120,6 +121,7 @@ HUBS = {
         "faqs": (
             ("İçerik çekimi için işletmeme gelir misiniz?", "Evet. İvme paketinden itibaren ayda bir çekim günü fiyatın içindedir; ekibimiz bunun için Türkiye'nin 81 ilinde işletmenize gelir."),
             ("Hangi platformları yönetiyorsunuz?", "Instagram, Facebook, TikTok, YouTube ve LinkedIn. Sektörünüzde en çok müşteri getiren kanaldan başlarız."),
+            ("Instagram reklam ajansı ile sosyal medya ajansı arasında ne fark var?", "Instagram reklam ajansı yalnızca ücretli kampanyaları kurar; sosyal medya ajansı içeriği, mesajları ve reklamı birlikte yürütür. Meta reklam ajansı dendiğinde Facebook da işin içindedir, çünkü iki platformun reklamı aynı panelden verilir. Hangisini seçerseniz seçin, reklama tıklayan kişi önce profilinize bakar; orası boşsa tıklamaya ödediğiniz para boşa gider."),
             ("Sözleşme süresi ne kadar?", "Aylık abonelikle çalışıyoruz. Ödeme ayın başında alınır, sonuçlar her ay raporlanır."),
             ("Yalnızca takipçi istiyorum, bu hizmet bana uygun mu?", "Değil, bu hizmet müşteri getirmek içindir. Yalnızca hesabınızı büyütmek istiyorsanız Instagram ve TikTok için aylık büyüme paketlerimiz var; onlar çok daha düşük bir bütçeyle başlar."),
         ),
@@ -136,6 +138,14 @@ HUBS = {
         "blocks": (
             ("h2", "Sosyal medyayı kendiniz yönetmek neden zor?"),
             ("p", "Fikir bulmak, çekmek, kurgulamak, yazmak, paylaşmak, cevap vermek. İşletme sahibi bunu genellikle akşamları yapar ve birkaç hafta sonra bırakır. Hesap durur, sonra da sosyal medyanın işe yaramadığı düşünülür. Yönetimi devrettiğinizde sizden üç şey isteriz: planı onaylamanız, çekim günü orada olmanız ve bize işinizi anlatmanız."),
+            ("h2", "Sosyal medya yönetimi nasıl yapılır? Bir ayın sırası"),
+            ("ul", (
+                "Plan: ay başlamadan hangi hizmetin öne çıkacağı ve hangi gün ne paylaşılacağı yazılır, onayınıza gelir.",
+                "Çekim: ekip işletmenize gelir, ayın videolarını ve fotoğraflarını aynı gün çeker. Yerinde çekim İvme paketinden itibaren fiyatın içindedir.",
+                "Paylaşım ve mesajlar: gönderiler takvime göre yayına girer, yorumlar ve mesajlar cevaplanır.",
+                "Reklam: iyi giden gönderi, müşterinizin yaşadığı ilçelere reklamla gösterilir.",
+                "Rapor: kaç mesaj, kaç randevu ve kaç satış geldiğini konuşur, sonraki ayın planını buna göre değiştiririz.",
+            )),
             ("h2", "Kontrol sizde kalır"),
             ("ul", (
                 "Hesapların sahibi sizsiniz; biz yetkili kullanıcı olarak çalışırız.",
@@ -147,12 +157,13 @@ HUBS = {
             ("h2", "Büyük şehirde değilseniz"),
             ("p", "Mersin'de, Kayseri'de ya da Trabzon'da olmanız sosyal medya yönetimini zorlaştırmaz. Plan, onay ve mesajlar online yürür, çekim için ekibimiz bulunduğunuz ile gelir. Değişen içeriktir: yerel bir işletmede müşteri kendi sokağını, meydanını, tanıdığı yeri görmek ister."),
             ("h2", "Sosyal medya yönetimi fiyatını ne belirler?"),
-            ("p", "Kanal sayısı, aylık içerik miktarı ve reklam kapsamı. Paketler aylık 38.499 ₺'den başlar ve bulunduğunuz ile göre değişmez."),
+            ("p", "Kanal sayısı, aylık içerik miktarı ve reklam kapsamı. Sosyal medya yönetimi paketleri aylık 38.499 ₺'den başlar ve bulunduğunuz ile göre değişmez."),
         ),
         "faqs": (
+            ("Sosyal medya yönetimi nedir, paylaşım yapmaktan farkı ne?", "Bir işletmenin hesaplarını planı, çekimi, paylaşımı, mesajları ve raporuyla tek elden yürütmektir. Paylaşım bunun yalnızca görünen kısmıdır. Asıl iş, hangi içeriğin neden hazırlandığını bilmek ve soru soran kimseyi cevapsız bırakmamaktır."),
             ("Sosyal medya yönetimine neler dahil?", "İçerik planı, çekim ve kurgu, paylaşım, mesaj ve yorum yönetimi, reklam ve aylık rapor. İçerik adedi ve kanal sayısı pakete göre değişir."),
             ("Paylaşımları önceden görebilir miyim?", "Evet. Aylık plan yayından önce onayınıza gelir, değişiklik isteyebilirsiniz."),
-            ("Daha önce kötü bir ajansla çalıştım, bu sefer neye bakmalıyım?", "Hesapların kimin adına olduğuna, içerik onayının yazılı olup olmadığına ve raporda satışla ilgili bir rakam bulunup bulunmadığına. Bu üçü yoksa ajans ne kadar iyi anlatırsa anlatsın işi denetleyemezsiniz."),
+            ("Daha önce kötü bir ajansla çalıştım, bu sefer neye bakmalıyım?", "Hesapların kimin adına olduğuna, içerik onayının yazılı olup olmadığına ve raporda satışla ilgili bir rakam bulunup bulunmadığına. Sosyal medya yönetimi ajansları bu üçünü sözleşmeye yazabilir; yazmak istemeyen biri ne kadar iyi anlatırsa anlatsın işi denetleyemezsiniz."),
         ),
     },
     "dijital-pazarlama-uzmani": {
@@ -171,7 +182,7 @@ HUBS = {
             ("h2", "İçeride bir uzmanınız zaten varsa"),
             ("p", "Onun yerine geçmeyiz. Reklam hesabını birlikte kurar, çekim ve kurguyu üstlenir, stratejide ikinci göz oluruz. Zamanla bir tarafı tamamen içeri almak isterseniz hesaplar ve veriler zaten sizdedir."),
             ("h2", "Dijital pazarlama uzmanı maliyeti"),
-            ("p", "Bir çalışanın maliyeti maaşla bitmez: sigorta, yan haklar, reklam ve tasarım yazılımları, işe alım süresi. Paketlerimiz aylık 38.499 ₺'den başlar ve bu kalemlerin yerine tek bir bedel koyar. Reklam bütçesi iki durumda da ayrıdır."),
+            ("p", "İlanda gördüğünüz dijital pazarlama uzmanı maaş aralığı işin yalnızca başıdır. Bir çalışanın maliyeti maaşla bitmez: sigorta, yan haklar, reklam ve tasarım yazılımları, işe alım süresi. Paketlerimiz aylık 38.499 ₺'den başlar ve bu kalemlerin yerine tek bir bedel koyar. Reklam bütçesi iki durumda da ayrıdır."),
         ),
         "faqs": (
             ("Uzmanlarınızla doğrudan konuşabilir miyim?", "Evet. Bir proje sorumlunuz olur, ona WhatsApp'tan yazarsınız."),

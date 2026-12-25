@@ -190,6 +190,11 @@ HUBS = {
                 ("Which tools do you use?", "Google Ads, Meta Business Suite, TikTok Ads Manager and GA4, all of them in your name."),
             ),
         },
+        "guide:dijital-pazarlama-ajansi-ne-is-yapar": {
+            "faqs": (
+                ("Is agency marketing better than hiring one person?", "One person is rarely strong at ads, video and analytics at the same time. An agency brings a team for one monthly fee, so several skills work on the same goal. A company with its own marketing team can still use an agency for one part, such as ads."),
+            ),
+        },
         "guide:dijital-pazarlama-ajansi-fiyatlari": {
             "blocks": (
                 ("h2", "How do agencies charge? Fee structures compared"),
@@ -204,6 +209,10 @@ HUBS = {
             ),
             "faqs": (
                 ("What does a digital marketing agency cost per month?", "Prices range from a few hundred to tens of thousands per month, because agencies do very different work. The number of channels, content production, seniority, strategy and reporting set the price. Our own monthly plans are listed in this guide, and ad spend is paid directly to the platforms."),
+                ("How much do digital marketing agencies charge a small business?", "Less than a large brand pays, as a rule, because a small business rarely needs every channel. Start with the one your customers already use, see what a customer costs you there, and add the second when the numbers allow it. Our smallest plan, Spark, is made for one or two channels."),
+                ("How much does digital marketing cost if I do it myself?", "There is no agency fee, but the ads cost the same, and the rest is paid in hours: planning, filming, writing, setting up campaigns and reading the numbers. When those hours are worth more than a fee, an agency is the cheaper way."),
+                ("How does content marketing agency pricing work?", "Content marketing agency costs follow what is produced and how often: a text, a photo day and a filmed Reel are three very different amounts of work. Ask for the number of pieces a month and who films them. In our plans content production is part of the monthly price, next to ads and reporting."),
+                ("What is a fair marketing agency price?", "One you can check. A marketing agency price is fair when the offer says how many pieces of content it buys, who runs the ads and what the monthly report shows. If a line is missing, ask for it in writing before you sign."),
             ),
         },
         "guide:sosyal-medya-ajans-sozlesmesi": {
@@ -212,7 +221,7 @@ HUBS = {
                 ("p", "Some agencies keep their standard rules in a second document, so read those marketing agency terms and conditions together with the contract."),
             ),
             "faqs": (
-                ("Are a marketing agency's terms and conditions the same as the contract?", "No. Terms and conditions are the standard rules an agency uses for every client. The contract says what you get: scope, price, ownership and notice. Read both, and have the contract say which one counts when they differ."),
+                ("Are digital marketing agency terms and conditions the same as the contract?", "No. Terms and conditions are the standard rules an agency uses for every client, and they usually count as soon as the contract refers to them. The contract says what you get: scope, price, ownership and notice. Read both, and have the contract say which one counts when they differ."),
             ),
         },
         "guide:sosyal-medya-ajansi-fiyatlari": {
@@ -225,6 +234,9 @@ HUBS = {
                 ("h2", "The term in one sentence"),
                 ("p", "The shortest social media agency definition: the team a brand hires to plan, produce and publish its social media and to run the ads around it. Such a team is also called a social agency."),
             ),
+            "faqs": (
+                ("What is social media agency work like in a normal month?", "It starts with a plan that you approve. Then come filming, editing and publishing, the ads run next to them, and comments and messages are answered along the way. The month ends with a report, and what it shows decides the next plan."),
+            ),
         },
         "guide:dijital-pazarlama-uzmani-nedir": {
             "blocks": (
@@ -232,6 +244,7 @@ HUBS = {
                 ("p", "Digital marketing specialists differ in what they know best. Digital ads specialists, for example, spend their days on campaigns."),
             ),
             "faqs": (
+                ("What is a specialist marketing agency?", "An agency that does one thing, such as ads or video, or works for one industry only. That depth is worth paying for when you know exactly which part is missing. If you don't, a team that covers the whole path from the ad to the customer is the better start."),
                 ("Is a digital marketing expert the same as a specialist?", "In job ads the two words mean nearly the same. A specialist usually runs the channels every day; an expert has more years behind them and also decides the strategy. Ask what they achieved for a business like yours, not what the title says."),
             ),
         },

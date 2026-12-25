@@ -66,6 +66,7 @@ DATA = {
             "hvordan kjøper man tiktok-likes",
             "likes-pakke",
             "velge", "kjøp tiktok-likes",
+            "kjøp følgere, tiktok", "kjøp følgere på tiktok",
         ],
         "blog_comment_limit": [
             "finnes det en kommentargrense på tiktok",
@@ -888,6 +889,7 @@ DATA = {
         "faqs": [
             ("Hva er en god første pakke?", "Starter Creator: $79.99 i måneden for ekte følgere, likes og kommentarer."),
             ("Hvordan vet jeg at likes er ekte?", "Se på hvem som har likt: ekte kontoer har egne bilder, innlegg og følgere."),
+            ("Kjøp følgere, TikTok-likes eller begge deler: hva bør komme først?", "Begge deler samtidig. Ser du en annonse som «kjøp følgere på TikTok» uten et ord om likes eller kommentarer, er det bare et tall som selges. I en pakke er det de samme menneskene som kan følge, like og kommentere."),
         ],
     },
     "blog_views_money": {

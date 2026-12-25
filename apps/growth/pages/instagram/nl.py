@@ -42,7 +42,8 @@ DATA = {
     "keywords": {
         "main": ["instagram volgers kopen", "volgers kopen", "instagram volgers", "instagram volgers online kopen",
                  "volgers kopen op instagram", "beste site om instagram volgers te kopen", "waar instagram volgers kopen",
-                 "platform", "website", "likes", "reacties", "bureaupakket", "per land", "belgische", "duitse"],
+                 "platform", "website", "likes", "reacties", "bureaupakket", "per land", "belgische", "duitse",
+                 "nederlandse instagram volgers kopen"],
         "real": ["echte instagram volgers kopen", "echte volgers kopen", "echte actieve instagram volgers",
                  "actieve instagram volgers", "nederlandse volgers", "echte mensen", "authentiek", "organisch", "gericht",
                  "kwalitatieve instagram volgers", "echt lijken", "likes", "realistisch"],
@@ -74,6 +75,7 @@ DATA = {
             "rising influencer",
             "pro influencer",
             "30 dagen",
+            "instagram reacties kopen", "instagram story views kopen",
         ],
         "likes": [
             "instagram likes",
@@ -266,6 +268,7 @@ DATA = {
             ("Heeft u mijn wachtwoord nodig?", "Nooit. Van uw Instagram-account hebben we alleen de gebruikersnaam nodig. Houd het account openbaar zolang het pakket loopt."),
             ("Kan ik kiezen waar de volgers vandaan komen?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt. In het bestelformulier ziet u welke talen de mensen in ons netwerk op dit moment spreken."),
             ("Wat maakt een goede website om volgers te kopen?", "Drie dingen: hij vraagt nooit om uw wachtwoord, de groei duurt dagen en weken, en hij vertelt u wie de volgers zijn. Belooft een website duizenden in minuten, dan zijn het bots."),
+            ("Kan ik alleen Nederlandse Instagram volgers kopen?", "Nee, dat kan niemand met echte mensen beloven. U noemt Nederland of uw stad, en we proberen het daar eerst; de rest komt uit ons hele netwerk. Verkoopt u alleen in één plaats, vraag ons dan eerst op WhatsApp of ons netwerk daar genoeg mensen heeft."),
         ],
     },
     "real": {
@@ -600,7 +603,7 @@ DATA = {
         "faqs": [
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
             ("Wat zit er in elk pakket?", "Echte volgers, likes, views en reacties van dezelfde mensen, verspreid over 30 dagen. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
-            ("Kan ik Instagram views en likes los kopen?", "Nee. We zijn een bureau en verkopen groei in pakketten, omdat likes en views die niet bij uw volgers passen een nepsignaal zijn."),
+            ("Kan ik Instagram views en likes los kopen?", "Nee. We zijn een bureau en verkopen groei in pakketten, omdat likes en views die niet bij uw volgers passen een nepsignaal zijn. Wie alleen Instagram reacties kopen wil, of Instagram story views kopen zonder volgers, is bij ons dus aan het verkeerde adres."),
             ("Liggen de aantallen vast?", "Het zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen en liken, dus elke maand is net iets anders."),
         ],
     },

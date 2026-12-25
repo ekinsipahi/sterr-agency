@@ -28,6 +28,8 @@ GUIDES = [
         minutes=6,
         faqs=(
             ("Dijital pazarlama ajansı ile reklam ajansı arasındaki fark nedir?", "Klasik reklam ajansı genellikle yaratıcı kampanya üretir. Dijital pazarlama ajansı ise reklam, sosyal medya ve veri analizini birlikte yöneterek ölçülebilir satış hedefiyle çalışır."),
+            ("Reklam ajansı ne iş yapar?", "Reklam ajansı nedir diye sorulduğunda akla gelen klasik ekip, markanın kampanya fikrini, sloganını, filmini ve görsellerini hazırlar; yayın yerini çoğu zaman ayrı bir medya ajansı satın alır. Aynı adla tabela, baskı ve araç giydirme yapan atölyeler de vardır. Teklif istemeden önce hangisiyle konuştuğunuzu sorun."),
+            ("Dijital ajans nedir, dijital pazarlama ajansından farkı var mı?", "Günlük dilde ikisi aynı anlamda kullanılır. Dijital ajans bazen yalnızca web sitesi ve tasarım yapan ekipler için de söylenir; bu yüzden reklam ve raporlamanın işe dahil olup olmadığını baştan sorun."),
             ("Küçük işletmeler dijital pazarlama ajansıyla çalışmalı mı?", "Müşteri başı değeri ajans maliyetini karşılayan her işletme için evet. Ajans; uzman ekip, araç ve deneyimi tek bir aylık bedelle sunar."),
         ),
     ),
@@ -57,6 +59,7 @@ GUIDES = [
             ("Sosyal medya ajanslarının sunduğu hizmetler nelerdir?", "Genellikle içerik planı ve üretimi, paylaşım takvimi, reklam yönetimi, topluluk yönetimi (yorum ve mesajlara cevap) ve aylık raporlama. Bazı ajanslar fotoğraf ve video çekimi de yapar; teklif alırken hangilerinin fiyata dahil olduğunu mutlaka sorun."),
             ("Sosyal medya ajansı takipçi satın alır mı?", "Ciddi bir ajans almaz. Sahte takipçi etkileşimi düşürür ve reklam performansını bozar. Biz takipçi değil, müşteri hedefliyoruz."),
             ("Sosyal medya ajansı ile freelancer arasındaki fark nedir?", "Freelancer genellikle tek bir alanda (tasarım, paylaşım) çalışır. Ajans; strateji, prodüksiyon, reklam ve raporlamayı ekip olarak yürütür."),
+            ("Sosyal medya ajansı kurmak için ne gerekir?", "Önce birkaç işletmenin hesabını gerçekten yürütmüş olmak. Çekim, kurgu, metin ve reklam işlerinden en az ikisini kendiniz yapabilmeli, kalanını yapacak kişileri tanımalısınız. Şirket ve fatura tarafını mali müşavirinize sorun, ilk müşteriyle de yazılı bir sözleşme yapmadan başlamayın."),
         ),
     ),
     Guide(
@@ -69,6 +72,10 @@ GUIDES = [
         minutes=5,
         faqs=(
             ("Sosyal medya ajansı ücretleri neden bu kadar farklı?", "Kapsam farklı. Yalnızca paylaşım yapan hizmet ile çekim, reklam, strateji ve raporlama içeren hizmet aynı iş değildir."),
+            ("Sosyal medya reklam fiyatları neye göre değişir?", "İki ayrı kalem vardır. Reklam bütçesi doğrudan platforma ödenir; sektöre, şehre ve döneme göre değişir. Reklamı kuran ve yöneten ekibin bedeli ise ajans ücretidir. Bizim paketlerimizde reklam yönetimi fiyatın içindedir, reklam bütçesi ayrıca planlanır."),
+            ("Aylık sosyal medya yönetimi fiyat teklifi isterken ne yazmalıyım?", "Hangi hesapların yönetileceğini, ayda kaç video ve görsel istediğinizi, çekim gerekip gerekmediğini, mesajlara kimin cevap vereceğini ve reklam bütçenizi yazın. Bu bilgiler olmadan verilen her fiyat bir tahmindir."),
+            ("Performans pazarlama ajansı fiyatları ne kadar?", "Üç yaygın model var: sabit aylık ücret, reklam bütçesinin bir yüzdesi ya da sonuç başına ödeme. Bizde ücret sabittir ve aylık 38.499 ₺'den başlar; reklam bütçesi doğrudan platforma ödenir."),
+            ("Influencer ajans ücretleri bu paketlere dahil mi?", "Hayır. Influencer iş birliğinde içerik üreticisine ödenen bedel ile kampanyayı yöneten ajansın ücreti ayrı ayrı konuşulur. Teklif alırken ikisini iki ayrı satır olarak isteyin."),
             ("Sözleşme süresi fiyatı etkiler mi?", "Bizde aylık abonelik modeli var; ödeme her ayın başında peşin alınır."),
         ),
     ),
@@ -91,6 +98,7 @@ GUIDES = [
         minutes=5,
         faqs=(
             ("Dijital pazarlama uzmanı hangi araçları kullanır?", "Google Ads, Meta Business, GA4, tasarım ve otomasyon yazılımları."),
+            ("Dijital pazarlama uzmanı nasıl olunur?", "Zorunlu bir bölümü yok. İletişim, işletme ya da istatistik okuyanlar avantajlı başlar, ama işe alan kişi çoğu zaman önce yönettiğiniz hesaplara bakar. Google'ın Skillshop sitesindeki Google Ads ve Analytics sınavları iyi bir ilk adımdır. Dijital pazarlama uzmanı sertifikası kapıyı aralar; işi ise küçük bütçeyle yönettiğiniz gerçek bir kampanyanın rakamları aldırır."),
             ("Tek bir uzman her kanalı yönetebilir mi?", "Temel düzeyde evet, ama reklam ve içerik prodüksiyonunun her birinde derin uzmanlık gerekir. Bu yüzden ekip modeli daha hızlı sonuç verir."),
         ),
     ),

@@ -62,6 +62,7 @@ DATA = {
             "buy youtube views and subscribers cheap", "starter creator", "rising influencer", "pro influencer", "30 days",
             "youtube subscribers cost", "price", "low price", "apple pay", "google pay", "cancel", "buy youtube views and subscribers",
             "subscribers, views & likes", "debit card",
+            "buy youtube promotion packages",
         ],
         "likes": ["buy youtube likes", "buy likes on youtube", "youtube likes", "youtube community post likes", "community likes",
                   "youtube post likes", "music videos", "100 youtube likes", "real people"],
@@ -70,6 +71,7 @@ DATA = {
             "non drop views", "over time", "multiple videos", "playlist views", "youtube music views", "organic", "targeted by country", "premium",
             "safe and legit", "1 million", "2026", "goes viral", "cost", "buy youtube shorts views", "youtube shorts views", "youtube reel views",
             "youtube shorts likes",
+            "buy youtube live stream views",
         ],
         "views_reels": ["buy youtube shorts views", "youtube shorts views", "buy youtube views for shorts",
                         "buy youtube shorts views cheap", "youtube reel views", "youtube shorts likes", "likes on shorts"],
@@ -399,7 +401,7 @@ DATA = {
         ],
         "faqs": [
             ("What if growth falls short of the monthly target?", "Growth can vary from month to month. For example, if we fall short of a target of 1,000 new subscribers in a month, we record the difference as growth carried forward for you. That number is not lost: we make it up in later months, on top of those months’ growth, at no extra charge."),
-            ("What's in each package?", "Real subscribers, views, likes and comments from the same people, spread over 30 days. The bigger the package, the more people see your channel."),
+            ("What do I get when I buy YouTube promotion packages here?", "Real subscribers, views, likes and comments from the same people, spread over 30 days. The bigger the package, the more people see your channel."),
             ("Can I buy YouTube views and likes on their own?", "No. We're an agency and we sell growth as packages, because views and likes that don't match your subscribers are a fake signal."),
             ("Are the numbers fixed?", "They're typical monthly ranges. Real people choose to subscribe and like, so every month is a little different."),
             ("Can I pick the video that gets the views?", "Yes. You can name one video when you order, and new viewers are sent there after they subscribe. What they watch and like after that is their own choice, in every package."),
@@ -475,6 +477,7 @@ DATA = {
             ("Will my views drop?", "Views from real people aren't removed. Counts drop when YouTube takes away views that automated accounts left."),
             ("Do these views count for watch hours?", "We don't promise watch hours or monetization. YouTube decides which views and watch time count toward its Partner Program, and it reviews every channel itself."),
             ("Do Shorts views count toward monetization?", "YouTube has its own rules for which Shorts views count. Whether yours do is its decision, not ours."),
+            ("Can I buy YouTube live stream views?", "Not from us. We ask people to subscribe and to watch one video, your latest or the one you name. Subscribers who turned on notifications hear about it when you go live, so a bigger real audience is what fills a stream."),
         ],
     },
     "views_reels": {

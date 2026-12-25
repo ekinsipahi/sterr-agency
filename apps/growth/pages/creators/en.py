@@ -18,15 +18,17 @@ DATA = {
             "micro influencers", "fashion", "global influencer agency", "do i need an agency as a small influencer", "tiktok talent agency",
             "tiktok creator management", "small creator",
                                          "content creator agent", "tiktokers agency",
+            "social media influencer agent",
         ],
         "guide_what": [
             "what does an influencer marketing agency do", "influencer agency", "revenue", "what is an influencer marketing agency",
             "content creator agent", "influencer agent", "how do influencer marketing agencies make money",
                                                          "how do influencer marketing agencies get paid",
+            "what is an influencer agency",
         ],
         "guide_red_flags": ["unpaid fees", "red flags", "influencer agency"],
         "guide_signed": ["how to get signed by an influencer agency", "brand-ready", "apply", "influencer recruitment agency", "influencer marketing gigs", "red flags", "unpaid fees"],
-        "guide_small": ["do i need an agency as a small influencer", "small creator"],
+        "guide_small": ["do i need an agency as a small influencer", "small creator", "influencer marketing without an agency"],
     },
     "main": {
         "title": "Influencer Agency for Creators: Grow on Instagram & TikTok",
@@ -70,7 +72,7 @@ DATA = {
             ("Do you need my password?", "Never. The username is all we need from your account."),
             ("Is 1,000 followers too small for an agency?", "For a management agency, usually yes. For growth, it's a good time to start."),
             ("Can a small influencer earn from brands?", "Yes, especially from local brands that value a real, nearby audience."),
-            ("Is Sterr a content creator agent?", "No. An agent brings you deals and negotiates them, and we don't negotiate deals for you. We are a growth agency: we show your profile to real people and ask them to follow you, and each one decides."),
+            ("Is Sterr a content creator agent?", "No. A social media influencer agent brings you deals and negotiates them, and we don't negotiate deals for you. We are a growth agency: we show your profile to real people and ask them to follow you, and each one decides."),
         ],
     },
     "guide_what": {
@@ -102,6 +104,7 @@ DATA = {
             ("Should a creator pay an agency?", "For growth, yes, if the growth is real. For representation, most talent agencies take a commission instead of a fee."),
             ("Can I work with more than one agency?", "Often yes: a growth agency and a management agency do different jobs."),
             ("How do influencer marketing agencies get paid?", "They are paid by brands, through a fee or a margin on the campaign budget. Talent and management agencies take a commission on the deals they negotiate. A growth agency like ours charges the creator a flat monthly fee."),
+            ("What is an influencer agency, in short?", "A company that works for the creator and brings reach, deals or time, depending on its kind. An influencer marketing agency works for the brand instead."),
         ],
     },
     "guide_red_flags": {
@@ -203,6 +206,7 @@ DATA = {
             ("Is 1,000 followers too small for an agency?", "For a management agency, usually yes. For growth, it's the perfect time to start."),
             ("Can a small influencer earn from brands?", "Yes, especially from local brands that value a real, nearby audience."),
             ("What does Sterr cost for a small creator?", "The agency package is $79.99 a month: typically 1,000–4,000 real followers, with likes and comments from the same people."),
+            ("Does influencer marketing without an agency work for small creators?", "Yes. Local brands and creator marketplaces can be contacted directly, and at the start there is little to negotiate. What a brand checks is the same either way: whether your audience is real."),
         ],
     },
 }

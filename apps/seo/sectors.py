@@ -65,6 +65,7 @@ SECTORS = [
         faqs=(
             ("Sadece belirli bir ilde mi çalışıyorsunuz?", "Hayır, 81 ilde çalışıyoruz. Yüz yüze derslerde ilinize, online derslerde Türkiye geneline odaklanırız."),
             ("Video çekmek zorunda mıyım?", "Zorunlu değil ama en çok güven oluşturan format bu. Çekim ve kurgu sürecini baştan sona biz yönetiyoruz."),
+            ("Matematik öğretmenleri kaynak sitesi kurarsa öğrenci gelir mi?", "Tek başına nadiren. Kaynak arayanların çoğu öğretmen ya da test indirmek isteyen öğrencidir; özel ders arayan veli ise sizi tanımak ister. Kısa soru çözüm videoları ve kim olduğunuzu anlatan sade bir sayfa, indirilen testlerden daha çok başvuru getirebilir."),
         ),
     ),
     Sector(
@@ -114,6 +115,8 @@ SECTORS = [
         faqs=(
             ("Hangi altyapıları kullanıyorsunuz?", "İhtiyaca göre Shopify, WooCommerce, İkas, Ticimax veya özel altyapı öneriyoruz."),
             ("Mevcut sitemle çalışabilir misiniz?", "Evet. Önce mevcut sitenizi dönüşüm açısından denetler, ardından büyümeyi planlarız."),
+            ("E-ticaret ajansı ile yazılım firması arasında ne fark var?", "Yazılım firması mağazayı kurar ve teslim eder. E-ticaret ajansı mağaza açıldıktan sonra da çalışır: ürün çekimi, Google Shopping ve Meta reklamları, kampanya takvimi ve aylık rapor. Bizde ikisi aynı ekiptedir; mağazanız hazırsa doğrudan ikinci kısımdan başlarız."),
+            ("E-ticaret reklam ajansı ile çalışmak için kaç siparişim olmalı?", "Belirli bir sayı yok, belirleyici olan ürün başına kalan kârdır. Bir siparişin reklam maliyeti bu kârdan yüksekse daha çok reklam yalnızca zararı büyütür. İlk görüşmede ürün fiyatı, kâr payı ve sitenizin dönüşüm oranıyla hesabı birlikte yaparız."),
         ),
     ),
     Sector(
@@ -138,6 +141,7 @@ SECTORS = [
         faqs=(
             ("Sağlık reklamlarındaki mevzuata uyuyor musunuz?", "Evet. İçerik ve reklamları sağlık mevzuatı ile platform politikalarına uygun şekilde hazırlıyoruz."),
             ("Tek hekimli muayenehanelerle de çalışıyor musunuz?", "Evet. Paketlerimiz tek hekimden çok şubeli kliniklere kadar ölçeklenir."),
+            ("Bir klinik dijital pazarlama bütçesini nasıl belirlemeli?", "Boş randevu sayısından başlayarak. Takvimi dolu bir hekime bilgilendirici içerik çoğu zaman yeter; yeni açılan bir klinikte ise ilk aylarda bütçenin bir kısmı, hastanın hangi ilçelerden geldiğini öğrenmeye gider. Bu netleşmeden büyük bütçe ayırmayın."),
         ),
     ),
     Sector(

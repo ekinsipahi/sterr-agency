@@ -46,6 +46,15 @@
   </div>
 </section>
 
+{% if page.own.h2 %}
+<section class="section section--line">
+  <div class="container split">
+    <div class="reveal"><p class="eyebrow">{{ city.name }}</p><h2 class="h2">{{ page.own.h2 }}</h2></div>
+    <div class="prose reveal">{% for p in page.own.p %}<p>{{ p }}</p>{% endfor %}</div>
+  </div>
+</section>
+{% endif %}
+
 <section class="section section--line">
   <div class="container">
     <div class="section-head reveal">

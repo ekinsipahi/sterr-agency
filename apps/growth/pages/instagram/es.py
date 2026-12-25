@@ -57,6 +57,8 @@ DATA = {
             "por país",
             "italianos",
             "alemanes",
+            "comprar seguidores reales, instagram", "comprar bots instagram", "compra bots instagram",
+            "comprar 500 seguidores instagram", "comprar seguidores en ig",
         ],
         "real": [
             "comprar seguidores reales",
@@ -73,6 +75,7 @@ DATA = {
             "likes",
             "realistas",
             "que interactúan",
+            "seguidores instagram reales",
         ],
         "pricing": [
             "seguidores instagram baratos",
@@ -117,6 +120,8 @@ DATA = {
             "10k seguidores",
             "10k",
             "10000 seguidores",
+            "comprar 10000 visualizaciones instagram", "comprar 10000 seguidores", "comprar 10000 seguidores instagram",
+            "10000 seguidores instagram",
         ],
         "agency": [
             "agencia de crecimiento en instagram",
@@ -160,6 +165,8 @@ DATA = {
             "riesgo de baneo",
             "cuánto cuesta comprar seguidores en instagram",
             "comprar seguidores en instagram de forma segura",
+            "comprar seguidores instagram, precio", "se puede comprar seguidores en instagram",
+            "se puede pagar por seguidores en instagram", "se pueden comprar bots en instagram",
         ],
         "legit": [
             "fiable",
@@ -221,6 +228,8 @@ DATA = {
             "apple pay",
             "comprar likes reales en instagram",
             "likes reales para instagram",
+            "comprar: instagram likes", "comprar likes reales, instagram", "comprar likes: reels, instagram",
+            "comprar 100 likes instagram", "paquetes de seguidores en instagram", "comprar likes para instagram",
         ],
         "likes_monthly": [
             "comprar likes automáticos de instagram mensuales",
@@ -264,6 +273,10 @@ DATA = {
             "apple pay",
             "visualizaciones de stories",
             "views",
+            "comprar visualizaciones instagram", "comprar 1000 visualizaciones instagram",
+            "comprar visualizaciones, stories", "comprar visitas, historias instagram", "comprar views instagram",
+            "comprar 5000 visualizaciones instagram", "comprar visualizaciones, historias instagram",
+            "comprar visualizaciones para instagram", "comprar visitas instagram", "comprar visitas en instagram",
         ],
         "views_reels": [
             "comprar visualizaciones para reels de instagram",
@@ -279,6 +292,7 @@ DATA = {
             "vistas de historias",
             "historias",
             "stories",
+            "visualizaciones stories instagram",
         ],
         "comments": [
             "comprar comentarios instagram",
@@ -298,6 +312,7 @@ DATA = {
             "comentarios con ia",
             "genéricos",
             "nice pic",
+            "comprar comentarios instagram personalizados",
         ],
         "instant": [
             "comprar likes de instagram instantáneos",
@@ -341,6 +356,7 @@ DATA = {
             "visualizaciones de reels",
             "10 formas",
             "conseguir reproducciones en instagram",
+            "conseguir reproducciones, instagram",
         ],
     },
     "main": {
@@ -383,11 +399,13 @@ DATA = {
         "faqs": [
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Es seguro comprar seguidores en Instagram con Sterr?", "Quienes te siguen son personas reales: no usamos bots ni herramientas automáticas, y nunca compartes tu contraseña. Cómo se trata cada cuenta, eso lo decide siempre Instagram."),
-            ("¿Los seguidores son reales?", "Sí, cada uno es una persona real. Por eso el crecimiento se reparte a lo largo del mes en lugar de llegar en un minuto."),
+            ("¿Los seguidores son reales?", "Sí, cada uno es una persona real. Por eso el crecimiento se reparte a lo largo del mes en lugar de llegar en un minuto. Después de comprar seguidores reales, Instagram te deja comprobarlo: abre tu lista de seguidores y entra en sus perfiles."),
             ("¿Cuántos seguidores recibo?", "Normalmente 1.000–4.000 al mes con Starter Creator, 2.000–8.000 con Rising Influencer y 4.000–16.000 con Pro Influencer, con 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10. Las personas reales deciden por sí mismas, así que cada mes es un poco distinto."),
             ("¿Hace falta mi contraseña?", "Nunca. Te pedimos tu usuario, no tu contraseña. Mantén la cuenta pública mientras el paquete esté activo."),
             ("¿Puedo elegir de dónde vienen los seguidores?", "Puedes decirnos la ciudad, la región o el país que más te interesa y lo intentamos primero allí. No podemos prometer que todos vengan de un mismo lugar. En el formulario de pedido ves qué idiomas habla ahora mismo la gente de nuestra red."),
             ("¿Qué hace que una web para comprar seguidores sea buena?", "Tres cosas: nunca te pide la contraseña, su crecimiento lleva días y semanas y te dice quiénes son los seguidores. Si una web promete miles en minutos, son bots."),
+            ("¿Se pueden comprar bots Instagram aquí?", "No. No vendemos bots ni cuentas falsas. Quien compra bots Instagram sube un número y pierde alcance, porque esas cuentas no miran, no dan like y no compran nada."),
+            ("¿Puedo comprar 500 seguidores Instagram para probar?", "El paquete más pequeño es Starter Creator: normalmente 1.000–4.000 seguidores nuevos en un mes, por $79.99. Si es la primera vez que vas a comprar seguidores en IG, paga un mes, mira quién llega y, si no te convence, cancela desde tu cuenta."),
         ],
     },
     "real": {
@@ -396,7 +414,7 @@ DATA = {
         "h1": ("Seguidores reales y activos en Instagram. ", "Personas auténticas."),
         "lede": "Si quieres comprar seguidores reales, la pregunta es sencilla: ¿hay una persona detrás de cada follow? Con nosotros, siempre. Seguidores reales y activos, cada día.",
         "body": [
-            ("h2", "Qué significa real aquí"),
+            ("h2", "Seguidores Instagram reales: qué significa eso aquí"),
             ("p", "Los seguidores reales de los que hablamos son personas auténticas, con sus propias cuentas, fotos y vidas. No solo parecen reales: lo son, y eso es lo que los convierte en seguidores de calidad. Les mostramos tu perfil y les pedimos que te sigan, den like y comenten; cada una decide. Algunas pueden acabar siendo clientes."),
             ("h2", "Seguidores que interactúan"),
             ("p", "La interacción real no se finge: se gana con personas. Como nuestros seguidores son personas auténticas que decidieron seguirte, son seguidores activos y realistas que interactúan: normalmente 2–3 likes por cada seguidor nuevo y más o menos un comentario por cada 10."),
@@ -552,12 +570,13 @@ DATA = {
                 "De camino a 10k seguidores: 20.000–30.000 likes y unos 1.000 comentarios.",
             ]),
             ("h2", "Por qué 10.000 en un día serían bots"),
-            ("p", "Las webs que venden 10.000 seguidores en un día venden bots. No dan like ni comentan, se borran en oleadas y los que se quedan reducen en silencio el alcance de tus publicaciones."),
+            ("p", "Las webs que venden 10.000 seguidores en un día venden bots. Quien quiere comprar 10000 seguidores Instagram de una sola vez acaba con esas cuentas. No dan like ni comentan, se borran en oleadas y los que se quedan reducen en silencio el alcance de tus publicaciones."),
         ],
         "faqs": [
             ("¿Se pueden tener 10k seguidores en un día?", "Solo con bots. Las personas reales llegan cada día; con Pro Influencer, 10.000 seguidores de Instagram suelen llevar de uno a tres meses."),
             ("¿Cuánto cuesta llegar a 10k?", "Pro Influencer cuesta $279.99 al mes. Con 4.000–16.000 seguidores nuevos al mes, llegar a 10k lleva de uno a tres meses, y puedes cancelar cuando quieras desde tu cuenta."),
             ("¿Y si quiero más de 10k?", "Mantén el paquete activo: también después de los 10k mostramos tu perfil a personas nuevas y les pedimos que te sigan."),
+            ("¿Puedo comprar 10000 visualizaciones Instagram además de los seguidores?", "Como cifra cerrada, no. Quien abre tu perfil también ve tus publicaciones y tus Reels, así que las visualizaciones vienen con las visitas, pero no damos números. Lo que sí podemos estimar son los seguidores, los likes y los comentarios."),
         ],
     },
     "agency": {
@@ -670,7 +689,9 @@ DATA = {
             ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, y algunos dan like y comentan. Los bots solo cambian un número y te cuestan alcance."),
             ("¿Puedo comprar seguidores para una cuenta privada?", "Haz pública la cuenta mientras el paquete esté activo. Las personas reales no pueden seguir una cuenta privada sin tu aprobación."),
             ("¿Se va a notar?", "Lo que se nota son las cifras que saltan de la noche a la mañana y los perfiles vacíos. Los seguidores reales no dejan ese rastro: llegan poco a poco, algunos dan like y comentan, y detrás de cada perfil hay una persona."),
-            ("¿Cuánto cuesta comprar seguidores en Instagram?", "Con nosotros los seguidores se compran dentro de un paquete mensual. El precio es de $79.99 al mes con Starter Creator, $149.99 con Rising Influencer y $279.99 con Pro Influencer. Seguidores, likes y comentarios llegan juntos, de las mismas personas."),
+            ("¿Cuánto cuesta comprar seguidores en Instagram?", "Al comprar seguidores Instagram, precio y forma de pago cambian mucho de una web a otra. Con nosotros los seguidores se compran dentro de un paquete mensual. El precio es de $79.99 al mes con Starter Creator, $149.99 con Rising Influencer y $279.99 con Pro Influencer. Seguidores, likes y comentarios llegan juntos, de las mismas personas."),
+            ("¿Se pueden comprar bots en Instagram sin riesgo?", "No. Las normas de Instagram prohíben la interacción falsa, y una cuenta con bots puede perder alcance o quedar limitada. Se puede pagar por seguidores en Instagram sin usar bots: nosotros mostramos tu perfil a personas reales, les pedimos que te sigan y cada una decide."),
+            ("¿Se puede comprar seguidores en Instagram desde México, Argentina o España?", "Sí, si tu tarjeta admite compras por internet en dólares estadounidenses: el precio está en esa moneda y tu banco hace el cambio. También puedes pagar con Apple Pay o Google Pay. En el pedido nos dices también de dónde te gustaría que vinieran los seguidores, y lo intentamos primero allí, sin prometer que todos vengan de ese lugar."),
         ],
     },
     "legit": {
@@ -759,6 +780,10 @@ DATA = {
             ("¿Tenéis likes premium?", "Cada like que traemos es premium en lo único que cuenta: es de una persona real. Pro Influencer añade posición prioritaria para recibir más."),
             ("¿Cuál es la mejor web para comprar likes de Instagram?", "La que envía personas reales, nunca te pide la contraseña y no promete miles en minutos. Compara el precio con lo que de verdad recibes."),
             ("¿Puedo comprar likes reales en Instagram?", "Sí, dentro de un paquete mensual, porque no vendemos likes sueltos. Mostramos tu perfil a personas reales y les pedimos que te sigan y den like a tu última publicación, y cada una decide. De ellas vienen los likes reales para Instagram, normalmente 2–3 por cada seguidor nuevo."),
+            ("¿Qué conviene comprar: Instagram likes sueltos o un paquete?", "Los likes sueltos suben una cifra y ahí se acaba. En un paquete la persona ve tu perfil, y de esa visita pueden salir el follow, el like y el comentario. Por eso los likes llegan con nuestros paquetes de seguidores en Instagram y no por separado."),
+            ("¿Cómo compruebo que los likes son de personas?", "Al comprar likes reales, Instagram te deja comprobarlo: abre la lista de quienes dieron like a tu publicación y entra en algunos perfiles. Fotos propias, publicaciones y conversaciones son buena señal; cuentas vacías, no. Y antes de comprar likes para Instagram en cualquier web, pregunta quién los da."),
+            ("Comprar likes: Reels, Instagram Stories o fotos, ¿a dónde llegan?", "Pedimos el like para tu última publicación. Si lo último que subiste es un Reel, va a ese Reel; si es una foto, a la foto. Para las historias no pedimos nada: las ven quienes te siguen."),
+            ("¿Puedo comprar 100 likes Instagram para una foto concreta?", "No. No hay packs de 100 ni se elige la foto. Un mes de Starter Creator trae normalmente 2.000–12.000 likes, y cada uno lo da una persona que ha visto tu perfil y ha decidido hacerlo."),
         ],
     },
     "likes_monthly": {
@@ -814,7 +839,7 @@ DATA = {
         "title": "Comprar likes para Reels de Instagram: personas que los ven",
         "description": "Consigue likes en Reels de Instagram de personas reales. Likes en Reels dentro de nuestros paquetes para influencers, sin bots ni contraseña.",
         "h1": ("Likes en Reels. ", "De personas reales."),
-        "lede": "Los Reels se juegan su suerte en las primeras horas. Comprar likes para Reels de Instagram al estilo de una agencia: personas reales que ven tu perfil, miran tus Reels y les dan like.",
+        "lede": "Los Reels se juegan su suerte en las primeras horas. Comprar likes para Reels de Instagram al estilo de una agencia es esto: mostramos tu perfil a personas reales y les pedimos un like para lo último que has publicado, Reels incluidos.",
         "body": [
             ("h2", "Cómo conseguir likes en Reels de Instagram"),
             ("p", "Cada paquete envía personas reales a tu perfil. Les pedimos que te sigan y den like a tu última publicación; si es un Reel, el like es para ese Reel. Rising Influencer y Pro Influencer traen más personas y una promoción más fuerte; qué miran y a qué le dan like lo deciden ellas."),
@@ -840,20 +865,23 @@ DATA = {
             ("p", "Elige un paquete, escribe tu usuario y la zona objetivo, y paga online en nuestra web. En pocos días, personas reales empiezan a abrir tu perfil, donde ven tus Reels y tus publicaciones. Si vas a comprar visualizaciones en Instagram, hazlo así: detrás de cada visualización hay una persona real. También es la forma honesta de comprar reproducciones de Instagram."),
             ("h2", "Visualizaciones en cada publicación, en tus Reels y en tu perfil"),
             ("p", "Las visualizaciones llegan a cada publicación que la gente abre, a tus Reels y a tu propio perfil. Las visitas al perfil son donde empieza el crecimiento: a los visitantes les pedimos que te sigan, den like y comenten. Así suman también las visualizaciones de publicaciones."),
-            ("p", "Quien busca comprar visualizaciones en Instagram suele pensar en un número, pero nosotros no vendemos una cifra: mostramos tu perfil a personas reales y les pedimos que te sigan, den like y comenten."),
+            ("p", "Quien busca comprar visualizaciones en Instagram suele pensar en un número, pero nosotros no vendemos una cifra: mostramos tu perfil a personas reales y les pedimos que te sigan, den like y comenten. A la hora de comprar visualizaciones, historias Instagram y Reels tienen algo en común: hace falta una persona que mire."),
             ("h2", "Visualizaciones de Instagram en 2026: qué ha cambiado"),
             ("p", "En 2026 Instagram da más peso que nunca al tiempo de visualización. Las cifras de visualizaciones sin tiempo de visualización son fáciles de detectar, y por eso los packs instantáneos dejaron de funcionar. Una persona real sí puede quedarse a mirar, y eso es lo que da peso a una visualización."),
-            ("p", "Quienes te siguen pueden ver tus historias, así que las visualizaciones de Stories dependen de tu público; no damos ninguna cifra. También se habla de views de Instagram: es otro nombre para las visualizaciones."),
+            ("p", "Quienes te siguen pueden ver tus historias, así que las visualizaciones de Stories dependen de tu público; no damos ninguna cifra. También se habla de views de Instagram: es otro nombre para las visualizaciones. Comprar views Instagram y comprar visualizaciones es, por tanto, lo mismo."),
             ("h2", "¿Visualizaciones de Instagram baratas?"),
-            ("p", "Si compras visualizaciones en las webs más baratas, a precio bajo, recibes visualizaciones sin personas. No miran, no siguen ni compran. Nuestros paquetes cuestan un poco más y traen a las propias personas."),
+            ("p", "Si compras visualizaciones en las webs más baratas, a precio bajo, recibes visualizaciones sin personas. No miran, no siguen ni compran. Antes de comprar visualizaciones para Instagram en cualquier sitio, pregunta quién las hace. Nuestros paquetes cuestan un poco más y traen a las propias personas."),
             ("h2", "Desde India, Pakistán o cualquier lugar"),
             ("p", "Dinos el país o la ciudad que más te interesa: India, Pakistán, Reino Unido, Estados Unidos o cualquier otro lugar. Lo intentamos primero allí. Paga con tarjeta, Apple Pay o Google Pay."),
             ("callout", "Conseguir más visualizaciones en Instagram, de la forma real: empieza con cualquier paquete."),
         ],
         "faqs": [
             ("¿Cómo consigo visualizaciones en mis publicaciones de Instagram?", "Las personas reales que abren tu perfil ven tus publicaciones. Nuestros paquetes las traen cada día."),
-            ("¿Vendéis visualizaciones por separado?", "No. Vendemos paquetes, así que las visualizaciones llegan con seguidores reales, likes y comentarios."),
+            ("¿Vendéis visualizaciones por separado?", "No. Vendemos paquetes, así que las visualizaciones llegan con seguidores reales, likes y comentarios. Comprar visualizaciones Instagram sueltas sube un contador, pero detrás no queda nadie que comente o vuelva."),
             ("¿Cuál es la mejor web para comprar visualizaciones?", "La que envía espectadores reales, no cifras de visualizaciones."),
+            ("¿Se pueden comprar visualizaciones, Stories incluidas?", "Como cifra suelta, no. Tus historias las ven quienes te siguen, así que lo que se puede hacer crecer es ese público. Si pensabas comprar visitas, historias Instagram incluidas, empieza por ahí: más seguidores reales pueden ser más espectadores en tus próximas historias."),
+            ("¿Puedo comprar 1000 visualizaciones Instagram por unos dólares?", "En otras webs sí, y suelen ser bots. Aquí no hay packs por cantidad, así que quien quiera comprar 5000 visualizaciones Instagram de un día para otro tendrá que buscar en otro sitio. Nosotros mostramos tu perfil a personas reales durante todo el mes y no damos ninguna cifra de visualizaciones."),
+            ("¿Comprar visitas en Instagram es lo mismo que comprar visualizaciones?", "Casi siempre. En buena parte de Latinoamérica, comprar visitas Instagram significa comprar reproducciones de un vídeo o de una historia. En tu cuenta de Sterr, en cambio, las visitas son las personas que abrieron tu perfil, y ese dato sí te lo mostramos, junto a los seguidores nuevos."),
         ],
     },
     "views_reels": {
@@ -904,6 +932,7 @@ DATA = {
             ("¿Vendéis visualizaciones de historias por separado?", "No. Las visualizaciones de historias vienen de quienes te siguen, así que pueden crecer con cada paquete."),
             ("¿Los seguidores nuevos verán mis historias?", "Sí, pueden verlas: las historias les aparecen a quienes te siguen."),
             ("¿Necesito una cuenta pública?", "Sí, mantenla pública mientras el paquete esté activo."),
+            ("Visualizaciones de Stories en Instagram: ¿dónde las veo?", "Abre tu historia y desliza hacia arriba: verás la lista de quienes la han abierto y puedes entrar en sus perfiles. Así distingues enseguida a tus seguidores de las cuentas vacías que llegan con anuncios del tipo «visualizaciones Stories Instagram en minutos»."),
         ],
     },
     "comments": {
@@ -956,6 +985,7 @@ DATA = {
             ("¿Puedo deciros qué deben decir los comentarios?", "No. Las personas reales escriben lo que piensan, y justo por eso los comentarios encajan."),
             ("¿Ofrecéis comentarios de cuentas verificadas?", "No. Prometer comentarios de cuentas verificadas o de famosos sería engañoso."),
             ("¿Cuántos comentarios recibiré?", "Normalmente uno por cada 10 seguidores nuevos."),
+            ("¿Qué recibo al comprar comentarios Instagram personalizados con Sterr?", "Personas que ven tu perfil y escriben con sus propias palabras. Los comentarios llegan dentro de un paquete mensual, junto con los seguidores y los likes de esas mismas personas. Sueltos no los vendemos, y el texto no lo decidimos ni tú ni nosotros."),
         ],
     },
     "instant": {
@@ -1104,7 +1134,7 @@ DATA = {
                 "Escribe textos que hagan que la gente se quede.",
                 "Haz crecer un público real en tu zona.",
             ]),
-            ("p", "Estos hábitos ayudan también a conseguir reproducciones en Instagram, que es otra forma de llamar a las visualizaciones de tus Reels."),
+            ("p", "Estos hábitos ayudan también a conseguir reproducciones en Instagram, que es otra forma de llamar a las visualizaciones de tus Reels. Si quieres conseguir reproducciones, Instagram mira sobre todo cuánto tiempo se queda la gente, así que el primer segundo cuenta más que cualquier hashtag."),
             ("h2", "Cómo conseguir likes en Instagram en cada publicación"),
             ("p", "Los likes siguen a las visualizaciones: cuanta más gente real mira, más gente da like. Por eso nuestros paquetes traen personas reales: les mostramos tu perfil y les pedimos que den like a tu última publicación."),
             ("callout", "Consigue más visualizaciones de Reels de personas reales: elige un paquete."),
@@ -1121,7 +1151,9 @@ DATA = {
             "h1": ("Seguidores reales de Instagram en EE. UU. ", "No bots."),
             "lede": "Personas reales que te siguen, dan like y comentan. Indica Estados Unidos, un estado o una ciudad y lo intentamos primero allí. Para negocios e influencers en EE. UU. que quieren un público que de verdad está cerca.",
             "place": "Estados Unidos",
-        },
+                "faqs": [
+                    ("Comprar seguidores Instagram: ¿Estados Unidos entero o una ciudad?", "Lo que prefieras. Puedes indicar el país, un estado o una ciudad, y lo intentamos primero allí. No podemos prometer que todos los seguidores vengan de ese lugar."),
+                ]},
         "uk": {
             "title": "Comprar seguidores de Instagram en Reino Unido: reales",
             "description": "Compra seguidores reales de Instagram en el Reino Unido. Indica una ciudad y lo intentamos primero allí. Con likes y comentarios, sin bots. Desde $79.99 al mes.",

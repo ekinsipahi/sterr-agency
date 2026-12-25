@@ -406,7 +406,7 @@ DATA = {
             ],
             "faqs": [
                 ("What is the difference between a digital marketing agency and an advertising agency?", "A classic advertising agency mainly produces creative campaigns. A digital marketing agency runs ads, social media and analytics together with a measurable sales goal."),
-                ("Should small businesses work with a digital marketing agency?", "Yes, if the value of a customer covers the agency's cost. An agency gives you a team, tools and experience for one monthly fee."),
+                ("Should small businesses work with a digital marketing agency?", "Yes, if the value of a customer covers the agency's cost. With an agency, digital marketing costs you one monthly fee, and a team, its tools and its experience come with it."),
             ],
         },
         "dijital-pazarlama-ajansi-fiyatlari": {
@@ -426,16 +426,20 @@ DATA = {
                     "Strategy and funnel: just publishing, or a system built to bring customers?",
                     "Reporting: a likes report or a sales report?",
                 ]),
-                ("h2", "Agency fee and ad spend are two different things"),
-                ("p", "The agency fee pays for strategy, management, content and reporting. Ad spend goes directly to Google, Meta or TikTok. A transparent agency keeps the two separate and adds no hidden commission to your ad budget."),
+                ("p", "The cost of digital marketing agency work is the sum of these five answers, so two quotes only compare once both have answered them. Social media marketing agency pricing follows the same list, only with more filming and more messages in it; the guide to it is at the end of this page."),
+                ("h2", "Digital agency fee structure: the fee and the ad spend are two different things"),
+                ("p", "Digital agency fees pay for strategy, management, content and reporting. Ad spend goes directly to Google, Meta or TikTok. A transparent agency keeps the two separate and adds no hidden commission to your ad budget."),
                 ("h2", "Marketing agency rates: monthly, hourly or per project"),
-                ("p", "Digital marketing agency rates are usually quoted by the hour, by the project or by the month. An hourly rate suits a small, one-off job, such as checking an ad account. A project price suits work with an end, such as a website or a launch. A monthly fee suits ads and content, because that work never stops. If you are given a rate card, ask what one unit includes: an hour of a senior and an hour of an intern can stand on the same line. We charge by the month, from {price}."),
-                ("h2", "Sterr Agency pricing"),
+                ("p", "Digital marketing agency rates are usually quoted by the hour, by the project or by the month, and each digital agency pricing model fits a different job. An hourly rate suits a small, one-off job, such as checking an ad account. A project price suits work with an end, such as a website or a launch. A monthly fee suits ads and content, because that work never stops. Digital agency rates per hour look smaller than a monthly fee, until you count the hours. If you are given a digital marketing agency rate card, ask what one unit includes: an hour of a senior and an hour of an intern can stand on the same line. We charge by the month, from {price}."),
+                ("p", "Some agencies charge by result instead: a fee per enquiry or a share of sales. Pricing digital marketing services that way only works when both sides measure the same thing, so agree first on what counts as a customer and who does the counting."),
+                ("h2", "How to compare digital marketing agency fees"),
+                ("p", "Marketing agency fee comparisons go wrong when one offer includes filming and the other leaves it out without saying so. Write the same five lines for every offer: what is produced each month, who runs the ads, what the report shows, what happens after month one, and whether ad spend is inside the price. A line an agency leaves blank is a line you will pay for later."),
+                ("h2", "Digital marketing agency pricing packages at Sterr Agency"),
                 ("pricing",),
                 ("p", "On all plans, payment is taken upfront at the start of each month."),
                 ("callout", "A cheap offer looks attractive, but every month without new customers is the most expensive month you pay for. Compare cost per customer, not price."),
                 ("h2", "Does the price change by country?"),
-                ("p", "The plans on this page are priced in US dollars, from {price} a month. What changes from country to country is the cost of the ads: it varies with competition, and the strategy is built around that."),
+                ("p", "Our digital marketing pricing is in US dollars, from {price} a month, whichever country you are in. What changes from country to country is the cost of the ads: it varies with competition, and the strategy is built around that. So don't compare digital marketing rates from two countries before you know what each of them includes."),
             ],
             "faqs": [
                 ("Is ad spend included in the agency fee?", "No. Ad spend is planned separately and paid directly to the platforms, so you see exactly where it goes."),
@@ -486,7 +490,7 @@ DATA = {
             "lede": "One offer is a few hundred a month, another several thousand. Both say \"social media management\", but they describe very different work.",
             "minutes": 5,
             "body": [
-                ("p", "Social media agency rates differ hugely depending on what is in the package, and Instagram marketing agency pricing is no exception: one quote covers three posts a week, another covers filming, ads and every message. Before comparing numbers, compare what you actually get."),
+                ("p", "Social media agency rates differ hugely depending on what is in the package, and Instagram marketing agency pricing is no exception: one quote covers three posts a week, another covers filming, ads and every message. Before you compare social media agency prices, compare what you actually get."),
                 ("h2", "What sets social media marketing agency pricing?"),
                 ("table", [
                     ["Item", "Low-budget offer", "Results-focused offer"],
@@ -501,10 +505,10 @@ DATA = {
                 ("p", "Every plan includes content production, ad management, strategy and reporting. Ad spend is planned separately and paid directly to the platform."),
                 ("callout", "When comparing offers, ask: \"How many new customers can I expect per month with this package?\" An agency that cannot answer cannot commit to results either."),
                 ("h2", "Why cheap packages often cost more"),
-                ("p", "A social media account that brings no customers is a fixed monthly cost. Paying a little and winning nobody costs you more than paying more and winning customers. What matters is cost per customer."),
+                ("p", "A social media account that brings no customers is a fixed monthly cost. Paying a little and winning nobody costs you more than paying more and winning customers. What matters is cost per customer, so never read a social media marketing agency price on its own: put the number of new customers next to it."),
             ],
             "faqs": [
-                ("Do prices differ by platform?", "Scope matters more than the platform: how much content, whether ads are included and how results are reported."),
+                ("Do social media marketing agency prices differ by platform?", "Scope matters more than the platform: how much content, whether ads are included and how results are reported."),
                 ("Is the first month different?", "The first month includes setup. On every plan, payment is taken upfront at the start of each month."),
             ],
         },
@@ -540,7 +544,7 @@ DATA = {
             ],
             "faqs": [
                 ("Who should own the social media accounts?", "Always you. The agency should be added as an authorised user, never as the owner."),
-                ("How long should a social media contract be?", "Month to month with a clear notice period is fair. Plan for at least three months to see results."),
+                ("How long should social media contracts run?", "Month to month with a clear notice period is fair. Plan for at least three months to see results."),
             ],
         },
         "dijital-pazarlama-uzmani-nedir": {
@@ -577,7 +581,7 @@ DATA = {
             ],
             "faqs": [
                 ("What skills does a digital marketing specialist need?", "Ads platforms, analytics, content and conversion optimisation, plus a clear understanding of the customer."),
-                ("Is a freelancer cheaper than an agency?", "Often per hour, but a single freelancer covers fewer disciplines. Compare total results and cost per customer."),
+                ("Is a freelance digital marketing specialist cheaper than an agency?", "Often per hour, but a single freelancer covers fewer disciplines. Compare total results and cost per customer."),
             ],
         },
     },

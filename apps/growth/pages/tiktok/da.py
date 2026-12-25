@@ -49,7 +49,7 @@ DATA = {
         "pricing": ["billige tiktok-følgere", "købe billige tiktok-følgere", "billigste", "lav pris", "lave omkostninger",
                     "betalingskort", "apple pay", "$5"],
         "pack_1k": ["køb 1000 tiktok-følgere", "1k tiktok-følgere", "1.000"],
-        "pack_2k": ["køb 2000 tiktok-følgere", "2k tiktok-følgere", "2.000"],
+        "pack_2k": ["køb 2000 tiktok-følgere", "2k tiktok-følgere", "2.000", "billige følgere"],
         "pack_3k": ["køb 3000 tiktok-følgere", "3k tiktok-følgere", "3.000"],
         "pack_5k": ["køb 5000 tiktok-følgere", "5k tiktok-følgere", "5.000"],
         "pack_10k": ["køb 10k tiktok-følgere", "10.000 tiktok-følgere", "10k"],
@@ -63,6 +63,7 @@ DATA = {
             "hvordan køber man tiktok-likes",
             "likes-pakke",
             "vælge",
+            "køb tiktok-likes",
         ],
         "blog_comment_limit": [
             "er der en kommentargrænse på tiktok",
@@ -186,6 +187,7 @@ DATA = {
             "rising influencer",
             "pro influencer",
             "30 dage", "køb følgere på tiktok",
+            "køb følgere, tiktok", "købe følgere på tiktok",
         ],
         "views": [
             "køb visninger på tiktok",
@@ -358,7 +360,7 @@ DATA = {
                 "Med Starter Creator: som regel en til to måneder.",
             ]),
             ("h2", "Hvorfor 2.000 på én dag ville være bots"),
-            ("p", "Sider, der sælger 2.000 følgere på én dag, sælger bots. De liker ikke og kommenterer ikke, de slettes i bølger, og dem, der bliver, sænker stille og roligt rækkevidden af dine videoer."),
+            ("p", "Sider, der sælger 2.000 følgere på én dag, sælger bots. Billige følgere i store mængder er næsten altid netop det. De liker ikke og kommenterer ikke, de slettes i bølger, og dem, der bliver, sænker stille og roligt rækkevidden af dine videoer."),
         ],
         "faqs": [
             ("Hvor lang tid tager 2.000 ægte følgere?", "Med Rising Influencer som regel inden for den første måned. Rigtige mennesker følger i deres eget tempo, så hver måned er lidt forskellig."),
@@ -591,7 +593,7 @@ DATA = {
                 "Pro Influencer, $279.99 om måneden: typisk 4.000–16.000 nye følgere, 8.000–48.000 likes, 400–1.600 kommentarer, plus visninger, prioriteret placering og en direkte linje på WhatsApp.",
             ]),
             ("p", "Alle tre fordeler leveringen over 30 dage og fornyes hver måned, indtil du opsiger. Vil du købe TikTok-likes og delinger? Delinger og gemte videoer kan komme fra de samme mennesker, men det beder vi ikke om, og derfor oplyser vi ingen tal."),
-            ("p", "Søger du på »køb følgere på TikTok«? Hos os får du følgerne som en del af en månedspakke, og rigtige mennesker vælger selv, om de vil følge dig."),
+            ("p", "Søger du på »køb følgere på TikTok«? Hos os får du følgerne som en del af en månedspakke, og rigtige mennesker vælger selv, om de vil følge dig. At købe følgere på TikTok alene, uden likes og visninger, kan du altså ikke her."),
             ("h2", "Hvorfor pakker og ikke enkelte ydelser"),
             ("p", "Hvis du køber TikTok-kommentarer og likes hver for sig, eller køber følgere og visninger forskellige steder, passer tallene ikke sammen: 10.000 likes på et opslag fra en konto med 800 følgere er et advarselstegn for algoritmen. I en pakke vokser likes, visninger og kommentarer i takt med dine følgere, sådan som ægte vækst ser ud."),
             ("h2", "Vil du købe billige TikTok-likes og visninger?"),
@@ -603,6 +605,7 @@ DATA = {
             ("Hvad er der i hver pakke?", "Ægte følgere, likes, visninger og kommentarer fra de samme mennesker, fordelt over 30 dage. Jo større pakke, jo flere mennesker ser din profil."),
             ("Kan jeg købe TikTok-visninger og likes for sig?", "Nej. Vi er et bureau og sælger vækst som pakker, fordi likes og visninger, der ikke passer til dine følgere, er et falsk signal."),
             ("Er tallene faste?", "Det er typiske månedlige intervaller. Rigtige mennesker vælger selv at følge og like, så hver måned er lidt forskellig."),
+            ("Køb følgere, TikTok-likes eller begge dele: hvad giver mest mening?", "Begge dele på én gang. Når de samme mennesker kan følge, like og kommentere, passer tallene sammen, og det er sådan, vores pakker er bygget."),
         ],
     },
     "likes": {
@@ -876,7 +879,7 @@ DATA = {
             ("p", "Likes, der kommer uden følgere, passer ikke til din konto. Vælg en pakke, hvor de samme mennesker følger, liker og kommenterer."),
             ("h2", "5. Tjek, hvordan du betaler"),
             ("p", "Kort, Apple Pay eller Google Pay gennem en kendt betalingsudbyder. Undgå tjenester, der kun tager imod overførsler."),
-            ("callout", "Vores pakker består hvert tjek: rigtige mennesker, fordelt over 30 dage, ingen adgangskode. Nemt at vælge."),
+            ("callout", "Køb TikTok-likes, når du har fem gode svar, og ikke før. Vores pakker består hvert tjek: rigtige mennesker, fordelt over 30 dage, ingen adgangskode. Nemt at vælge."),
         ],
         "faqs": [
             ("Hvad er en god første pakke?", "Starter Creator: $79.99 om måneden for ægte følgere, likes og kommentarer."),

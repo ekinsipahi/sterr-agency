@@ -61,6 +61,8 @@ DATA = {
             "obserwujący tik tok",
             "followers",
             "na tt",
+            "tiktok: obserwujący", "kup followers tiktok", "kup obserwacje na tt", "tiktok: kup obserwacje",
+            "kup obserwacje tiktok", "jak kupić obserwacje na tt", "obserwacje tiktok: kup", "obserwacje na tt",
         ],
         "real": [
             "kupić prawdziwych obserwujących",
@@ -104,6 +106,7 @@ DATA = {
             "kup 3000 obserwujących na tiktoku",
             "3k obserwujących",
             "3000 obserwujących",
+            "tiktok obserwujący pro",
         ],
         "pack_5k": [
             "kup 5000 obserwujących na tiktoku",
@@ -152,12 +155,14 @@ DATA = {
             "ilu obserwujących",
             "prywatne konto",
             "jak kupić obserwujących na tiktoku",
+            "kup obs tiktok", "kup follow tiktok",
         ],
         "blog_choose_likes": [
             "jak kupić polubienia na tiktoku",
             "pakiet polubień",
             "wybrać",
             "polubienia tik tok",
+            "kup ulubione tiktok", "gdzie kupić polubienia na tiktoku", "kupowanie polubień na tiktoku",
         ],
         "blog_comment_limit": [
             "limit komentarzy na tiktoku",
@@ -173,6 +178,9 @@ DATA = {
             "wyświetlenia filmu na tiktoku",
             "wyświetlenia na tik toku",
             "zakup wyświetleń filmów na tiktoku",
+            "wyświetlenia na tiktok", "wyświetlenia filmu: tiktok", "tiktok wyświetlenia wideo", "tik tok wyświetlenia",
+            "wyświetlenia video tiktok", "jak kupić wyświetlenia na tt", "wyświetlenia filmów tiktok",
+            "jak kupić wyświetlenia na tiktoku", "kupowanie wyświetleń tiktok", "kupić wyświetlenia na tiktoku",
         ],
         "blog_still_buy": [
             "czy nadal można kupić polubienia na tiktoku",
@@ -196,6 +204,7 @@ DATA = {
             "indie",
             "nigeria",
             "w rupiach",
+            "polubienia komentarzy tiktok",
         ],
         "comments_custom": [
             "własne komentarze na tiktoku",
@@ -345,7 +354,7 @@ DATA = {
         "body": [
             ("h2", "Najlepsza strona do kupienia obserwujących wysyła ludzi"),
             ("p", "Większość stron, które sprzedają obserwujących na TikToku, sprzedaje boty: tysiące w godzinę za kilka dolarów. Jeśli chcesz kupić obserwujących online i nie zaszkodzić kontu, sprawdź najpierw, kto stoi za każdym nowym obserwującym. Nasza platforma wysyła prawdziwych ludzi. Żadnych fałszywych followersów, nic poza tym."),
-            ("p", "Jeśli wpisujesz „obserwujący Tik Tok”, z nazwą osobno, chodzi o to samo. Niektórzy mówią z angielska „followers”; u nas za każdym z nich stoi prawdziwy człowiek."),
+            ("p", "Jeśli wpisujesz „obserwujący Tik Tok”, z nazwą osobno, chodzi o to samo. Niektórzy mówią z angielska „followers”; u nas za każdym z nich stoi prawdziwy człowiek. Na wielu stronach „kup followers TikTok” oznacza po prostu boty."),
             ("h2", "Co daje jeden miesiąc pakietu Starter Creator"),
             ("ul", [
                 "Zwykle 1000–4000 nowych obserwujących.",
@@ -354,7 +363,8 @@ DATA = {
                 "Wyświetlenia od tych samych ludzi; tu nie podajemy żadnych liczb.",
             ]),
             ("p", "Rising Influencer daje zwykle mniej więcej dwa razy tyle, a Pro Influencer około cztery razy tyle. To szacunki oparte na tym, co prawdziwi ludzie faktycznie robią. Każdy obserwujący to osoba, która sama zdecydowała się Cię obserwować, więc jeden miesiąc przynosi więcej, a inny mniej. TikTok obserwuje, jak zachowuje się Twoja publiczność; prawdziwi ludzie mogą oglądać, lajkować i komentować, a boty filmów nie oglądają."),
-            ("p", "Kup obserwacje na TikToku w pakiecie miesięcznym, razem z polubieniami i komentarzami."),
+            ("h2", "Obserwacje TikTok: kup pakiet, nie sztuki"),
+            ("p", "Kup obserwacje na TikToku w pakiecie miesięcznym, razem z polubieniami i komentarzami. Osobno ich nie sprzedajemy, bo konto z wieloma obserwującymi i bez żadnych reakcji wygląda sztucznie. Jeśli sprzedawca pisze tylko „kup obserwacje TikTok” i nie mówi, kim są te osoby, szukaj dalej."),
             ("h2", "Jak kupić obserwujących na TikToku w Sterr"),
             ("p", "Za zakup obserwujących na TikToku płacisz co miesiąc kartą, Apple Pay lub Google Pay."),
             ("ul", [
@@ -373,8 +383,10 @@ DATA = {
             ("Ilu obserwujących dostanę?", "Zwykle 1000–4000 miesięcznie ze Starter Creator, 2000–8000 z Rising Influencer i 4000–16 000 z Pro Influencer, do tego 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Prawdziwi ludzie decydują sami, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy potrzebujecie mojego hasła?", "Nigdy. Prosimy o nazwę użytkownika, nie o hasło. Dopóki pakiet działa, konto musi być publiczne."),
             ("Czy mogę wybrać, skąd pochodzą obserwujący?", "Możesz podać miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą z jednego miejsca. W formularzu zamówienia widać, jakimi językami mówią dziś ludzie w naszej sieci."),
-            ("Po czym poznać dobrą stronę do kupienia obserwujących?", "Po trzech rzeczach: nigdy nie prosi o hasło, jej wzrost trwa dni i tygodnie, a nie minuty, i mówi, kim są obserwujący. Jeśli strona obiecuje tysiące w kilka minut, to są boty."),
+            ("Po czym poznać dobrą stronę do kupienia obserwujących?", "Po trzech rzeczach: nigdy nie prosi o hasło, jej wzrost trwa dni i tygodnie, a nie minuty, i mówi, kim są obserwujący. Jeśli strona obiecuje tysiące w kilka minut, to są boty. Reklama w stylu „TikTok: kup obserwacje w minutę” mówi właściwie wszystko."),
             ("Jak kupić obserwacje na TikToku?", "Obserwacje to potoczna nazwa obserwujących. Wybierz pakiet, podaj nazwę użytkownika (nigdy hasło) i zapłać kartą, Apple Pay lub Google Pay. Pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali, a każdy decyduje sam."),
+            ("Jak kupić obserwacje na TT, gdy profil jest jeszcze pusty?", "Najpierw dodaj kilka filmów i krótki opis, żeby odwiedzający mieli na co patrzeć. Kup obserwacje na TT dopiero wtedy. Do zamówienia wystarczy nazwa użytkownika i publiczne konto, a hasła nie podajesz nigdy."),
+            ("TikTok: obserwujący, polubienia czy wyświetlenia, od czego zacząć?", "Od obserwujących, bo to oni mogą wrócić do Twojego kolejnego filmu. Polubienia i wyświetlenia bez obserwujących kończą się na jednym nagraniu. U nas nie musisz wybierać: te same osoby prosimy o obserwację, obejrzenie najnowszego filmu, polubienie i komentarz, a każda decyduje sama."),
         ],
     },
     "real": {
@@ -497,6 +509,7 @@ DATA = {
             ("Ile trwa zdobycie 3000 prawdziwych obserwujących?", "Z Rising Influencer zwykle od jednego do dwóch miesięcy. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 3k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Rising Influencer kosztuje $149.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
             ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10."),
+            ("„TikTok obserwujący PRO”: czy macie większy pakiet?", "Tak, nazywa się Pro Influencer. Ludzie są ci sami, inna jest skala: pokazujemy Twój profil większej liczbie osób, więc do 3000 zwykle dochodzi się szybciej. Rising Influencer wystarcza, jeśli masz na to jeden do dwóch miesięcy."),
         ],
     },
     "pack_5k": {
@@ -656,6 +669,7 @@ DATA = {
             ("Czy mogę kupić obserwujących na prywatne konto?", "Dopóki pakiet działa, ustaw konto jako publiczne. Prawdziwi ludzie nie mogą obserwować prywatnego konta bez Twojej zgody."),
             ("Czy ludzie się zorientują?", "Boty łatwo poznać: tysiące nowych obserwujących w jedną noc i profile bez filmów. Z prawdziwymi ludźmi jest inaczej: przychodzą stopniowo, część z nich ogląda i komentuje, a każdy profil należy do konkretnej osoby."),
             ("Jak kupić obserwujących na TikToku?", "Wybierz pakiet miesięczny, podaj nazwę użytkownika (bez hasła) i zapłać kartą, Apple Pay lub Google Pay. Potem pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali, polubili najnowszy film i zostawili komentarz; każdy decyduje sam. Zrezygnować możesz w dowolnym momencie."),
+            ("Co właściwie znaczy „kup obs TikTok”?", "„Obs” to skrót od słowa „obserwacja”. Ogłoszenia „kup obs TikTok” i „kup follow TikTok” obiecują to samo: tysiące obserwujących za grosze, zwykle z kont, których nikt nie używa. Zanim zapłacisz, zapytaj, kim są te osoby i w jakim czasie przyjdą."),
         ],
     },
     "legit": {
@@ -904,7 +918,7 @@ DATA = {
             ]),
             ("h2", "Komentarze na TikToku do kupienia? Dlaczego nie sprzedajemy ich osobno"),
             ("p", "Gdy kupujesz komentarze w usługach „natychmiast”, pochodzą one od kont bez obserwujących i bez historii. TikTok odczytuje ten wzorzec, a Twoi prawdziwi odwiedzający też. Komentarze pomagają tylko wtedy, gdy piszą je ludzie, którzy naprawdę tam są."),
-            ("h2", "Polubienia komentarzy"),
+            ("h2", "Polubienia komentarzy TikTok: nie sprzedajemy ich"),
             ("p", "Polubienia komentarzy pochodzą od prawdziwych ludzi, którzy reagują na rozmowę pod Twoim postem. Odwiedzających o to nie prosimy, więc nie podajemy żadnej liczby."),
             ("h2", "Polska, Indie, Pakistan, Nigeria i nie tylko"),
             ("p", "Podaj kraj lub miasto, na którym najbardziej Ci zależy: Polska, Indie, Pakistan, Nigeria lub dowolne inne miejsce. Najpierw spróbujemy tam. Z Indii możesz płacić kartą w rupiach; rachunek wystawiamy w dolarach amerykańskich."),
@@ -990,6 +1004,8 @@ DATA = {
         "faqs": [
             ("Jaki pakiet na początek?", "Starter Creator: $79.99 miesięcznie za prawdziwych obserwujących, polubienia i komentarze."),
             ("Skąd mam wiedzieć, że polubienia są prawdziwe?", "Zobacz, kto polubił: prawdziwe konta mają własne zdjęcia, posty i obserwujących."),
+            ("Gdzie kupić polubienia na TikToku?", "Tam, gdzie sprzedawca mówi, od kogo pochodzą. U nas nie są osobnym produktem: przychodzą w miesięcznym pakiecie razem z obserwującymi i komentarzami, od ludzi, którzy zobaczyli Twój profil. Kupowanie polubień na TikToku bez obserwujących daje dużo serduszek i mało widzów."),
+            ("„Kup ulubione TikTok”: co oznacza taka oferta?", "Ulubione to filmy, które ktoś zapisał na później. Nie sprzedajemy ich i o nie nie prosimy; ludzie zapisują film wtedy, gdy chcą do niego wrócić."),
         ],
     },
     "blog_views_money": {
@@ -1084,6 +1100,8 @@ DATA = {
                 "Buduj prawdziwą publiczność w swojej lokalizacji.",
             ]),
             ("p", "Wyświetlenia filmu na TikToku, czyli licznik pod Twoim wideo (niektórzy piszą „video”), rosną wtedy, gdy ludzie rzeczywiście włączają film. Wiele osób pisze nazwę osobno i szuka „wyświetlenia Tik Tok” albo pyta o wyświetlenia na Tik Toku, a chodzi o to samo."),
+            ("h2", "Wyświetlenia filmu: TikTok pokazuje więcej niż sam licznik"),
+            ("p", "Pod filmem widać tylko liczbę. Otwórz statystyki: TikTok wyświetlenia wideo uzupełnia tam o średni czas oglądania, odsetek osób, które zostały do końca, i miejsca, w których ludzie trafili na film. Jeśli większość odchodzi w pierwszych sekundach, popraw początek; jeśli zostaje do końca, nagraj kolejny film w tym samym stylu."),
             ("h2", "Jak zdobywać polubienia pod postem za postem"),
             ("p", "Polubienia idą za wyświetleniami: im więcej prawdziwych ludzi ogląda, tym więcej lajkuje. Dlatego w naszych pakietach pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby obejrzeli i polubili najnowszy film. Tak mogą rosnąć wyświetlenia filmów i polubienia pod postem."),
             ("p", "Zakup wyświetleń filmów na TikToku nie jest u nas osobną usługą: kupowanie wyświetleń jako samej liczby to nie nasz model. Pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby obejrzeli najnowszy film; każdy decyduje sam."),
@@ -1092,6 +1110,10 @@ DATA = {
         "faqs": [
             ("Jak długi powinien być film na TikToku?", "Na tyle długi, żeby przekazać jeden pomysł, i na tyle krótki, żeby chciało się go obejrzeć jeszcze raz. Ponad minutę, jeśli należysz do programu Creator Rewards."),
             ("Czy hashtagi nadal pomagają?", "Kilka trafnych pomaga ludziom Cię znaleźć; znaczą mniej niż czas oglądania."),
+            ("Dlaczego Tik Tok wyświetlenia raz daje, a raz nie?", "Bo wyświetlenia filmów TikTok przydziela osobno każdemu z nich. Nowy film trafia najpierw do małej grupy, a dalej idzie wtedy, gdy ludzie oglądają go do końca, wracają do niego i reagują. Dwa filmy z jednego dnia mogą więc mieć zupełnie różne wyniki."),
+            ("Ile wyświetleń to dużo?", "Nie ma jednej liczby. Wyświetlenia video TikTok pokazuje na miniaturze każdego filmu w Twoim profilu, więc porównuj je z własnymi wcześniejszymi wynikami, a nie z cudzymi."),
+            ("Skąd się biorą wyświetlenia na TikTok Stories?", "Relacje oglądają głównie ci, którzy już Cię obserwują, więc ich wynik zależy od publiczności, a nie od hashtagów. Dlatego warto wrzucać do relacji także nowe filmy."),
+            ("Jak kupić wyświetlenia na TikToku, żeby miały sens?", "Zanim zaczniesz szukać, jak kupić wyświetlenia na TT, pomyśl, do czego są Ci potrzebne: sama liczba niczego nie zmienia. Kupowanie wyświetleń TikTok traktuje jak sztuczny ruch, jeśli stoją za nim boty. W naszych pakietach Twój profil widzą prawdziwi ludzie, prosimy ich o obejrzenie najnowszego filmu i nie podajemy żadnej liczby wyświetleń."),
         ],
     },
 }

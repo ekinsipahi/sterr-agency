@@ -43,14 +43,17 @@ DATA = {
     "keywords": {
         "main": ["instagram follower kaufen", "follower kaufen", "instagram follower", "instagram follower online kaufen",
                  "follower auf instagram kaufen", "wo instagram follower kaufen", "beste seite", "plattform", "webseite",
-                 "likes", "kommentare", "agenturpaket", "nach land", "italienische", "deutsche", "instagram follower kaufen: günstig"],
+                 "likes", "kommentare", "agenturpaket", "nach land", "italienische", "deutsche", "instagram follower kaufen: günstig",
+                 "follow kaufen", "follower kaufen, instagram", "abonnenten kaufen: instagram",
+                 "echte abonnenten kaufen: instagram", "instagram follow kaufen", "abonnenten kaufen"],
         "real": ["echte instagram follower kaufen", "echte follower kaufen", "echte aktive instagram follower",
                  "aktive instagram follower", "deutsche follower", "echte menschen", "authentisch", "organisch", "gezielt",
                  "hochwertige instagram follower", "echt aussehen", "likes", "die interagieren", "realistisch"],
         "pricing": ["instagram follower günstig", "günstige instagram follower", "billige instagram follower",
                     "instagram follower günstig kaufen", "am günstigsten", "niedriger preis", "debitkarte", "apple pay", "$5",
                     "monatlich", "kündigen"],
-        "pack_1k": ["1000 instagram follower kaufen", "1k instagram follower", "1.000"],
+        "pack_1k": ["1000 instagram follower kaufen", "1k instagram follower", "1.000",
+                    "1000 follower kaufen", "1000 follower"],
         "pack_2k": ["2000 instagram follower kaufen", "2k instagram follower", "2.000"],
         "pack_3k": ["3000 instagram follower kaufen", "3k instagram follower", "3.000"],
         "pack_5k": ["5000 instagram follower kaufen", "5k instagram follower", "5.000"],
@@ -59,7 +62,8 @@ DATA = {
                    "instagram promotion agentur", "instagram follower agentur", "social media agentur", "reels", "content-agentur"],
         "non_drop": ["non drop instagram follower", "follower, die bleiben", "follower ohne verlust", "dauerhaft", "entfolgen"],
         "guide_speed": ["instagram follower sofort", "sofortige lieferung", "schnelle lieferung", "schrittweise lieferung",
-                        "drip feed", "täglich"],
+                        "drip feed", "täglich",
+                        "schnell follower auf instagram"],
         "guide_buy": ["kann man instagram follower kaufen", "gesperrt", "legal", "lohnt sich", "sinnvoll", "vor- und nachteile",
                       "iphone", "android", "wie viele follower", "privates konto"],
         "packages": [
@@ -111,6 +115,9 @@ DATA = {
             "indien",
             "in rupien",
             "apple pay",
+            "echte follower kaufen", "instagram likes kaufen: deutsch", "deutsche instagram likes kaufen",
+            "instagram like kaufen", "echte likes kaufen, instagram", "instagram bots kaufen", "echte likes kaufen",
+            "likes auf instagram kaufen",
         ],
         "likes_monthly": [
             "automatische instagram likes monatlich kaufen",
@@ -119,6 +126,8 @@ DATA = {
             "trustpilot",
             "jeden neuen beitrag",
             "abo",
+            "echte instagram likes kaufen", "instagram power likes kaufen", "insta likes kaufen",
+            "instagram likes bekommen", "likes kaufen: instagram",
         ],
         "likes_gradual": [
             "instagram likes mit schrittweiser lieferung",
@@ -133,6 +142,8 @@ DATA = {
             "likes auf reels",
             "instagram likes auf reels bekommen",
             "reel likes aus deutschland", "instagram-reel-likes kaufen", "langsame",
+            "instagram reel views kaufen", "instagram zuschauer kaufen", "instagram reels likes kaufen",
+            "instagram: langsame reels likes kaufen",
         ],
         "views": [
             "ig views kaufen",
@@ -160,12 +171,14 @@ DATA = {
             "views auf instagram reels",
             "reels aufrufe",
             "aus der schweiz",
+            "instagram: langsame reels views kaufen",
         ],
         "views_story": [
             "instagram story views kaufen",
             "story views",
             "views auf storys",
             "storys",
+            "instagram views kaufen",
         ],
         "comments": [
             "instagram kommentare kaufen",
@@ -177,6 +190,7 @@ DATA = {
             "deutschland",
             "österreich",
             "schweiz", "instagram comments kaufen",
+            "kommentare kaufen: instagram", "instagram kommentar kaufen",
         ],
         "comments_custom": [
             "individuelle instagram kommentare kaufen",
@@ -199,12 +213,14 @@ DATA = {
             "wie kauft man instagram likes",
             "likes-paket",
             "auswählen",
+            "likes kaufen: auf instagram",
         ],
         "blog_views_money": [
             "instagram views geld",
             "bezahlt instagram für views",
             "markenkooperationen",
             "pro view",
+            "was zahlt instagram pro view",
         ],
         "blog_still_buy": [
             "kann man noch instagram likes kaufen",
@@ -245,7 +261,7 @@ DATA = {
         ],
         "body": [
             ("h2", "Die beste Seite, um Instagram Follower zu kaufen, schickt Menschen"),
-            ("p", "Die meisten Seiten, die Instagram Follower verkaufen, verkaufen Bots: Tausende in einer Stunde für ein paar Dollar. Wenn Sie Instagram Follower online kaufen wollen, ohne Ihrem Konto zu schaden, zählt vor allem, wer hinter jedem Follow steht. Unsere Plattform schickt echte Menschen und sonst nichts."),
+            ("p", "Die meisten Seiten, die Instagram Follower verkaufen, verkaufen Bots: Tausende in einer Stunde für ein paar Dollar. Wenn Sie Instagram Follower online kaufen wollen, ohne Ihrem Konto zu schaden, zählt vor allem, wer hinter jedem Follow steht. Unsere Plattform schickt echte Menschen und sonst nichts. Einen Instagram Follow kaufen Sie hier also nicht einzeln: Sie buchen einen Monat, in dem wir Ihr Profil jeden Tag zeigen."),
             ("h2", "Was ein Monat Starter Creator bringt"),
             ("ul", [
                 "Typischerweise 1.000–4.000 neue Follower.",
@@ -273,6 +289,8 @@ DATA = {
             ("Woran erkenne ich eine gute Webseite, um Follower zu kaufen?", "An drei Dingen: Sie fragt nie nach Ihrem Passwort, ihr Wachstum dauert Tage und Wochen, und sie sagt Ihnen, wer die Follower sind. Verspricht eine Webseite Tausende in Minuten, sind es Bots."),
             ("Instagram Follower kaufen: günstig oder seriös?",
              "Unsere Pakete beginnen bei $79.99 im Monat, und wir behaupten nicht, die günstigsten zu sein. Sehr niedrige Preise anderswo bedeuten meist Konten, hinter denen keine echten Menschen stehen. Seriös ist ein Angebot, das nie nach Ihrem Passwort fragt und keine Tausende in Minuten verspricht."),
+            ("Echte Abonnenten kaufen: Instagram sagt Follower, ist das dasselbe?", "Ja, beide Wörter meinen Menschen, die Ihrem Konto folgen. Ein bezahltes Abo bei einem Creator ist etwas anderes; das schließen Fans direkt in der App ab, und es gehört nicht zu unseren Paketen."),
+            ("Follower kaufen, Instagram-Werbung schalten oder beides?", "Das hängt vom Ziel ab. Wer ein Angebot sofort verkaufen will, ist mit einer Anzeige oft besser beraten: Sie zeigt einen Beitrag vielen Menschen, solange das Budget reicht. Unser Paket baut ein Publikum auf, das auch den nächsten Beitrag sehen kann. Beides zusammen geht auch."),
         ],
     },
     "real": {
@@ -340,7 +358,7 @@ DATA = {
                 "Ende des ersten Monats: typischerweise 1.000–4.000 neue Follower.",
             ]),
             ("h2", "Warum 1.000 an einem Tag Bots wären"),
-            ("p", "Seiten, die 1.000 Follower an einem Tag verkaufen, verkaufen Bots. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Beiträge."),
+            ("p", "Seiten, die 1.000 Follower an einem Tag verkaufen, verkaufen Bots. Wer 1000 Follower kaufen und sie schon morgen sehen will, bekommt genau solche Konten. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Beiträge."),
         ],
         "faqs": [
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
@@ -506,7 +524,7 @@ DATA = {
             ("h2", "Instagram Follower sofort? Das sind Bots"),
             ("p", "Sofortige Lieferung heißt: Tausende Follows in Minuten. Keine Gruppe echter Menschen tut das. Diese Follower sind Skripte, und der plötzliche Sprung ist genau das, wonach Instagram sucht."),
             ("h2", "Schnelle Lieferung vs. schrittweise Lieferung"),
-            ("p", "Manche Seiten bieten schnelle Lieferung an, oder eine Drip-Feed-Option, die dieselben Bots langsam hinzufügt, damit es natürlich aussieht. Langsame Bots sind immer noch Bots. Schrittweise Lieferung bedeutet nur dann etwas, wenn die Follower echte Menschen sind. Darum dauert unser Wachstum Tage und Wochen, nicht Minuten."),
+            ("p", "Wer schnell Follower auf Instagram sucht, stößt auf beides. Manche Seiten bieten schnelle Lieferung an, oder eine Drip-Feed-Option, die dieselben Bots langsam hinzufügt, damit es natürlich aussieht. Langsame Bots sind immer noch Bots. Schrittweise Lieferung bedeutet nur dann etwas, wenn die Follower echte Menschen sind. Darum dauert unser Wachstum Tage und Wochen, nicht Minuten."),
             ("h2", "Realistisches Wachstum mit echten Menschen"),
             ("ul", [
                 "Erste Tage: die ersten echten Follower, Likes und Kommentare.",
@@ -625,7 +643,7 @@ DATA = {
                 "Rising Influencer ($149.99 im Monat): typischerweise 4.000–24.000 Likes, mit stärkerer Promotion.",
                 "Pro Influencer ($279.99 im Monat): typischerweise 8.000–48.000 Likes, mit bevorzugter Platzierung.",
             ]),
-            ("p", "Sie suchen 5, 10, 25 oder 500 Likes? Eine kleine Menge im Einzelpack verkaufen wir nicht: Jedes Paket bringt den ganzen Monat lang echte Menschen auf Ihr Profil, und wir bitten sie, Ihren neuesten Beitrag zu liken."),
+            ("p", "Sie suchen 5, 10, 25 oder 500 Likes? Für einen einzelnen Instagram Like kaufen Sie am besten gar nichts, sondern fragen Freunde. Eine kleine Menge im Einzelpack verkaufen wir nicht: Jedes Paket bringt den ganzen Monat lang echte Menschen auf Ihr Profil, und wir bitten sie, Ihren neuesten Beitrag zu liken."),
             ("h2", "Echte Menschen, echte Konten, authentische Likes"),
             ("p", "Echte Instagram Likes kaufen, die etwas bewirken: authentische, organische Likes von echten Konten, die echt aussehen, weil sie es sind. Hochwertig heißt: ein Mensch, der Ihren Beitrag gesehen und auf Like getippt hat, kein Skript. So sind Instagram Likes echt: realistisch in der Zahl und im Rhythmus. Genau daran erkennt man sie."),
             ("h2", "Video Likes, Likes für Beiträge, Highlight"),
@@ -633,13 +651,16 @@ DATA = {
             ("h2", "Ausrichtung nach Land"),
             ("p", "Nennen Sie uns das Land oder die Stadt, die Ihnen am wichtigsten ist, etwa für deutsche Likes, österreichische, schweizerische, amerikanische oder indische. Dort versuchen wir es zuerst. Aus Indien können Sie mit Ihrer Karte in Rupien zahlen; abgerechnet wird in US-Dollar, und Ihre Bank rechnet um. Karte, Apple Pay und Google Pay funktionieren alle."),
             ("h2", "Warum nicht Instagram Likes günstig kaufen?"),
-            ("p", "Die Likes, die am günstigsten sind, etwa ein Paket für $1, kommen von Bots. Wer IG Likes billig kaufen will, zahlt später mit Reichweite, weil Instagram Likes von Konten sieht, die nie wieder interagieren. Ein niedriger Preis für Likes von echten Menschen, ja; ein niedriger Preis für Bots, nie."),
+            ("p", "Die Likes, die am günstigsten sind, etwa ein Paket für $1, kommen von Bots. Wer sie bestellt, könnte genauso gut Instagram Bots kaufen. Wer IG Likes billig kaufen will, zahlt später mit Reichweite, weil Instagram Likes von Konten sieht, die nie wieder interagieren. Ein niedriger Preis für Likes von echten Menschen, ja; ein niedriger Preis für Bots, nie."),
             ("callout", "Echte Instagram Likes in jedem Paket: ab $79.99 im Monat."),
         ],
         "faqs": [
             ("Ist Sterr seriös für Instagram Likes?", "Ja. Wir fragen nie nach Ihrem Passwort, Zahlungen laufen über Stripe, und jeder Like kommt von einem echten Menschen. Wir veröffentlichen keine erfundenen Bewertungen; fragen Sie uns auf WhatsApp alles, was Sie wissen wollen."),
             ("Haben Sie Premium-Likes?", "Jeder Like, den wir bringen, ist auf die einzige Art premium, die zählt: ein echter Mensch. Pro Influencer bringt mit bevorzugter Platzierung noch mehr davon."),
             ("Was ist die beste Webseite, um Instagram Likes zu kaufen?", "Eine, die echte Menschen schickt, nie nach Ihrem Passwort fragt und keine Tausende in Minuten verspricht. Achten Sie darauf, wer hinter den Likes steht, nicht nur auf den Preis."),
+            ("Instagram Likes kaufen: deutsch, österreichisch oder gemischt?", "Wer deutsche Instagram Likes kaufen möchte, nennt Deutschland oder die eigene Stadt, und wir versuchen es dort zuerst. Eine Nationalität versprechen wir nicht, denn jeder entscheidet selbst, ob er likt."),
+            ("Muss ich auch echte Follower kaufen, wenn ich nur Likes will?", "Nur Likes auf Instagram kaufen geht bei uns nicht: Ein Paket bringt immer beides, weil wir dieselben Menschen um den Follow und um den Like bitten. Das sieht auch stimmiger aus: Viele Likes auf einem Konto, dem kaum jemand folgt, fallen auf."),
+            ("Echte Likes kaufen, Instagram-Bots vermeiden: worauf achten?", "Sehen Sie sich an, wer die Beiträge des Anbieters gelikt hat. Echte Konten haben Fotos, Freunde und eine Geschichte, und ihre Likes kommen nicht alle in derselben Minute. Fragen Sie außerdem, wer die Likes gibt: „Hochwertige Konten“ ist keine Antwort, „Menschen, die Ihren Beitrag gesehen haben“ schon."),
         ],
     },
     "likes_monthly": {
@@ -649,9 +670,9 @@ DATA = {
         "lede": "Automatische Instagram Likes monatlich kaufen, auf Agenturart: Ihr Paket verlängert sich jeden Monat, und wir zeigen Ihr Profil weiter echten Menschen und bitten sie, Ihren neuesten Beitrag zu liken.",
         "body": [
             ("h2", "Auto Likes, ohne die Bots"),
-            ("p", "Die meisten Auto-Likes-Dienste beobachten Ihr Konto und feuern in der Sekunde, in der Sie posten, Likes von Bots ab. Unsere Auto Likes funktionieren anders: Jeden Monat zeigen wir Ihr Profil neuen echten Menschen und bitten sie, Ihnen zu folgen und Ihren neuesten Beitrag zu liken. Die Likes kommen von Menschen, die Ihr Profil tatsächlich geöffnet haben."),
+            ("p", "Die meisten Auto-Likes-Dienste beobachten Ihr Konto und feuern in der Sekunde, in der Sie posten, Likes von Bots ab. Unsere Auto Likes funktionieren anders: Jeden Monat zeigen wir Ihr Profil neuen echten Menschen und bitten sie, Ihnen zu folgen und Ihren neuesten Beitrag zu liken. Die Likes kommen von Menschen, die Ihr Profil tatsächlich geöffnet haben. Echte Instagram Likes kaufen Sie bei uns also nicht pro Beitrag, sondern pro Monat."),
             ("h2", "Warum ein monatliches Abo passt"),
-            ("p", "Wachstum ist keine einmalige Sache. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie etwas Neues posten, bitten wir sie, genau diesen Beitrag zu liken. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
+            ("p", "Wachstum ist keine einmalige Sache: Wer regelmäßig Instagram Likes bekommen möchte, braucht auch jeden Monat neue Menschen auf dem Profil. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie etwas Neues posten, bitten wir sie, genau diesen Beitrag zu liken. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
             ("ul", [
                 "Starter Creator: typischerweise 2.000–12.000 Likes im Monat.",
                 "Rising Influencer: typischerweise 4.000–24.000 Likes im Monat, mit stärkerer Promotion.",
@@ -665,6 +686,9 @@ DATA = {
             ("Kommen Likes auf jeden neuen Beitrag?", "Den ganzen Monat bitten wir neue Besucherinnen und Besucher, Ihren neuesten Beitrag zu liken. So kommt jeder neue Beitrag an die Reihe. Wer Ihnen schon folgt, kann ihn ebenfalls sehen und liken."),
             ("Kann ich pausieren oder kündigen?", "Sie können jederzeit in Ihrem Konto kündigen. Eine Kündigung stoppt die nächste Zahlung."),
             ("Ist das ein Abo?", "Ja, monatlich. Das Paket verlängert sich automatisch, die Likes kommen von echten Menschen."),
+            ("Instagram Power Likes kaufen: Was ist das?", "Gemeint sind Likes von sehr großen Konten, die einen Beitrag anschieben sollen. So etwas verkaufen wir nicht. Unsere Likes kommen von Besucherinnen und Besuchern unseres eigenen Netzwerks, ganz normalen Menschen mit ihren eigenen Konten."),
+            ("Kann ich Insta Likes kaufen, ohne ein langes Abo abzuschließen?", "Ja. Das Paket läuft immer nur einen Monat und verlängert sich, bis Sie kündigen. Wer nur einen Monat ausprobieren will, zahlt einmal und kündigt im eigenen Konto, bevor der nächste beginnt."),
+            ("Likes kaufen: Instagram-Passwort nötig?", "Nein, und geben Sie es auch sonst niemandem. Wir brauchen den Benutzernamen und ein öffentliches Konto. Wer Ihre Zugangsdaten hat, kann Sie aus Ihrem eigenen Konto aussperren."),
         ],
     },
     "likes_gradual": {
@@ -695,13 +719,13 @@ DATA = {
         "title": "Reels Likes kaufen: echte Menschen, die wirklich zuschauen",
         "description": "Instagram Likes auf Reels bekommen, von echten Menschen statt von Bots. ✓ Kein Passwort ✓ Ort nennen, wir versuchen es dort zuerst ✓ Monatlich kündbar. Ab $79.99.",
         "h1": ("Likes auf Reels. ", "Von echten Menschen."),
-        "lede": "Reels stehen und fallen mit den ersten Stunden. Instagram Likes für Reels kaufen, auf Agenturart: echte Menschen, die Ihr Profil sehen, Ihre Reels schauen und sie liken können.",
+        "lede": "Reels stehen und fallen mit den ersten Stunden. Instagram Likes für Reels kaufen, auf Agenturart: Wir zeigen echten Menschen Ihr Profil samt Reels und bitten sie um einen Like für Ihren neuesten Beitrag.",
         "body": [
             ("h2", "So bekommen Sie Instagram Likes auf Reels"),
             ("p", "Jedes Paket schickt echte Menschen auf Ihr Profil. Wir bitten sie, Ihnen zu folgen und Ihren neuesten Beitrag zu liken; ist das ein Reel, landet der Like auf dem Reel. Rising Influencer und Pro Influencer bringen mehr Menschen und stärkere Promotion; was sie sich sonst noch ansehen und liken, entscheiden sie selbst."),
             ("p", "Instagram-Reel-Likes kaufen heißt bei uns: Sie buchen ein Monatspaket, und die Likes kommen von echten Menschen. Wenn Sie so wollen, sind es langsame Likes: Sie kommen über den Monat verteilt und nicht in einem Schwung."),
             ("h2", "Warum Bot-Likes auf Reels nach hinten losgehen"),
-            ("p", "Instagram misst, wie lange Menschen ein Reel schauen. Likes ohne Wiedergabezeit dahinter sind ein Widerspruch, den der Algorithmus bemerkt, und das Reel wird nicht mehr ausgespielt. Echte Menschen können beides, schauen und liken, und dann passen die Signale zusammen."),
+            ("p", "Instagram misst, wie lange Menschen ein Reel schauen. Likes ohne Wiedergabezeit dahinter sind ein Widerspruch, den der Algorithmus bemerkt, und das Reel wird nicht mehr ausgespielt. Echte Menschen können beides, schauen und liken, und dann passen die Signale zusammen. Wer Instagram Reels Likes kaufen will, sollte deshalb zuerst fragen, ob dahinter jemand zuschaut."),
             ("h2", "Reel Likes aus Deutschland und darüber hinaus"),
             ("p", "Sie wollen Reel Likes aus Deutschland, Österreich, Indien, den USA oder von überall sonst? Nennen Sie das Land oder die Stadt, und wir versuchen es dort zuerst."),
             ("callout", "Instagram Likes auf Reels mit einem Paket: ab $79.99 im Monat."),
@@ -710,6 +734,9 @@ DATA = {
             ("Kann ich wählen, welche Reels Likes bekommen?", "Nein. Wir bitten Besucherinnen und Besucher, Ihren neuesten Beitrag zu liken; ist das ein Reel, bekommt es die Likes. Ein größeres Paket bringt mehr Follower und stärkere Promotion."),
             ("Folgen mir die Menschen auch?", "Viele ja: Likes und Follows kommen von denselben echten Menschen."),
             ("Wie viele Likes pro Reel?", "Das hängt vom Reel und vom Paket ab; ob jemand likt, entscheidet jeder selbst."),
+            ("Kann ich auch Instagram Reel Views kaufen?", "Nicht als einzelne Zahl. Wer Ihr Profil besucht, sieht auch Ihre Reels und entscheidet selbst, was er anschaut. Darum nennen wir für Views keine Menge."),
+            ("Kann ich Instagram Zuschauer kaufen, zum Beispiel für ein Live?", "Nein, Zuschauende für ein Live verkaufen wir nicht. Wir bringen Menschen auf Ihr Profil und bitten sie, Ihnen zu folgen. Wer Ihnen folgt, kann später auch einschalten, wenn Sie live gehen."),
+            ("Was bedeutet „Instagram: langsame Reels Likes kaufen“?", "Likes, die über Tage verteilt kommen statt auf einen Schlag. Das Tempo allein sagt aber wenig, denn auch Bots lassen sich drosseln. Entscheidend ist, ob hinter dem Like ein Mensch steht, der das Reel gesehen hat."),
         ],
     },
     "views": {
@@ -760,6 +787,7 @@ DATA = {
             ("Wie viele Reels Views bekomme ich?", "Das hängt von Ihren Reels und Ihrem Paket ab. Alle Zuschauenden sind echte Menschen und entscheiden selbst, wie lange sie schauen."),
             ("Kommen auch Likes?", "In der Regel ja: Wir bitten dieselben Menschen, Ihnen zu folgen, zu liken und zu kommentieren."),
             ("Kann ich Zuschauende aus einem bestimmten Land wählen?", "Sie können das Land nennen, und wir versuchen es dort zuerst. Ein Versprechen ist das nicht."),
+            ("Instagram: langsame Reels Views kaufen oder alles auf einmal?", "Alles auf einmal sind Bots, und auch langsam gelieferte Views können welche sein. Bei uns verteilen sich die Besuche auf Ihrem Profil über den ganzen Monat, weil Menschen zu verschiedenen Zeiten kommen. Eine Zahl für Views nennen wir nicht."),
         ],
     },
     "views_story": {
@@ -784,6 +812,7 @@ DATA = {
             ("Verkaufen Sie Story Views einzeln?", "Nein. Story Views kommen von Ihren Followern, deshalb können sie mit jedem Paket wachsen."),
             ("Sehen neue Follower meine Storys?", "Das können sie: Storys werden den Menschen angezeigt, die Ihnen folgen."),
             ("Brauche ich ein öffentliches Konto?", "Ja, lassen Sie es öffentlich, solange das Paket läuft."),
+            ("Kann ich Instagram Views kaufen, die auch für Storys zählen?", "Nein, die Aufrufe werden getrennt gezählt: Ein Reel hat seine eigene Zahl, eine Story ihre Zuschauerliste. Beides hängt davon ab, wer Ihr Profil kennt, und dort setzen unsere Pakete an."),
         ],
     },
     "comments": {
@@ -802,7 +831,7 @@ DATA = {
                 "Pro Influencer: typischerweise 400–1.600 Kommentare im Monat.",
             ]),
             ("h2", "Kommentare auf Instagram kaufen? Warum wir sie nicht einzeln verkaufen"),
-            ("p", "Wer bei Sofort-Diensten Kommentare kauft, bekommt sie von Konten ohne Follower und ohne Geschichte. Instagram erkennt dieses Muster, und Ihre echten Besucherinnen und Besucher auch. Kommentare helfen nur, wenn sie von Menschen kommen, die wirklich da sind."),
+            ("p", "Wer bei Sofort-Diensten Kommentare kauft, bekommt sie von Konten ohne Follower und ohne Geschichte. Instagram erkennt dieses Muster, und Ihre echten Besucherinnen und Besucher auch. Kommentare helfen nur, wenn sie von Menschen kommen, die wirklich da sind. Einen einzelnen Instagram Kommentar kaufen können Sie bei uns deshalb nicht."),
             ("h2", "Likes auf Kommentare"),
             ("p", "Likes auf Kommentare kommen von echten Menschen, die auf das Gespräch unter Ihrem Beitrag reagieren. Wir bitten nicht darum, deshalb nennen wir dafür keine Zahl."),
             ("h2", "Aus Deutschland, Österreich, der Schweiz und mehr"),
@@ -813,6 +842,7 @@ DATA = {
             ("Schreiben Sie die Kommentare?", "Nein. Echte Menschen schreiben ihre eigenen Kommentare, deshalb klingen sie echt."),
             ("Kann ich die Beiträge wählen?", "Nein. Wir bitten Besucherinnen und Besucher, Ihren neuesten Beitrag zu kommentieren. Ein größeres Paket bringt mehr Follower und stärkere Promotion."),
             ("Bekommt jeder Beitrag Kommentare?", "Eine feste Zahl versprechen wir nicht: Echte Menschen entscheiden selbst, ob sie etwas schreiben. Typischerweise kommentiert einer von 10 neuen Followern."),
+            ("Automatische Kommentare kaufen: Instagram erkennt das, oder?", "Oft schon am Text, weil dieselben Sätze unter vielen Beiträgen stehen. Auch Ihre Besucherinnen und Besucher merken es. Deshalb schreibt bei uns kein Programm, sondern ein Mensch, der Ihren Beitrag gesehen hat."),
         ],
     },
     "comments_custom": {
@@ -884,11 +914,13 @@ DATA = {
             ("p", "Likes ohne Follower passen nicht zu Ihrem Konto. Wählen Sie ein Paket, in dem dieselben Menschen folgen, liken und kommentieren."),
             ("h2", "5. Prüfen Sie, wie Sie bezahlen"),
             ("p", "Karte, Apple Pay oder Google Pay über einen bekannten Zahlungsdienst. Meiden Sie Dienste, die nur Überweisungen annehmen."),
+            ("h2", "6. Bevor Sie Likes kaufen: Auf Instagram zählt zuerst das Profil"),
+            ("p", "Wer Ihren Beitrag sieht, tippt oft auch auf Ihr Profil. Ein klares Profilbild, ein Satz dazu, wer Sie sind, und einige gute Beiträge helfen mehr als eine große Zahl unter einem einzelnen Bild."),
             ("callout", "Unsere Pakete bestehen jede Prüfung: echte Menschen, verteilt über 30 Tage, kein Passwort."),
         ],
         "faqs": [
             ("Was ist ein gutes erstes Paket?", "Starter Creator: $79.99 im Monat für echte Follower, Likes und Kommentare."),
-            ("Woran erkenne ich, dass die Likes echt sind?", "Schauen Sie, wer geliked hat: Echte Konten haben eigene Fotos, Beiträge und Follower."),
+            ("Woran erkenne ich, dass die Likes echt sind?", "Schauen Sie, wer gelikt hat: Echte Konten haben eigene Fotos, Beiträge und Follower."),
         ],
     },
     "blog_views_money": {
@@ -898,7 +930,7 @@ DATA = {
         "lede": "Sie suchen nach Instagram Views Geld oder fragen sich, ob Instagram für Views bezahlt? So funktioniert das Verdienen mit Views für Creator wirklich.",
         "minutes": 5,
         "body": [
-            ("h2", "Instagram zahlt keinen festen Betrag pro View"),
+            ("h2", "Was zahlt Instagram pro View? Keinen festen Betrag"),
             ("p", "Anders als manche Plattformen hat Instagram keine Standardvergütung pro View. Es gab in manchen Ländern und Zeiträumen Bonusprogramme für Reels, aber sie kommen und gehen, und sie laufen auf Einladung. Die Frage „Bezahlt Instagram für Views?“ lautet also meistens: nicht direkt."),
             ("h2", "Woher das Geld tatsächlich kommt"),
             ("ul", [

@@ -62,6 +62,11 @@ DATA = {
             "compra seguidores tiktok",
             "comprar seguidores reales en tiktok",
             "comprar seguidores tik tok",
+            "seguidores tiktok: ¿comprar", "comprar seguidores en tik tok", "compra seguidores tik tok",
+            "comprar seguidores de tik tok", "comprar seguidores en tiktok, reales", "comprar seguidores reales, tiktok",
+            "comprar bots: ¿tiktok", "seguidores de tiktok, comprar", "compra de seguidores tiktok",
+            "comprar seguidores tik tok reales", "comprar 10.000 seguidores tiktok", "seguidores reales, tiktok",
+            "seguidores en tiktok, reales",
         ],
         "real": [
             "comprar seguidores reales",
@@ -163,6 +168,7 @@ DATA = {
             "sin que te baneen",
             "riesgo de baneo",
             "comprar seguidores tiktok: opiniones",
+            "puedo comprar seguidores en tiktok", "qué pasa si compro seguidores en tiktok",
         ],
         "legit": [
             "fiable",
@@ -320,6 +326,7 @@ DATA = {
             "acuerdos con marcas",
             "pago por visualización",
             "cuánto paga tiktok por vistas",
+            "cuánto paga tik tok por 1000 vistas", "cuánto paga tiktok por likes",
         ],
         "blog_still_buy": [
             "se pueden comprar likes en tiktok",
@@ -369,7 +376,7 @@ DATA = {
                 "Visualizaciones de esas mismas personas; de esto no damos cifras.",
             ]),
             ("p", "Rising Influencer suele traer más o menos el doble, y Pro Influencer unas cuatro veces más. Son estimaciones basadas en lo que hacen de verdad las personas reales. Cada seguidor es alguien que decidió seguirte, así que unos meses traen más y otros menos. TikTok observa cómo se comporta tu público: las personas reales pueden mirar, dar like y comentar; los seguidores bot no hacen nada de eso. Por eso comprar seguidores reales en TikTok no es una entrega de un minuto, sino un crecimiento repartido a lo largo del mes."),
-            ("p", "Comprar seguidores para TikTok tiene sentido cuando detrás de cada uno hay una persona que puede mirar tus vídeos y comentarlos."),
+            ("p", "Comprar seguidores para TikTok tiene sentido cuando detrás de cada uno hay una persona que puede mirar tus vídeos y comentarlos. Comprar seguidores en TikTok, reales y con perfil propio, es cuestión de semanas, no de minutos."),
             ("h2", "Cómo comprar seguidores de TikTok con Sterr"),
             ("ul", [
                 "Escribe tu usuario y la zona que más te interesa, por país o por ciudad: seguidores italianos, alemanes o estadounidenses, por ejemplo. Lo intentamos primero allí. Mantén tu cuenta pública.",
@@ -377,7 +384,7 @@ DATA = {
                 "Consulta tus nuevos seguidores y las visitas a tu perfil en tu cuenta.",
                 "Cancela cuando quieras desde tu cuenta.",
             ]),
-            ("p", "Compra seguidores TikTok con un paquete mensual: pagas con tarjeta, Apple Pay o Google Pay y cancelas cuando quieras."),
+            ("p", "Compra seguidores TikTok con un paquete mensual: pagas con tarjeta, Apple Pay o Google Pay y cancelas cuando quieras. Para la compra de seguidores TikTok nos bastan tu usuario y la zona que te interesa; la contraseña no te la pedimos nunca."),
             ("callout", "¿Buscas el mejor sitio para comprar seguidores de TikTok? Elige tu paquete de agencia: seguidores reales, likes y comentarios desde $79.99 al mes."),
         ],
         "faqs": [
@@ -388,7 +395,12 @@ DATA = {
             ("¿Hace falta mi contraseña?", "Nunca. Te pedimos tu usuario, no tu contraseña. Mantén la cuenta pública mientras el paquete esté activo."),
             ("¿Puedo elegir de dónde vienen los seguidores?", "Puedes decirnos la ciudad, la región o el país que más te interesa y lo intentamos primero allí. No podemos prometer que todos vengan de un mismo lugar. En el formulario de pedido ves qué idiomas habla ahora mismo la gente de nuestra red."),
             ("¿Qué hace que una web para comprar seguidores sea buena?", "Tres cosas: nunca te pide la contraseña, su crecimiento lleva días y semanas y te dice quiénes son los seguidores. Si una web promete miles en minutos, son bots."),
-            ("¿Se pueden comprar seguidores TikTok baratos?", "Se encuentran, pero los precios muy bajos suelen significar cuentas que no son personas reales: bots que ni miran ni comentan. No decimos ser los más baratos: Starter Creator cuesta $79.99 al mes y normalmente trae 1.000–4.000 seguidores nuevos, con likes y comentarios de esas mismas personas."),
+            ("¿Se pueden comprar seguidores TikTok baratos?", "Se encuentran, pero con los seguidores de TikTok, comprar barato acaba saliendo caro: los precios muy bajos suelen significar cuentas que no son personas reales, bots que ni miran ni comentan. No decimos ser los más baratos: Starter Creator cuesta $79.99 al mes y normalmente trae 1.000–4.000 seguidores nuevos, con likes y comentarios de esas mismas personas."),
+            ("Seguidores TikTok: ¿comprar una sola vez o mes a mes?", "Aquí se paga por meses. Durante todo el mes mostramos tu perfil a personas nuevas y el paquete sigue hasta que lo canceles desde tu cuenta. Si solo quieres probar, paga un mes y cancela; no hay permanencia."),
+            ("¿Qué necesito para comprar seguidores en Tik Tok?", "Tu usuario, una cuenta pública y una tarjeta, Apple Pay o Google Pay. No hay que instalar nada ni darnos la contraseña. Para comprar seguidores Tik Tok reales hace falta, eso sí, algo de paciencia: llegan cada día durante todo el mes, no en un minuto."),
+            ("¿Dónde comprar seguidores de Tik Tok que sean personas?", "En una web que diga de dónde salen. Quien compra seguidores Tik Tok aquí recibe visitas de nuestra propia red: mostramos el perfil a visitantes reales, les pedimos que lo sigan y cada uno decide."),
+            ("Comprar bots: ¿TikTok los detecta?", "TikTok busca y elimina cuentas falsas, y tu número baja con ellas. No vendemos bots. Al comprar seguidores reales, TikTok ve personas que pueden mirar tus vídeos y comentarlos, aunque la decisión sobre cada cuenta es siempre suya."),
+            ("¿Puedo comprar 10.000 seguidores TikTok de una vez?", "De una vez, no: miles de personas no deciden seguirte el mismo día. Pro Influencer trae normalmente 4.000–16.000 seguidores nuevos al mes, así que esa cifra suele llevar de uno a tres meses. Mantén el paquete hasta alcanzarla y cancela después."),
         ],
     },
     "real": {
@@ -668,8 +680,10 @@ DATA = {
         "faqs": [
             ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, y algunos miran tus vídeos, dan like y comentan. Los bots solo cambian un número y te cuestan visualizaciones."),
             ("¿Puedo comprar seguidores para una cuenta privada?", "Haz pública la cuenta mientras el paquete esté activo. Las personas reales no pueden seguir una cuenta privada sin tu aprobación."),
+            ("¿Puedo comprar seguidores en TikTok sin dar mi contraseña?", "Sí, y conviene que sea así. Para mostrar tu perfil a otras personas basta con tu usuario y una cuenta pública; si una web te pide la contraseña, no la des."),
             ("¿Se va a notar?", "Con bots, sí: el contador salta de un día para otro y las visualizaciones no acompañan. Los seguidores reales no dan esas señales: llegan poco a poco, algunos miran tus vídeos y comentan, y cada perfil tiene detrás a una persona."),
             ("Comprar seguidores TikTok: opiniones, ¿cuáles conviene mirar?", "Fíjate en las que tienen fecha, cuentan con detalle lo que pasó semanas después y están en una plataforma que el vendedor no controla. Desconfía de los textos casi iguales y de los elogios sin detalles. Y comprueba los hechos: una web fiable no pide tu contraseña ni promete miles de seguidores en minutos."),
+            ("¿Qué pasa si compro seguidores en TikTok y luego dejo de pagar?", "El paquete termina con el mes que ya has pagado y dejamos de mostrar tu perfil. Quienes te siguen son personas reales, así que se quedan o se van como cualquier otro seguidor, según lo que publiques."),
         ],
     },
     "legit": {
@@ -1031,7 +1045,8 @@ DATA = {
         "faqs": [
             ("¿Cuánto paga TikTok por cada 1.000 visualizaciones?", "No hay una tarifa fija. Creator Rewards paga por visualizaciones cualificadas y varía mucho; la mayoría de creadores gana más con acuerdos con marcas."),
             ("¿Las visualizaciones de bots compradas me ayudan a ganar?", "No. Las marcas revisan la interacción, y las visualizaciones de bots no tienen ninguna."),
-            ("¿Cuánto paga TikTok por vistas?", "No hay una tarifa fija. El programa Creator Rewards paga por visualizaciones cualificadas en vídeos de más de un minuto, a los creadores que cumplen los requisitos y en los países donde está disponible. El importe depende del vídeo, del público y del país."),
+            ("¿Cuánto paga TikTok por vistas?", "No hay una tarifa fija. El programa Creator Rewards paga por visualizaciones cualificadas en vídeos de más de un minuto, a los creadores que cumplen los requisitos y en los países donde está disponible. El importe depende del vídeo, del público y del país. Por eso no te fíes de una tabla que diga cuánto paga Tik Tok por 1000 vistas como si fuera un precio fijo."),
+            ("¿Cuánto paga TikTok por likes?", "Nada: los likes no tienen precio en Creator Rewards, que paga por visualizaciones cualificadas. Aun así cuentan de otra manera, porque las marcas miran la interacción antes de proponer un acuerdo."),
         ],
     },
     "blog_still_buy": {

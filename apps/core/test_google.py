@@ -20,7 +20,8 @@ from apps.seo.services import CLUSTERS
 from apps.works.models import CaseStudy
 
 from . import google
-from .views import CHANGED_ON, INDEXNOW_KEY, REMOVED_SECTION, WRITTEN_ON, _all_sections
+from .views import CHANGED_ON, INDEXNOW_KEY, REMOVED_SECTION, _all_sections
+from .written_on import FIRST, SECOND, WRITTEN_ON
 
 META = '<meta name="googlebot" content="noindex">'
 
@@ -77,16 +78,13 @@ class OpenToGoogle(TestCase):
         reopened = {path for path in everything if google.was_closed(path)}
         self.assertGreater(len(reopened), 1300)
         self.assertGreater(len(everything - reopened), 100)
-        # A page the searches were written on carries the day of that step: the first step is listed for the pages
-        # that never left Google, the second step for its six pages, one of which had come back the day before.
+        # A page the searches were written on carries the day of its last step. The first step is listed only for pages that
+        # never left Google; no page stands in both lists or twice in one.
         self.assertLessEqual(set(WRITTEN_ON), everything)
-        first = {path for path, day in WRITTEN_ON.items() if day == "2026-12-24"}
-        second = {path for path, day in WRITTEN_ON.items() if day == "2026-12-25"}
-        self.assertEqual((len(first), len(second)), (25, 6))
-        self.assertFalse(first & reopened)
-        self.assertEqual(second & reopened, {"/en/tiktok-followers/is-sterr-legit/"})
-        self.assertEqual(listed["/en/instagram-followers/"], "2026-12-24")
-        self.assertEqual(listed["/dijital-pazarlama-ajansi/"], "2026-12-24")
+        self.assertEqual(len(WRITTEN_ON), len(FIRST) + len(SECOND))
+        self.assertFalse(set(FIRST) & reopened)
+        self.assertEqual(listed["/en/instagram-followers/instagram-growth-agency/"], "2026-12-24")
+        self.assertEqual(listed["/en/instagram-followers/"], "2026-12-25")
         self.assertEqual(listed["/en/tiktok-packages/"], "2026-12-25")
         for path in ("/", "/en/about/", "/dental-tourism/"):
             self.assertEqual(listed[path], CHANGED_ON, path)

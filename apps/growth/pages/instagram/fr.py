@@ -137,6 +137,7 @@ DATA = {
             "likes sur les reels",
             "avoir des likes instagram sur les reels",
             "likes de reels depuis l'inde",
+            "abonnés instagram réels",
         ],
         "views": [
             "acheter des vues ig",
@@ -182,6 +183,7 @@ DATA = {
             "pakistan",
             "nigeria",
             "en roupies",
+            "acheter : commentaires instagram",
         ],
         "comments_custom": [
             "acheter des commentaires instagram personnalisés",
@@ -711,7 +713,7 @@ DATA = {
         ],
         "faqs": [
             ("Puis-je choisir les Reels qui reçoivent des likes ?", "Non. Nous demandons aux visiteurs d'aimer votre dernière publication : quand vous publiez un Reel, les likes vont donc à ce Reel. Un pack plus grand apporte plus d'abonnés et une promotion plus forte."),
-            ("Ces personnes me suivent-elles aussi ?", "Beaucoup, oui : likes et abonnements viennent des mêmes vraies personnes."),
+            ("Ces personnes me suivent-elles aussi ?", "Beaucoup, oui : likes et abonnements viennent des mêmes vraies personnes. Ce sont des abonnés Instagram réels, chacun avec son propre compte, pas des profils créés à la chaîne."),
             ("Combien de likes par Reel ?", "Cela dépend du Reel et du pack ; chaque visiteur décide lui-même de ce qu'il aime."),
         ],
     },
@@ -815,6 +817,7 @@ DATA = {
             ("Écrivez-vous les commentaires ?", "Non. De vraies personnes écrivent leurs propres commentaires, c'est pour cela qu'ils sonnent vrai."),
             ("Puis-je choisir les publications ?", "Non. Nous demandons aux visiteurs de commenter votre dernière publication. Un pack plus grand apporte plus d'abonnés et une promotion plus forte."),
             ("Chaque publication recevra-t-elle des commentaires ?", "Aucun nombre n'est promis : chaque visiteur décide d'écrire quelque chose ou non. En général, un nouvel abonné sur 10 commente."),
+            ("Que peut-on acheter : commentaires Instagram, likes, abonnés ?", "Les trois, mais ensemble. Nous demandons aux mêmes personnes de vous suivre, d'aimer votre dernière publication et de la commenter, et chacune décide. Un pack de commentaires seuls n'existe pas chez nous."),
         ],
     },
     "comments_custom": {

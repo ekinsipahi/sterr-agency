@@ -54,6 +54,7 @@ DATA = {
             "polubienia",
             "komentarze",
             "pakiet agencyjny",
+            "obserwujący na instagramie: kup", "obserwujący instagram, kup",
         ],
         "real": [
             "kupić prawdziwych obserwujących",
@@ -126,6 +127,7 @@ DATA = {
             "przestać obserwować",
             "spadki",
             "obserwujący instagram z usa",
+            "obserwujący instagram: usa", "prawdziwi obserwujący: instagram", "obserwujący z usa, instagram",
         ],
         "guide_speed": ["jak zdobyć obserwujących na instagramie", 
             "natychmiastowi obserwujący",
@@ -146,6 +148,7 @@ DATA = {
             "ilu obserwujących",
             "prywatne konto",
             "jak kupić obserwacje na instagramie",
+            "kupno obserwujących na instagramie", "jak kupić obserwacje na ig",
         ],
         "packages": [
             "kup obserwujących, polubienia i wyświetlenia na instagramie",
@@ -243,6 +246,7 @@ DATA = {
             "wyświetlenia rolek z polski",
             "najtańsze",
             "reels",
+            "instagram wyświetlenia rolek", "instagram wyświetlenia do 5 postów", "kup wyświetlenia rolki, instagram",
         ],
         "views_story": [
             "wyświetlenia relacji na instagramie",
@@ -267,6 +271,7 @@ DATA = {
             "komentarze ai",
             "ogólnikowe",
             "nice pic",
+            "kup komentarze na instagramie", "kup komentarze instagram",
         ],
         "instant": [
             "natychmiastowe polubienia na instagramie",
@@ -306,6 +311,8 @@ DATA = {
             "polubienia pod postem",
             "wyświetlenia rolek",
             "10 sposobów",
+            "instagram wyświetlenia do 15 postów", "instagram wyświetlenia do 30 postów", "wyświetlenia reels",
+            "wyświetlenia reels instagram",
         ],
         "legit": [
             "legit",
@@ -344,6 +351,8 @@ DATA = {
                 "Wyświetlenia od tych samych ludzi, a czasem też zapisany post; tu nie podajemy żadnych liczb.",
             ]),
             ("p", "Rising Influencer daje zwykle mniej więcej dwa razy tyle, a Pro Influencer około cztery razy tyle. To szacunki oparte na tym, co prawdziwi ludzie faktycznie robią. Każdy obserwujący to osoba, która sama zdecydowała się Cię obserwować, więc jeden miesiąc przynosi więcej, a inny mniej."),
+            ("h2", "Obserwujący na Instagramie: kup miesiąc, nie liczbę"),
+            ("p", "Hasło „obserwujący Instagram, kup 1000 od ręki” obiecuje liczbę, a nie ludzi. U nas płacisz za miesiąc: codziennie pokazujemy Twój profil nowym osobom i prosimy je o obserwację, a one decydują. Pakiet odnawia się, dopóki nie zrezygnujesz, więc zanim zapłacisz za kolejny miesiąc, widzisz już, ilu ludzi przyszło w poprzednim."),
             ("h2", "Jak kupić obserwujących na Instagramie w Sterr"),
             ("ul", [
                 "Podaj nazwę użytkownika oraz kraj lub miasto, na którym najbardziej Ci zależy: Polska, Niemcy, Włochy, USA lub dowolne inne miejsce. Najpierw spróbujemy tam. Konto musi być publiczne.",
@@ -570,6 +579,8 @@ DATA = {
             ("p", "Prawdziwi ludzie nie znikają w czystkach. Jak w każdej publiczności, z czasem ktoś może przestać obserwować: zmienia zainteresowania, zamyka konto, idzie dalej. To normalne i nie ma nic wspólnego z czystką botów."),
             ("h2", "Nikt nie może uczciwie obiecać „na zawsze”"),
             ("p", "Kto sprzedaje obserwujących na zawsze, którzy nigdy nie odejdą, obiecuje coś, czego nie robi żadna prawdziwa publiczność. Możemy powiedzieć tyle: prawdziwi ludzie, którzy sami zdecydowali się Cię obserwować i zostają tak, jak zostają prawdziwi obserwujący."),
+            ("h2", "Prawdziwi obserwujący: Instagram pozwala to sprawdzić"),
+            ("p", "Otwórz listę obserwujących i wejdź na kilka nowych profili. Własne zdjęcia, posty i znajomi to dobry znak; puste konta założone tego samego dnia już nie. Zrób to po tygodniu i jeszcze raz po miesiącu, a zobaczysz, kto został."),
             ("h2", "Jak ich zatrzymać"),
             ("ul", [
                 "Publikuj regularnie: ludzie zostają dla treści.",
@@ -583,6 +594,7 @@ DATA = {
             ("Od czego zależy, czy obserwujący zostają?", "Od tego, czy są prawdziwi i czy znajdują treści, dla których warto zostać."),
             ("Dlaczego inne strony oferują uzupełnienia?", "Bo boty są usuwane, a „uzupełnienie” zastępuje je nowymi botami. Przy prawdziwych ludziach nie ma czystki, którą trzeba by uzupełniać."),
             ("Obserwujący Instagram z USA – czy to możliwe?", "Możesz wskazać USA, stan lub miasto, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą stamtąd, bo każdy sam decyduje, czy zaobserwować Twój profil."),
+            ("Obserwujący Instagram: USA czy Polska?", "Zostają ci, którzy rozumieją, o czym mówisz. Jeśli tworzysz po angielsku albo wysyłasz za ocean, wskaż USA; jeśli działasz w jednym mieście, wskaż to miasto. Obserwujący z USA, Instagram prowadzony tylko po polsku i opisy bez tłumaczenia rzadko do siebie pasują."),
         ],
     },
     "guide_speed": {
@@ -633,9 +645,9 @@ DATA = {
                 "Wada: tanie pakiety często znikają w ciągu kilku tygodni.",
             ]),
             ("h2", "Czy warto?"),
-            ("p", "Boty: nie. Prawdziwi ludzie: jeśli Twoi obserwujący mogą zostać klientami, już jeden nowy klient może pokryć koszt miesiąca."),
+            ("p", "Boty: nie. Prawdziwi ludzie: jeśli Twoi obserwujący mogą zostać klientami, już jeden nowy klient może pokryć koszt miesiąca. Kupno obserwujących na Instagramie ma jednak sens dopiero wtedy, gdy masz im co pokazać."),
             ("h2", "Jak kupić na telefonie: iPhone i Android"),
-            ("p", "Aplikacja nie jest potrzebna. Otwórz naszą stronę w przeglądarce telefonu (iPhone albo Android), podaj nazwę użytkownika i zapłać Apple Pay, Google Pay lub kartą."),
+            ("p", "Zastanawiasz się, jak kupić obserwacje na IG z telefonu? Aplikacja nie jest potrzebna. Otwórz naszą stronę w przeglądarce telefonu (iPhone albo Android), podaj nazwę użytkownika i zapłać Apple Pay, Google Pay lub kartą."),
             ("h2", "Ilu obserwujących można zdobyć?"),
             ("p", "U nas zwykle 1000–4000 miesięcznie ze Starter Creator i do 4000–16 000 z Pro Influencer, z polubieniami i komentarzami od tych samych ludzi. Dopóki pakiet działa, dalej pokazujemy Twój profil nowym ludziom i prosimy, żeby Cię zaobserwowali."),
         ],
@@ -841,7 +853,7 @@ DATA = {
                 "Rising Influencer i Pro Influencer sprowadzają więcej osób i dają mocniejszą promocję profilu.",
             ]),
             ("h2", "Tanie wyświetlenia rolek? Najpierw przeczytaj to"),
-            ("p", "Oferty, w których możesz kupić wyświetlenia rolek za kilka groszy, to boty. Nawet najtańsze kosztują Cię to, co najważniejsze: to, że rolka jest pokazywana prawdziwym ludziom."),
+            ("p", "Oferty, w których możesz kupić wyświetlenia rolek za kilka groszy, to boty. Hasło w stylu „kup wyświetlenia rolki, Instagram zrobi resztę” oznacza to samo. Nawet najtańsze kosztują Cię to, co najważniejsze: to, że rolka jest pokazywana prawdziwym ludziom."),
             ("h2", "Wyświetlenia rolek z Polski"),
             ("p", "Chcesz wyświetlenia rolek z Polski, z Warszawy, Krakowa czy Wrocławia, albo z dowolnego innego kraju? Podaj kraj lub miasto, a my najpierw spróbujemy tam."),
             ("callout", "Rozwijaj rolki z prawdziwymi widzami: wybierz pakiet."),
@@ -850,6 +862,8 @@ DATA = {
             ("Ile wyświetleń rolek dostanę?", "To zależy od Twoich rolek i pakietu. Każdy widz to prawdziwa osoba i sam decyduje, jak długo ogląda."),
             ("Czy polubienia też przyjdą?", "Zwykle tak: te same osoby prosimy o polubienie, komentarz i obserwację, a każda decyduje sama."),
             ("Czy mogę targetować widzów z konkretnego kraju?", "Możesz podać kraj, na przykład Polskę, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy widzowie będą stamtąd."),
+            ("Gdzie sprawdzę, jak oglądane są moje rolki?", "Instagram wyświetlenia rolek pokazuje pod każdą rolką, a w statystykach konta profesjonalnego widać też czas oglądania. Listy widzów przy rolkach nie ma; taką listę mają tylko relacje."),
+            ("„Instagram wyświetlenia do 5 postów”: macie taki pakiet?", "Nie. Nie sprzedajemy wyświetleń na sztuki ani na wybrane posty. Prosimy odwiedzających o obserwację i polubienie najnowszego posta, a co jeszcze obejrzą, decydują sami."),
         ],
     },
     "views_story": {
@@ -911,7 +925,7 @@ DATA = {
         "lede": "Kto szuka, gdzie kupić komentarze na zamówienie, chce komentarzy, które pasują do posta. Jedyne komentarze, które zawsze pasują, to te, które prawdziwi ludzie piszą po jego obejrzeniu. Tylko tak powstają własne komentarze na Instagramie.",
         "body": [
             ("h2", "Ogólnikowe komentarze botów a prawdziwe komentarze"),
-            ("p", "„Nice pic 🔥”, „Amazing 😍”, „Super content!”: ogólnikowe komentarze, które mogłyby stać pod każdym postem. Każdy je rozpoznaje, Instagram też. Prawdziwi ludzie piszą o tym, co widzą: o Twoim daniu, Twoim mieście, Twojej stylizacji, Twoim pytaniu."),
+            ("p", "„Nice pic 🔥”, „Amazing 😍”, „Super content!”: ogólnikowe komentarze, które mogłyby stać pod każdym postem. Każdy je rozpoznaje, Instagram też. Reklama „kup komentarze na Instagramie” z listą zdań do wyboru oznacza właśnie takie. Prawdziwi ludzie piszą o tym, co widzą: o Twoim daniu, Twoim mieście, Twojej stylizacji, Twoim pytaniu."),
             ("h2", "A komentarze AI?"),
             ("p", "Komentarze AI czyta się lepiej niż kopiuj-wklej, ale pochodzą od kont, za którymi nie stoi prawdziwa osoba. Dobrze napisany komentarz z fałszywego konta to wciąż fałszywy sygnał. Nie sprzedajemy komentarzy AI i nie piszemy komentarzy za Ciebie."),
             ("h2", "Jak zdobyć więcej komentarzy na miarę"),
@@ -920,7 +934,7 @@ DATA = {
                 "Odpowiadaj na każdy komentarz w pierwszej godzinie.",
                 "Publikuj często: prosimy nowych odwiedzających o komentarz pod najnowszym postem, więc daj im coś, na co można odpowiedzieć.",
             ]),
-            ("callout", "Prawdziwe komentarze na miarę od prawdziwych ludzi: wybierz pakiet."),
+            ("callout", "Prawdziwe komentarze na miarę od prawdziwych ludzi: kup komentarze Instagram razem z obserwującymi, w jednym pakiecie."),
         ],
         "faqs": [
             ("Czy mogę powiedzieć, co mają zawierać komentarze?", "Nie. Prawdziwi ludzie piszą to, co myślą, i właśnie dlatego komentarze pasują."),
@@ -1071,6 +1085,7 @@ DATA = {
                 "Pisz opisy, przy których ludzie zostają dłużej.",
                 "Buduj prawdziwą publiczność w swojej lokalizacji.",
             ]),
+            ("p", "Wyświetlenia Reels Instagram liczy przy każdym odtworzeniu, także ponownym. Dlatego krótka rolka, którą ktoś obejrzy dwa razy, daje więcej niż długa, z której większość ucieka w połowie."),
             ("h2", "Jak zdobywać polubienia pod postem za postem"),
             ("p", "Polubienia idą za wyświetleniami: im więcej prawdziwych ludzi ogląda, tym więcej lajkuje. Dlatego w naszych pakietach pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby polubili najnowszy post. Tak mogą rosnąć wyświetlenia rolek i polubienia pod postem."),
             ("callout", "Więcej wyświetleń na Instagramie od prawdziwych ludzi: wybierz pakiet."),
@@ -1078,6 +1093,7 @@ DATA = {
         "faqs": [
             ("Jak długa powinna być rolka?", "Na tyle długa, żeby przekazać jeden pomysł, i na tyle krótka, żeby chciało się ją obejrzeć jeszcze raz."),
             ("Czy hashtagi nadal pomagają?", "Kilka trafnych pomaga ludziom Cię znaleźć; znaczą mniej niż czas oglądania."),
+            ("Co oznacza oferta „Instagram wyświetlenia do 15 postów”?", "Zwykle automat, który dolicza odtworzenia do ostatnich publikacji; większy wariant nazywa się wtedy „Instagram wyświetlenia do 30 postów”. Licznik rośnie, ale nikt nie ogląda, więc rolka nie trafia dalej. My takich pakietów nie mamy."),
         ],
     },
     "geo": {
@@ -1123,4 +1139,6 @@ DATA = {
 DATA["geo"]["uk"]["faqs"] = DATA["main"]["faqs"] + [
     ("Instagram: obserwujący zagraniczni – czy to możliwe?",
      "Tak, nasza sieć jest międzynarodowa, więc mogą to być także osoby spoza Twojego kraju. Możesz wskazać Wielką Brytanię lub miasto i najpierw spróbujemy tam, ale niczego nie obiecujemy."),
+    ("„Instagram obserwujący PRO z USA”: czy macie coś takiego dla Wielkiej Brytanii?",
+     "Takie nazwy oznaczają zwykle paczkę kont z wybraną flagą, dostarczaną od razu. U nas nie kupujesz kraju na sztuki: wpisujesz w zamówieniu Wielką Brytanię, USA albo miasto, najpierw próbujemy tam, a każda osoba decyduje sama. Kto szuka oferty „Instagram obserwujący PRO z Europy”, wpisuje po prostu Europę."),
 ]

@@ -111,7 +111,12 @@ def _context(request, code, page, platform="instagram", form=None):
     kind, _, geo = page.partition(":")
     p = dict(data["main"])
     if kind == "geo":
-        p.update(data["geo"][geo])
+        own = data["geo"][geo]
+        p.update(own)
+        # A country page may carry paragraphs and questions of its own ("body", "faqs"); the main page's follow, none twice.
+        for part in ("body", "faqs"):
+            mine = list(own.get(part, ()))
+            p[part] = [*mine, *(x for x in data["main"][part] if x not in mine)]
     elif kind != "main":
         p = data[kind]
     other = [q for q in PLATFORMS if q != platform and code in CONTENT[q]]

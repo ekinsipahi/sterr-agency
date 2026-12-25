@@ -48,7 +48,7 @@ DATA = {
                  "instagram-følgere af høj kvalitet", "ser ægte ud", "likes"],
         "pricing": ["billige instagram-følgere", "købe billige instagram-følgere", "billigste", "lav pris", "lave omkostninger",
                     "betalingskort", "apple pay", "$5", "månedlig", "opsige"],
-        "pack_1k": ["køb 1000 instagram-følgere", "1k instagram-følgere", "1.000"],
+        "pack_1k": ["køb 1000 instagram-følgere", "1k instagram-følgere", "1.000", "købe følgere på instagram"],
         "pack_2k": ["køb 2000 instagram-følgere", "2k instagram-følgere", "2.000"],
         "pack_3k": ["køb 3000 instagram-følgere", "3k instagram-følgere", "3.000"],
         "pack_5k": ["køb 5000 instagram-følgere", "5k instagram-følgere", "5.000"],
@@ -194,6 +194,7 @@ DATA = {
             "hvordan køber man instagram-likes",
             "likes-pakke",
             "vælge", "køb instagram-likes",
+            "køb likes",
         ],
         "blog_views_money": [
             "penge for instagram-visninger",
@@ -218,6 +219,7 @@ DATA = {
             "instagram-likes på dine opslag",
             "reels-visninger",
             "10 måder",
+            "køb instagram-visninger",
         ],
         "legit": ["seriøs", "legit", "anmeldelser", "troværdig", "sikker", "bedste side"],
     },
@@ -340,6 +342,7 @@ DATA = {
             ("Hvor lang tid tager 1.000 ægte følgere?", "Med Starter Creator som regel inden for den første måned. Rigtige mennesker følger i deres eget tempo, så hver måned er lidt forskellig."),
             ("Er det en engangspakke med 1.000?", "Nej. Vi sælger vækst som månedlige bureaupakker; Starter Creator koster $79.99 om måneden, og du kan opsige når som helst fra din konto."),
             ("Får jeg også likes og kommentarer?", "Ja, fra de samme rigtige mennesker: typisk 2–3 likes pr. ny følger og cirka én kommentar pr. 10."),
+            ("Kan jeg købe følgere på Instagram uden at binde mig?", "Ja. Pakken kører måned for måned, og du opsiger den i din konto, når du vil. Vil du kun prøve én måned, betaler du én gang og opsiger, før den næste begynder; dem, der fulgte dig i den tid, bliver, indtil de selv vælger noget andet."),
         ],
     },
     "pack_2k": {
@@ -866,7 +869,7 @@ DATA = {
         "minutes": 4,
         "body": [
             ("h2", "1. Spørg, hvem der står bag likes"),
-            ("p", "Det eneste spørgsmål, der betyder noget. Er svaret ikke rigtige mennesker, er likes et falsk signal."),
+            ("p", "Det eneste spørgsmål, der betyder noget. Køb likes af en, der kan svare på det med det samme. Er svaret ikke rigtige mennesker, er likes et falsk signal."),
             ("h2", "2. Tjek leveringstiden"),
             ("p", "Likes på sekunder er bots. En god likes-pakke fordeler ægte likes over dage og uger."),
             ("h2", "3. Del aldrig din adgangskode"),
@@ -981,6 +984,7 @@ DATA = {
         "faqs": [
             ("Hvor lang skal en Reel være?", "Lang nok til at levere én idé, kort nok til at blive set igen."),
             ("Hjælper hashtags stadig?", "Nogle få relevante hjælper folk med at finde dig; de betyder mindre end visningstid."),
+            ("»Køb Instagram-visninger«: er det en genvej?", "Nej. Et købt tal ser ikke din Reel til ende, og den næste begynder forfra. Det, der hjælper, er mennesker, som ser din profil og måske følger dig."),
         ],
     },
     "geo": {

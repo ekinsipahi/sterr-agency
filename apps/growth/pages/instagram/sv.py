@@ -74,6 +74,7 @@ DATA = {
             "rising influencer",
             "pro influencer",
             "30 dagar",
+            "köp instagram-visningar",
         ],
         "likes": [
             "instagram likes",
@@ -117,6 +118,7 @@ DATA = {
             "trustpilot",
             "varje nytt inlägg",
             "prenumeration", "köpa likes på instagram",
+            "köpa likes? instagram", "köp likes, instagram", "köp likes",
         ],
         "likes_gradual": [
             "instagram likes med gradvis leverans",
@@ -604,7 +606,7 @@ DATA = {
         "faqs": [
             ("Vad händer om månadens tillväxtmål inte nås?", "Tillväxttakten kan variera från månad till månad. Om vi till exempel inte når målet på 1 000 nya följare under en månad, registrerar vi skillnaden som tillväxt att ta igen åt dig. Antalet går inte förlorat: vi tar igen det under kommande månader, utöver de månadernas tillväxt, utan extra kostnad."),
             ("Vad ingår i varje paket?", "Äkta följare, likes, visningar och kommentarer från samma människor, utspritt över 30 dagar. Ju större paket, desto fler människor ser din profil."),
-            ("Kan jag köpa Instagram-visningar och likes separat?", "Nej. Vi är en byrå och säljer tillväxt som paket, eftersom likes och visningar som inte stämmer med dina följare är en falsk signal."),
+            ("Kan jag köpa Instagram-visningar och likes separat?", "Nej. Vi är en byrå och säljer tillväxt som paket, eftersom likes och visningar som inte stämmer med dina följare är en falsk signal. Köp Instagram-visningar för sig, och du får en siffra utan publik."),
             ("Är siffrorna fasta?", "Det är typiska intervall per månad. Riktiga människor väljer själva att följa och gilla, så varje månad blir lite olika."),
         ],
     },
@@ -646,7 +648,7 @@ DATA = {
         "lede": "Köpa automatiska Instagram likes varje månad på byråvis: ditt paket förnyas varje månad, och vi fortsätter att visa din profil för riktiga människor och be dem gilla ditt senaste inlägg.",
         "body": [
             ("h2", "Auto likes, utan bottarna"),
-            ("p", "De flesta tjänster för auto likes bevakar ditt konto och skickar likes från bottar i samma sekund som du publicerar. Vår fungerar annorlunda: varje månad visar vi din profil för nya riktiga människor och ber dem följa dig och gilla ditt senaste inlägg. Likesen kommer från människor som faktiskt har öppnat din profil."),
+            ("p", "De flesta tjänster för auto likes bevakar ditt konto och skickar likes från bottar i samma sekund som du publicerar. Annonser i stil med ”köp likes, Instagram växer över en natt” handlar om just det. Vår tjänst fungerar annorlunda: varje månad visar vi din profil för nya riktiga människor och ber dem följa dig och gilla ditt senaste inlägg. Likesen kommer från människor som faktiskt har öppnat din profil."),
             ("h2", "Därför passar en prenumeration per månad"),
             ("p", "Tillväxt är ingen engångsgrej. Med en prenumeration får nya människor se din profil månad efter månad, och när du publicerar ett nytt inlägg är det just det vi ber dem gilla. Du kan säga upp när du vill; månaden du har betalat för löper till sitt slut."),
             ("ul", [
@@ -654,6 +656,8 @@ DATA = {
                 "Rising Influencer: oftast 4 000–24 000 likes i månaden, med starkare marknadsföring.",
                 "Pro Influencer: oftast 8 000–48 000 likes i månaden, med prioriterad placering.",
             ]),
+            ("h2", "Köpa likes? Instagram visar vem som har gillat"),
+            ("p", "Öppna listan över dem som har gillat inlägget och titta på några profiler. Egna bilder, egna inlägg och vänner är ett gott tecken; tomma konton är det inte. Titta igen månaden därpå, så ser du om det fortfarande är människor som gillar."),
             ("h2", "Om Trustpilot och omdömen"),
             ("p", "Innan man köper auto likes på Instagram letar många efter omdömen på Trustpilot. Vi publicerar inga påhittade omdömen någonstans. Bedöm oss efter första månaden: dina siffror finns i ditt konto."),
             ("callout", "Köpa Instagram likes varje månad med ett paket som förnyar sig självt."),

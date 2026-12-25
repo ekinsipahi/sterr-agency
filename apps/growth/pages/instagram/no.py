@@ -61,7 +61,8 @@ DATA = {
         "guide_speed": ["instant instagram-følgere", "umiddelbare instagram-følgere", "umiddelbar levering", "rask levering",
                         "gradvis levering", "drip feed", "daglig"],
         "guide_buy": ["kan man kjøpe instagram-følgere", "utestengt", "lovlig", "verdt det", "fordeler og ulemper", "iphone", "android",
-                      "hvor mange følgere", "privat konto", "uten å bli utestengt", "kjøp følgere"],
+                      "hvor mange følgere", "privat konto", "uten å bli utestengt", "kjøp følgere",
+                      "kjøpe følgere, instagram", "kjøp følgere på instagram"],
         "packages": [
             "kjøpe instagram-følgere, likes og visninger",
             "kjøpe instagram-likes og følgere",
@@ -76,6 +77,7 @@ DATA = {
             "rising influencer",
             "pro influencer",
             "30 dager",
+            "kjøp følgere, instagram",
         ],
         "likes": [
             "instagram-likes",
@@ -133,6 +135,7 @@ DATA = {
             "likes på reels",
             "få instagram-likes på reels",
             "reels-likes fra india",
+            "kjøp likes på instagram",
         ],
         "views": [
             "kjøpe visninger på ig",
@@ -166,6 +169,7 @@ DATA = {
             "visninger på story",
             "story-visninger",
             "stories",
+            "kjøp instagram-visninger",
         ],
         "comments": [
             "kjøpe instagram-kommentarer",
@@ -543,7 +547,7 @@ DATA = {
             ]),
             ("h2", "Er det verdt det?"),
             ("p", "Bots: nei. Ekte mennesker: hvis følgerne dine kan bli kunder, kan én ny kunde være nok til å dekke hele måneden."),
-            ("p", "Søker du på «kjøp følgere», er det viktigste spørsmålet hvem følgerne er: ekte mennesker som selv velger å følge deg, eller bots."),
+            ("p", "Søker du på «kjøp følgere på Instagram», er det viktigste spørsmålet hvem følgerne er: ekte mennesker som selv velger å følge deg, eller bots."),
             ("h2", "Slik kjøper du på iPhone eller Android"),
             ("p", "Du trenger ingen app. Åpne nettsiden vår i nettleseren på iPhone eller Android, skriv inn brukernavnet ditt og betal med Apple Pay, Google Pay eller kort."),
             ("h2", "Hvor mange følgere kan du få?"),
@@ -553,6 +557,7 @@ DATA = {
             ("Hjelper det å kjøpe følgere?", "Ekte følgere kan hjelpe: de får kontoen din til å virke troverdig, og noen av dem liker og kommenterer. Bots endrer bare et tall, og koster deg rekkevidde."),
             ("Kan jeg kjøpe følgere til en privat konto?", "Gjør kontoen offentlig mens pakken løper. Ekte mennesker kan ikke følge en privat konto uten at du godkjenner dem."),
             ("Vil folk merke det?", "Det folk legger merke til, er et følgertall som skyter i været over natten, og følgere uten bilder og innlegg. Ekte følgere etterlater seg ikke slike spor: de kommer litt etter litt, noen liker og kommenterer, og det er et menneske bak hver profil."),
+            ("Bør jeg kjøpe følgere, Instagram-likes og kommentarer hver for seg?", "Nei. Kommer de fra ulike steder, har kontoene ingenting med hverandre å gjøre, og det synes. Hos oss ber vi de samme menneskene om å følge deg, like det nyeste innlegget og kommentere, og hver av dem bestemmer selv."),
         ],
     },
     "legit": {
@@ -602,7 +607,7 @@ DATA = {
             ("p", "Hvis du vil kjøpe Instagram-kommentarer og likes hver for seg, eller kjøpe Instagram-følgere og visninger fra forskjellige steder, stemmer ikke tallene: 10 000 likes på et innlegg fra en konto med 800 følgere er et rødt flagg for algoritmen. I en pakke vokser likes, visninger og kommentarer i takt med følgerne dine, slik ekte vekst ser ut."),
             ("h2", "Vil du ha billige Instagram-likes og visninger?"),
             ("p", "Instagram-likes og visninger fra lyntjenester betyr bots. De kommer på minutter, de følger aldri, og Instagram senker i det stille rekkevidden til kontoer som bruker dem. Når du vil kjøpe Instagram-likes og visninger, koster pakkene våre mer enn en bot-pakke til $2, og mindre enn rekkevidden du ville mistet. Det samme gjelder om du vil kjøpe visninger og likes på Instagram hver for seg."),
-            ("callout", "Velg Starter Creator, Rising Influencer eller Pro Influencer, og begynn å vokse i løpet av få dager."),
+            ("callout", "Kjøp følgere, Instagram-likes og visninger samlet: velg Starter Creator, Rising Influencer eller Pro Influencer, og begynn å vokse i løpet av få dager."),
         ],
         "faqs": [
             ("Hva skjer hvis månedens vekstmål ikke nås?", "Veksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1 000 nye følgere i en måned, registrerer vi forskjellen som vekst vi skal ta igjen for deg. Antallet går ikke tapt: vi tar det igjen i de neste månedene, i tillegg til veksten i disse månedene, uten ekstra kostnad."),
@@ -700,7 +705,7 @@ DATA = {
             ("h2", "Slik kan du få Instagram-likes på Reels"),
             ("p", "Hver pakke sender ekte mennesker til profilen din. Vi ber dem om å følge deg og like det nyeste innlegget ditt, og er det en Reel, er det den som får likes. Rising Influencer og Pro Influencer gir flere mennesker og sterkere markedsføring; hva de ellers ser på og liker, bestemmer de selv."),
             ("h2", "Hvorfor bot-likes på Reels slår tilbake"),
-            ("p", "Instagram måler hvor lenge folk ser på en Reel. Likes uten seertid bak er et misforhold algoritmen legger merke til, og Reelen slutter å bli vist. Ekte mennesker kan både se og like, og da stemmer signalene."),
+            ("p", "Instagram måler hvor lenge folk ser på en Reel. Likes uten seertid bak er et misforhold algoritmen legger merke til, og Reelen slutter å bli vist. Ekte mennesker kan både se og like, og da stemmer signalene. En annonse med «kjøp likes på Instagram» og levering på minutter kan ikke gi deg det."),
             ("h2", "Reels-likes fra India og resten av verden"),
             ("p", "Vil du ha Reels-likes fra India, USA, Norge eller hvor som helst ellers? Oppgi landet eller byen, så prøver vi der først."),
             ("callout", "Kjøp Instagram-likes på Reels med en pakke: fra $79.99 i måneden."),
@@ -780,7 +785,7 @@ DATA = {
             ("callout", "Bygg publikummet som ser storyene dine: velg en pakke."),
         ],
         "faqs": [
-            ("Selger dere story-visninger separat?", "Nei. Story-visninger kommer fra dem som følger deg, så antallet kan øke med hver pakke."),
+            ("Selger dere story-visninger separat?", "Nei. Story-visninger kommer fra dem som følger deg, så antallet kan øke med hver pakke. Kjøp Instagram-visninger løst, og du får et tall uten publikum."),
             ("Vil nye følgere se storyene mine?", "Det kan de: stories vises for folk som følger deg."),
             ("Trenger jeg en offentlig konto?", "Ja, hold den offentlig mens pakken løper."),
         ],

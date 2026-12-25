@@ -45,10 +45,12 @@ DATA = {
                  "platform", "website", "likes", "reacties", "bureaupakket", "per land", "belgische", "duitse"],
         "real": ["echte tiktok volgers kopen", "echte volgers kopen", "echte actieve tiktok volgers",
                  "actieve tiktok volgers", "nederlandse volgers", "echte mensen", "authentiek", "organisch", "gericht",
-                 "kwalitatieve tiktok volgers", "echt lijken", "likes", "realistisch", "tiktok volgers kopen betrouwbaar"],
+                 "kwalitatieve tiktok volgers", "echt lijken", "likes", "realistisch", "tiktok volgers kopen betrouwbaar",
+                 "volgers kopen op tiktok", "echte volgers: tiktok"],
         "pricing": ["goedkope tiktok volgers", "tiktok volgers goedkoop", "goedkoop tiktok volgers kopen", "goedkoopste",
                     "lage prijs", "lage kosten", "debitcard", "apple pay", "$5", "maandelijks", "opzeggen"],
-        "pack_1k": ["1000 tiktok volgers kopen", "1k tiktok volgers", "1.000", "1000 volgers kopen op tiktok"],
+        "pack_1k": ["1000 tiktok volgers kopen", "1k tiktok volgers", "1.000", "1000 volgers kopen op tiktok",
+                    "1000 volgers kopen? tiktok", "1000 volgers: tiktok"],
         "pack_2k": ["2000 tiktok volgers kopen", "2k tiktok volgers", "2.000"],
         "pack_3k": ["3000 tiktok volgers kopen", "3k tiktok volgers", "3.000"],
         "pack_5k": ["5000 tiktok volgers kopen", "5k tiktok volgers", "5.000"],
@@ -76,6 +78,7 @@ DATA = {
             "tiktok likes op posts krijgen",
             "video views",
             "10 manieren",
+            "hoe krijg je snel veel volgers op tiktok",
         ],
         "blog_still_buy": [
             "kun je nog tiktok likes kopen",
@@ -165,6 +168,7 @@ DATA = {
             "trustpilot",
             "elke nieuwe post",
             "abonnement",
+            "tiktok auto likes kopen",
         ],
         "likes_reels": [
             "tiktok likes voor video's kopen",
@@ -186,6 +190,7 @@ DATA = {
             "rising influencer",
             "pro influencer",
             "30 dagen", "veel volgers op tiktok",
+            "tiktok auto views kopen",
         ],
         "views": [
             "views kopen op tiktok",
@@ -274,7 +279,7 @@ DATA = {
         "h1": ("Echte, actieve TikTok volgers. ", "Authentieke mensen."),
         "lede": "Wilt u echte TikTok volgers kopen, dan is de vraag simpel: zit er achter elke volg een mens? Bij ons altijd. Echte actieve TikTok volgers, elke dag.",
         "body": [
-            ("h2", "Wat echt hier betekent"),
+            ("h2", "Echte volgers: TikTok-accounts met een mens erachter"),
             ("p", "Echte actieve TikTok volgers zijn authentieke mensen met hun eigen account, video's en leven. Het gaat niet om volgers die alleen echt lijken: ze zijn echt. We laten ze uw profiel zien en vragen of ze u willen volgen, uw nieuwste video willen bekijken en liken, en willen reageren; iedereen beslist zelf. Sommigen worden misschien ook klant. Achter elke volger zit een mens: dat maakt ze tot kwalitatieve TikTok volgers. Wie echte volgers kopen wil, moet precies daarop letten."),
             ("h2", "Actieve TikTok volgers die reageren"),
             ("p", "Echte betrokkenheid is niet te faken, alleen te verdienen. Omdat onze volgers authentieke mensen zijn die er zelf voor kiezen u te volgen, zijn het realistische, actieve TikTok volgers die reageren op uw video's: meestal 2–3 likes per nieuwe volger en ongeveer één reactie per 10. Wilt u graag Nederlandse volgers? Noem Nederland of uw stad, en we proberen het daar eerst."),
@@ -292,7 +297,7 @@ DATA = {
             ("Wat zijn kwalitatieve TikTok volgers?", "Echte mensen die uw profiel zagen en ervoor kozen u te volgen. Kwaliteit gaat over wie de volger is, niet over hoe snel hij binnenkomt."),
             ("Kan ik op een specifieke stad richten?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt."),
             ("Is TikTok volgers kopen betrouwbaar?",
-             "Dat hangt ervan af wie er volgt. Bij ons zijn het echte mensen: we laten ze uw profiel zien en vragen of ze u willen volgen, en iedereen beslist zelf. Let bij elke aanbieder op dat er geen bots worden gebruikt en dat de groei geleidelijk komt, niet direct."),
+             "Dat hangt ervan af wie er volgt: volgers kopen op TikTok is zo betrouwbaar als de accounts erachter. Bij ons zijn het echte mensen: we laten ze uw profiel zien en vragen of ze u willen volgen, en iedereen beslist zelf. Let bij elke aanbieder op dat er geen bots worden gebruikt en dat de groei geleidelijk komt, niet direct."),
         ],
     },
     "pricing": {
@@ -335,6 +340,8 @@ DATA = {
                 "Week 2–4: elke dag komen er nieuwe bij.",
                 "Eind van maand één: meestal 1.000–4.000 nieuwe volgers.",
             ]),
+            ("h2", "1000 volgers kopen? TikTok laat zien wie het zijn"),
+            ("p", "Open na een paar dagen uw volgerslijst en bekijk de nieuwe accounts. Een profielfoto, een naam en accounts die ze zelf volgen, zijn een goed teken; dat iemand geen eigen video's plaatst, is op TikTok heel gewoon. Een hele rij accounts met willekeurige namen, allemaal van dezelfde dag, is dat niet."),
             ("h2", "Waarom 1.000 op één dag bots zouden zijn"),
             ("p", "Sites die 1.000 volgers op één dag verkopen, verkopen bots. Ze liken en reageren niet, ze worden in golven verwijderd, en wie blijft verlaagt stilletjes het bereik van uw video's."),
         ],
@@ -343,6 +350,7 @@ DATA = {
             ("Hoe lang duren 1.000 echte volgers?", "Met Starter Creator meestal binnen de eerste maand. Echte mensen volgen in hun eigen tempo, dus elke maand is net iets anders."),
             ("Is het een eenmalig pakket van 1.000?", "Nee. We verkopen groei als maandelijkse bureaupakketten; Starter Creator kost $79.99 per maand en u kunt op elk moment opzeggen in uw account."),
             ("Krijg ik ook likes en reacties?", "Ja, van dezelfde echte mensen: meestal 2–3 likes per nieuwe volger en ongeveer één reactie per 10."),
+            ("En na de eerste 1000 volgers: TikTok op eigen kracht of doorgaan?", "Dat kan allebei. Zegt u op, dan blijven de mensen die u volgen, tot ze zelf anders beslissen. Houdt u het pakket aan, dan laten we uw profiel ook daarna aan nieuwe mensen zien."),
         ],
     },
     "pack_2k": {
@@ -607,6 +615,7 @@ DATA = {
             ("Liggen de aantallen vast?", "Het zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen en liken, dus elke maand is net iets anders."),
             ("Hoe krijgt u veel volgers op TikTok?",
              "Door regelmatig video's te plaatsen en door nieuwe mensen uw profiel te laten zien. Met elk pakket laten we uw profiel aan echte bezoekers zien en vragen we of ze u willen volgen; iedereen beslist zelf. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
+            ("Kan ik TikTok auto views kopen?", "Nee. Auto views zijn kijkcijfers die een programma bij elke nieuwe video optelt. Wij laten uw profiel aan mensen zien en vragen of ze uw nieuwste video willen bekijken; een aantal views noemen we niet."),
         ],
     },
     "likes": {
@@ -647,7 +656,7 @@ DATA = {
         "lede": "Maandelijks TikTok likes kopen op de manier van een bureau: uw pakket wordt elke maand verlengd, en wij blijven uw profiel aan echte mensen laten zien, met de vraag om uw nieuwste video te liken.",
         "body": [
             ("h2", "Auto likes, zonder de bots"),
-            ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste video willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische TikTok likes, maar dan van mensen en niet van bots."),
+            ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste video willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische TikTok likes, maar dan van mensen en niet van bots. Wie ergens TikTok auto likes kopen wil, kan dus het best eerst vragen wie er op het hartje tikt."),
             ("h2", "Waarom een maandabonnement past"),
             ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe video online, dan vragen we ze om juist die te liken. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
             ("ul", [
@@ -986,6 +995,7 @@ DATA = {
             ("Hoe krijg je meer likes op TikTok?", "Met dezelfde dingen die meer views opleveren: een sterke eerste seconde, regelmatig posten en reageren op reacties. En hoe meer echte mensen u volgen, hoe meer mensen elke nieuwe video kunnen zien en liken."),
             ("Hoe lang moet een TikTok-video zijn?", "Lang genoeg voor één idee, kort genoeg om opnieuw te bekijken. Langer dan één minuut als u in Creator Rewards zit."),
             ("Helpen hashtags nog?", "Een paar relevante helpen mensen u te vinden; ze tellen minder dan kijktijd."),
+            ("Hoe krijg je snel veel volgers op TikTok?", "Snel en veel tegelijk lukt alleen met bots, en die kijken niet. Wat wel werkt: post regelmatig, maak een vervolg op een video die goed liep en zeg in één regel op uw profiel waar het over gaat. Onze pakketten laten uw profiel daarnaast elke dag aan echte mensen zien en vragen of ze u willen volgen."),
         ],
     },
 }
