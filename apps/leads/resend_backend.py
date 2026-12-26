@@ -52,14 +52,14 @@ class ResendEmailBackend(BaseEmailBackend):
                     payload["html"] = content
                     break
 
+            headers = {"Authorization": f"Bearer {self.api_key}"}
+            once = (message.extra_headers or {}).get("Idempotency-Key")
+            if once:
+                headers["Idempotency-Key"] = once
             try:
-                resp = requests.post(
-                    RESEND_ENDPOINT,
-                    json=payload,
-                    headers={"Authorization": f"Bearer {self.api_key}"},
-                    timeout=20,
-                )
-                if resp.status_code >= 400:
+                resp = requests.post(RESEND_ENDPOINT, json=payload, headers=headers, timeout=20)
+                # 409 for a named email: Resend already has one of this name (its text may differ by an hour).
+                if resp.status_code >= 400 and not (once and resp.status_code == 409):
                     raise RuntimeError(f"Resend error {resp.status_code}: {resp.text[:300]}")
                 sent += 1
             except Exception:

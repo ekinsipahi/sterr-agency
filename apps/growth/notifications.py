@@ -79,13 +79,14 @@ REMINDER_BODY = (
     "--\n"
     "You can manage or cancel your subscription any time in your account."
 )
-# The last day before the renewal (last_day.py). {when} is "tomorrow", or "today" when it goes out late.
-LAST_DAY_SUBJECT = "Your {package} package renews {when} ({renews})"
+# The last day before the renewal (last_day.py). {when} is "tomorrow", or "in 5 hours" when it goes out late. We do not
+# know the customer's time zone, so the day stands with its hour in UTC and never in the subject.
+LAST_DAY_SUBJECT = "Your {package} package renews {when}"
 LAST_DAY_BODY = (
-    "Hi,\n\nYour {package} package for @{handle} on {platform} renews {when}, {renews}, and ${amount} will be "
-    "charged to the card on file.\n\n"
+    "Hi,\n\nYour {package} package for @{handle} on {platform} renews {when}: on {renews} at {hour} UTC, less than "
+    "24 hours from now. ${amount} will then be charged to the card on file.\n\n"
     "If you want to continue, there's nothing you need to do.\n\n"
-    "If you'd like to cancel, sign in to your account here before it renews: {account}\n"
+    "If you'd like to cancel, sign in to your account here before that time: {account}\n"
     "Your package then stops at the end of the month you've already paid for, and no further payment is taken.\n\n"
     "Questions? Message us on WhatsApp: {whatsapp}\n\n"
     "Sterr Agency"
@@ -124,13 +125,15 @@ class MailResult:
         return self.ok
 
 
-def _send(subject, body, to, reply_to=None):
+def _send(subject, body, to, reply_to=None, once=""):
+    """`once`: a name for this very email. If the mail service took it but its answer got lost, trying again
+    with the same name does not send it twice (it remembers the name for 24 hours)."""
     if not to:
         logger.warning("Growth email skipped, no recipient: %s", subject)
         return MailResult(False, "Alıcı yok (LEAD_NOTIFY_EMAILS boş)")
     try:
         EmailMessage(subject=subject, body=body, from_email=settings.DEFAULT_FROM_EMAIL, to=to,
-                     reply_to=reply_to).send(fail_silently=False)
+                     reply_to=reply_to, headers={"Idempotency-Key": once} if once else None).send(fail_silently=False)
     except Exception as exc:
         logger.exception("Growth email failed: %s", subject)
         return MailResult(False, str(exc)[:500])
@@ -226,9 +229,11 @@ def remind_renewal(sub):
 
 
 def remind_last_day(sub):
-    v = _values(sub)
-    v["when"] = "tomorrow" if sub.current_period_end.date() > timezone.now().date() else "today"
-    return _send(_fill(LAST_DAY_SUBJECT, **v), _fill(LAST_DAY_BODY, **v), [sub.email])
+    v, end = _values(sub), sub.current_period_end
+    hours = int((end - timezone.now()).total_seconds() // 3600)
+    v["when"] = "tomorrow" if hours >= 20 else f"in {hours} hours" if hours > 1 else "in an hour" if hours else "within the hour"
+    v["hour"] = f"{end:%H:%M}"
+    return _send(_fill(LAST_DAY_SUBJECT, **v), _fill(LAST_DAY_BODY, **v), [sub.email], once=f"last-day-{sub.pk}-{end:%Y%m%d%H%M}")
 
 
 def payment_notice(sub, event):

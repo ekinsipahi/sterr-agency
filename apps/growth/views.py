@@ -24,7 +24,7 @@ from . import billing, evidence, linksterr, promo
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
                       PLATFORM_NAMES, PLATFORMS, alternates, creator_alternates, creator_lang_links, creator_path, lang_links,
                       page_path, ui_for)
-from .constants import PACKAGE_PAGES, TERMS_VERSION
+from .constants import LAST_DAY, PACKAGE_PAGES, TERMS_VERSION
 from .forms import OrderForm
 from . import plan
 from .models import AgencySubscription, Customer, Dispute, StripeEvent
@@ -380,7 +380,7 @@ def sync(stripe_sub, sub_id=None, source="stripe"):
         sub.stripe_subscription_id = stripe_sub["id"]
         sub.stripe_customer_id = stripe_sub.get("customer") or sub.stripe_customer_id
         sub.current_period_end = billing.period_end(stripe_sub) or sub.current_period_end
-        sub.cancel_at_period_end = bool(stripe_sub.get("cancel_at_period_end"))
+        sub.cancel_at_period_end = billing.canceling(stripe_sub)
         if status:
             if status == "active" and sub.started_at is None:
                 sub.started_at, first_payment = timezone.now(), True
@@ -416,8 +416,10 @@ def sync(stripe_sub, sub_id=None, source="stripe"):
 
 
 def send_reminder(sub):
-    """The renewal reminder, once per billing period."""
+    """The renewal reminder, once per billing period. The last day has its own email (last_day.py)."""
     if sub.status != "active" or sub.cancel_at_period_end or not sub.current_period_end or sub.reminded_for == sub.current_period_end:
+        return False
+    if sub.current_period_end - timezone.now() <= LAST_DAY:
         return False
     if not remind_renewal(sub):
         return False
@@ -536,9 +538,13 @@ def _on_invoice_upcoming(obj):
 
 
 def _on_subscription(obj):
-    before = AgencySubscription.objects.filter(stripe_subscription_id=obj.get("id")).values_list("status", flat=True).first()
-    sub = sync(obj)
-    if sub is not None and before and before != "canceled" and sub.status == "canceled":
+    """Stripe promises no order for its events and repeats a failed one for days, so the state is asked for and
+    not read from the event: an old event must not take a cancel back."""
+    before = AgencySubscription.objects.filter(stripe_subscription_id=obj.get("id") or "-").values_list("status", flat=True).first()
+    if before is None:
+        return   # another site's subscription on the same Stripe account
+    sub = sync(billing.retrieve_subscription(obj["id"]))
+    if sub is not None and before != "canceled" and sub.status == "canceled":
         notify_team(sub, "canceled")
 
 

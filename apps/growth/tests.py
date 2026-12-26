@@ -631,7 +631,8 @@ class WebhookTests(TestCase):
 
     def send(self, event_id, event_type, obj, stripe_obj=None):
         body, header = signed({"id": event_id, "type": event_type, "data": {"object": obj}})
-        with mock.patch("apps.growth.billing.retrieve_subscription", return_value=stripe_obj or stripe_sub()):
+        at_stripe = stripe_obj or (obj if obj.get("object") == "subscription" else stripe_sub())
+        with mock.patch("apps.growth.billing.retrieve_subscription", return_value=at_stripe):
             return self.client.post(reverse("growth:webhook"), body, content_type="application/json", HTTP_STRIPE_SIGNATURE=header)
 
     def checkout(self, event_id="evt_1", **extra):
@@ -755,6 +756,21 @@ class WebhookTests(TestCase):
         self.assertEqual(len(self.team("ödemesi alındı")), 1)
         self.assertEqual(sum(m.subject == "Payment received: your campaign is running again" for m in mail.outbox), 1)
 
+    def test_an_old_event_that_arrives_late_does_not_take_a_cancel_back(self):
+        self.checkout()
+        self.send("evt_c", "customer.subscription.updated", stripe_sub(cancel_at_period_end=True))
+        self.send("evt_old", "customer.subscription.updated", stripe_sub(), stripe_sub(cancel_at_period_end=True))
+        self.sub.refresh_from_db()
+        self.assertTrue(self.sub.cancel_at_period_end)
+        self.assertFalse(self.team("iptali geri alındı"))
+
+    def test_another_sites_subscription_is_not_asked_for(self):
+        body, header = signed({"id": "evt_x", "type": "customer.subscription.updated", "data": {"object": stripe_sub(sub_id="sub_other")}})
+        with mock.patch("apps.growth.billing.retrieve_subscription") as retrieve:
+            r = self.client.post(reverse("growth:webhook"), body, content_type="application/json", HTTP_STRIPE_SIGNATURE=header)
+        self.assertEqual(r.status_code, 200)
+        retrieve.assert_not_called()
+
     def test_unpaid_checkout_does_nothing(self):
         self.checkout(payment_status="unpaid")
         self.sub.refresh_from_db()
@@ -792,8 +808,24 @@ class CancelTests(TestCase):
         self.sub = AgencySubscription.objects.create(
             user=self.user, email="me@example.com", handle="brand", location="Berlin", lang="en", plan="starter",
             amount="79.99", status="active", started_at=timezone.now(), stripe_subscription_id="sub_1",
-            stripe_customer_id="cus_1", current_period_end=timezone.now() + timedelta(days=2))
+            stripe_customer_id="cus_1", current_period_end=timezone.now().replace(microsecond=0) + timedelta(days=2))
         self.url = reverse("growth:cancel", args=[self.sub.pk])
+        self.at_stripe = {}   # what Stripe has and we do not know yet
+        patcher = mock.patch("apps.growth.billing.retrieve_subscription", side_effect=self.stripe_has)
+        self.retrieve = patcher.start()
+        self.addCleanup(patcher.stop)
+
+    def stripe_has(self, sub_id):
+        sub = AgencySubscription.objects.get(stripe_subscription_id=sub_id)
+        return stripe_sub(sub_id=sub_id, **{"items": {"data": [{"current_period_end": int(sub.current_period_end.timestamp())}]},
+                                            **self.at_stripe})
+
+    def event(self, event_id, **at_stripe):
+        """Stripe has the subscription like this now and tells us."""
+        self.at_stripe = at_stripe
+        body, header = signed({"id": event_id, "type": "customer.subscription.updated", "data": {"object": self.stripe_has("sub_1")}})
+        self.client.post(reverse("growth:webhook"), body, content_type="application/json", HTTP_STRIPE_SIGNATURE=header)
+        self.sub.refresh_from_db()
 
     def cancel(self, path, data):
         with mock.patch("apps.growth.billing.set_cancel", return_value=stripe_sub(cancel_at_period_end=True)) as set_cancel:
@@ -819,10 +851,39 @@ class CancelTests(TestCase):
         self.assertIn("hesap panelinden", team[0].body)
         self.assertEqual(len([m for m in mail.outbox if m.subject.startswith("Cancellation confirmed")]), 1)
         # Stripe's own webhook for the same change sends nothing more.
-        body, header = signed({"id": "evt_c", "type": "customer.subscription.updated", "data": {"object": stripe_sub(cancel_at_period_end=True)}})
-        self.client.post(reverse("growth:webhook"), body, content_type="application/json", HTTP_STRIPE_SIGNATURE=header)
+        self.event("evt_c", cancel_at_period_end=True)
         self.assertEqual(len(self.team("iptal talebi")), 1)
         self.assertContains(self.client.get(reverse("growth:account") + "?lang=en"), reverse("growth:resume", args=[self.sub.pk]))
+
+    def test_cancel_in_stripes_portal(self):
+        """The portal writes cancel_at and leaves cancel_at_period_end False (flexible billing)."""
+        self.client.force_login(self.user)
+        end = int(self.sub.current_period_end.timestamp())
+        account = reverse("growth:account") + "?lang=en"
+        self.event("evt_p1", cancel_at=end)
+        self.assertEqual((self.sub.cancel_at_period_end, self.sub.cancel_source, self.sub.status), (True, "stripe", "active"))
+        self.assertEqual(len([m for m in mail.outbox if m.subject.startswith("Cancellation confirmed")]), 1)
+        self.assertEqual(len(self.team("iptal talebi")), 1)
+        self.assertContains(self.client.get(account), "Ends on")
+        self.assertContains(self.client.get(account), reverse("growth:resume", args=[self.sub.pk]))
+        self.event("evt_p2", cancel_at=None)                 # taken back in the portal
+        self.assertFalse(self.sub.cancel_at_period_end)
+        self.event("evt_p3", cancel_at=end + 40 * 86400)     # ends later: this month still renews
+        self.assertFalse(self.sub.cancel_at_period_end)
+        self.assertContains(self.client.get(account), "Renews on")
+
+    def test_taking_back_a_cancel_clears_the_field_that_holds_it(self):
+        client = mock.Mock()
+        client.v1.subscriptions.update.return_value.to_dict.return_value = stripe_sub()
+        for at_stripe, params in (({"cancel_at": PERIOD_END}, {"cancel_at": ""}),
+                                  ({"cancel_at": PERIOD_END, "cancel_at_period_end": True}, {"cancel_at_period_end": False})):
+            self.at_stripe = at_stripe
+            with mock.patch("apps.growth.billing._client", return_value=client):
+                billing.set_cancel("sub_1", False)
+            client.v1.subscriptions.update.assert_called_with("sub_1", params=params)
+        with mock.patch("apps.growth.billing._client", return_value=client):
+            billing.set_cancel("sub_1", True)
+        client.v1.subscriptions.update.assert_called_with("sub_1", params={"cancel_at_period_end": True})
 
     def test_cancel_needs_the_owner(self):
         self.assertEqual(self.client.get(self.url).status_code, 302)  # signed out: to the login page
@@ -856,13 +917,13 @@ class CancelTests(TestCase):
     # --- the last day: "renews tomorrow" --------------------------------------------------------
 
     def renews_in(self, **delta):
-        end = timezone.now() + timedelta(**delta)
+        end = timezone.now().replace(microsecond=0) + timedelta(**delta)   # Stripe counts in seconds
         AgencySubscription.objects.filter(pk=self.sub.pk).update(current_period_end=end)
         self.sub.refresh_from_db()
         return end
 
     def last_day_mails(self):
-        return [m for m in mail.outbox if "package renews tomorrow" in m.subject or "package renews today" in m.subject]
+        return [m for m in mail.outbox if "less than 24 hours from now" in m.body]
 
     def test_last_day_email_once_per_period(self):
         noon = timezone.now().replace(hour=12, minute=0, second=0, microsecond=0)
@@ -875,10 +936,12 @@ class CancelTests(TestCase):
         self.assertEqual(sent[0].to, ["me@example.com"])
         with translation.override("en"):
             english_day = formats.date_format(end, "F j, Y")
-        self.assertTrue(sent[0].subject.startswith("Your Starter Creator package renews tomorrow ("))
+        self.assertEqual(sent[0].subject, "Your Starter Creator package renews tomorrow")
+        # The card is charged at an hour, and for half the world that is another day: the hour and UTC stand with the date.
         for words in ("$79.99", "@brand on Instagram", "If you'd like to cancel, sign in to your account here", "/account/?lang=en",
-                      english_day):
+                      f"renews tomorrow: on {english_day} at {end:%H:%M} UTC, less than 24 hours from now"):
             self.assertIn(words, sent[0].body)
+        self.assertEqual(sent[0].extra_headers, {"Idempotency-Key": f"last-day-{self.sub.pk}-{end:%Y%m%d%H%M}"})
         self.assertNotIn("{", sent[0].subject + sent[0].body)
         self.sub.refresh_from_db()
         self.assertEqual(self.sub.last_day_for, end)
@@ -886,12 +949,18 @@ class CancelTests(TestCase):
             AgencySubscription.objects.filter(pk=self.sub.pk).update(current_period_end=end + timedelta(days=30))
             self.assertEqual(last_day.run(), 1)
 
-    def test_last_day_email_says_today_when_it_goes_out_late(self):
-        morning = timezone.now().replace(hour=6, minute=0, second=0, microsecond=0)
-        with mock.patch("django.utils.timezone.now", return_value=morning):
-            self.renews_in(hours=5)
-            last_day.run()
-        self.assertIn("renews today (", self.last_day_mails()[0].subject)
+    def test_last_day_email_that_goes_out_late_counts_the_hours(self):
+        for left, words in (({"hours": 23, "minutes": 50}, "tomorrow"), ({"hours": 5, "minutes": 10}, "in 5 hours"),
+                            ({"hours": 1, "minutes": 10}, "in an hour"), ({"minutes": 20}, "within the hour")):
+            mail.outbox.clear()
+            self.renews_in(**left)
+            self.assertEqual(last_day.run(), 1)
+            self.assertEqual(mail.outbox[0].subject, f"Your Starter Creator package renews {words}")
+
+    def test_no_reminder_on_top_of_the_last_day_email(self):
+        self.renews_in(hours=23)
+        call_command("send_renewal_reminders", stdout=StringIO())
+        self.assertEqual([m.subject for m in mail.outbox], ["Your Starter Creator package renews tomorrow"])
 
     def test_last_day_email_only_for_packages_that_renew(self):
         self.renews_in(hours=30)
@@ -913,6 +982,33 @@ class CancelTests(TestCase):
         self.assertFalse(last_day.send(listed))
         self.assertFalse(mail.outbox)
 
+    def test_last_day_email_asks_stripe_first(self):
+        end = self.renews_in(hours=20)
+        self.at_stripe = {"cancel_at": int(end.timestamp())}                       # canceled there, no message reached us
+        self.assertEqual(last_day.run(), 0)
+        self.assertFalse(self.last_day_mails())
+        self.sub.refresh_from_db()
+        self.assertEqual((self.sub.cancel_at_period_end, self.sub.last_day_for), (True, None))
+        self.assertEqual(len([m for m in mail.outbox if m.subject.startswith("Cancellation confirmed")]), 1)
+        self.assertEqual((last_day.run(), self.retrieve.call_count), (0, 1))       # it is no longer on the list
+
+    def test_last_day_email_when_stripe_has_another_period(self):
+        end = self.renews_in(hours=20)
+        self.at_stripe = {"items": {"data": [{"current_period_end": int((end + timedelta(days=30)).timestamp())}]}}
+        self.assertEqual((last_day.run(), last_day.run()), (0, 0))                 # already renewed: nothing is due tomorrow
+        self.sub.refresh_from_db()
+        self.assertEqual(self.sub.current_period_end, end + timedelta(days=30))
+        self.assertFalse(mail.outbox)
+
+    def test_last_day_email_waits_while_stripe_does_not_answer(self):
+        self.renews_in(hours=20)
+        self.retrieve.side_effect = OSError("no answer")
+        with self.assertLogs("apps.growth.last_day", "ERROR"):
+            self.assertEqual(last_day.run(), 0)
+        self.assertFalse(mail.outbox)
+        self.retrieve.side_effect = self.stripe_has
+        self.assertEqual(last_day.run(), 1)
+
     def test_last_day_email_that_failed_is_tried_again(self):
         self.renews_in(hours=20)
         with mock.patch("apps.growth.notifications.EmailMessage.send", side_effect=OSError("mail server down")):
@@ -920,6 +1016,27 @@ class CancelTests(TestCase):
         self.sub.refresh_from_db()
         self.assertIsNone(self.sub.last_day_for)
         self.assertEqual(last_day.run(), 1)
+
+    @override_settings(EMAIL_BACKEND="apps.leads.resend_backend.ResendEmailBackend", RESEND_API_KEY="re_test")
+    def test_last_day_email_goes_once_even_if_the_mail_services_answer_is_lost(self):
+        self.renews_in(hours=20)
+        with mock.patch("apps.leads.resend_backend.requests.post", side_effect=TimeoutError("no answer")) as post:
+            self.assertEqual(last_day.run(), 0)                                    # taken or not? we cannot know
+        name = post.call_args.kwargs["headers"]["Idempotency-Key"]
+        with mock.patch("apps.leads.resend_backend.requests.post", return_value=mock.Mock(status_code=409, text="used")) as post:
+            self.assertEqual((last_day.run(), last_day.run()), (1, 0))             # "I have one of this name": it is sent
+        self.assertEqual(post.call_args.kwargs["headers"]["Idempotency-Key"], name)
+        with mock.patch("apps.leads.resend_backend.requests.post", return_value=mock.Mock(status_code=409, text="other")):
+            with self.assertRaises(RuntimeError):                                  # an email without a name: an error stays an error
+                mail.EmailMessage("s", "b", "a@example.com", ["b@example.com"]).send()
+
+    def test_the_health_check_is_the_sites_own_clock(self):
+        with mock.patch("apps.core.health.last_day.run_soon") as run_soon:
+            self.assertEqual(self.client.get("/healthz").content, b"ok")
+            run_soon.assert_called_once_with()
+            run_soon.side_effect = RuntimeError("no thread left")
+            with self.assertLogs("apps.core.health", "ERROR"):
+                self.assertEqual(self.client.get("/healthz").content, b"ok")
 
     @override_settings(LINKSTERR_AGENCY_TOKEN="agency-test-token", GROWTH_API_TOKEN="tok_test")
     def test_linksterrs_visit_starts_the_check(self):

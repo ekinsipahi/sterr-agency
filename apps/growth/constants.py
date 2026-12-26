@@ -1,5 +1,6 @@
 """Names shared by the growth app that must not pull in the 16-language content
 (the admin and models import these at startup)."""
+from datetime import timedelta
 
 PLATFORMS = ("instagram", "tiktok", "youtube")
 PLATFORM_NAMES = {"instagram": "Instagram", "tiktok": "TikTok", "youtube": "YouTube"}
@@ -89,3 +90,6 @@ ACCOUNT_NAV = {
 
 # Version of the terms a customer accepts on the order form (Terms 2a); bump it when 2a changes.
 TERMS_VERSION = "2026-12-23"
+
+# The email "renews tomorrow" goes out in this last stretch before a renewal (last_day.py).
+LAST_DAY = timedelta(hours=24)

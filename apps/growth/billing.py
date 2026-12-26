@@ -102,9 +102,24 @@ def retrieve_subscription(subscription_id):
     return _plain(_client().v1.subscriptions.retrieve(subscription_id))
 
 
+def canceling(sub):
+    """True when a subscription dict ends instead of renewing. Our own cancel button sets
+    cancel_at_period_end. Stripe's portal sets cancel_at and leaves the other one False
+    (flexible billing, what Checkout creates since API 2025-09-30). A cancel_at beyond this
+    period means that it renews once more."""
+    at, end = sub.get("cancel_at"), period_end(sub)
+    return bool(sub.get("cancel_at_period_end") or (at and (end is None or at <= end.timestamp())))
+
+
 def set_cancel(subscription_id, cancel):
-    """Cancel at the end of the paid period (True) or take that back (False)."""
-    return _plain(_client().v1.subscriptions.update(subscription_id, params={"cancel_at_period_end": cancel}))
+    """Cancel at the end of the paid period (True) or take that back (False), whichever way
+    it was canceled."""
+    params = {"cancel_at_period_end": cancel}
+    if not cancel:
+        now = retrieve_subscription(subscription_id)
+        if now.get("cancel_at") and not now.get("cancel_at_period_end"):
+            params = {"cancel_at": ""}   # canceled in Stripe's portal
+    return _plain(_client().v1.subscriptions.update(subscription_id, params=params))
 
 
 def portal_configuration():

@@ -74,7 +74,7 @@ class Command(BaseCommand):
             "business_profile": {"headline": "Sterr Agency: manage your influencer package",
                                  "privacy_policy_url": f"{site}/gizlilik-politikasi/", "terms_of_service_url": f"{site}/kullanim-kosullari/"},
             "features": {
-                "customer_update": {"enabled": True, "allowed_updates": ["email", "address"]},
+                "customer_update": {"enabled": True, "allowed_updates": ["address"]},
                 "invoice_history": {"enabled": True},
                 "payment_method_update": {"enabled": True},
                 "subscription_cancel": {"enabled": True, "mode": "at_period_end",
