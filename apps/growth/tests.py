@@ -1505,7 +1505,8 @@ class LinksterrTests(FreshCache, TestCase):
         AgencySubscription.objects.filter(pk=self.sub.pk).update(status="canceled", canceled_at=timezone.now() - timedelta(days=2))
         self.sub.refresh_from_db()
         last = (timezone.now() - timedelta(days=2)).date()
-        with self.respond(linksterr_account(days=[linksterr_day(last), linksterr_day(self.today)])):
+        # Late taps of people who saw the profile before it stopped do not make a new day.
+        with self.respond(linksterr_account(days=[linksterr_day(last), {**linksterr_day(self.today), "impressions": 0}])):
             linksterr.sync([self.sub])
         self.assertEqual(list(SubscriptionStat.objects.filter(subscription=self.sub).values_list("date", flat=True)), [last])
 

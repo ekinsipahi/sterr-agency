@@ -8,7 +8,11 @@ impressions, "Done" taps and countries, plus dated follower readings. The same f
 sync() stores them in SubscriptionStat for the days the package ran, so the dashboard, the
 admin and dispute evidence fill themselves. A day is settled once it was fetched after it
 ended (UTC) and is FINAL_AFTER_DAYS old: from then on a customer never sees its number change
-when Linksterr's rate moves. A day fetched while still running is fetched again later."""
+when Linksterr's rate moves. A day fetched while still running is fetched again later.
+
+A canceled package can go on being delivered: what a paid period still owes is completed after the
+cancellation (terms, 2a). Those days belong to the package too, as long as Linksterr really showed
+the profile on them."""
 import logging
 import re
 import threading
@@ -34,6 +38,7 @@ FRESH_SECONDS = 10 * 60     # a subscription is fetched at most this often (unle
 FINAL_AFTER_DAYS = 2        # a day fetched after it ended is settled once it is this old
 MAX_ACCOUNTS, MAX_DAYS = 100, 400   # Linksterr's limits per request
 READING_LOOKBACK_DAYS = 14  # a follower reading this long before the package still counts as its start
+LATE_LOOKBACK_DAYS = 60     # how far back a canceled package is searched for days delivered since its last row
 FIELDS = ("new_followers", "visits", "impressions", "confirms")
 # What Linksterr accepts: Instagram/TikTok usernames, YouTube handles (3-30, may hold "-"), no "@".
 HANDLES = {"instagram": re.compile(r"[A-Za-z0-9._]{1,30}"), "tiktok": re.compile(r"[A-Za-z0-9._]{1,30}"),
@@ -57,13 +62,15 @@ def _utc_day(value):
     return value.astimezone(dt_timezone.utc).date()
 
 
+def _canceled_day(sub):
+    """The UTC day the subscription ended, None while it runs."""
+    return _utc_day(sub.canceled_at) if sub.status == "canceled" and sub.canceled_at else None
+
+
 def period(sub, today):
-    """First and last UTC day of delivery for this subscription (Linksterr counts UTC days)."""
-    start = _utc_day(sub.started_at)
-    end = today
-    if sub.status == "canceled" and sub.canceled_at:
-        end = min(end, _utc_day(sub.canceled_at))
-    return start, end
+    """First and last UTC day that can hold deliveries of this subscription (Linksterr counts UTC days).
+    After a cancellation only the days count on which the profile was still shown (see store)."""
+    return _utc_day(sub.started_at), today
 
 
 def _periods(subs, today):
@@ -98,6 +105,8 @@ def _since(sub, start, today):
     if not rows:
         return start
     open_days = [r.date for r in rows if not _settled(r, today)]
+    if _canceled_day(sub):      # delivery may have started again unnoticed: its rows have gaps
+        open_days.append(max(max(r.date for r in rows), today - timedelta(days=LATE_LOOKBACK_DAYS)))
     return max(start, min(open_days + [today - timedelta(days=FINAL_AFTER_DAYS)]))
 
 
@@ -168,12 +177,16 @@ def store(sub, account, today, start=None, end=None):
     now = timezone.now()
     readings = _readings(account)
     written = 0
+    canceled = _canceled_day(sub)
     with transaction.atomic():
         for day in account.get("days") or []:
             date = parse_date(str(day.get("date", "")))
             if date is None or not start <= date <= end:
                 continue
             values = {f: _count(day.get(f)) for f in FIELDS}
+            # Not shown that day: nothing of this package any more (a late tap alone does not make a day).
+            if canceled and date > canceled and not values["impressions"]:
+                continue
             values["countries"] = _countries(day.get("countries"))
             values["synced_at"] = now
             row, created = SubscriptionStat.objects.get_or_create(subscription=sub, date=date, defaults=values)
@@ -184,6 +197,9 @@ def store(sub, account, today, start=None, end=None):
                     setattr(row, name, value)
                 row.save(update_fields=[*values])
             written += 1
+        if canceled and canceled < end:       # over with its last delivered day: what the account does later is not ours
+            last = SubscriptionStat.objects.filter(subscription=sub, date__lte=end).order_by("-date").first()
+            end = max(canceled, last.date if last else canceled)
         # Follower readings are measurements: they go on their day's row even when it is settled.
         for date, followers in readings:
             if start <= date <= end:
