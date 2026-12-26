@@ -32,6 +32,7 @@ from django.utils.dateparse import parse_date
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_GET, require_POST
 
+from . import last_day
 from .models import AgencySubscription, SubscriptionStat
 
 MAX_UPDATES = 500
@@ -76,6 +77,7 @@ def subscriptions(request):
     qs = AgencySubscription.objects.filter(status__in=request.GET.get("status", "active").split(","))
     if caller == "linksterr":  # only paid packages, only what its campaigns need
         qs = qs.filter(status__in=LINKSTERR_STATUSES).exclude(started_at=None)
+        last_day.run_soon()    # this visit comes every 15 minutes: the clock for the "renews tomorrow" emails
     # A package that ended long ago has nothing left to stop; keeping it out keeps every running one in.
     qs = qs.exclude(status="canceled", canceled_at__lt=timezone.now() - timedelta(days=ENDED_DAYS))
     qs = qs.order_by("-started_at", "-created_at")[:MAX_SUBSCRIPTIONS]

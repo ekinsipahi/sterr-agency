@@ -37,7 +37,7 @@ class AgencySubscriptionAdmin(admin.ModelAdmin):
     list_filter = ("status", "platform", "cancel_at_period_end", "lang", "created_at")
     search_fields = ("handle", "email", "phone", "location", "stripe_subscription_id", "stripe_customer_id", "stripe_checkout_session_id")
     readonly_fields = ("user", "amount", "started_at", "current_period_end", "cancel_at_period_end", "canceled_at",
-                       "cancel_requested_at", "cancel_source", "reminded_for", "terms_accepted_at", "terms_version",
+                       "cancel_requested_at", "cancel_source", "reminded_for", "last_day_for", "terms_accepted_at", "terms_version",
                        "user_agent", "evidence_link", "panel", "projection_text", "outstanding_balance",
                        "stripe_checkout_session_id", "stripe_subscription_id", "stripe_customer_id", "notified", "mail_error",
                        "ip", "source_page", "utm_source", "utm_medium", "utm_campaign", "gclid", "created_at", "updated_at")
@@ -45,7 +45,7 @@ class AgencySubscriptionAdmin(admin.ModelAdmin):
         (None, {"fields": ("platform", "handle", "video_url", "location", "amount", "status", "note")}),
         ("Müşteri", {"fields": ("user", "email", "phone", "lang", "panel", "terms_accepted_at", "terms_version", "user_agent", "evidence_link")}),
         ("Abonelik", {"fields": ("started_at", "current_period_end", "cancel_at_period_end", "cancel_requested_at",
-                                 "cancel_source", "canceled_at", "reminded_for",
+                                 "cancel_source", "canceled_at", "reminded_for", "last_day_for",
                                  "stripe_checkout_session_id", "stripe_subscription_id", "stripe_customer_id")}),
         ("Veriler", {"fields": ("start_followers", "current_followers", "projection_text", "stats_at")}),
         ("Devreden büyüme", {

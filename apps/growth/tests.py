@@ -20,7 +20,7 @@ from apps.core.languages import LANGS
 from apps.core.testing import closing
 from apps.intl.content import company_page
 
-from . import billing, linksterr
+from . import billing, last_day, linksterr
 from . import evidence, notifications
 from .content import CONTENT, CREATORS, PAGES, PLATFORMS, UI, alternates, followers_menu, page_path, routes, ui_for
 from .forms import clean_handle, clean_video_url, valid_handle
@@ -853,6 +853,86 @@ class CancelTests(TestCase):
         far.refresh_from_db()
         self.assertIsNone(far.reminded_for)
 
+    # --- the last day: "renews tomorrow" --------------------------------------------------------
+
+    def renews_in(self, **delta):
+        end = timezone.now() + timedelta(**delta)
+        AgencySubscription.objects.filter(pk=self.sub.pk).update(current_period_end=end)
+        self.sub.refresh_from_db()
+        return end
+
+    def last_day_mails(self):
+        return [m for m in mail.outbox if "package renews tomorrow" in m.subject or "package renews today" in m.subject]
+
+    def test_last_day_email_once_per_period(self):
+        noon = timezone.now().replace(hour=12, minute=0, second=0, microsecond=0)
+        with mock.patch("django.utils.timezone.now", return_value=noon):
+            end = self.renews_in(hours=23, minutes=50)
+            AgencySubscription.objects.filter(pk=self.sub.pk).update(reminded_for=end)   # the 3-day reminder has gone out
+            self.assertEqual((last_day.run(), last_day.run()), (1, 0))
+        sent = self.last_day_mails()
+        self.assertEqual(len(sent), 1)
+        self.assertEqual(sent[0].to, ["me@example.com"])
+        with translation.override("en"):
+            english_day = formats.date_format(end, "F j, Y")
+        self.assertTrue(sent[0].subject.startswith("Your Starter Creator package renews tomorrow ("))
+        for words in ("$79.99", "@brand on Instagram", "If you'd like to cancel, sign in to your account here", "/account/?lang=en",
+                      english_day):
+            self.assertIn(words, sent[0].body)
+        self.assertNotIn("{", sent[0].subject + sent[0].body)
+        self.sub.refresh_from_db()
+        self.assertEqual(self.sub.last_day_for, end)
+        with mock.patch("django.utils.timezone.now", return_value=noon + timedelta(days=30)):   # the next month gets its own
+            AgencySubscription.objects.filter(pk=self.sub.pk).update(current_period_end=end + timedelta(days=30))
+            self.assertEqual(last_day.run(), 1)
+
+    def test_last_day_email_says_today_when_it_goes_out_late(self):
+        morning = timezone.now().replace(hour=6, minute=0, second=0, microsecond=0)
+        with mock.patch("django.utils.timezone.now", return_value=morning):
+            self.renews_in(hours=5)
+            last_day.run()
+        self.assertIn("renews today (", self.last_day_mails()[0].subject)
+
+    def test_last_day_email_only_for_packages_that_renew(self):
+        self.renews_in(hours=30)
+        self.assertEqual(last_day.run(), 0)                       # not the last day yet
+        self.renews_in(hours=-1)
+        self.assertEqual(last_day.run(), 0)                       # over
+        self.renews_in(hours=20)
+        for change in ({"cancel_at_period_end": True}, {"status": "past_due"}, {"status": "canceled"}, {"stripe_subscription_id": ""}):
+            keep = {k: getattr(self.sub, k) for k in change}
+            AgencySubscription.objects.filter(pk=self.sub.pk).update(**change)
+            self.assertEqual(last_day.run(), 0, change)
+            AgencySubscription.objects.filter(pk=self.sub.pk).update(**keep)
+        self.assertFalse(self.last_day_mails())
+
+    def test_last_day_email_canceled_a_moment_ago_is_not_sent(self):
+        self.renews_in(hours=20)
+        listed = last_day.due().get()
+        AgencySubscription.objects.filter(pk=self.sub.pk).update(cancel_at_period_end=True)
+        self.assertFalse(last_day.send(listed))
+        self.assertFalse(mail.outbox)
+
+    def test_last_day_email_that_failed_is_tried_again(self):
+        self.renews_in(hours=20)
+        with mock.patch("apps.growth.notifications.EmailMessage.send", side_effect=OSError("mail server down")):
+            self.assertEqual(last_day.run(), 0)
+        self.sub.refresh_from_db()
+        self.assertIsNone(self.sub.last_day_for)
+        self.assertEqual(last_day.run(), 1)
+
+    @override_settings(LINKSTERR_AGENCY_TOKEN="agency-test-token", GROWTH_API_TOKEN="tok_test")
+    def test_linksterrs_visit_starts_the_check(self):
+        url = reverse("growth:api_subscriptions")
+        with mock.patch("apps.growth.last_day.cache.add", side_effect=[True, False]), mock.patch("apps.growth.last_day.threading.Thread") as thread:
+            self.client.get(url, HTTP_AUTHORIZATION="Bearer nobody")
+            self.client.get(url, HTTP_AUTHORIZATION="Bearer tok_test")
+            thread.assert_not_called()
+            for _ in range(2):                                    # the second visit within 10 minutes starts nothing
+                self.assertEqual(self.client.get(url, HTTP_AUTHORIZATION="Bearer agency-test-token").status_code, 200)
+        thread.assert_called_once_with(target=last_day._background, daemon=True)
+        thread.return_value.start.assert_called_once()
+
     def test_resume(self):
         AgencySubscription.objects.filter(pk=self.sub.pk).update(cancel_at_period_end=True, cancel_source="account",
                                                                  cancel_requested_at=timezone.now())
@@ -1019,6 +1099,7 @@ class StatsApiTests(TestCase):
         self.assertEqual([s["handle"] for s in r.json()["subscriptions"]], ["brand"])
 
     @override_settings(LINKSTERR_AGENCY_TOKEN="agency-test-token")
+    @mock.patch("apps.growth.last_day.run_soon", new=mock.Mock())    # its thread would open a second database connection
     def test_linksterr_token_reads_subscriptions_but_cannot_write(self):
         AgencySubscription.objects.filter(pk=self.sub.pk).update(cancel_at_period_end=True, plan="pro", amount="279.99")
         r = self.client.get(reverse("growth:api_subscriptions") + "?status=active,past_due,canceled",
@@ -1241,6 +1322,7 @@ class LinksterrTests(FreshCache, TestCase):
             self.assertEqual(linksterr.sync([self.sub, odd]), 1)
         self.assertNotIn(("account", "instagram:not valid!"), get.call_args.kwargs["params"])
 
+    @mock.patch("apps.growth.last_day.run_soon", new=mock.Mock())
     def test_linksterr_token_sees_only_paid_packages(self):
         AgencySubscription.objects.create(email="p@example.com", handle="unpaid", location="x", plan="starter",
                                           amount="79.99", status="pending")

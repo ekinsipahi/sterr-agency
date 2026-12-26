@@ -79,6 +79,17 @@ REMINDER_BODY = (
     "--\n"
     "You can manage or cancel your subscription any time in your account."
 )
+# The last day before the renewal (last_day.py). {when} is "tomorrow", or "today" when it goes out late.
+LAST_DAY_SUBJECT = "Your {package} package renews {when} ({renews})"
+LAST_DAY_BODY = (
+    "Hi,\n\nYour {package} package for @{handle} on {platform} renews {when}, {renews}, and ${amount} will be "
+    "charged to the card on file.\n\n"
+    "If you want to continue, there's nothing you need to do.\n\n"
+    "If you'd like to cancel, sign in to your account here before it renews: {account}\n"
+    "Your package then stops at the end of the month you've already paid for, and no further payment is taken.\n\n"
+    "Questions? Message us on WhatsApp: {whatsapp}\n\n"
+    "Sterr Agency"
+)
 CANCELED_SUBJECT = "Cancellation confirmed: {package} for @{handle}"
 CANCELED_BODY = (
     "Hi,\n\nWe've canceled the renewal of your {package} package for @{handle} on {platform}. "
@@ -212,6 +223,12 @@ def remind_renewal(sub):
     days = max(1, math.ceil((sub.current_period_end - timezone.now()).total_seconds() / 86400))
     v["days"] = "1 day" if days == 1 else f"{days} days"
     return _send(_fill(REMINDER_SUBJECT, **v), _fill(REMINDER_BODY, **v), [sub.email])
+
+
+def remind_last_day(sub):
+    v = _values(sub)
+    v["when"] = "tomorrow" if sub.current_period_end.date() > timezone.now().date() else "today"
+    return _send(_fill(LAST_DAY_SUBJECT, **v), _fill(LAST_DAY_BODY, **v), [sub.email])
 
 
 def payment_notice(sub, event):

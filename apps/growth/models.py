@@ -135,6 +135,8 @@ class AgencySubscription(models.Model):
     cancel_source = models.CharField("İptal nereden", max_length=10, choices=CANCEL_SOURCES, blank=True)
     reminded_for = models.DateTimeField("Hatırlatma gönderilen dönem", null=True, blank=True,
                                         help_text="Yenileme hatırlatması bu dönem bitişi için gönderildi")
+    last_day_for = models.DateTimeField("Son gün e-postası gönderilen dönem", null=True, blank=True,
+                                        help_text='"Yarın yenileniyor" e-postası bu dönem bitişi için gönderildi')
     # Evidence of what the customer agreed to: the required terms box on the order form.
     terms_accepted_at = models.DateTimeField("Şartlar kabul edildi", null=True, blank=True)
     terms_version = models.CharField("Şart sürümü", max_length=20, blank=True)
