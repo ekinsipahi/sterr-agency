@@ -5,6 +5,7 @@ follows up by email."""
 import json
 import logging
 from datetime import datetime, timezone as dt_timezone
+from decimal import Decimal
 
 import stripe
 from django.conf import settings
@@ -28,6 +29,11 @@ def metadata(obj):
 
 def enabled():
     return bool(settings.GROWTH_PAYMENTS and settings.STRIPE_SECRET_KEY)
+
+
+def connected():
+    """Running packages can be managed and canceled, also while GROWTH_PAYMENTS is off (no new orders)."""
+    return bool(settings.STRIPE_SECRET_KEY)
 
 
 def _client():
@@ -154,6 +160,12 @@ def period_end(sub):
         items = (sub.get("items") or {}).get("data") or []
         ts = items[0].get("current_period_end") if items else None
     return datetime.fromtimestamp(ts, tz=dt_timezone.utc) if ts else None
+
+
+def monthly_amount(sub):
+    """The price of a subscription dict in dollars, or None (no price in it, or another currency)."""
+    price = (((sub.get("items") or {}).get("data") or [{}])[0]).get("price") or {}
+    return Decimal(price["unit_amount"]) / 100 if price.get("unit_amount") and price.get("currency") == "usd" else None
 
 
 def invoice_subscription(invoice):

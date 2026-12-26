@@ -380,6 +380,7 @@ def sync(stripe_sub, sub_id=None, source="stripe"):
         sub.stripe_subscription_id = stripe_sub["id"]
         sub.stripe_customer_id = stripe_sub.get("customer") or sub.stripe_customer_id
         sub.current_period_end = billing.period_end(stripe_sub) or sub.current_period_end
+        sub.amount = billing.monthly_amount(stripe_sub) or sub.amount
         sub.cancel_at_period_end = billing.canceling(stripe_sub)
         if status:
             if status == "active" and sub.started_at is None:

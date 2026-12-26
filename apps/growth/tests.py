@@ -885,6 +885,16 @@ class CancelTests(TestCase):
             billing.set_cancel("sub_1", True)
         client.v1.subscriptions.update.assert_called_with("sub_1", params={"cancel_at_period_end": True})
 
+    def test_cancel_stays_possible_while_new_orders_are_closed(self):
+        self.client.force_login(self.user)
+        with override_settings(GROWTH_PAYMENTS=False):
+            page = self.client.get(reverse("growth:account") + "?lang=en")
+            self.assertContains(page, self.url)
+            self.assertContains(page, reverse("growth:billing"))
+            self.assertContains(self.client.get(self.url + "?lang=en"), "Yes, cancel")
+            self.cancel(self.url, {"lang": "en"})
+        self.assertTrue(self.sub.cancel_at_period_end)
+
     def test_cancel_needs_the_owner(self):
         self.assertEqual(self.client.get(self.url).status_code, 302)  # signed out: to the login page
         other = get_user_model().objects.create_user("x@example.com", "x@example.com", "pass-word-1")
@@ -1015,7 +1025,19 @@ class CancelTests(TestCase):
             self.assertEqual(last_day.run(), 0)
         self.sub.refresh_from_db()
         self.assertIsNone(self.sub.last_day_for)
+        self.assertEqual(self.sub.mail_error, "Son gün e-postası: mail server down")       # the team sees it in the admin
         self.assertEqual(last_day.run(), 1)
+        self.sub.refresh_from_db()
+        self.assertEqual(self.sub.mail_error, "")
+
+    def test_last_day_email_names_the_price_stripe_will_take(self):
+        ends = {"current_period_end": int(self.renews_in(hours=20).timestamp())}
+        self.event("evt_price", items={"data": [{**ends, "price": {"unit_amount": 14999, "currency": "usd"}}]})   # changed there by hand
+        self.assertEqual(str(self.sub.amount), "149.99")
+        self.event("evt_other", items={"data": [{**ends, "price": {"unit_amount": 500000, "currency": "try"}}]})   # we only sell in dollars
+        self.assertEqual(str(self.sub.amount), "149.99")
+        self.assertEqual(last_day.run(), 1)
+        self.assertIn("$149.99 will then be charged", self.last_day_mails()[0].body)
 
     @override_settings(EMAIL_BACKEND="apps.leads.resend_backend.ResendEmailBackend", RESEND_API_KEY="re_test")
     def test_last_day_email_goes_once_even_if_the_mail_services_answer_is_lost(self):

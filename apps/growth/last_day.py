@@ -54,9 +54,11 @@ def send(sub):
     before = sub.last_day_for
     if not due().filter(pk=sub.pk, current_period_end=sub.current_period_end).update(last_day_for=sub.current_period_end):
         return False
-    if remind_last_day(sub):
+    result, row = remind_last_day(sub), AgencySubscription.objects.filter(pk=sub.pk)
+    if result:
+        row.filter(mail_error__startswith="Son gün e-postası").update(mail_error="")   # it went after all
         return True
-    AgencySubscription.objects.filter(pk=sub.pk).update(last_day_for=before)
+    row.update(last_day_for=before, mail_error=f"Son gün e-postası: {result.error}")   # shown in the admin
     return False
 
 
