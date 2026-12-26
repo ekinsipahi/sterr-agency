@@ -1,6 +1,7 @@
 import json
 import re
 from datetime import date, timedelta
+from decimal import Decimal
 from io import StringIO
 from types import SimpleNamespace
 from unittest import mock
@@ -11,6 +12,7 @@ from django.conf import settings
 from django.contrib.auth import get_user_model
 from django.core import mail
 from django.core.management import call_command
+from django.db import IntegrityError, connection, models
 from django.test import SimpleTestCase, TestCase, override_settings
 from django.urls import reverse
 from django.utils import formats, timezone, translation
@@ -25,7 +27,7 @@ from . import evidence, notifications
 from .content import CONTENT, CREATORS, PAGES, PLATFORMS, UI, alternates, followers_menu, page_path, routes, ui_for
 from .forms import clean_handle, clean_video_url, valid_handle
 from .models import AccountActivity, AgencySubscription, Customer, Dispute, StripeEvent, SubscriptionStat
-from .constants import TERMS_VERSION, has_language, pages_for
+from .constants import SITE_KEY, TERMS_VERSION, has_language, pages_for
 from .plan import PLANS
 from .validate import check
 
@@ -660,6 +662,12 @@ class WebhookTests(TestCase):
         self.assertEqual(team[0].to, ["owner@example.com", "ekinsipahi8@gmail.com"])
         self.assertIn("Rising Influencer", team[0].body)
         self.assertEqual(StripeEvent.objects.count(), 2)
+
+    def test_an_error_while_handling_is_never_taken_for_a_repeat(self):
+        broken = mock.Mock(side_effect=IntegrityError("a column we did not fill in"))
+        with mock.patch.dict("apps.growth.views.HANDLERS", {"invoice.paid": broken}), self.assertRaises(IntegrityError):
+            self.send("evt_9", "invoice.paid", {"id": "in_9"})            # a 500: Stripe sends it again
+        self.assertFalse(StripeEvent.objects.exists())
 
     def test_welcome_email_speaks_of_subscribers_on_youtube(self):
         self.checkout()
@@ -1841,3 +1849,153 @@ class PromoTests(FreshCache, TestCase):
         with override_settings(GOOGLE_OAUTH_CLIENT_ID="id", GOOGLE_OAUTH_CLIENT_SECRET="secret"):
             r = self.client.post(reverse("growth:order"), order_data(page="promo", via="google"))
         self.assertIn("next=/en/instagram-promotion/%23start", r["Location"])
+
+
+@override_settings(**STRIPE_ON)
+class SharedTablesTests(FreshCache, TestCase):
+    """Another site of ours writes its customers into the same tables (models.OwnSite): one list in the admin, and
+    everything else keeps to its own rows."""
+
+    OTHER = "other-site.example"
+
+    def setUp(self):
+        super().setUp()
+        self.user = get_user_model().objects.create_user("both@example.com", "both@example.com", "pass-word-1")
+        Customer.objects.create(user=self.user, email_verified=True)
+        fields = dict(user=self.user, email=self.user.email, location="Worldwide", plan="rising", amount=Decimal("149.99"), status="active",
+                      phone="+441234567890", started_at=timezone.now() - timedelta(days=29), stripe_customer_id="cus_1")
+        end = timezone.now() + timedelta(hours=20)
+        self.mine = AgencySubscription.objects.create(handle="mine", stripe_subscription_id="sub_1", current_period_end=end, **fields)
+        self.theirs = AgencySubscription.every_site.create(handle="theirs", stripe_subscription_id="sub_2", site=self.OTHER,
+                                                           current_period_end=end, **fields)
+
+    def boss(self):
+        self.client.force_login(get_user_model().objects.create_superuser("boss", "boss@example.com", "x"))
+
+    def event(self, event_id, event_type, obj, **at_stripe):
+        body, header = signed({"id": event_id, "type": event_type, "data": {"object": obj}})
+        with mock.patch("apps.growth.billing.retrieve_subscription", return_value=stripe_sub(**at_stripe)) as asked:
+            r = self.client.post(reverse("growth:webhook"), body, content_type="application/json", HTTP_STRIPE_SIGNATURE=header)
+        self.assertEqual((r.status_code, r.content), (200, b"ok"))
+        return asked
+
+    def untouched(self):
+        before = AgencySubscription.every_site.filter(pk=self.theirs.pk).values().get()
+        self.assertEqual({k: v for k, v in before.items() if getattr(self.theirs, k) != v}, {})
+        self.assertEqual(mail.outbox, [])
+
+    def test_pages_and_the_delivery_see_our_rows_only(self):
+        self.assertEqual(list(AgencySubscription.objects.all()), [self.mine])
+        self.assertEqual(list(self.user.growth_subscriptions.all()), [self.mine])
+        with override_settings(LINKSTERR_AGENCY_TOKEN="agency-test-token"), mock.patch("apps.growth.api.last_day.run_soon"):
+            r = self.client.get("/growth/api/subscriptions/?status=active,past_due,canceled", HTTP_AUTHORIZATION="Bearer agency-test-token")
+        self.assertEqual([s["id"] for s in r.json()["subscriptions"]], [self.mine.pk])
+        self.client.force_login(self.user)
+        html = self.client.get(reverse("growth:account") + "?lang=en").content.decode()
+        self.assertIn("@mine", html)
+        self.assertNotIn("theirs", html)
+        for name in ("cancel", "pay", "resume"):   # the number of a foreign package in the address opens nothing
+            self.client.post(reverse(f"growth:{name}", args=[self.theirs.pk]))
+        self.untouched()
+
+    def test_the_emails_before_a_renewal_go_to_our_customers_only(self):
+        with mock.patch("apps.growth.billing.retrieve_subscription",
+                        side_effect=lambda pk: stripe_sub(sub_id=pk, items={"data": [{"current_period_end": int(self.mine.current_period_end.timestamp())}]})):
+            AgencySubscription.every_site.update(current_period_end=self.mine.current_period_end.replace(microsecond=0))
+            self.assertEqual((last_day.run(), last_day.run()), (1, 0))
+        self.assertEqual(len(mail.outbox), 1)
+        self.assertIn("@mine", mail.outbox[0].body)
+        AgencySubscription.every_site.update(current_period_end=timezone.now() + timedelta(days=2, hours=12), reminded_for=None)
+        call_command("send_renewal_reminders", stdout=StringIO())
+        self.assertEqual(["@mine" in m.body for m in mail.outbox], [True, True])
+
+    def test_stripe_events_of_the_other_sites_packages_change_nothing(self):
+        """The Stripe account is shared: its events arrive here too."""
+        checkout = {"id": "cs_9", "mode": "subscription", "payment_status": "paid", "client_reference_id": str(self.theirs.pk),
+                    "subscription": "sub_2", "success_url": f"{settings.SITE_URL}{reverse('growth:success')}?x",
+                    "metadata": {"subscription_id": str(self.theirs.pk), "platform": "instagram", "plan": "rising", "handle": "theirs"}}
+        self.event("evt_1", "checkout.session.completed", checkout, sub_id="sub_2")
+        self.event("evt_2", "customer.subscription.updated", {"id": "sub_2", "object": "subscription"}, sub_id="sub_2", status="canceled")
+        self.event("evt_3", "invoice.paid", {"id": "in_1", "subscription": "sub_2", "billing_reason": "subscription_cycle"}, sub_id="sub_2")
+        self.event("evt_4", "invoice.payment_failed", {"id": "in_2", "subscription": "sub_2"}, sub_id="sub_2", status="past_due")
+        self.event("evt_5", "invoice.upcoming", {"id": "in_3", "subscription": "sub_2"}, sub_id="sub_2")
+        self.untouched()
+
+    def test_a_dispute_of_the_other_site_is_theirs(self):
+        obj = {"id": "dp_1", "object": "dispute", "amount": 14999, "reason": "fraudulent", "status": "needs_response"}
+        with mock.patch("apps.growth.billing.dispute_subscription", return_value=("sub_2", "cus_other")), \
+                mock.patch("apps.growth.billing.stage_evidence") as stage:
+            self.event("evt_1", "charge.dispute.created", obj)
+            self.assertFalse(Dispute.objects.exists())
+            Dispute.objects.create(dispute_id="dp_1", subscription=self.theirs, amount="149.99", status="needs_response")   # they recorded it
+            self.event("evt_2", "charge.dispute.closed", {**obj, "status": "lost"})
+        stage.assert_not_called()
+        self.assertEqual(Dispute.objects.get().status, "needs_response")
+        self.untouched()
+
+    def test_evidence_counts_the_visits_to_the_right_site(self):
+        AccountActivity.objects.create(user=self.user, kind="login", ip="192.0.2.1")
+        AccountActivity.objects.create(user=self.user, kind="login", ip="192.0.2.2", site=self.OTHER)
+        self.assertIn("192.0.2.1", evidence.build(self.mine)["access_activity_log"])
+        self.assertNotIn("192.0.2.2", evidence.build(self.mine)["access_activity_log"])
+
+    def test_the_admin_has_all_customers_in_one_list_and_says_where_they_came_from(self):
+        self.boss()
+        changelist, theirs = reverse("admin:growth_agencysubscription_changelist"), reverse("admin:growth_agencysubscription_change", args=[self.theirs.pk])
+        html = self.client.get(changelist).content.decode()
+        for text in ("@mine", "@theirs", SITE_KEY, self.OTHER, f"https://{self.OTHER}{reverse('growth:view_as', args=[self.user.pk])}"):
+            self.assertIn(text, html)
+        only = self.client.get(changelist, {"site__exact": self.OTHER}).content.decode()
+        self.assertIn("@theirs", only)
+        self.assertNotIn("@mine", only)
+        # Theirs can be read here, not changed: their emails and Stripe steps belong to that site.
+        page = self.client.get(theirs)
+        self.assertContains(page, f"https://{self.OTHER}{reverse('admin:growth_agencysubscription_evidence', args=[self.theirs.pk])}")
+        self.assertNotContains(page, 'name="_save"')
+        self.assertEqual(self.client.post(theirs, {"status": "canceled"}).status_code, 403)
+        self.assertEqual(self.client.post(theirs.replace("change", "delete"), {"post": "yes"}).status_code, 403)
+        with override_settings(LINKSTERR_AGENCY_TOKEN="agency-test-token"), mock.patch("apps.growth.linksterr.sync", return_value=1) as sync:
+            self.client.post(changelist, {"action": "sync_linksterr", "_selected_action": [self.mine.pk, self.theirs.pk]})
+            self.assertEqual(sync.call_args.args[0], [self.mine])
+        self.client.post(changelist, {"action": "delete_selected", "_selected_action": [self.mine.pk, self.theirs.pk], "post": "yes"})
+        self.assertEqual(AgencySubscription.every_site.count(), 2)
+        self.assertContains(self.client.get(reverse("admin:growth_agencysubscription_change", args=[self.mine.pk])), 'name="_save"')
+        for page in ("customer", "accountactivity", "dispute"):
+            self.assertEqual(self.client.get(reverse(f"admin:growth_{page}_changelist")).status_code, 200)
+        self.untouched()
+
+    def test_the_phone_book_names_the_other_site(self):
+        self.boss()
+        html = self.client.get(reverse("admin:leads_phonebook_changelist")).content.decode()
+        self.assertIn("@mine", html)
+        self.assertIn(f"Rising Influencer · {self.OTHER}", html)
+
+    def test_a_row_written_without_the_column_is_ours(self):
+        """The version that runs while the migration goes out does not know the column."""
+        table = AgencySubscription._meta.db_table
+        columns = [c.column for c in AgencySubscription._meta.concrete_fields if c.column not in ("id", "site")]
+        names = ", ".join(f'"{c}"' for c in columns)
+        with connection.cursor() as cursor:
+            cursor.execute(f'INSERT INTO "{table}" ({names}) SELECT {names} FROM "{table}" WHERE id = %s', [self.mine.pk])
+        self.assertEqual(list(AgencySubscription.objects.values_list("site", flat=True)), [SITE_KEY, SITE_KEY])
+
+    def test_a_new_column_does_not_stop_the_other_site(self):
+        """It writes into these tables with the columns below. One it does not know yet must fill itself."""
+        known = {
+            Customer: "id user email_verified lang site created_at",
+            AgencySubscription: "id site user email platform handle video_url location phone plan amount lang status started_at "
+                                "current_period_end cancel_at_period_end canceled_at cancel_requested_at cancel_source reminded_for "
+                                "last_day_for terms_accepted_at terms_version user_agent stripe_checkout_session_id "
+                                "stripe_subscription_id stripe_customer_id start_followers current_followers stats_at projection "
+                                "shared_usernames reconciled_target reconciled_delivered reconciled_at reconciliation_note notified "
+                                "mail_error note ip source_page utm_source utm_medium utm_campaign gclid created_at updated_at",
+            SubscriptionStat: "id subscription date followers new_followers likes comments impressions visits confirms countries synced_at",
+            AccountActivity: "id user kind ip user_agent site at",
+            Dispute: "id subscription dispute_id amount reason status due_by evidence_staged error created_at updated_at",
+            StripeEvent: "id event_id type created_at",
+        }
+        for model, names in known.items():
+            fields = {f.name: f for f in model._meta.concrete_fields}
+            self.assertEqual(set(names.split()) - set(fields), set(), f"{model.__name__}: a column the other site writes to is gone")
+            for name in set(fields) - set(names.split()):
+                self.assertTrue(fields[name].null or fields[name].db_default is not models.NOT_PROVIDED, f"{model.__name__}.{name}: null=True or db_default")

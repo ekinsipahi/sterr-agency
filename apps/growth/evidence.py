@@ -50,7 +50,7 @@ def activity_log(sub):
     if not sub.user_id:
         return []
     return [f"{_utc(a.at)}: {ACTIVITY.get(a.kind, a.kind)} from IP {a.ip or '-'} ({a.user_agent[:90] or 'unknown browser'})"
-            for a in AccountActivity.objects.filter(user_id=sub.user_id)[:300]]
+            for a in AccountActivity.objects.filter(user_id=sub.user_id, site=sub.site)[:300]]
 
 
 

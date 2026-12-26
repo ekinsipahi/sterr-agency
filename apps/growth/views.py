@@ -6,7 +6,7 @@ from django.conf import settings
 from django.contrib.auth import authenticate, get_user_model, login
 from django.core import signing
 from django.core.cache import cache
-from django.db import IntegrityError, transaction
+from django.db import transaction
 from django.http import Http404, HttpResponse, HttpResponseBadRequest, HttpResponsePermanentRedirect
 from django.shortcuts import redirect, render
 from django.urls import reverse
@@ -24,7 +24,7 @@ from . import billing, evidence, linksterr, promo
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
                       PLATFORM_NAMES, PLATFORMS, alternates, creator_alternates, creator_lang_links, creator_path, lang_links,
                       page_path, ui_for)
-from .constants import LAST_DAY, PACKAGE_PAGES, TERMS_VERSION
+from .constants import LAST_DAY, PACKAGE_PAGES, SITE_KEY, TERMS_VERSION
 from .forms import OrderForm
 from . import plan
 from .models import AgencySubscription, Customer, Dispute, StripeEvent
@@ -557,7 +557,7 @@ DISPUTE_RESULTS = {"won": "KAZANILDI (para geri geldi)", "lost": "KAYBEDİLDİ",
 
 def _dispute_sub(obj):
     """Our subscription behind a dispute, or None (a dispute of another site on this Stripe account)."""
-    known = Dispute.objects.filter(dispute_id=obj.get("id")).select_related("subscription").first()
+    known = Dispute.objects.filter(dispute_id=obj.get("id"), subscription__site=SITE_KEY).select_related("subscription").first()
     if known is not None:
         return known.subscription
     stripe_sub, customer = billing.dispute_subscription(obj)
@@ -619,13 +619,10 @@ def webhook(request):
     except Exception:
         return HttpResponseBadRequest("invalid signature")
     handler = HANDLERS.get(event.get("type"))
-    try:
-        # Recording the event and handling it commit together: if handling fails,
-        # Stripe's retry is processed again instead of being skipped as a duplicate.
-        with transaction.atomic():
-            StripeEvent.objects.create(event_id=event["id"], type=event["type"])
-            if handler:
-                handler(event["data"]["object"])
-    except IntegrityError:
-        return HttpResponse("duplicate")
-    return HttpResponse("ok")
+    # Recording the event and handling it commit together: if handling fails, whatever the error,
+    # Stripe's retry is processed again instead of being skipped as a duplicate.
+    with transaction.atomic():
+        _, new = StripeEvent.objects.get_or_create(event_id=event["id"], defaults={"type": event["type"]})
+        if new and handler:
+            handler(event["data"]["object"])
+    return HttpResponse("ok" if new else "duplicate")

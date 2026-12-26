@@ -64,6 +64,7 @@ def rows(source="", q=""):
     """The phone numbers, newest first. source: one of SOURCES or "" for all; q: name, email,
     phone, company or username."""
     from apps.dental.models import DentalInquiry
+    from apps.growth.constants import SITE_KEY
     from apps.growth.models import AgencySubscription
     from apps.intl.models import IntlLead
 
@@ -72,10 +73,10 @@ def rows(source="", q=""):
     q = (q or "").strip()
     out = []
     if source in ("", "growth"):
-        subs = _search(AgencySubscription.objects.exclude(phone=""), q, ("handle", "email", "phone", "location"))
+        subs = _search(AgencySubscription.every_site.exclude(phone=""), q, ("handle", "email", "phone", "location"))
         for sub in subs.order_by("-created_at")[:LIMIT]:
-            out.append(_row("growth", sub, f"@{sub.handle}", f"{sub.get_platform_display()} · {sub.get_plan_display()}",
-                            sub.email, "growth_agencysubscription"))
+            detail = [sub.get_platform_display(), sub.get_plan_display()] + ([sub.site] if sub.site != SITE_KEY else [])
+            out.append(_row("growth", sub, f"@{sub.handle}", " · ".join(detail), sub.email, "growth_agencysubscription"))
     if source in ("", "lead"):
         leads = _search(Lead.objects.exclude(phone=""), q, ("name", "email", "phone", "company"))
         for lead in leads.order_by("-created_at")[:LIMIT]:

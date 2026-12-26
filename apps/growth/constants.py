@@ -2,6 +2,9 @@
 (the admin and models import these at startup)."""
 from datetime import timedelta
 
+# This site's name in the tables it shares with another site of ours on the same database (models.OwnSite).
+SITE_KEY = "sterragency.com"
+
 PLATFORMS = ("instagram", "tiktok", "youtube")
 PLATFORM_NAMES = {"instagram": "Instagram", "tiktok": "TikTok", "youtube": "YouTube"}
 PROFILE_URL = {"instagram": "https://www.instagram.com/{}/", "tiktok": "https://www.tiktok.com/@{}",
