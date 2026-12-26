@@ -570,7 +570,7 @@ DATA = {
     "non_drop": {
         "title": "Obserwujący na Instagramie bez spadków: prawdziwi, zostają",
         "description": "Obserwujący bez spadków na Instagramie: prawdziwi ludzie nie znikają w czystkach jak boty. ✓ Stopniowy wzrost ✓ Bez hasła. Od $79.99 miesięcznie.",
-        "h1": ("Obserwujący, którzy zostają. ", "Bo są prawdziwi."),
+        "h1": ("Obserwujący na Instagramie, którzy zostają. ", "Bo są prawdziwi."),
         "lede": "Obserwujący znikają, gdy są botami, a Instagram je usuwa. Prawdziwi ludzie nie znikają falami. To jedyny uczciwy sposób na obserwujących na Instagramie bez spadków.",
         "body": [
             ("h2", "Dlaczego kupieni obserwujący znikają"),
@@ -600,7 +600,7 @@ DATA = {
     "guide_speed": {
         "title": "Natychmiastowi obserwujący czy stopniowa dostawa: co bezpieczne?",
         "description": "Natychmiastowi obserwujący na Instagramie to boty. Dlaczego szybka dostawa szkodzi kontu, czym jest stopniowa dostawa i drip feed, jak szybki jest realny wzrost.",
-        "h1": ("Natychmiast czy stopniowo? ", "Jak szybko przybywają prawdziwi obserwujący."),
+        "h1": ("Natychmiast czy stopniowo? ", "Jak szybko przybywają prawdziwi obserwujący na Instagramie."),
         "lede": "Szybka dostawa brzmi dobrze, dopóki nie wiadomo, czym jest. Oto dlaczego natychmiastowi obserwujący to boty i jak wygląda realny wzrost z prawdziwymi ludźmi.",
         "minutes": 4,
         "body": [
@@ -661,7 +661,7 @@ DATA = {
     "legit": {
         "title": "Czy Sterr jest legit? Jak sprawdzić stronę z obserwującymi",
         "description": "Czy Sterr jest legit i bezpieczny? Jak działamy, o co nigdy nie prosimy, jak działają płatności i jak rozpoznać nieuczciwą stronę. Bez zmyślonych opinii.",
-        "h1": ("Czy Sterr jest legit? ", "Sprawdź nas jak każdego."),
+        "h1": ("Czy Sterr jest legit? ", "Sprawdź nas jak każdą stronę z obserwującymi na Instagramie."),
         "lede": "Szukanie opinii przed zakupem to rozsądny krok. Oto jak działamy i po czym odróżnić uczciwą stronę od takiej, która uczciwa nie jest.",
         "body": [
             ("h2", "Kim jesteśmy"),
@@ -689,7 +689,7 @@ DATA = {
     "packages": {
         "title": "Kup obserwujących, polubienia i wyświetlenia: pakiety Instagram",
         "description": "Pakiety influencera na Instagram: prawdziwi obserwujący, polubienia, wyświetlenia Reels i komentarze w jednym, przez 30 dni. ✓ Bez hasła ✓ Anulujesz kiedy chcesz.",
-        "h1": ("Pakiety dla influencerów. ", "Obserwujący, polubienia, wyświetlenia i komentarze w jednym."),
+        "h1": ("Pakiety Instagram dla influencerów. ", "Obserwujący, polubienia, wyświetlenia i komentarze w jednym."),
         "lede": "Jesteśmy agencją, więc sprzedajemy wzrost w pakietach, a nie luźne liczby. W każdym pakiecie na Instagram pokazujemy Twój profil prawdziwym odwiedzającym naszą własną sieć i prosimy, żeby Cię zaobserwowali, polubili najnowszy post i zostawili komentarz.",
         "body": [
             ("h2", "Kup obserwujących, polubienia i wyświetlenia na Instagramie razem"),
@@ -921,7 +921,7 @@ DATA = {
     "comments_custom": {
         "title": "Własne komentarze na Instagramie: pisane przez prawdziwych ludzi",
         "description": "Własne komentarze na Instagramie, które pasują do posta, bo piszą je prawdziwi ludzie. Nie komentarze AI ani ogólnikowe komentarze botów. Od $79.99 miesięcznie.",
-        "h1": ("Komentarze na miarę. ", "Bo każdy napisała prawdziwa osoba."),
+        "h1": ("Własne komentarze na Instagramie. ", "Bo każdy napisała prawdziwa osoba."),
         "lede": "Kto szuka, gdzie kupić komentarze na zamówienie, chce komentarzy, które pasują do posta. Jedyne komentarze, które zawsze pasują, to te, które prawdziwi ludzie piszą po jego obejrzeniu. Tylko tak powstają własne komentarze na Instagramie.",
         "body": [
             ("h2", "Ogólnikowe komentarze botów a prawdziwe komentarze"),
@@ -945,7 +945,7 @@ DATA = {
     "instant": {
         "title": "Natychmiastowe pakiety Instagram czy stopniowy wzrost z agencją",
         "description": "Polubienia i obserwujący na Instagramie: natychmiast czy stopniowo? Co jest bezpieczne i ile naprawdę kosztuje „natychmiast”.",
-        "h1": ("Pakiety „natychmiast” czy stopniowy wzrost z agencją? ", "Co jest bezpieczne?"),
+        "h1": ("Pakiety Instagram „natychmiast” czy stopniowy wzrost z agencją? ", "Co jest bezpieczne?"),
         "lede": "Wiele osób szuka, jak szybko i błyskawicznie zdobyć natychmiastowe polubienia na Instagramie. Zanim to zrobisz, zobacz, czym naprawdę jest natychmiastowa dostawa i dlaczego agencja taka jak nasza rozwija konta stopniowo.",
         "minutes": 5,
         "body": [

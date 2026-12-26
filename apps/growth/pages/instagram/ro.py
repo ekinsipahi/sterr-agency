@@ -555,7 +555,7 @@ DATA = {
     "legit": {
         "title": "Este Sterr legit? Cum verifici orice site care vinde urmăritori",
         "description": "Este Sterr legit și sigur? Cum lucrăm, ce nu cerem niciodată, cum sunt procesate plățile și cum recunoști un site care nu este legitim. Fără recenzii inventate.",
-        "h1": ("Este Sterr legit? ", "Verifică-ne cum ai verifica pe oricine."),
+        "h1": ("Este Sterr legit? ", "Verifică-ne ca pe orice site care vinde urmăritori Instagram."),
         "lede": "Este o idee bună să cauți recenzii înainte să cumperi. Iată cum lucrăm și verificările care deosebesc un site legit de unul care nu este.",
         "body": [
             ("h2", "Cine suntem"),
@@ -583,7 +583,7 @@ DATA = {
     "packages": {
         "title": "Cumpără urmăritori, like-uri și vizualizări Instagram: pachete",
         "description": "Pachete de influencer pentru Instagram: urmăritori reali, like-uri, vizualizări la Reels și comentarii, în 30 de zile. ✓ Fără parolă ✓ Anulezi oricând.",
-        "h1": ("Pachete pentru influenceri. ", "Urmăritori, like-uri, vizualizări și comentarii la un loc."),
+        "h1": ("Pachete Instagram pentru influenceri. ", "Urmăritori, like-uri, vizualizări și comentarii la un loc."),
         "lede": "Suntem o agenție, așa că vindem creșterea sub formă de pachete, nu ca cifre separate. Cu fiecare pachet Instagram arătăm profilul tău, timp de 30 de zile, unor vizitatori reali ai propriei noastre rețele și îi rugăm să te urmărească, să dea like la cea mai nouă postare a ta și să comenteze.",
         "body": [
             ("h2", "Cumpără urmăritori, like-uri și vizualizări Instagram împreună"),
@@ -813,7 +813,7 @@ DATA = {
     "comments_custom": {
         "title": "Comentarii personalizate Instagram: scrise de oameni reali",
         "description": "Comentarii personalizate Instagram care chiar se potrivesc postării, pentru că le scriu oameni reali. Nu comentarii AI, nu comentarii generice de boți. De la $79.99.",
-        "h1": ("Comentarii personalizate. ", "Pentru că fiecare e scris de un om real."),
+        "h1": ("Comentarii personalizate pe Instagram. ", "Pentru că fiecare e scris de un om real."),
         "lede": "Când cineva caută comentarii personalizate Instagram, vrea de fapt comentarii care se potrivesc postării. Singurele comentarii care se potrivesc mereu sunt cele scrise de oameni reali după ce au văzut-o.",
         "body": [
             ("h2", "Comentarii generice de boți vs comentarii reale"),
@@ -837,7 +837,7 @@ DATA = {
     "instant": {
         "title": "Pachete Instagram instant vs creștere treptată prin agenție",
         "description": "Like-uri, vizualizări, comentarii și urmăritori Instagram instant vs creștere treptată de la oameni reali: ce e sigur și ce te costă de fapt instantul.",
-        "h1": ("Pachete instant vs creștere treptată prin agenție. ", "Care e sigură?"),
+        "h1": ("Pachete Instagram instant vs creștere treptată prin agenție. ", "Care e sigură?"),
         "lede": "Mulți caută like-uri Instagram instant, rapid sau cât mai repede. Înainte să cumperi, iată ce este de fapt livrarea instant și de ce o agenție ca a noastră crește conturile treptat.",
         "minutes": 5,
         "body": [

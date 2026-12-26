@@ -579,7 +579,7 @@ DATA = {
     "legit": {
         "title": "Is Sterr Legit? Checking Any Site That Sells Followers",
         "description": "Is Sterr legit and safe for TikTok? How we work, what we never ask for, how payments are handled, and how to spot a site that isn't legitimate.",
-        "h1": ("Is Sterr legit? ", "Check us like you'd check anyone."),
+        "h1": ("Is Sterr legit? ", "Check us like any site that sells TikTok followers."),
         "lede": "Looking for reviews before you buy is smart. Here's how we work, and the checks that tell a legit site from one that isn't.",
         "body": [
             ("h2", "Who we are"),
@@ -889,7 +889,7 @@ DATA = {
     "comments_custom": {
         "title": "Custom TikTok Comments: Written by Real People",
         "description": "Custom TikTok comments that actually fit your post, because real people write them. Not AI comments, not generic bot comments. From $79.99 a month.",
-        "h1": ("Custom comments. ", "Because a real person wrote each one."),
+        "h1": ("Custom TikTok comments. ", "Because a real person wrote each one."),
         "lede": "When people buy TikTok comments custom, what they want is comments that fit the post. The only comments that always fit are the ones real people write after seeing it.",
         "body": [
             ("h2", "Generic bot comments vs real comments"),
@@ -913,7 +913,7 @@ DATA = {
     "instant": {
         "title": "Instant TikTok Packages vs Gradual Agency Growth",
         "description": "Instant TikTok likes, views, comments and followers vs gradual growth from real people: which one is safe, and what instant really costs your account.",
-        "h1": ("Instant packages vs gradual agency growth. ", "Which one is safe?"),
+        "h1": ("Instant TikTok packages vs gradual agency growth. ", "Which one is safe?"),
         "lede": "Many people search to buy TikTok likes instant, fast or quick. Before you do, here's what instant delivery really is, and why an agency like ours grows accounts gradually.",
         "minutes": 5,
         "body": [

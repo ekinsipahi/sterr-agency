@@ -597,7 +597,7 @@ DATA = {
     "legit": {
         "title": "Sterr è affidabile? Verificare un sito che vende follower",
         "description": "Sterr è affidabile e sicuro per TikTok? Come lavoriamo, cosa non chiediamo mai, come gestiamo i pagamenti e come riconoscere un sito che non è legittimo.",
-        "h1": ("Sterr è affidabile? ", "Verificaci come verificheresti chiunque."),
+        "h1": ("Sterr è affidabile? ", "Verificaci come qualsiasi sito che vende follower TikTok."),
         "lede": "Cercare recensioni prima di comprare è una mossa intelligente. Ecco come lavoriamo, e i controlli che distinguono un sito affidabile da una truffa.",
         "body": [
             ("h2", "Chi siamo"),
@@ -625,7 +625,7 @@ DATA = {
     "packages": {
         "title": "Comprare follower, like e visualizzazioni TikTok: pacchetti",
         "description": "Pacchetti influencer TikTok: follower reali, like, visualizzazioni dei video e commenti in uno, in 30 giorni. ✓ Senza password ✓ Disdici quando vuoi.",
-        "h1": ("Pacchetti influencer. ", "Follower, like, visualizzazioni e commenti in uno."),
+        "h1": ("Pacchetti influencer per TikTok. ", "Follower, like, visualizzazioni e commenti in uno."),
         "lede": "Siamo un'agenzia, quindi vendiamo la crescita in pacchetti, non in numeri sciolti. Con ogni pacchetto mostriamo il tuo profilo per 30 giorni a visitatori reali della nostra rete e chiediamo loro di seguirti, guardare il tuo ultimo video, mettere like e commentare.",
         "body": [
             ("h2", "Comprare follower, like e visualizzazioni TikTok insieme"),
@@ -860,7 +860,7 @@ DATA = {
     "comments_custom": {
         "title": "Commenti TikTok personalizzati: scritti da persone reali",
         "description": "Commenti TikTok personalizzati che si adattano davvero al tuo post, perché li scrivono persone reali. Non commenti dall'IA, né commenti generici. Da $79.99.",
-        "h1": ("Commenti personalizzati. ", "Perché ognuno l'ha scritto una persona reale."),
+        "h1": ("Commenti TikTok personalizzati. ", "Perché ognuno l'ha scritto una persona reale."),
         "lede": "Chi vuole comprare commenti TikTok personalizzati cerca commenti che si adattino al post. Gli unici commenti che si adattano sempre sono quelli che le persone reali scrivono dopo averlo visto.",
         "body": [
             ("h2", "Commenti generici dei bot o commenti reali"),
@@ -884,7 +884,7 @@ DATA = {
     "instant": {
         "title": "Pacchetti TikTok istantanei o crescita graduale d'agenzia",
         "description": "Like, visualizzazioni, commenti e follower TikTok istantanei o crescita graduale da persone reali: cosa è sicuro e quanto costa davvero l'istantaneo.",
-        "h1": ("Pacchetti istantanei o crescita graduale d'agenzia. ", "Cosa è sicuro?"),
+        "h1": ("Pacchetti TikTok istantanei o crescita graduale d'agenzia. ", "Cosa è sicuro?"),
         "lede": "Molti cercano di comprare like TikTok istantanei, veloci o rapidi. Prima di farlo, ecco cos'è davvero la consegna istantanea, e perché un'agenzia come la nostra fa crescere gli account in modo graduale.",
         "minutes": 5,
         "body": [

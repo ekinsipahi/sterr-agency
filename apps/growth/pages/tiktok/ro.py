@@ -558,7 +558,7 @@ DATA = {
     "legit": {
         "title": "Este Sterr legit? Cum verifici un site care vinde urmăritori",
         "description": "Este Sterr legit și sigur pentru TikTok? Cum lucrăm, ce nu cerem niciodată, cum sunt procesate plățile și cum recunoști un site care nu este legitim.",
-        "h1": ("Este Sterr legit? ", "Verifică-ne cum ai verifica pe oricine."),
+        "h1": ("Este Sterr legit? ", "Verifică-ne ca pe orice site care vinde urmăritori TikTok."),
         "lede": "Este o idee bună să cauți recenzii înainte să cumperi. Iată cum lucrăm și verificările care deosebesc un site legit de unul care nu este.",
         "body": [
             ("h2", "Cine suntem"),
@@ -586,7 +586,7 @@ DATA = {
     "packages": {
         "title": "Cumpără urmăritori, like-uri și vizualizări TikTok: pachete",
         "description": "Pachete de influencer pentru TikTok: urmăritori reali, like-uri, vizualizări la videoclipuri și comentarii, în 30 de zile. ✓ Fără parolă ✓ Anulezi oricând.",
-        "h1": ("Pachete pentru influenceri. ", "Urmăritori, like-uri, vizualizări și comentarii la un loc."),
+        "h1": ("Pachete TikTok pentru influenceri. ", "Urmăritori, like-uri, vizualizări și comentarii la un loc."),
         "lede": "Suntem o agenție, așa că vindem creșterea sub formă de pachete, nu ca cifre separate. Cu fiecare pachet TikTok arătăm profilul tău, timp de 30 de zile, unor vizitatori reali ai propriei noastre rețele și îi rugăm să te urmărească, să se uite la cel mai nou videoclip al tău, să îi dea like și să comenteze.",
         "body": [
             ("h2", "Cumpără urmăritori, like-uri și vizualizări TikTok împreună"),
@@ -816,7 +816,7 @@ DATA = {
     "comments_custom": {
         "title": "Comentarii personalizate TikTok: scrise de oameni reali",
         "description": "Comentarii personalizate TikTok care chiar se potrivesc postării, pentru că le scriu oameni reali. Nu comentarii AI, nu comentarii generice de boți. De la $79.99.",
-        "h1": ("Comentarii personalizate. ", "Pentru că fiecare e scris de un om real."),
+        "h1": ("Comentarii personalizate pe TikTok. ", "Pentru că fiecare e scris de un om real."),
         "lede": "Când cineva caută comentarii personalizate TikTok, vrea de fapt comentarii care se potrivesc postării. Singurele comentarii care se potrivesc mereu sunt cele scrise de oameni reali după ce au văzut-o.",
         "body": [
             ("h2", "Comentarii generice de boți vs comentarii reale"),
@@ -840,7 +840,7 @@ DATA = {
     "instant": {
         "title": "Pachete TikTok instant vs creștere treptată prin agenție",
         "description": "Like-uri, vizualizări, comentarii și urmăritori TikTok instant vs creștere treptată de la oameni reali: ce e sigur și ce te costă de fapt instantul.",
-        "h1": ("Pachete instant vs creștere treptată prin agenție. ", "Care e sigură?"),
+        "h1": ("Pachete TikTok instant vs creștere treptată prin agenție. ", "Care e sigură?"),
         "lede": "Mulți caută like-uri TikTok instant, rapid sau cât mai repede. Înainte să cumperi, iată ce este de fapt livrarea instant și de ce o agenție ca a noastră crește conturile treptat.",
         "minutes": 5,
         "body": [

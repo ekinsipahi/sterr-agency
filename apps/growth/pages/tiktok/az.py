@@ -555,7 +555,7 @@ DATA = {
     "legit": {
         "title": "Sterr etibarlıdırmı? İzləyici satan saytları necə yoxlamalı",
         "description": "Sterr TikTok üçün etibarlı və təhlükəsizdirmi? Necə işləyirik, nəyi heç vaxt istəmirik, ödənişlər necə emal olunur və etibarsız saytı necə tanımaq olar.",
-        "h1": ("Sterr etibarlıdırmı? ", "Bizi də hamını yoxladığınız kimi yoxlayın."),
+        "h1": ("Sterr etibarlıdırmı? ", "Bizi də TikTok izləyicisi satan hər sayt kimi yoxlayın."),
         "lede": "Almazdan əvvəl rəylərə baxmaq ağıllı addımdır. Necə işlədiyimizi və etibarlı saytı etibarsızdan ayıran yoxlamaları izah edirik.",
         "body": [
             ("h2", "Biz kimik?"),
@@ -583,7 +583,7 @@ DATA = {
     "packages": {
         "title": "TikTok izləyici, bəyənmə və baxış al: influenser paketləri",
         "description": "Real izləyici, bəyənmə, baxış və şərhləri bir yerdə birləşdirən, 30 günə yayılan TikTok influenser paketləri: Starter Creator, Rising Influencer, Pro Influencer.",
-        "h1": ("İnfluenser paketləri. ", "İzləyici, bəyənmə, baxış və şərh bir yerdə."),
+        "h1": ("TikTok üçün influenser paketləri. ", "İzləyici, bəyənmə, baxış və şərh bir yerdə."),
         "lede": "Biz agentliyik, ona görə böyüməni ayrı-ayrı rəqəmlərlə yox, paketlərlə satırıq. Hər TikTok paketi ilə profilinizi öz şəbəkəmizin real ziyarətçilərinə göstərir, onlardan sizi izləmələrini, son videonuza baxmalarını, onu bəyənmələrini və şərh yazmalarını xahiş edirik.",
         "body": [
             ("h2", "TikTok izləyici, bəyənmə və baxış al: hamısı birlikdə"),
@@ -813,7 +813,7 @@ DATA = {
     "comments_custom": {
         "title": "Xüsusi TikTok şərhləri: real insanların yazdığı",
         "description": "Paylaşımınıza həqiqətən uyğun gələn xüsusi TikTok şərhləri, çünki onları real insanlar yazır. Süni intellekt yox, şablon bot şərhləri yox. Ayda $79.99-dan.",
-        "h1": ("Xüsusi şərhlər. ", "Çünki hər birini real insan yazıb."),
+        "h1": ("Xüsusi TikTok şərhləri. ", "Çünki hər birini real insan yazıb."),
         "lede": "İnsanlar xüsusi TikTok şərhləri al deyəndə istədikləri paylaşıma uyğun gələn şərhlərdir. Həmişə uyğun gələn yeganə şərhlər isə real insanların paylaşımı gördükdən sonra yazdıqlarıdır.",
         "body": [
             ("h2", "Şablon bot şərhləri, yoxsa real şərhlər?"),
@@ -837,7 +837,7 @@ DATA = {
     "instant": {
         "title": "Ani TikTok paketləri, yoxsa tədrici agentlik böyüməsi?",
         "description": "Ani TikTok bəyənmə, baxış, şərh və izləyicilər, yoxsa real insanlardan tədrici böyümə: hansı təhlükəsizdir və ani xidmət hesabınıza nəyə başa gəlir.",
-        "h1": ("Ani paketlər, yoxsa tədrici agentlik böyüməsi? ", "Hansı təhlükəsizdir?"),
+        "h1": ("Ani TikTok paketləri, yoxsa tədrici agentlik böyüməsi? ", "Hansı təhlükəsizdir?"),
         "lede": "Çoxları TikTok bəyənmə ani al, sürətli və ya tez almaq yollarını axtarır. Bunu etməzdən əvvəl ani çatdırılmanın əslində nə olduğunu və bizim kimi agentliyin hesabları niyə tədricən böyütdüyünü oxuyun.",
         "minutes": 5,
         "body": [

@@ -576,7 +576,7 @@ DATA = {
     "legit": {
         "title": "Ist Sterr seriös? So prüfen Sie jede Seite, die Follower verkauft",
         "description": "Ist Sterr seriös und sicher? Wie wir arbeiten, wonach wir nie fragen, wie Zahlungen laufen und wie Sie unseriöse Seiten erkennen. Keine erfundenen Bewertungen.",
-        "h1": ("Ist Sterr seriös? ", "Prüfen Sie uns wie jede andere Seite."),
+        "h1": ("Ist Sterr seriös? ", "Prüfen Sie uns wie jede Seite, die Instagram Follower verkauft."),
         "lede": "Vor dem Kauf nach Erfahrungen und Bewertungen zu suchen ist klug. So arbeiten wir, und das sind die Prüfungen, die eine seriöse Seite von einer unseriösen unterscheiden.",
         "body": [
             ("h2", "Wer wir sind"),
@@ -604,7 +604,7 @@ DATA = {
     "packages": {
         "title": "Instagram Follower, Likes & Views kaufen: Influencer-Pakete",
         "description": "Instagram Influencer-Pakete: echte Follower, Likes, Reels-Views und Kommentare in einem, über 30 Tage. ✓ Kein Passwort ✓ Monatlich kündbar.",
-        "h1": ("Influencer-Pakete. ", "Follower, Likes, Views und Kommentare in einem."),
+        "h1": ("Influencer-Pakete für Instagram. ", "Follower, Likes, Views und Kommentare in einem."),
         "lede": "Wir sind eine Agentur, darum verkaufen wir Wachstum als Pakete, nicht als lose Zahlen. Mit jedem Instagram-Paket zeigen wir Ihr Profil echten Besucherinnen und Besuchern unseres eigenen Netzwerks und bitten sie, Ihnen zu folgen, Ihren neuesten Beitrag zu liken und zu kommentieren.",
         "body": [
             ("h2", "Instagram Follower, Likes & Views kaufen, alles zusammen"),
@@ -848,7 +848,7 @@ DATA = {
     "comments_custom": {
         "title": "Individuelle Instagram Kommentare: von echten Menschen geschrieben",
         "description": "Individuelle Instagram Kommentare, die wirklich zum Beitrag passen, weil echte Menschen sie schreiben. Keine KI-Kommentare, keine generischen Bot-Kommentare.",
-        "h1": ("Individuelle Kommentare. ", "Weil jeden ein echter Mensch geschrieben hat."),
+        "h1": ("Individuelle Instagram Kommentare. ", "Weil jeden ein echter Mensch geschrieben hat."),
         "lede": "Wer individuelle Instagram Kommentare kaufen will, möchte Kommentare, die zum Beitrag passen. Die einzigen Kommentare, die immer passen, sind die, die echte Menschen schreiben, nachdem sie ihn gesehen haben.",
         "body": [
             ("h2", "Generische Bot-Kommentare vs. echte Kommentare"),
@@ -872,7 +872,7 @@ DATA = {
     "instant": {
         "title": "Instagram Pakete sofort oder schrittweises Agenturwachstum?",
         "description": "Instagram Likes, Views, Kommentare und Follower sofort oder schrittweises Wachstum durch echte Menschen: Was ist sicher, und was kostet Sofort Ihr Konto wirklich?",
-        "h1": ("Sofort-Pakete vs. schrittweises Agenturwachstum. ", "Was ist sicher?"),
+        "h1": ("Sofort-Pakete für Instagram vs. schrittweises Agenturwachstum. ", "Was ist sicher?"),
         "lede": "Viele suchen danach, Instagram Likes sofort kaufen zu können, schnell und ohne Warten. Bevor Sie das tun: Hier lesen Sie, was sofortige Lieferung wirklich ist und warum eine Agentur wie unsere Konten schrittweise wachsen lässt.",
         "minutes": 5,
         "body": [

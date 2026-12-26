@@ -563,7 +563,7 @@ DATA = {
     "legit": {
         "title": "Er Sterr seriøst? Slik sjekker du sider som selger følgere",
         "description": "Er Sterr legit og trygt? Slik jobber vi, dette ber vi aldri om, slik håndteres betalinger, og slik avslører du useriøse sider. Ingen oppdiktede anmeldelser.",
-        "h1": ("Er Sterr legit? ", "Sjekk oss slik du ville sjekket hvem som helst."),
+        "h1": ("Er Sterr legit? ", "Sjekk oss som enhver side som selger Instagram-følgere."),
         "lede": "Det er lurt å lese anmeldelser og erfaringer før du kjøper. Her er hvordan vi jobber, og sjekkene som skiller en seriøs side fra en som ikke er det.",
         "body": [
             ("h2", "Hvem vi er"),
@@ -591,7 +591,7 @@ DATA = {
     "packages": {
         "title": "Kjøp Instagram-følgere, likes og visninger: influencerpakker",
         "description": "Influencerpakker for Instagram: ekte følgere, likes, Reels-visninger og kommentarer i ett, over 30 dager. ✓ Ingen passord ✓ Si opp når du vil.",
-        "h1": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i ett."),
+        "h1": ("Influencerpakker for Instagram. ", "Følgere, likes, visninger og kommentarer i ett."),
         "lede": "Vi er et byrå, så vi selger vekst som pakker, ikke som løse tall. Med hver Instagram-pakke viser vi profilen din for ekte besøkende i vårt eget nettverk og ber dem om å følge deg, like det nyeste innlegget ditt og kommentere.",
         "body": [
             ("h2", "Kjøpe Instagram-følgere, likes og visninger samlet"),
@@ -821,7 +821,7 @@ DATA = {
     "comments_custom": {
         "title": "Tilpassede Instagram-kommentarer: skrevet av ekte mennesker",
         "description": "Tilpassede Instagram-kommentarer som passer til innlegget, fordi ekte mennesker skriver dem. Ikke AI-kommentarer, ikke generiske bot-kommentarer. Fra $79.99/mnd.",
-        "h1": ("Tilpassede kommentarer. ", "Fordi et ekte menneske skrev hver av dem."),
+        "h1": ("Tilpassede Instagram-kommentarer. ", "Fordi et ekte menneske skrev hver av dem."),
         "lede": "Når folk vil kjøpe tilpassede Instagram-kommentarer, ønsker de kommentarer som passer til innlegget. De eneste kommentarene som alltid passer, er de ekte mennesker skriver etter å ha sett det.",
         "body": [
             ("h2", "Generiske bot-kommentarer vs ekte kommentarer"),
@@ -845,7 +845,7 @@ DATA = {
     "instant": {
         "title": "Umiddelbare Instagram-pakker vs gradvis vekst med byrå",
         "description": "Umiddelbare Instagram-likes, visninger, kommentarer og følgere vs gradvis vekst fra ekte mennesker: hva er trygt, og hva koster umiddelbart egentlig kontoen din?",
-        "h1": ("Umiddelbare pakker vs gradvis vekst med byrå. ", "Hva er trygt?"),
+        "h1": ("Umiddelbare Instagram-pakker vs gradvis vekst med byrå. ", "Hva er trygt?"),
         "lede": "Mange søker etter å kjøpe Instagram-likes umiddelbart, raskt eller kjapt. Før du gjør det: her er hva umiddelbar levering egentlig er, og hvorfor et byrå som vårt får kontoer til å vokse gradvis.",
         "minutes": 5,
         "body": [

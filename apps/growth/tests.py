@@ -59,11 +59,13 @@ class ContentTests(SimpleTestCase):
             with self.subTest(code=code):
                 self.assertEqual(check(code), [])
 
-    def test_titles_are_unique_across_the_whole_language(self):
+    def test_titles_and_headlines_are_unique_across_the_whole_language(self):
         for code in UI:
-            titles = [CONTENT[pl][code][page]["title"] for pl in PLATFORMS if code in CONTENT[pl] for page in pages_for(pl)]
-            titles += [CREATORS[code][page]["title"] for page in CREATORS[code]["keywords"]]
-            self.assertEqual(len(titles), len(set(titles)), code)
+            pages = [CONTENT[pl][code][page] for pl in PLATFORMS if code in CONTENT[pl] for page in pages_for(pl)]
+            pages += [CREATORS[code][page] for page in CREATORS[code]["keywords"]]
+            for field in ("title", "h1"):
+                texts = [page[field] for page in pages]
+                self.assertEqual(sorted({t for t in texts if texts.count(t) > 1}), [], (code, field))
 
     def test_influencer_packages(self):
         self.assertEqual([p["key"] for p in PLANS], ["starter", "rising", "pro"])

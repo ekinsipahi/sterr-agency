@@ -562,7 +562,7 @@ DATA = {
     "legit": {
         "title": "Is Sterr betrouwbaar voor TikTok? Zo checkt u volgersites",
         "description": "Is Sterr betrouwbaar en veilig voor TikTok? Hoe we werken, waar we nooit om vragen, hoe betalingen gaan en hoe u een site herkent die niet legitiem is.",
-        "h1": ("Is Sterr betrouwbaar? ", "Controleer ons zoals u elke site controleert."),
+        "h1": ("Is Sterr betrouwbaar? ", "Controleer ons zoals elke site die TikTok volgers verkoopt."),
         "lede": "Voor u koopt eerst ervaringen en reviews opzoeken is slim. Zo werken wij, en dit zijn de checks die een betrouwbare site onderscheiden van een die dat niet is.",
         "body": [
             ("h2", "Wie we zijn"),
@@ -590,7 +590,7 @@ DATA = {
     "packages": {
         "title": "TikTok volgers, likes en views kopen: influencerpakketten",
         "description": "TikTok influencerpakketten: echte volgers, likes, videoviews en reacties in één, over 30 dagen. ✓ Geen wachtwoord ✓ Altijd opzegbaar.",
-        "h1": ("Influencerpakketten. ", "Volgers, likes, views en reacties in één."),
+        "h1": ("Influencerpakketten voor TikTok. ", "Volgers, likes, views en reacties in één."),
         "lede": "We zijn een bureau, dus we verkopen groei in pakketten, niet als losse getallen. Met elk TikTok-pakket laten we uw profiel zien aan echte bezoekers van ons eigen netwerk en vragen we of ze u willen volgen, uw nieuwste video willen bekijken en liken, en een reactie willen achterlaten.",
         "body": [
             ("h2", "TikTok volgers, likes en views kopen in één pakket"),
@@ -823,7 +823,7 @@ DATA = {
     "comments_custom": {
         "title": "TikTok reacties op maat: geschreven door echte mensen",
         "description": "TikTok reacties op maat die echt bij uw post passen, omdat echte mensen ze schrijven. Geen AI-reacties, geen generieke botreacties. Vanaf $79.99 per maand.",
-        "h1": ("Reacties op maat. ", "Omdat een echt mens elke reactie schreef."),
+        "h1": ("TikTok reacties op maat. ", "Omdat een echt mens elke reactie schreef."),
         "lede": "Wie TikTok reacties op maat kopen wil, zoekt reacties die bij de post passen. De enige reacties die altijd passen, zijn die van echte mensen die de post hebben gezien.",
         "body": [
             ("h2", "Generieke botreacties vs echte reacties"),
@@ -847,7 +847,7 @@ DATA = {
     "instant": {
         "title": "Directe TikTok pakketten vs geleidelijke groei via een bureau",
         "description": "Directe TikTok likes, views, reacties en volgers vs geleidelijke groei van echte mensen: wat is veilig, en wat kost direct uw account echt?",
-        "h1": ("Directe pakketten vs geleidelijke groei. ", "Wat is veilig?"),
+        "h1": ("Directe TikTok pakketten vs geleidelijke groei. ", "Wat is veilig?"),
         "lede": "Veel mensen willen TikTok likes direct kopen, snel en razendsnel. Lees eerst wat directe levering echt is, en waarom een bureau zoals het onze accounts geleidelijk laat groeien.",
         "minutes": 5,
         "body": [

@@ -600,7 +600,7 @@ DATA = {
     "legit": {
         "title": "Is Sterr Legit? How to Check Any Site Selling Followers",
         "description": "Is Sterr legit and safe? How we work, what we never ask for, how payments are handled, and how to spot a site that isn't legitimate. No made-up reviews.",
-        "h1": ("Is Sterr legit? ", "Check us like you'd check anyone."),
+        "h1": ("Is Sterr legit? ", "Check us like any site that sells Instagram followers."),
         "lede": "Looking for reviews before you buy is smart. Here's how we work, and the checks that tell a legit site from one that isn't.",
         "body": [
             ("h2", "Who we are"),
@@ -926,7 +926,7 @@ DATA = {
     "comments_custom": {
         "title": "Custom Instagram Comments: Written by Real People",
         "description": "Custom Instagram comments that actually fit your post, because real people write them. Not AI comments, not generic bot comments. From $79.99 a month.",
-        "h1": ("Custom comments. ", "Because a real person wrote each one."),
+        "h1": ("Custom Instagram comments. ", "Because a real person wrote each one."),
         "lede": "When people buy Instagram comments custom, what they want is comments that fit the post. The only comments that always fit are the ones real people write after seeing it.",
         "body": [
             ("h2", "Generic bot comments vs real comments"),
@@ -950,7 +950,7 @@ DATA = {
     "instant": {
         "title": "Instant Instagram Packages vs Gradual Agency Growth",
         "description": "Instant Instagram likes, views, comments and followers vs gradual growth from real people: which one is safe, and what instant really costs your account.",
-        "h1": ("Instant packages vs gradual agency growth. ", "Which one is safe?"),
+        "h1": ("Instant Instagram packages vs gradual agency growth. ", "Which one is safe?"),
         "lede": "Instant likes, fast followers, quick views: before you buy any of them, here's what instant delivery really is, and why an agency like ours grows accounts gradually.",
         "minutes": 5,
         "body": [

@@ -557,7 +557,7 @@ DATA = {
     "legit": {
         "title": "Är Sterr seriöst? Så granskar du sajter som säljer följare",
         "description": "Är Sterr seriöst och säkert? Hur vi arbetar, vad vi aldrig ber om, hur betalningar hanteras och hur du avslöjar en oseriös sajt. Inga påhittade omdömen.",
-        "h1": ("Är Sterr seriöst? ", "Granska oss som du skulle granska vem som helst."),
+        "h1": ("Är Sterr seriöst? ", "Granska oss som vilken sajt som helst som säljer Instagram-följare."),
         "lede": "Det är smart att leta efter omdömen innan du köper. Här är hur vi arbetar, och kontrollerna som skiljer en sajt som är legit från en som inte är det.",
         "body": [
             ("h2", "Vilka vi är"),
@@ -585,7 +585,7 @@ DATA = {
     "packages": {
         "title": "Köpa Instagram-följare, likes och visningar: influencerpaket",
         "description": "Influencerpaket för Instagram: äkta följare, likes, Reels-visningar och kommentarer i ett, över 30 dagar. ✓ Inget lösenord ✓ Säg upp när du vill.",
-        "h1": ("Influencerpaket. ", "Följare, likes, visningar och kommentarer i ett."),
+        "h1": ("Influencerpaket för Instagram. ", "Följare, likes, visningar och kommentarer i ett."),
         "lede": "Vi är en byrå, så vi säljer tillväxt som paket, inte som lösa siffror. Med varje Instagram-paket visar vi din profil för riktiga besökare i vårt eget nätverk och ber dem följa dig, gilla ditt senaste inlägg och kommentera.",
         "body": [
             ("h2", "Köpa Instagram-följare, likes och visningar tillsammans"),
@@ -820,7 +820,7 @@ DATA = {
     "comments_custom": {
         "title": "Anpassade Instagram-kommentarer: skrivna av riktiga människor",
         "description": "Anpassade Instagram-kommentarer som faktiskt passar ditt inlägg, eftersom riktiga människor skriver dem. Inte AI-kommentarer, inte generiska bottfraser.",
-        "h1": ("Anpassade kommentarer. ", "För att en riktig människa skrev varenda en."),
+        "h1": ("Anpassade Instagram-kommentarer. ", "För att en riktig människa skrev varenda en."),
         "lede": "När människor vill köpa anpassade Instagram-kommentarer vill de ha kommentarer som passar inlägget. De enda kommentarer som alltid passar är de som riktiga människor skriver efter att ha sett det.",
         "body": [
             ("h2", "Generiska bottkommentarer eller äkta kommentarer"),
@@ -844,7 +844,7 @@ DATA = {
     "instant": {
         "title": "Direkta Instagram-paket eller gradvis tillväxt via byrå",
         "description": "Direkta Instagram likes, visningar, kommentarer och följare eller gradvis tillväxt från riktiga människor: vad är säkert, och vad kostar direkt ditt konto?",
-        "h1": ("Direkta paket eller gradvis tillväxt via byrå. ", "Vilket är säkert?"),
+        "h1": ("Direkta Instagram-paket eller gradvis tillväxt via byrå. ", "Vilket är säkert?"),
         "lede": "Många söker efter att köpa Instagram likes direkt, snabbt eller på nolltid. Innan du gör det: här är vad direkt leverans egentligen är, och varför en byrå som vår låter konton växa gradvis.",
         "minutes": 5,
         "body": [

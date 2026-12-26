@@ -542,7 +542,7 @@ DATA = {
     "legit": {
         "title": "Sterr Güvenilir mi? Takipçi Satan Siteleri Nasıl Kontrol Etmeli",
         "description": "Sterr, TikTok için güvenilir ve güvenli mi? Nasıl çalışıyoruz, neyi asla istemiyoruz, ödemeler nasıl işleniyor ve güvenilmez bir site nasıl anlaşılır.",
-        "h1": ("Sterr güvenilir mi? ", "Bizi de herkesi kontrol ettiğiniz gibi kontrol edin."),
+        "h1": ("Sterr güvenilir mi? ", "Bizi de TikTok takipçisi satan her site gibi kontrol edin."),
         "lede": "Güvenilir takipçi sitesi arıyorsanız, satın almadan önce yorumlara bakmak akıllıca. İşte nasıl çalıştığımız ve güvenilir bir siteyi güvenilmez olandan ayıran kontroller.",
         "body": [
             ("h2", "Biz kimiz?"),
@@ -830,7 +830,7 @@ DATA = {
     "comments_custom": {
         "title": "Özel TikTok Yorum: Gerçek İnsanların Yazdığı Yorumlar",
         "description": "Gönderinize gerçekten uyan özel TikTok yorumları, çünkü onları gerçek insanlar yazar. Yapay zeka yorumları değil, kalıp bot yorumları değil. Aylık $79.99'dan.",
-        "h1": ("Özel yorumlar. ", "Çünkü her birini gerçek bir insan yazdı."),
+        "h1": ("Özel TikTok yorumları. ", "Çünkü her birini gerçek bir insan yazdı."),
         "lede": "İnsanlar özel TikTok yorum satın al dediğinde istedikleri şey gönderiye uyan yorumlardır. Her zaman uyan tek yorum, gerçek insanların gönderiyi gördükten sonra yazdığı yorumdur.",
         "body": [
             ("h2", "Kalıp bot yorumları ve gerçek yorumlar"),
@@ -854,7 +854,7 @@ DATA = {
     "instant": {
         "title": "Anında TikTok Paketleri mi, Kademeli Ajans Büyümesi mi?",
         "description": "Anında TikTok beğeni, izlenme, yorum ve takipçi mi, gerçek insanlardan kademeli büyüme mi: hangisi güvenli ve anında teslimat hesabınıza neye mal olur?",
-        "h1": ("Anında paketler mi, kademeli ajans büyümesi mi? ", "Hangisi güvenli?"),
+        "h1": ("Anında TikTok paketleri mi, kademeli ajans büyümesi mi? ", "Hangisi güvenli?"),
         "lede": "Pek çok kişi anında, hızlı ya da çabuk TikTok beğeni satın almak ister. Bunu yapmadan önce anında teslimatın gerçekte ne olduğunu ve bizim gibi bir ajansın hesapları neden kademeli büyüttüğünü okuyun.",
         "minutes": 5,
         "body": [

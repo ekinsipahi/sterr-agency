@@ -554,7 +554,7 @@ DATA = {
     "legit": {
         "title": "Er Sterr seriøs? Sådan tjekker du sider, der sælger følgere",
         "description": "Er Sterr seriøs og sikker? Hvordan vi arbejder, hvad vi aldrig beder om, hvordan betaling foregår, og hvordan du spotter useriøse sider. Ingen falske anmeldelser.",
-        "h1": ("Er Sterr seriøs? ", "Tjek os, som du ville tjekke alle andre."),
+        "h1": ("Er Sterr seriøs? ", "Tjek os som enhver side, der sælger Instagram-følgere."),
         "lede": "Det er klogt at lede efter anmeldelser, før du køber. Her er, hvordan vi arbejder, og de tjek, der skiller en side, der er legit, fra en, der ikke er.",
         "body": [
             ("h2", "Hvem vi er"),
@@ -582,7 +582,7 @@ DATA = {
     "packages": {
         "title": "Køb Instagram-følgere, likes og visninger: influencerpakker",
         "description": "Influencerpakker til Instagram: ægte følgere, likes, Reels-visninger og kommentarer i én, over 30 dage. ✓ Ingen adgangskode ✓ Opsig når som helst.",
-        "h1": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i én."),
+        "h1": ("Influencerpakker til Instagram. ", "Følgere, likes, visninger og kommentarer i én."),
         "lede": "Vi er et bureau, så vi sælger vækst som pakker, ikke som løse tal. Med hver Instagram-pakke viser vi din profil for rigtige besøgende på vores eget netværk og beder dem om at følge dig, like dit nyeste opslag og kommentere.",
         "body": [
             ("h2", "Køb Instagram-følgere, likes og visninger samlet"),
@@ -812,7 +812,7 @@ DATA = {
     "comments_custom": {
         "title": "Personlige Instagram-kommentarer: skrevet af rigtige mennesker",
         "description": "Personlige Instagram-kommentarer, der faktisk passer til dit opslag, fordi rigtige mennesker skriver dem. Ikke AI-kommentarer, ikke generiske bot-kommentarer.",
-        "h1": ("Personlige kommentarer. ", "Fordi et rigtigt menneske har skrevet hver eneste."),
+        "h1": ("Personlige Instagram-kommentarer. ", "Fordi et rigtigt menneske har skrevet hver eneste."),
         "lede": "Når folk leder efter personlige Instagram-kommentarer, vil de have kommentarer, der passer til opslaget. De eneste kommentarer, der altid passer, er dem, rigtige mennesker skriver, efter de har set det.",
         "body": [
             ("h2", "Generiske bot-kommentarer eller ægte kommentarer"),
@@ -836,7 +836,7 @@ DATA = {
     "instant": {
         "title": "Øjeblikkelige Instagram-pakker eller gradvis vækst fra et bureau",
         "description": "Øjeblikkelige Instagram-likes, visninger, kommentarer og følgere eller gradvis vækst fra rigtige mennesker: hvad er sikkert, og hvad koster det din konto?",
-        "h1": ("Øjeblikkelige pakker eller gradvis vækst. ", "Hvad er sikkert?"),
+        "h1": ("Øjeblikkelige Instagram-pakker eller gradvis vækst. ", "Hvad er sikkert?"),
         "lede": "Mange søger efter ”køb Instagram-likes med det samme” og vil have det hurtigt eller lynhurtigt. Før du gør det, så se her, hvad øjeblikkelig levering i virkeligheden er, og hvorfor et bureau som vores får konti til at vokse gradvist.",
         "minutes": 5,
         "body": [

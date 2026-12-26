@@ -564,7 +564,7 @@ DATA = {
     "legit": {
         "title": "Sterr est-il fiable ? Comment vérifier un site d'abonnés",
         "description": "Sterr est-il fiable et sûr ? Comment nous travaillons, ce que nous ne demandons jamais, comment les paiements sont traités, et comment repérer une arnaque.",
-        "h1": ("Sterr est-il fiable ? ", "Vérifiez-nous comme n'importe quel site."),
+        "h1": ("Sterr est-il fiable ? ", "Vérifiez-nous comme n'importe quel site qui vend des abonnés Instagram."),
         "lede": "Chercher des avis avant d'acheter, c'est malin. Voici comment nous travaillons, et les vérifications qui distinguent un site fiable d'une arnaque.",
         "body": [
             ("h2", "Qui nous sommes"),
@@ -592,7 +592,7 @@ DATA = {
     "packages": {
         "title": "Acheter abonnés, likes et vues Instagram : packs influenceur",
         "description": "Packs influenceur Instagram : vrais abonnés, likes, vues de Reels et commentaires réunis, sur 30 jours. ✓ Sans mot de passe ✓ Résiliable à tout moment.",
-        "h1": ("Packs influenceur. ", "Abonnés, likes, vues et commentaires réunis."),
+        "h1": ("Packs influenceur pour Instagram. ", "Abonnés, likes, vues et commentaires réunis."),
         "lede": "Nous sommes une agence : nous vendons la croissance sous forme de packs, pas en chiffres isolés. Avec chaque pack Instagram, nous montrons votre profil pendant 30 jours à de vrais visiteurs de notre propre réseau et leur demandons de vous suivre, d'aimer votre dernière publication et de commenter.",
         "body": [
             ("h2", "Acheter des abonnés, likes et vues Instagram en même temps"),
@@ -823,7 +823,7 @@ DATA = {
     "comments_custom": {
         "title": "Commentaires Instagram personnalisés, écrits par de vraies personnes",
         "description": "Des commentaires Instagram personnalisés qui collent à votre publication, car de vraies personnes les écrivent. Pas d'IA, pas de bots génériques. Dès $79.99/mois.",
-        "h1": ("Des commentaires personnalisés. ", "Parce qu'une vraie personne a écrit chacun d'eux."),
+        "h1": ("Des commentaires Instagram personnalisés. ", "Parce qu'une vraie personne a écrit chacun d'eux."),
         "lede": "Quand on veut acheter des commentaires Instagram personnalisés, on veut des commentaires qui collent à la publication. Les seuls qui collent toujours sont ceux que de vraies personnes écrivent après l'avoir vue.",
         "body": [
             ("h2", "Commentaires de bots génériques ou vrais commentaires"),
@@ -847,7 +847,7 @@ DATA = {
     "instant": {
         "title": "Packs Instagram instantanés ou croissance progressive d'agence",
         "description": "Likes, vues, commentaires et abonnés Instagram instantanés ou croissance progressive de vraies personnes : lequel est sûr, et ce que l'instantané coûte vraiment.",
-        "h1": ("Packs instantanés ou croissance progressive d'agence. ", "Lequel est sûr ?"),
+        "h1": ("Packs Instagram instantanés ou croissance progressive d'agence. ", "Lequel est sûr ?"),
         "lede": "Beaucoup cherchent à acheter des likes Instagram instantanés, rapide, tout de suite, le plus vite possible. Avant de le faire, voici ce qu'est vraiment la livraison instantanée, et pourquoi une agence comme la nôtre fait grandir les comptes de façon progressive.",
         "minutes": 5,
         "body": [

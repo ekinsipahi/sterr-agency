@@ -21,7 +21,7 @@ from apps.works.models import CaseStudy
 
 from . import google
 from .views import CHANGED_ON, INDEXNOW_KEY, REMOVED_SECTION, _all_sections
-from .written_on import FIRST, SECOND, WRITTEN_ON
+from .written_on import FIRST, HEADLINES, SECOND, WRITTEN_ON
 
 META = '<meta name="googlebot" content="noindex">'
 
@@ -79,13 +79,14 @@ class OpenToGoogle(TestCase):
         self.assertGreater(len(reopened), 1300)
         self.assertGreater(len(everything - reopened), 100)
         # A page the searches were written on carries the day of its last step. The first step is listed only for pages that
-        # never left Google; no page stands in both lists or twice in one.
+        # never left Google; no page stands in two lists or twice in one.
         self.assertLessEqual(set(WRITTEN_ON), everything)
-        self.assertEqual(len(WRITTEN_ON), len(FIRST) + len(SECOND))
+        self.assertEqual(len(WRITTEN_ON), len(FIRST) + len(SECOND) + len(HEADLINES))
         self.assertFalse(set(FIRST) & reopened)
         self.assertEqual(listed["/en/instagram-followers/instagram-growth-agency/"], "2026-12-24")
         self.assertEqual(listed["/en/instagram-followers/"], "2026-12-25")
         self.assertEqual(listed["/en/tiktok-packages/"], "2026-12-25")
+        self.assertEqual(listed["/en/custom-tiktok-comments/"], "2026-12-26")
         for path in ("/", "/en/about/", "/dental-tourism/"):
             self.assertEqual(listed[path], CHANGED_ON, path)
         for path, lastmod in listed.items():

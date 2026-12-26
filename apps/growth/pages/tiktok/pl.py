@@ -588,7 +588,7 @@ DATA = {
     "non_drop": {
         "title": "Obserwujący na TikToku bez spadków: prawdziwi, zostają",
         "description": "Obserwujący bez spadków na TikToku: prawdziwi ludzie nie znikają z dnia na dzień jak boty. ✓ Stopniowy wzrost przez 30 dni ✓ Bez hasła. Od $79.99 miesięcznie.",
-        "h1": ("Obserwujący, którzy zostają. ", "Bo są prawdziwi."),
+        "h1": ("Obserwujący na TikToku, którzy zostają. ", "Bo są prawdziwi."),
         "lede": "Obserwujący znikają, gdy są botami, a TikTok je usuwa. Prawdziwi ludzie nie znikają falami. To jedyny uczciwy sposób na obserwujących na TikToku bez spadków.",
         "body": [
             ("h2", "Dlaczego kupieni obserwujący znikają"),
@@ -614,7 +614,7 @@ DATA = {
     "guide_speed": {
         "title": "Natychmiastowi obserwujący na TikToku czy stopniowa dostawa?",
         "description": "Natychmiastowi obserwujący na TikToku to boty. Dlaczego szybka dostawa szkodzi kontu, czym jest stopniowa dostawa i drip feed, jak szybki jest realny wzrost.",
-        "h1": ("Natychmiast czy stopniowo? ", "Jak szybko przybywają prawdziwi obserwujący."),
+        "h1": ("Natychmiast czy stopniowo? ", "Jak szybko przybywają prawdziwi obserwujący na TikToku."),
         "lede": "Szybka dostawa brzmi dobrze, dopóki nie wiadomo, czym jest. Oto dlaczego natychmiastowi obserwujący to boty i jak wygląda realny wzrost z prawdziwymi ludźmi.",
         "minutes": 4,
         "body": [
@@ -675,7 +675,7 @@ DATA = {
     "legit": {
         "title": "Czy Sterr jest legit? Sprawdź każdą stronę z obserwującymi",
         "description": "Czy Sterr jest legit i bezpieczny dla TikToka? Jak działamy, o co nigdy nie prosimy, jak działają płatności i jak rozpoznać nieuczciwą stronę.",
-        "h1": ("Czy Sterr jest legit? ", "Sprawdź nas jak każdego."),
+        "h1": ("Czy Sterr jest legit? ", "Sprawdź nas jak każdą stronę z obserwującymi na TikToku."),
         "lede": "Szukanie opinii przed zakupem to rozsądny krok. Oto jak działamy i po czym odróżnić uczciwą stronę od takiej, która uczciwa nie jest.",
         "body": [
             ("h2", "Kim jesteśmy"),
@@ -703,7 +703,7 @@ DATA = {
     "packages": {
         "title": "Kup obserwujących, polubienia i wyświetlenia: pakiety TikTok",
         "description": "Pakiety influencera na TikTok: prawdziwi obserwujący, polubienia, wyświetlenia filmów i komentarze w jednym, przez 30 dni. ✓ Bez hasła ✓ Anulujesz kiedy chcesz.",
-        "h1": ("Pakiety dla influencerów. ", "Obserwujący, polubienia, wyświetlenia i komentarze w jednym."),
+        "h1": ("Pakiety TikTok dla influencerów. ", "Obserwujący, polubienia, wyświetlenia i komentarze w jednym."),
         "lede": "Jesteśmy agencją, więc sprzedajemy wzrost w pakietach, a nie luźne liczby. W każdym pakiecie na TikTok pokazujemy Twój profil prawdziwym odwiedzającym naszą własną sieć i prosimy, żeby Cię zaobserwowali, obejrzeli najnowszy film, polubili go i skomentowali.",
         "body": [
             ("h2", "Kup obserwujących, polubienia i wyświetlenia na TikToku razem"),
@@ -933,7 +933,7 @@ DATA = {
     "comments_custom": {
         "title": "Własne komentarze na TikToku: pisane przez prawdziwych ludzi",
         "description": "Własne komentarze na TikToku, które pasują do posta, bo piszą je prawdziwi ludzie. Nie komentarze AI ani ogólnikowe komentarze botów. Od $79.99 miesięcznie.",
-        "h1": ("Komentarze na miarę. ", "Bo każdy napisała prawdziwa osoba."),
+        "h1": ("Własne komentarze na TikToku. ", "Bo każdy napisała prawdziwa osoba."),
         "lede": "Kto szuka, gdzie kupić komentarze na zamówienie, chce komentarzy, które pasują do posta. Jedyne komentarze, które zawsze pasują, to te, które prawdziwi ludzie piszą po jego obejrzeniu. Tylko tak powstają własne komentarze na TikToku.",
         "body": [
             ("h2", "Ogólnikowe komentarze botów a prawdziwe komentarze"),
@@ -957,7 +957,7 @@ DATA = {
     "instant": {
         "title": "Natychmiastowe pakiety TikTok czy stopniowy wzrost z agencją",
         "description": "Polubienia i obserwujący na TikToku: natychmiast czy stopniowo? Co jest bezpieczne i ile naprawdę kosztuje „natychmiast”.",
-        "h1": ("Pakiety „natychmiast” czy stopniowy wzrost z agencją? ", "Co jest bezpieczne?"),
+        "h1": ("Pakiety TikTok „natychmiast” czy stopniowy wzrost z agencją? ", "Co jest bezpieczne?"),
         "lede": "Wiele osób szuka, jak szybko i błyskawicznie zdobyć natychmiastowe polubienia na TikToku. Zanim to zrobisz, zobacz, czym naprawdę jest natychmiastowa dostawa i dlaczego agencja taka jak nasza rozwija konta stopniowo.",
         "minutes": 5,
         "body": [

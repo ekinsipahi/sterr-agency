@@ -553,7 +553,7 @@ DATA = {
     "legit": {
         "title": "Er Sterr seriøs? Sådan tjekker du en side, der sælger følgere",
         "description": "Er Sterr seriøs og sikker til TikTok? Hvordan vi arbejder, hvad vi aldrig beder om, hvordan betalinger håndteres, og hvordan du afslører en useriøs side.",
-        "h1": ("Er Sterr seriøs? ", "Tjek os, som du ville tjekke alle andre."),
+        "h1": ("Er Sterr seriøs? ", "Tjek os som enhver side, der sælger TikTok-følgere."),
         "lede": "Det er klogt at lede efter anmeldelser, før du køber. Her er, hvordan vi arbejder, og de tjek, der skiller en side, der er legit, fra en, der ikke er.",
         "body": [
             ("h2", "Hvem vi er"),
@@ -581,7 +581,7 @@ DATA = {
     "packages": {
         "title": "Køb TikTok-følgere, likes og visninger: influencerpakker",
         "description": "Influencerpakker til TikTok: ægte følgere, likes, videovisninger og kommentarer i én, over 30 dage. ✓ Ingen adgangskode ✓ Opsig når som helst.",
-        "h1": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i én."),
+        "h1": ("Influencerpakker til TikTok. ", "Følgere, likes, visninger og kommentarer i én."),
         "lede": "Vi er et bureau, så vi sælger vækst som pakker, ikke som løse tal. Med hver TikTok-pakke viser vi din profil for rigtige besøgende på vores eget netværk og beder dem om at følge dig, se din nyeste video, like den og kommentere.",
         "body": [
             ("h2", "Køb TikTok-følgere, likes og visninger samlet"),
@@ -813,7 +813,7 @@ DATA = {
     "comments_custom": {
         "title": "Personlige TikTok-kommentarer: skrevet af rigtige mennesker",
         "description": "Personlige TikTok-kommentarer, der faktisk passer til dit opslag, fordi rigtige mennesker skriver dem. Ikke AI-kommentarer, ikke generiske bot-kommentarer.",
-        "h1": ("Personlige kommentarer. ", "Fordi et rigtigt menneske har skrevet hver eneste."),
+        "h1": ("Personlige TikTok-kommentarer. ", "Fordi et rigtigt menneske har skrevet hver eneste."),
         "lede": "Når folk leder efter personlige TikTok-kommentarer, vil de have kommentarer, der passer til opslaget. De eneste kommentarer, der altid passer, er dem, rigtige mennesker skriver, efter de har set det.",
         "body": [
             ("h2", "Generiske bot-kommentarer eller ægte kommentarer"),
@@ -837,7 +837,7 @@ DATA = {
     "instant": {
         "title": "Øjeblikkelige TikTok-pakker eller gradvis vækst fra et bureau",
         "description": "Øjeblikkelige TikTok-likes, visninger, kommentarer og følgere eller gradvis vækst fra rigtige mennesker: hvad er sikkert, og hvad koster det din konto?",
-        "h1": ("Øjeblikkelige pakker eller gradvis vækst. ", "Hvad er sikkert?"),
+        "h1": ("Øjeblikkelige TikTok-pakker eller gradvis vækst. ", "Hvad er sikkert?"),
         "lede": "Mange søger efter ”køb TikTok-likes med det samme” og vil have det hurtigt eller lynhurtigt. Før du gør det, så se her, hvad øjeblikkelig levering i virkeligheden er, og hvorfor et bureau som vores får konti til at vokse gradvist.",
         "minutes": 5,
         "body": [
