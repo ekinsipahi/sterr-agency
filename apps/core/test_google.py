@@ -21,7 +21,7 @@ from apps.works.models import CaseStudy
 
 from . import google
 from .views import CHANGED_ON, INDEXNOW_KEY, REMOVED_SECTION, _all_sections
-from .written_on import FIRST, HEADLINES, SECOND, WRITTEN_ON
+from .written_on import CITIES, FIRST, HEADLINES, SECOND, WRITTEN_ON
 
 META = '<meta name="googlebot" content="noindex">'
 
@@ -81,7 +81,7 @@ class OpenToGoogle(TestCase):
         # A page the searches were written on carries the day of its last step. The first step is listed only for pages that
         # never left Google; no page stands in two lists or twice in one.
         self.assertLessEqual(set(WRITTEN_ON), everything)
-        self.assertEqual(len(WRITTEN_ON), len(FIRST) + len(SECOND) + len(HEADLINES))
+        self.assertEqual(len(WRITTEN_ON), len(FIRST) + len(SECOND) + len(CITIES) + len(HEADLINES))
         self.assertFalse(set(FIRST) & reopened)
         self.assertEqual(listed["/en/instagram-followers/instagram-growth-agency/"], "2026-12-24")
         self.assertEqual(listed["/en/instagram-followers/"], "2026-12-25")

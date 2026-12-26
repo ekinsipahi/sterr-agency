@@ -207,8 +207,9 @@ def dispute_subscription(dispute):
             charge = client.v1.charges.retrieve(charge) if isinstance(charge, str) else charge
             customer = getattr(charge, "customer", None) or ""
             customer = customer if isinstance(customer, str) else getattr(customer, "id", "")
-    except stripe.StripeError:
+    except stripe.InvalidRequestError:   # nothing to follow there, and asking again would not change it
         logger.exception("Could not trace dispute %s", dispute.get("id"))
+    # Any other error goes up: the webhook answers 500 and Stripe sends the dispute again.
     return sub, customer
 
 

@@ -156,4 +156,10 @@ HEADLINES = """
     /uk/tiktok-myttievo-chy-postupovo/ /uk/tiktok-pakety/
 """.split()
 
-WRITTEN_ON = {**dict.fromkeys(FIRST, "2026-12-24"), **dict.fromkeys(SECOND, "2026-12-25"), **dict.fromkeys(HEADLINES, "2026-12-26")}
+# The five city pages whose own searches were written in with the third step.
+CITIES = """
+    /dijital-pazarlama-ajansi/bursa/ /dijital-pazarlama-ajansi/malatya/ /dijital-pazarlama-uzmani/sakarya/
+    /dijital-pazarlama-uzmani/usak/ /sosyal-medya-yonetimi-ajansi/bursa/
+""".split()
+
+WRITTEN_ON = {**dict.fromkeys(FIRST, "2026-12-24"), **dict.fromkeys([*SECOND, *CITIES], "2026-12-25"), **dict.fromkeys(HEADLINES, "2026-12-26")}

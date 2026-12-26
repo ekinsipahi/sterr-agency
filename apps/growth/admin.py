@@ -1,4 +1,5 @@
 from django.contrib import admin
+from django.core.exceptions import PermissionDenied
 from django.shortcuts import get_object_or_404, render
 from django.urls import path, reverse
 from django.utils.html import format_html
@@ -10,7 +11,7 @@ from .models import AccountActivity, AgencySubscription, Customer, Dispute, Foll
 
 def _on_its_site(site, path):
     """The admin accounts and the paths are the same on both sites: a row of the other one opens there."""
-    return path if site == SITE_KEY else f"https://{site}{path}"
+    return path if site in ("", SITE_KEY) else f"https://{site}{path}"   # "": an account made by hand, before any site
 
 
 def _panel_link(site, user_id, lang):
@@ -95,12 +96,16 @@ class AgencySubscriptionAdmin(admin.ModelAdmin):
     def audience_view(self, request):
         """Linksterr's audience by language and country, % of the last 30 days (owner 2026-12-19): which audiences
         a package can actually reach before it is sold."""
+        if not self.has_view_permission(request):
+            raise PermissionDenied
         data = linksterr.audience(force=request.GET.get("refresh") == "1")
         return render(request, "admin/growth/audience.html", {**self.admin_site.each_context(request), "data": data,
                                                                "enabled": linksterr.enabled(),
                                                                "title": "Linksterr kitlesi: dil ve ülke"})
 
     def evidence_view(self, request, pk):
+        if not self.has_view_permission(request):
+            raise PermissionDenied
         sub = get_object_or_404(AgencySubscription, pk=pk)
         linksterr.sync([sub], force=True)
         fields = [(name.replace("_", " ").capitalize(), text) for name, text in evidence.build(sub).items()]
@@ -171,10 +176,21 @@ class StripeEventAdmin(admin.ModelAdmin):
     search_fields = ("event_id",)
 
 
+class DisputeSite(admin.SimpleListFilter):
+    """Django's own filter would list the sites with AgencySubscription.objects, and that is this site alone."""
+    title, parameter_name = "Site", "site"
+
+    def lookups(self, request, model_admin):
+        return [(s, s) for s in AgencySubscription.every_site.order_by("site").values_list("site", flat=True).distinct()]
+
+    def queryset(self, request, queryset):
+        return queryset.filter(subscription__site=self.value()) if self.value() else queryset
+
+
 @admin.register(Dispute)
 class DisputeAdmin(admin.ModelAdmin):
     list_display = ("dispute_id", "site", "subscription", "amount", "reason", "status", "due_by", "evidence_staged", "created_at")
-    list_filter = ("subscription__site", "status", "reason", "evidence_staged")
+    list_filter = (DisputeSite, "status", "reason", "evidence_staged")
     search_fields = ("dispute_id", "subscription__handle", "subscription__email")
     readonly_fields = [f.name for f in Dispute._meta.fields]
     list_select_related = ("subscription",)

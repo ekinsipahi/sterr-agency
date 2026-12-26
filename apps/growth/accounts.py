@@ -489,8 +489,13 @@ def google_complete(request):
         request.session["growth_signup"] = {"method": "google", "language": code}
     if not user.is_active:
         return redirect(failed)
-    customer, _ = Customer.objects.get_or_create(user=user, defaults={"lang": code})
+    customer, new = Customer.objects.get_or_create(user=user, defaults={"lang": code})
     if not customer.email_verified:  # Google has verified the address
+        if not new and user.has_usable_password():
+            # Typed at sign-up before anybody had confirmed the address: maybe by somebody else, who could then read
+            # what its owner buys. It stops working (and so does every session it opened); the emailed link sets a new one.
+            user.set_unusable_password()
+            user.save(update_fields=["password"])
         customer.email_verified = True
         customer.save(update_fields=["email_verified"])
     login(request, user, backend="django.contrib.auth.backends.ModelBackend")

@@ -236,7 +236,7 @@ def sync(subs, force=False):
         return 0
     today = timezone.now().astimezone(dt_timezone.utc).date()
     keys = {account_key(s) for s in subs}
-    # Every package of these accounts, whoever bought it, so no day is counted twice.
+    # Every package of these accounts on this site, whoever bought it, so no day is counted twice.
     periods = _periods([s for s in AgencySubscription.objects.exclude(started_at=None) if account_key(s) in keys], today)
     oldest = today - timedelta(days=MAX_DAYS - 1)
     since = max(min(_since(s, periods[s.pk][0], today) for s in subs), oldest)

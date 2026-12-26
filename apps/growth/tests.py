@@ -1234,6 +1234,23 @@ class DisputeTests(FreshCache, TestCase):
         self.assertContains(r, "follow step shown 1,200 times")
         self.assertFalse(AccountActivity.objects.filter(user=admin).exists())  # staff sign-ins aren't customer activity
 
+    def test_the_evidence_page_is_for_staff_who_may_see_packages(self):
+        self.client.force_login(get_user_model().objects.create_user("writer", "writer@example.com", "pass-word-1", is_staff=True))
+        self.assertEqual(self.client.get(reverse("admin:growth_agencysubscription_evidence", args=[self.sub.pk])).status_code, 403)
+
+    def test_while_stripe_does_not_answer_a_dispute_is_not_lost(self):
+        """Tracing the payment behind it fails: Stripe has to send the dispute again."""
+        def failing(error):
+            def ask(params):
+                raise error
+            return SimpleNamespace(v1=SimpleNamespace(invoice_payments=SimpleNamespace(list=ask)))
+
+        dispute = {"id": "dp_1", "payment_intent": "pi_1"}
+        with mock.patch("apps.growth.billing._client", return_value=failing(stripe.APIConnectionError("no answer"))):
+            self.assertRaises(stripe.APIConnectionError, billing.dispute_subscription, dispute)
+        with mock.patch("apps.growth.billing._client", return_value=failing(stripe.InvalidRequestError("no such payment", "payment"))):
+            self.assertEqual(billing.dispute_subscription(dispute), ("", ""))
+
     def test_activity_log_once_an_hour(self):
         self.client.post(reverse("growth:login") + "?lang=en", {"email": "me@example.com", "password": "pass-word-1"})
         for _ in range(3):
@@ -1681,6 +1698,23 @@ class GoogleSignInTests(FreshCache, TestCase):
         self.assertEqual(int(self.client.session["_auth_user_id"]), user.pk)
         self.assertTrue(get_user_model().objects.get().check_password("pass-word-1"))
 
+    def test_a_password_typed_before_the_address_was_confirmed_ends(self):
+        """Somebody signs up with a stranger's address and a password of his own; later the stranger comes with Google."""
+        stranger = self.client_class()
+        stranger.post(reverse("growth:signup"), {"email": "me@gmail.com", "password": "not-the-owner-1", "consent": "on", "lang": "en"})
+        self.assertEqual(stranger.get(reverse("growth:account")).status_code, 200)
+        self.assertFalse(Customer.objects.get().email_verified)
+        self.complete(self.start(), {"email": "me@gmail.com", "email_verified": True})
+        user = get_user_model().objects.get()
+        self.assertEqual((user.has_usable_password(), user.customer.email_verified), (False, True))
+        self.assertEqual(self.client.get(reverse("growth:account")).status_code, 200)     # the owner is in
+        self.assertEqual(stranger.get(reverse("growth:account")).status_code, 302)        # the other one is out
+        # a confirmed owner who signs in with Google one day keeps the password
+        user.set_password("the-owners-own-1")
+        user.save()
+        self.complete(self.start(), {"email": "me@gmail.com", "email_verified": True})
+        self.assertTrue(get_user_model().objects.get().check_password("the-owners-own-1"))
+
     def test_bad_state_or_unverified_email_fails(self):
         self.start()
         r = self.complete("wrong", {"email": "x@gmail.com", "email_verified": True})
@@ -1964,6 +1998,24 @@ class SharedTablesTests(FreshCache, TestCase):
         for page in ("customer", "accountactivity", "dispute"):
             self.assertEqual(self.client.get(reverse(f"admin:growth_{page}_changelist")).status_code, 200)
         self.untouched()
+
+    def test_the_dispute_list_can_be_read_site_by_site(self):
+        self.boss()
+        for name, sub in (("dp_mine", self.mine), ("dp_theirs", self.theirs)):
+            Dispute.objects.create(dispute_id=name, subscription=sub, amount=10, status="needs_response", reason="fraudulent")
+        page = reverse("admin:growth_dispute_changelist")
+        html = self.client.get(page).content.decode()
+        for part in ("dp_mine", "dp_theirs", f"?site={SITE_KEY}", f"?site={self.OTHER}"):
+            self.assertIn(part, html)
+        html = self.client.get(page, {"site": self.OTHER}).content.decode()
+        self.assertEqual(("dp_mine" in html, "dp_theirs" in html), (False, True))
+
+    def test_an_account_made_by_hand_opens_here(self):
+        self.boss()
+        by_hand = get_user_model().objects.create_user("hand@example.com", "hand@example.com")
+        Customer.objects.create(user=by_hand, site="")
+        html = self.client.get(reverse("admin:growth_customer_changelist")).content.decode()
+        self.assertIn(f'href="{reverse("growth:view_as", args=[by_hand.pk])}?lang=', html)
 
     def test_the_phone_book_names_the_other_site(self):
         self.boss()
