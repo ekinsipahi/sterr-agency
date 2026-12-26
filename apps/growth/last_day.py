@@ -38,7 +38,8 @@ def _stripe_agrees(sub):
     try:
         now = billing.retrieve_subscription(sub.stripe_subscription_id)
         if (STRIPE_STATUS.get(now.get("status")) == "active" and not billing.canceling(now)
-                and billing.period_end(now) == sub.current_period_end):
+                and billing.period_end(now) == sub.current_period_end
+                and (billing.monthly_amount(now) or sub.amount) == sub.amount):
             return True
         sync(now, sub.pk)
     except Exception:

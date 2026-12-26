@@ -390,8 +390,10 @@ def sync(stripe_sub, sub_id=None, source="stripe"):
             sub.status = status
         if sub.status != "canceled" and sub.cancel_at_period_end != was_canceling:
             change = "cancel_requested" if sub.cancel_at_period_end else "resumed"
-            sub.cancel_requested_at = timezone.now() if sub.cancel_at_period_end else None
-            sub.cancel_source = source if sub.cancel_at_period_end else ""
+            sub.cancel_requested_at, sub.cancel_source = None, ""
+        if sub.cancel_at_period_end and not sub.cancel_requested_at:
+            # Also when we hear of it only once the package has ended: the dispute text must not say "never canceled".
+            sub.cancel_requested_at, sub.cancel_source = billing.canceled_on(stripe_sub) or timezone.now(), source
         if was_status == "active" and sub.status == "past_due":
             payment = "payment_failed"
         elif was_status == "past_due" and sub.status == "active":

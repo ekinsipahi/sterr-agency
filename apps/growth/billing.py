@@ -162,6 +162,13 @@ def period_end(sub):
     return datetime.fromtimestamp(ts, tz=dt_timezone.utc) if ts else None
 
 
+def canceled_on(sub):
+    """When the customer canceled, by Stripe's clock (canceled_at of a subscription dict), or None. The news can
+    reach us days later, and the bank gets this date in a dispute."""
+    ts = sub.get("canceled_at")
+    return datetime.fromtimestamp(ts, tz=dt_timezone.utc) if ts else None
+
+
 def monthly_amount(sub):
     """The price of a subscription dict in dollars, or None (no price in it, or another currency)."""
     price = (((sub.get("items") or {}).get("data") or [{}])[0]).get("price") or {}

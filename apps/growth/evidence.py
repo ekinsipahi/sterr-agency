@@ -125,8 +125,8 @@ def build(sub):
     if sub.reminded_for:
         rebuttal += f" The renewal reminder, saying how to cancel, was emailed to {sub.email} before the renewal of {_utc(sub.reminded_for)}."
     if sub.last_day_for:
-        rebuttal += (f" A second email, on the last day before the renewal of {_utc(sub.last_day_for)}, gave the amount and "
-                     f"the link to sign in and cancel.")
+        rebuttal += (f" On the last day before the renewal of {_utc(sub.last_day_for)} an email to {sub.email} gave the amount and "
+                     "the link to sign in and cancel.")
     disclosure += " " + policy
     rebuttal += " " + policy + " " + carryover
     summary = [

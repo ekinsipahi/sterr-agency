@@ -868,6 +868,10 @@ class CancelTests(TestCase):
         self.assertContains(self.client.get(account), reverse("growth:resume", args=[self.sub.pk]))
         self.event("evt_p2", cancel_at=None)                 # taken back in the portal
         self.assertFalse(self.sub.cancel_at_period_end)
+        days_ago = timezone.now().replace(microsecond=0) - timedelta(days=3)
+        self.event("evt_p_late", cancel_at=end, canceled_at=int(days_ago.timestamp()))
+        self.assertEqual(self.sub.cancel_requested_at, days_ago)      # we hear of it late: the date is Stripe's
+        self.event("evt_p_back", cancel_at=None)
         self.event("evt_p3", cancel_at=end + 40 * 86400)     # ends later: this month still renews
         self.assertFalse(self.sub.cancel_at_period_end)
         self.assertContains(self.client.get(account), "Renews on")
@@ -1038,6 +1042,17 @@ class CancelTests(TestCase):
         self.assertEqual(str(self.sub.amount), "149.99")
         self.assertEqual(last_day.run(), 1)
         self.assertIn("$149.99 will then be charged", self.last_day_mails()[0].body)
+        AgencySubscription.objects.filter(pk=self.sub.pk).update(amount="79.99", last_day_for=None)      # the news never reached us
+        self.at_stripe["items"] = {"data": [{**ends, "price": {"unit_amount": 14999, "currency": "usd"}}]}
+        self.assertEqual((last_day.run(), last_day.run()), (0, 1))                                        # taken over, then sent
+        self.assertIn("$149.99 will then be charged", self.last_day_mails()[-1].body)
+
+    def test_a_cancel_we_hear_of_only_after_the_end_is_on_record(self):
+        end = int(self.sub.current_period_end.timestamp())
+        days_ago = timezone.now().replace(microsecond=0) - timedelta(days=9)
+        self.event("evt_ended", status="canceled", cancel_at=end, canceled_at=int(days_ago.timestamp()))
+        self.assertEqual((self.sub.status, self.sub.cancel_requested_at, self.sub.cancel_source), ("canceled", days_ago, "stripe"))
+        self.assertNotIn("never canceled", str(evidence.build(self.sub)))
 
     @override_settings(EMAIL_BACKEND="apps.leads.resend_backend.ResendEmailBackend", RESEND_API_KEY="re_test")
     def test_last_day_email_goes_once_even_if_the_mail_services_answer_is_lost(self):
