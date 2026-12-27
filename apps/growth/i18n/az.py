@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Tanınmış yaradıcılar və brendlər üçün",
     "plan_items": [
         "{followers} yeni izləyici",
-        "Bəyənmələr sizi izləyən insanlardan təbii şəkildə gəlir",
-        "Şərhlər təbii şəkildə gəlir, onları real insanlar yazır",
+        "İzləyicilərlə birlikdə oxşar sayda bəyənmə",
+        "Oxşar sayda şərh, onları real insanlar yazır",
         "Eyni insanlardan paylaşımlarınıza baxışlar",
         "30 gün ərzində",
     ],
