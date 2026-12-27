@@ -274,6 +274,11 @@ class PageTests(TestCase):
                         self.assertNotIn("0x4AAA-secret", html)
                         self.assertNotIn(HOST, html)   # loaded by site.js, once somebody touches a form
 
+    def test_login_and_signup_show_it_from_the_start(self):
+        with override_settings(DEBUG=False, **ON):
+            for path, seen in (("login", 1), ("signup", 1), ("password", 0)):
+                self.assertEqual(self.client.get(f"/account/{path}/?lang=en").content.decode().count(" data-bot-show"), seen, path)
+
     def test_a_content_policy_would_have_to_allow_cloudflare(self):
         """The site sends no Content-Security-Policy. One that is added later must let the widget through."""
         html = self.client.get("/account/login/?lang=en")

@@ -145,7 +145,7 @@
       {% else %}
       <div class="field">{{ field.label_tag }}{{ field }}{{ field.errors }}</div>
       {% endif %}{% endfor %}
-      {% include "partials/bot_check.html" with action=mode %}
+      {% if mode == "login" or mode == "signup" %}{% include "partials/bot_check.html" with action=mode show=True %}{% else %}{% include "partials/bot_check.html" with action=mode %}{% endif %}
       <button class="btn btn--signal btn--lg mt-s" type="submit" style="width:100%">{% if mode == "login" %}{{ gu.login_submit }}{% elif mode == "signup" %}{{ gu.signup_submit }}{% elif mode == "reset_confirm" %}{{ gu.reset_save }}{% else %}{{ gu.reset_submit }}{% endif %}</button>
       {% if mode == "login" %}
       <p class="muted mt-s" style="font-size:14px"><a href="{% url 'growth:reset' %}?lang={{ code }}">{{ gu.forgot }}</a></p>
