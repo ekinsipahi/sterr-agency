@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("Så ", "fungerar det."),
     "compare_title": ("Direkta följare vs ", "riktiga människor."),
     "compare_cols": ("", "Direkta följare / bottar", "Äkta följare från Sterr"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Influencerpaket. ", "Följare, likes, visningar och kommentarer i ett."),
     "packages_lead": "Vi säljer tillväxt som paket, precis som en byrå arbetar. Med varje paket får riktiga människor se din profil, nya varje dag i 30 dagar, och vi frågar om de vill följa dig, gilla och kommentera. Månadsvis, säg upp när du vill.",
     "plan_label": "Influencerpaket",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "För etablerade kreatörer och varumärken",
     "plan_items": [
         "{followers} nya följare",
-        "{likes} likes: 2–3 per ny följare",
-        "{comments} kommentarer skrivna av riktiga människor",
+        "Likes som kommer naturligt från dem som följer dig",
+        "Kommentarer som kommer naturligt, skrivna av riktiga människor",
         "Visningar på dina inlägg från samma människor",
         "Utspritt över 30 dagar",
     ],
@@ -87,7 +87,7 @@ UI = {
     "canceled": "Betalningen avbröts. Din prenumeration är sparad i ditt konto och du kan starta den när du vill.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes och kommentarer ingår. ", "Från samma riktiga människor."),
-    "engagement_text": "Vi säljer inte likes, visningar eller kommentarer separat. Likes som ingen människa står bakom straffas av {platform}s algoritm: du kanske inte märker det, men algoritmen har redan satt ett värde på ditt konto, så skapa inte ett värde som inte är äkta. I våra paket ber vi samma riktiga människor som följer dig att gilla det senaste du har publicerat och lämna en kommentar: oftast 2–3 likes per ny följare och ungefär en kommentar per 10. Om de gör det är upp till dem.",
+    "engagement_text": "Vi säljer inte likes, visningar eller kommentarer separat. Likes som ingen människa står bakom straffas av {platform}s algoritm: du kanske inte märker det, men algoritmen har redan satt ett värde på ditt konto, så skapa inte ett värde som inte är äkta. I våra paket ber vi samma riktiga människor som följer dig att gilla det senaste du har publicerat och lämna en kommentar. Om de gör det är upp till dem.",
     "instant_title": ("Direkt betyder inte kvalitet. ", "Det betyder bottar."),
     "instant_text": "Ingen riktig människa följer ett konto sekunder efter en betalning. När följare dyker upp direkt är det bottar. Vår tillväxt sprids ut över månaden eftersom varje följare är en riktig människa som har sett din profil och valt att följa dig.",
     "bots_title": ("Det dolda straffet ", "för falska följare."),
