@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Per creator affermati e brand",
     "plan_items": [
         "{followers} nuovi follower",
-        "Like che arrivano in modo naturale da chi ti segue",
-        "Commenti che arrivano in modo naturale, scritti da persone reali",
+        "Like in numero simile, da chi ti segue",
+        "Commenti in numero simile, scritti da persone reali",
         "Visualizzazioni sui tuoi post dalle stesse persone",
         "Distribuiti su 30 giorni",
     ],
@@ -89,7 +89,7 @@ UI = {
     "canceled": "Il pagamento è stato annullato. Il tuo abbonamento è salvato nel tuo account: puoi attivarlo quando vuoi.",
     # Shared blocks on the money pages
     "engagement_title": ("Like e commenti sono inclusi. ", "Dalle stesse persone reali."),
-    "engagement_text": "Non vendiamo like, visualizzazioni o commenti a parte. I like senza una persona dietro vengono penalizzati dall'algoritmo di {platform}: magari non te ne accorgi, ma l'algoritmo ha già dato un valore al tuo account, quindi non creare un valore che non è reale. Nei nostri pacchetti chiediamo alle stesse persone reali che ti seguono di mettere like al tuo contenuto più recente e di lasciare un commento. Se farlo o no, lo decidono loro.",
+    "engagement_text": "Non vendiamo like, visualizzazioni o commenti a parte. I like senza una persona dietro vengono penalizzati dall'algoritmo di {platform}: magari non te ne accorgi, ma l'algoritmo ha già dato un valore al tuo account, quindi non creare un valore che non è reale. Nei nostri pacchetti chiediamo alle stesse persone reali che ti seguono di mettere like al tuo contenuto più recente e di lasciare un commento. Ognuno decide per sé, e così insieme ai follower arrivano anche like e commenti, di solito in numero simile.",
     "instant_title": ("Istantaneo non significa qualità. ", "Significa bot."),
     "instant_text": "Nessuna persona reale segue un account pochi secondi dopo un pagamento. Quando i follower arrivano all'istante, sono bot. La nostra crescita si distribuisce lungo tutto il mese perché ogni follower è una persona reale che ha visto il tuo profilo e ha scelto di seguirti.",
     "bots_title": ("La penalizzazione nascosta ", "dei follower falsi."),
