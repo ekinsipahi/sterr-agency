@@ -154,7 +154,7 @@ DATA = {
         "faqs": [
             ("1.000 izləyici agentlik üçün azdırmı?", "İdarəetmə agentliyi üçün adətən bəli. Böyümə üçün isə başlamağın ən doğru vaxtıdır."),
             ("Kiçik influencer brendlərdən qazana bilərmi?", "Bəli, xüsusən real və yaxındakı auditoriyanı qiymətləndirən yerli brendlərdən."),
-            ("Sterr kiçik bloqer üçün nə qədərə başa gəlir?", "Agentlik paketi ayda $79.99-dır: adətən 1.000–4.000 real izləyici, eyni insanlardan bəyənmə və şərhlərlə."),
+            ("Sterr kiçik bloqer üçün nə qədərə başa gəlir?", "Agentlik paketi ayda $79.99-dır: adətən 1.000–4.000 real izləyici; eyni insanlardan çox vaxt ona yaxın sayda bəyənmə və şərh də gəlir."),
         ],
     },
 }
