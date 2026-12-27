@@ -382,7 +382,7 @@ DATA = {
             ("h2", "Lo que trae un mes de Starter Creator"),
             ("ul", [
                 "Normalmente 1.000–4.000 seguidores nuevos.",
-                "Likes que llegan de forma natural de quienes te siguen: unas publicaciones reciben más y otras menos.",
+                "Con los seguidores llegan también los likes de esas personas, por lo general en cantidades parecidas.",
                 "Comentarios escritos por esas personas, con sus propias palabras.",
                 "Visualizaciones de esas mismas personas y, a veces, algún guardado. La única cifra que estimamos es la de seguidores.",
             ]),
@@ -428,7 +428,7 @@ DATA = {
             ("callout", "Compra seguidores reales en Instagram: paquetes de agencia con seguidores, likes y comentarios desde $79.99 al mes."),
         ],
         "faqs": [
-            ("¿Los seguidores reales también me darán likes?", "Por lo general, sí. También les pedimos que den like a tu última publicación y dejen un comentario, y cada uno decide. Los likes llegan de forma natural, así que unas publicaciones reciben más y otras menos. No vendemos likes por separado, porque los likes sin una persona detrás son una señal falsa."),
+            ("¿Los seguidores reales también me darán likes?", "Por lo general, sí. También les pedimos que den like a tu última publicación y dejen un comentario, y cada uno decide. Lo normal es que los likes y los comentarios acompañen a los seguidores en un número similar. No vendemos likes por separado, porque los likes sin una persona detrás son una señal falsa."),
             ("¿Qué los convierte en seguidores de calidad?", "Son personas reales que vieron tu perfil y decidieron seguirte. La calidad está en quién es el seguidor, no en lo rápido que llega."),
             ("¿Puedo elegir una ciudad concreta?", "Puedes decirnos la ciudad, la región o el país que más te interesa y lo intentamos primero allí. No podemos prometer que todos vengan de un mismo lugar."),
         ],
@@ -479,7 +479,7 @@ DATA = {
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Cuánto tardan 1000 seguidores Instagram reales?", "Con Starter Creator, normalmente en el primer mes. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 1.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Starter Creator cuesta $79.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. Llegan de forma natural, por eso no damos una cifra de ninguno de los dos."),
+            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. Suelen venir a la par de los seguidores, en un volumen parecido."),
         ],
     },
     "pack_2k": {
@@ -503,7 +503,7 @@ DATA = {
         "faqs": [
             ("¿Cuánto tardan 2000 seguidores Instagram reales?", "Con Rising Influencer, normalmente en el primer mes. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 2.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Rising Influencer cuesta $149.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí. Quienes te siguen dan likes y comentan de forma natural, en unas publicaciones más que en otras."),
+            ("¿También recibo likes y comentarios?", "Sí: junto a los nuevos seguidores suele llegar un número similar de likes y comentarios, de esas mismas personas."),
         ],
     },
     "pack_3k": {
@@ -527,7 +527,7 @@ DATA = {
         "faqs": [
             ("¿Cuánto tardan 3000 seguidores Instagram reales?", "Con Rising Influencer, normalmente en uno o dos meses. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 3.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Rising Influencer cuesta $149.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí, de las personas que te siguen. Vienen de forma natural y el paquete no indica cuántos."),
+            ("¿También recibo likes y comentarios?", "Sí. La cifra del paquete es la de seguidores; los likes y los comentarios vienen con ellos, de esas personas y, por lo general, en una cantidad parecida."),
         ],
     },
     "pack_5k": {
@@ -551,7 +551,7 @@ DATA = {
         "faqs": [
             ("¿Cuánto tardan 5000 seguidores Instagram reales?", "Con Pro Influencer, normalmente en uno o dos meses. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 5.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Pro Influencer cuesta $279.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. No hay una cantidad fijada: cada una decide en cada publicación."),
+            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales: cada una decide, y lo habitual es que los likes y los comentarios se parezcan en número a los seguidores nuevos."),
         ],
     },
     "pack_10k": {
@@ -576,7 +576,7 @@ DATA = {
             ("¿Se pueden tener 10k seguidores en un día?", "Solo con bots. Las personas reales llegan cada día; con Pro Influencer, 10.000 seguidores de Instagram suelen llevar de uno a tres meses."),
             ("¿Cuánto cuesta llegar a 10k?", "Pro Influencer cuesta $279.99 al mes. Con 4.000–16.000 seguidores nuevos al mes, llegar a 10k lleva de uno a tres meses, y puedes cancelar cuando quieras desde tu cuenta."),
             ("¿Y si quiero más de 10k?", "Mantén el paquete activo: también después de los 10k mostramos tu perfil a personas nuevas y les pedimos que te sigan."),
-            ("¿Puedo comprar 10000 visualizaciones Instagram además de los seguidores?", "Como cifra cerrada, no. Quien abre tu perfil también ve tus publicaciones y tus Reels, así que las visualizaciones vienen con las visitas, pero no damos números. Lo único que estimamos son los seguidores; los likes y los comentarios llegan de forma natural de ellos."),
+            ("¿Puedo comprar 10000 visualizaciones Instagram además de los seguidores?", "Como cifra cerrada, no. Quien abre tu perfil también ve tus publicaciones y tus Reels, así que las visualizaciones vienen con las visitas, pero no damos números. Lo único que estimamos son los seguidores; con ellos suelen llegar likes y comentarios en cantidades parecidas."),
         ],
     },
     "agency": {
@@ -645,7 +645,7 @@ DATA = {
             ("ul", [
                 "Primeros días: los primeros seguidores reales, likes y comentarios.",
                 "Un mes: normalmente 1.000–4.000 seguidores nuevos con Starter Creator, hasta 4.000–16.000 con Pro Influencer.",
-                "Likes y comentarios: llegan de forma natural a medida que esas personas ven lo que publicas.",
+                "Likes y comentarios: van al ritmo de los seguidores, normalmente en una cantidad similar, a medida que esas personas ven lo que publicas.",
             ]),
             ("h2", "Cómo es el crecimiento de cada día"),
             ("p", "Cada día llegan seguidores nuevos, unos días más, otros menos. Ese ritmo irregular es el aspecto del crecimiento real."),
@@ -685,9 +685,9 @@ DATA = {
             ("p", "Con nosotros, normalmente 1.000–4.000 al mes con Starter Creator y hasta 4.000–16.000 con Pro Influencer, con likes y comentarios de esas mismas personas. Mantén el paquete activo y cada mes mostraremos tu perfil a personas nuevas y les pediremos que te sigan."),
         ],
         "faqs": [
-            ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, y algunos dan like y comentan. Los bots solo cambian un número y te cuestan alcance."),
+            ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, y con ellos llegan también likes y comentarios. Los bots solo cambian un número y te cuestan alcance."),
             ("¿Puedo comprar seguidores para una cuenta privada?", "Haz pública la cuenta mientras el paquete esté activo. Las personas reales no pueden seguir una cuenta privada sin tu aprobación."),
-            ("¿Se va a notar?", "Lo que se nota son las cifras que saltan de la noche a la mañana y los perfiles vacíos. Los seguidores reales no dejan ese rastro: llegan poco a poco, algunos dan like y comentan, y detrás de cada perfil hay una persona."),
+            ("¿Se va a notar?", "Lo que se nota son las cifras que saltan de la noche a la mañana y los perfiles vacíos. Los seguidores reales no dejan ese rastro: llegan poco a poco, traen likes y comentarios, y detrás de cada perfil hay una persona."),
             ("¿Cuánto cuesta comprar seguidores en Instagram?", "Al comprar seguidores Instagram, precio y forma de pago cambian mucho de una web a otra. Con nosotros los seguidores se compran dentro de un paquete mensual. El precio es de $79.99 al mes con Starter Creator, $149.99 con Rising Influencer y $279.99 con Pro Influencer. Seguidores, likes y comentarios llegan juntos, de las mismas personas."),
             ("¿Se pueden comprar bots en Instagram sin riesgo?", "No. Las normas de Instagram prohíben la interacción falsa, y una cuenta con bots puede perder alcance o quedar limitada. Se puede pagar por seguidores en Instagram sin usar bots: nosotros mostramos tu perfil a personas reales, les pedimos que te sigan y cada una decide."),
             ("¿Se puede comprar seguidores en Instagram desde México, Argentina o España?", "Sí, si tu tarjeta admite compras por internet en dólares estadounidenses: el precio está en esa moneda y tu banco hace el cambio. También puedes pagar con Apple Pay o Google Pay. En el pedido nos dices también de dónde te gustaría que vinieran los seguidores, y lo intentamos primero allí, sin prometer que todos vengan de ese lugar."),
@@ -746,14 +746,14 @@ DATA = {
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Qué incluye cada paquete?", "Seguidores reales, likes, visualizaciones y comentarios de las mismas personas, repartidos en 30 días. Cuanto mayor es el paquete, más personas ven tu perfil."),
             ("¿Puedo comprar visualizaciones y likes de Instagram por separado?", "No. Somos una agencia y vendemos el crecimiento en paquetes, porque los likes y las visualizaciones que no cuadran con tus seguidores son una señal falsa."),
-            ("¿Las cifras son fijas?", "La de seguidores es un rango mensual habitual. Los likes y los comentarios no tienen cifra: llegan de forma natural, porque cada persona decide en cada publicación."),
+            ("¿Las cifras son fijas?", "La de seguidores es un rango mensual habitual. Junto con los seguidores llegan también likes y comentarios, por lo general en cantidades parecidas: a las mismas personas les pedimos las tres cosas y cada una decide."),
         ],
     },
     "likes": {
         "title": "Comprar likes Instagram reales | Personas, no bots",
         "description": "Likes reales en Instagram que llegan de forma natural, de personas que de verdad miran tus posts. ✓ Sin contraseña ✓ Sin bots. Paquetes desde $79.99 al mes.",
         "h1": ("Likes de Instagram de personas reales. ", "Dentro de cada paquete."),
-        "lede": "Los likes de Instagram solo ayudan cuando hay una persona real detrás de cada uno. No vendemos likes por miles; nuestros paquetes traen personas reales a tu perfil, y de ellas vienen los likes, de forma natural: no prometemos ninguna cifra.",
+        "lede": "Los likes de Instagram solo ayudan cuando hay una persona real detrás de cada uno. No vendemos likes por miles; nuestros paquetes traen personas reales a tu perfil, y con los seguidores llegan sus likes, por lo general en un número similar.",
         "body": [
             ("h2", "Cómo comprar likes de Instagram online con Sterr"),
             ("p", "Elige un paquete para influencers, escribe tu usuario y de dónde debe venir tu público, y paga online de forma segura en nuestra web. A partir de ahí, mostramos tu perfil a personas reales cada día y les pedimos que te sigan y den like a tu última publicación. Cada una decide. Puedes comprar likes de Instagram ahora y ver los primeros en pocos días, nunca en segundos."),
@@ -763,7 +763,7 @@ DATA = {
                 "Rising Influencer ($149.99 al mes): normalmente 2.000–8.000 seguidores nuevos, con una promoción más fuerte.",
                 "Pro Influencer ($279.99 al mes): normalmente 4.000–16.000 seguidores nuevos, con posición prioritaria.",
             ]),
-            ("p", "Unas publicaciones reciben más likes y otras menos, por eso ningún paquete indica una cantidad."),
+            ("p", "En los tres paquetes, lo habitual es que los likes ronden el número de seguidores nuevos: la única cifra que ponemos es la de seguidores."),
             ("p", "¿Buscas 5, 10, 25 o 500 likes? No vendemos packs de una pequeña cantidad: cada paquete trae personas reales durante todo el mes, y les pedimos que den like a tu última publicación."),
             ("h2", "Personas reales, cuentas reales, likes auténticos"),
             ("p", "Comprar likes reales de Instagram que interactúan: likes auténticos y orgánicos de cuentas reales que parecen reales porque lo son. Alta calidad significa una persona que vio tu publicación y tocó like, no un script. Los likes Instagram reales que deja la gente son realistas en cantidad y en ritmo: llegan uno a uno, no todos en el mismo minuto."),
@@ -801,7 +801,7 @@ DATA = {
                 "Rising Influencer: normalmente 2.000–8.000 seguidores nuevos al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 4.000–16.000 seguidores nuevos al mes, con posición prioritaria.",
             ]),
-            ("p", "Los likes los ponen esas personas de forma natural: no fijamos cuántos por mes ni por publicación."),
+            ("p", "Cada mes, con los seguidores nuevos vienen sus likes, normalmente en un volumen parecido."),
             ("h2", "Sobre Trustpilot y las opiniones"),
             ("p", "Antes de comprar likes automáticos de Instagram, mucha gente busca opiniones en Trustpilot. No publicamos opiniones inventadas en ningún sitio. Júzganos por el primer mes: tus cifras están en tu cuenta."),
             ("callout", "Comprar likes de Instagram mensuales con un paquete que se renueva solo."),
@@ -853,7 +853,7 @@ DATA = {
         "faqs": [
             ("¿Puedo elegir qué Reels reciben likes?", "No. A los visitantes les pedimos que den like a tu última publicación, así que, cuando subes un Reel, los likes van a ese Reel. Un paquete mayor trae más seguidores y una promoción más fuerte."),
             ("¿Esas personas también me siguen?", "Muchas sí: los likes y los follows vienen de las mismas personas reales."),
-            ("¿Cuántos likes por Reel?", "Depende del Reel y del paquete; cada persona decide si da like."),
+            ("¿Cuántos likes por Reel?", "Para un Reel concreto no hay cifra, porque cada persona decide. En el conjunto del paquete, los likes suelen ir a la par de los seguidores."),
         ],
     },
     "views": {
@@ -940,13 +940,13 @@ DATA = {
         "title": "Comprar comentarios Instagram de personas reales | Paquetes",
         "description": "Compra comentarios de Instagram escritos por personas reales, que llegan de forma natural con tus seguidores nuevos. Sin bots ni copiar y pegar.",
         "h1": ("Comentarios de Instagram de personas reales. ", "Escritos por ellas, sobre tu publicación."),
-        "lede": "Si vas a comprar comentarios de Instagram a un servicio de bots, recibes las mismas cinco frases en cada publicación. Nuestros paquetes traen personas reales, y algunas comentan. Los comentarios llegan de forma natural, así que no prometemos cuántos.",
+        "lede": "Si vas a comprar comentarios de Instagram a un servicio de bots, recibes las mismas cinco frases en cada publicación. Nuestros paquetes traen personas reales y les pedimos que comenten: con los seguidores llegan también comentarios, por lo general en una cantidad parecida.",
         "body": [
             ("h2", "Cómo conseguir comentarios en Instagram que cuenten"),
-            ("p", "Conseguir comentarios en Instagram al estilo de una agencia: mostramos tu perfil a personas reales y les pedimos que te sigan, den like a tu última publicación y dejen un comentario. Algunas escriben algo, con sus propias palabras. Así se consiguen comentarios en publicaciones de Instagram que abren conversaciones."),
+            ("p", "Conseguir comentarios en Instagram al estilo de una agencia: mostramos tu perfil a personas reales y les pedimos que te sigan, den like a tu última publicación y dejen un comentario. Cada una decide y escribe con sus propias palabras. Así se consiguen comentarios en publicaciones de Instagram que abren conversaciones."),
             ("h2", "Cuántos comentarios trae cada paquete"),
             ("ul", [
-                "Starter Creator: normalmente 1.000–4.000 seguidores nuevos al mes, y algunos de ellos comentan.",
+                "Starter Creator: normalmente 1.000–4.000 seguidores nuevos al mes, y con ellos sus comentarios.",
                 "Rising Influencer: normalmente 2.000–8.000 seguidores nuevos al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 4.000–16.000 seguidores nuevos al mes: más personas que pueden comentar.",
             ]),
@@ -961,7 +961,7 @@ DATA = {
         "faqs": [
             ("¿Escribís vosotros los comentarios?", "No. Las personas reales escriben sus propios comentarios, por eso suenan reales."),
             ("¿Puedo elegir las publicaciones?", "No. Pedimos a los visitantes que comenten tu última publicación. Un paquete mayor trae más seguidores y una promoción más fuerte."),
-            ("¿Todas las publicaciones recibirán comentarios?", "No prometemos ninguna cifra: cada visitante decide si escribe algo, así que unas publicaciones reciben más comentarios que otras."),
+            ("¿Todas las publicaciones recibirán comentarios?", "Para una publicación concreta no hay promesa: cada visitante decide si escribe algo, así que unas publicaciones reciben más comentarios que otras."),
         ],
     },
     "comments_custom": {
@@ -985,7 +985,7 @@ DATA = {
         "faqs": [
             ("¿Puedo deciros qué deben decir los comentarios?", "No. Las personas reales escriben lo que piensan, y justo por eso los comentarios encajan."),
             ("¿Ofrecéis comentarios de cuentas verificadas?", "No. Prometer comentarios de cuentas verificadas o de famosos sería engañoso."),
-            ("¿Cuántos comentarios recibiré?", "No hay una cantidad fijada. Los escriben, de forma natural, quienes ven tu publicación y tienen algo que decir."),
+            ("¿Cuántos comentarios recibiré?", "Por lo general, un número parecido al de seguidores nuevos. Los escriben quienes ven tu publicación y tienen algo que decir."),
             ("¿Qué recibo al comprar comentarios Instagram personalizados con Sterr?", "Personas que ven tu perfil y escriben con sus propias palabras. Los comentarios llegan dentro de un paquete mensual, junto con los seguidores y los likes de esas mismas personas. Sueltos no los vendemos, y el texto no lo decidimos ni tú ni nosotros."),
         ],
     },
