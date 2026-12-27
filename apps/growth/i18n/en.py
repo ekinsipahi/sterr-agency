@@ -23,7 +23,7 @@ UI = {
     "steps_title": ("How it ", "works."),
     "compare_title": ("Instant followers vs ", "real people."),
     "compare_cols": ("", "Instant / bot followers", "Sterr real followers"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Influencer packages. ", "Followers, likes, views and comments in one."),
     "packages_lead": "We sell growth as packages, the way an agency works. Every package brings followers, likes, views and comments from real people, spread over 30 days. Monthly, cancel any time.",
     "plan_label": "Influencer package",
@@ -35,8 +35,8 @@ UI = {
     "plan_pro_for": "For established creators and brands",
     "plan_items": [
         "{followers} new followers",
-        "{likes} likes: 2–3 per new follower",
-        "{comments} comments written by real people",
+        "Likes that come naturally from the people who follow",
+        "Comments that come naturally, written by real people",
         "Views on your posts from the same people",
         "Spread over 30 days",
     ],
@@ -202,8 +202,8 @@ YOUTUBE = {
     "plan_starter_for": "For new and small channels",
     "plan_items": [
         "{followers} new subscribers",
-        "{likes} likes: 2–3 per new subscriber",
-        "{comments} comments written by real people",
+        "Likes that come naturally from the people who subscribe",
+        "Comments that come naturally, written by real people",
         "Views on your videos from the same people",
         "Spread over 30 days",
     ],
