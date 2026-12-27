@@ -153,7 +153,7 @@ DATA = {
         "faqs": [
             ("Sind 1.000 Follower zu wenig für eine Agentur?", "Für eine Management-Agentur meist ja. Für Wachstum ist es der perfekte Zeitpunkt, um anzufangen."),
             ("Können kleine Creator mit Marken Geld verdienen?", "Ja, besonders mit lokalen Marken, die ein echtes Publikum in der Nähe schätzen."),
-            ("Was kostet Sterr für kleine Creator?", "Das Agenturpaket kostet $79.99 im Monat: typischerweise 1.000–4.000 echte Follower, mit Likes und Kommentaren von denselben Menschen."),
+            ("Was kostet Sterr für kleine Creator?", "Das Agenturpaket kostet $79.99 im Monat: typischerweise 1.000–4.000 echte Follower, mit Likes und Kommentaren von denselben Menschen, meist in ähnlicher Zahl wie die Follower."),
         ],
     },
 }
