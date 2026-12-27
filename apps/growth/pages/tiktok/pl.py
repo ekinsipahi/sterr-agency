@@ -716,7 +716,7 @@ DATA = {
             ]),
             ("p", "Wszystkie trzy rozkładają wzrost na 30 dni i odnawiają się co miesiąc, dopóki nie zrezygnujesz. Polubienia i komentarze przychodzą naturalnie od tych samych osób. Chcesz polubienia i udostępnienia? Udostępnienia i zapisy mogą pochodzić od tych samych osób, ale o to nie prosimy, więc nie podajemy żadnej liczby."),
             ("h2", "Dlaczego pakiety, a nie pojedyncze usługi"),
-            ("p", "Jeśli osobno chcesz kupić komentarze i polubienia, a w innym miejscu kupić obserwujących i wyświetlenia, liczby do siebie nie pasują: 10 000 polubień pod postem konta z 800 obserwującymi to dla algorytmu czerwona flaga. W pakiecie polubienia, wyświetlenia i komentarze rosną w tym samym tempie co obserwujący, tak jak wygląda prawdziwy wzrost. Właśnie po to są pakiety dla influencerów."),
+            ("p", "Jeśli osobno chcesz kupić komentarze i polubienia, a w innym miejscu kupić obserwujących i wyświetlenia, liczby do siebie nie pasują: 10 000 polubień pod postem konta z 800 obserwującymi to dla algorytmu czerwona flaga. W pakiecie polubienia, wyświetlenia i komentarze przybywają razem z obserwującymi, tak jak wygląda prawdziwy wzrost. Właśnie po to są pakiety dla influencerów."),
             ("h2", "Tanie polubienia i wyświetlenia?"),
             ("p", "Polubienia i wyświetlenia na TikToku z usług „natychmiast” to boty. Przychodzą w kilka minut, nigdy nie obserwują, a TikTok po cichu obniża zasięg kont, które z nich korzystają. Nasze pakiety kosztują więcej niż paczka botów za $2 i mniej niż zasięg, który można przez nie stracić. Jeśli chcesz kupić polubienia i wyświetlenia na TikToku, kupuj je od ludzi, a nie od botów."),
             ("callout", "Wybierz Starter Creator, Rising Influencer lub Pro Influencer i zacznij rosnąć w ciągu kilku dni."),
@@ -725,7 +725,7 @@ DATA = {
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
             ("Co jest w każdym pakiecie?", "Prawdziwi obserwujący, polubienia, wyświetlenia i komentarze od tych samych ludzi, rozłożone na 30 dni. Im większy pakiet, tym więcej osób widzi Twój profil."),
             ("Czy mogę kupić same wyświetlenia i polubienia na TikToku?", "Nie. Jesteśmy agencją i sprzedajemy wzrost w pakietach, bo polubienia i wyświetlenia, które nie pasują do liczby obserwujących, to fałszywy sygnał."),
-            ("Czy liczby są stałe?", "To typowe miesięczne zakresy. Prawdziwi ludzie sami decydują, czy obserwować i lajkować, więc każdy miesiąc wygląda trochę inaczej."),
+            ("Czy liczby są stałe?", "Dla obserwujących to typowe miesięczne zakresy. Prawdziwi ludzie sami decydują, czy obserwować i lajkować, więc każdy miesiąc wygląda trochę inaczej."),
         ],
     },
     "likes": {
