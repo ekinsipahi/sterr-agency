@@ -247,11 +247,11 @@ DATA = {
             ("h2", "Ce aduce o lună de Starter Creator"),
             ("ul", [
                 "De obicei 1.000–4.000 de urmăritori noi.",
-                "2–3 like-uri de la fiecare urmăritor nou: de obicei 2.000–12.000 de like-uri.",
-                "Cam un comentariu la fiecare 10 urmăritori noi: de obicei 100–400 de comentarii.",
-                "Vizualizări de la aceiași oameni și, uneori, salvări; pentru ele nu dăm cifre.",
+                "Like-uri: vin în mod natural de la cei care te urmăresc, mai multe la unele postări, mai puține la altele.",
+                "Comentarii, scrise de cei care au ceva de spus.",
+                "Vizualizări de la aceiași oameni și, uneori, salvări.",
             ]),
-            ("p", "Rising Influencer aduce de obicei cam dublu, Pro Influencer cam de patru ori mai mult. Sunt estimări bazate pe ce fac oamenii reali în realitate. Fiecare urmăritor este un om care a ales să te urmărească, așa că unele luni aduc mai mult, altele mai puțin."),
+            ("p", "La urmăritori, Rising Influencer aduce de obicei cam dublu, Pro Influencer cam de patru ori mai mult. Sunt estimări bazate pe ce fac oamenii reali în realitate. Fiecare urmăritor este un om care a ales să te urmărească, așa că unele luni aduc mai mult, altele mai puțin."),
             ("h2", "Cum cumperi urmăritori pe Instagram cu Sterr"),
             ("ul", [
                 "Introduci numele de utilizator și locul care contează cel mai mult pentru tine, după țară sau oraș: urmăritori italieni, germani sau americani, de exemplu. Încercăm mai întâi acolo. Păstrezi contul public.",
@@ -265,7 +265,7 @@ DATA = {
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
             ("Este sigur să cumpăr urmăritori Instagram de la Sterr?", "Urmăritorii tăi noi sunt oameni reali. Nu folosim boți sau instrumente automate, iar parola nu ți-o cerem niciodată. Felul în care este tratat un cont îl hotărăște întotdeauna Instagram."),
             ("Urmăritorii sunt reali?", "Da, fiecare este un om real. De aceea creșterea se întinde pe toată luna, în loc să apară într-un minut. Dacă vezi followeri Instagram care apar cu miile într-o oră, sunt conturi fără nimeni în spate."),
-            ("Câți urmăritori primesc?", "De obicei 1.000–4.000 pe lună cu Starter Creator, 2.000–8.000 cu Rising Influencer și 4.000–16.000 cu Pro Influencer, cu 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Oamenii reali decid singuri, așa că fiecare lună e puțin diferită."),
+            ("Câți urmăritori primesc?", "De obicei 1.000–4.000 pe lună cu Starter Creator, 2.000–8.000 cu Rising Influencer și 4.000–16.000 cu Pro Influencer. Oamenii reali decid singuri, așa că fiecare lună e puțin diferită."),
             ("Aveți nevoie de parola mea?", "Niciodată. Ne trebuie numele tău de utilizator, nu parola de Instagram. Păstrează contul public cât timp pachetul este activ."),
             ("Pot alege de unde vin urmăritorii?", "Ne poți spune orașul, regiunea sau țara care contează cel mai mult pentru tine și încercăm mai întâi acolo. Nu putem promite că toți vin dintr-un singur loc. În formularul de comandă vezi ce limbi vorbesc acum oamenii din rețeaua noastră."),
             ("După ce recunoști un site bun pentru urmăritori?", "După trei lucruri: nu îți cere niciodată parola, creșterea durează zile și săptămâni și îți spune cine sunt urmăritorii. Dacă un site promite mii în câteva minute, aceia sunt boți."),
@@ -280,7 +280,7 @@ DATA = {
             ("h2", "Ce înseamnă „real” aici"),
             ("p", "Urmăritorii Instagram reali și activi sunt oameni autentici, cu propriile conturi, poze și vieți. Nu doar par reali, chiar sunt. Asta îi face urmăritori Instagram de calitate. Le arătăm profilul tău și îi rugăm să te urmărească, să dea like și să comenteze; fiecare decide singur. Unii pot deveni și clienți."),
             ("h2", "Urmăritori Instagram care interacționează"),
-            ("p", "Interacțiunea reală nu se poate falsifica, se câștigă de la oameni. Pentru că urmăritorii noștri sunt oameni autentici, care aleg singuri să te urmărească, sunt urmăritori Instagram activi și realiști, care interacționează: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10."),
+            ("p", "Interacțiunea reală nu se poate falsifica, se câștigă de la oameni. Pentru că urmăritorii noștri sunt oameni autentici, care aleg singuri să te urmărească, sunt urmăritori Instagram activi și realiști, care interacționează, cu like-uri și comentarii atunci când o postare le spune ceva."),
             ("h2", "Organic, autentic, țintit"),
             ("ul", [
                 "Organic: oameni cărora le arătăm profilul tău și pe care îi rugăm să te urmărească; dacă o fac, e decizia lor, nu a unui script.",
@@ -291,7 +291,7 @@ DATA = {
             ("callout", "Cumpără urmăritori Instagram reali: pachete de agenție cu urmăritori, like-uri și comentarii, de la $79.99 pe lună."),
         ],
         "faqs": [
-            ("Urmăritorii reali îmi vor da și like-uri?", "De regulă, da. Îi rugăm să dea like și la cea mai nouă postare a ta și să lase un comentariu; dacă o fac sau nu, e alegerea lor. De obicei vin 2–3 like-uri de la fiecare urmăritor nou. Nu vindem like-uri separat, pentru că aprecierile fără un om în spate sunt un semnal fals."),
+            ("Urmăritorii reali îmi vor da și like-uri?", "De regulă, da: like-urile vin în mod natural de la cei care te urmăresc, la unele postări mai multe, la altele mai puține, de aceea nu anunțăm nicio cifră. Îi rugăm să dea like și la cea mai nouă postare a ta și să lase un comentariu; dacă o fac sau nu, e alegerea lor. Nu vindem like-uri separat, pentru că aprecierile fără un om în spate sunt un semnal fals."),
             ("Ce îi face urmăritori Instagram de calitate?", "Sunt oameni reali care ți-au văzut profilul și au ales să te urmărească. Calitatea ține de cine este urmăritorul, nu de cât de repede vine."),
             ("Pot ținti un anumit oraș?", "Ne poți spune orașul, regiunea sau țara care contează cel mai mult pentru tine și încercăm mai întâi acolo. Nu putem promite că toți vin dintr-un singur loc."),
         ],
@@ -303,7 +303,7 @@ DATA = {
         "lede": "Cei mai ieftini urmăritori sunt boții. Pachetele noastre de agenție îți aduc oameni reali la un preț lunar mic: urmăritori, like-uri și comentarii împreună.",
         "body": [
             ("h2", "Prețurile noastre"),
-            ("p", "Trei pachete pentru influenceri, facturate lunar: Starter Creator $79.99, Rising Influencer $149.99 și Pro Influencer $279.99. O lună de Starter aduce de obicei 1.000–4.000 de urmăritori noi, Rising 2.000–8.000 și Pro 4.000–16.000, fiecare cu 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10. Fără extra, fără costuri în plus pentru like-uri sau comentarii."),
+            ("p", "Trei pachete pentru influenceri, facturate lunar: Starter Creator $79.99, Rising Influencer $149.99 și Pro Influencer $279.99. O lună de Starter aduce de obicei 1.000–4.000 de urmăritori noi, Rising 2.000–8.000 și Pro 4.000–16.000. Fără extra, fără costuri în plus pentru like-uri sau comentarii."),
             ("h2", "De ce să nu cumperi urmăritori Instagram ieftini în altă parte?"),
             ("p", "Un pachet de 10.000 de urmăritori la $5 înseamnă 10.000 de boți. Nu se uită, nu apreciază și nu cumpără, mulți sunt șterși în câteva săptămâni, iar cei care rămân îți scad acoperirea pe tăcute. Cost mic la început, cost mare mai târziu. Cine caută „urmaritori instagram ieftini” găsește de obicei exact asta."),
             ("h2", "Lunar, anulezi oricând"),
@@ -329,7 +329,7 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Afaceri noi, creatori la început de drum și oricine vrea să cumpere 1000 de urmăritori Instagram ca să vadă cum se simte o creștere reală. Dacă ai căutat „cumpara 1000 urmaritori instagram”, de aici pornești."),
             ("h2", "Cum ajungi la 1.000"),
-            ("p", "Nu vindem un pachet fix de 1.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Starter Creator ajungi de obicei la 1.000 în prima lună."),
+            ("p", "Nu vindem un pachet fix de 1.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. Cu Starter Creator ajungi de obicei la 1.000 în prima lună."),
             ("ul", [
                 "Primele zile: primii urmăritori reali, like-uri și comentarii.",
                 "Săptămânile 2–4: urmăritori noi în fiecare zi.",
@@ -342,7 +342,7 @@ DATA = {
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
             ("Cât durează până la 1.000 de urmăritori reali?", "Cu Starter Creator, de obicei în prima lună. Oamenii reali urmăresc în ritmul lor, așa că fiecare lună e puțin diferită."),
             ("Este un pachet unic de 1.000?", "Nu. Vindem creșterea sub formă de pachete lunare de agenție; Starter Creator costă $79.99 pe lună și îl poți anula oricând din contul tău."),
-            ("Primesc și like-uri și comentarii?", "Da, de la aceiași oameni reali: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10."),
+            ("Primesc și like-uri și comentarii?", "Da, de la aceiași oameni reali: like-urile vin în mod natural odată cu urmăritorii noi, iar unii lasă și un comentariu."),
         ],
     },
     "pack_2k": {
@@ -354,7 +354,7 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Conturile care vor să cumpere 2000 de urmăritori Instagram ca să pară consacrate în ochii vizitatorilor noi, cu un public care chiar interacționează. Exact ce caută cine scrie „cumpara 2000 urmaritori instagram”."),
             ("h2", "Cum ajungi la 2.000"),
-            ("p", "Nu vindem un pachet fix de 2.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Rising Influencer ajungi de obicei la 2.000 în prima lună."),
+            ("p", "Nu vindem un pachet fix de 2.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. Cu Rising Influencer ajungi de obicei la 2.000 în prima lună."),
             ("ul", [
                 "Prima săptămână: primii urmăritori reali, like-uri și comentarii.",
                 "Prima lună cu Rising Influencer: de obicei 2.000–8.000 de urmăritori noi.",
@@ -366,7 +366,7 @@ DATA = {
         "faqs": [
             ("Cât durează până la 2.000 de urmăritori reali?", "Cu Rising Influencer, de obicei în prima lună. Oamenii reali urmăresc în ritmul lor, așa că fiecare lună e puțin diferită."),
             ("Este un pachet unic de 2.000?", "Nu. Vindem creșterea sub formă de pachete lunare de agenție; Rising Influencer costă $149.99 pe lună și îl poți anula oricând din contul tău."),
-            ("Primesc și like-uri și comentarii?", "Da, de la aceiași oameni reali: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10."),
+            ("Primesc și like-uri și comentarii?", "Da. Cei care te urmăresc apreciază și comentează în mod natural ce le place; unele postări primesc mai mult decât altele."),
         ],
     },
     "pack_3k": {
@@ -378,11 +378,11 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Afaceri și creatori care vor să cumpere 3000 de urmăritori Instagram: pragul de la care un cont începe să inspire încredere de la prima vedere. Cine caută „cumpara 3000 urmaritori instagram” ajunge cel mai des aici."),
             ("h2", "Cum ajungi la 3.000"),
-            ("p", "Nu vindem un pachet fix de 3.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Rising Influencer ajungi de obicei la 3.000 în una până la două luni."),
+            ("p", "Nu vindem un pachet fix de 3.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. Cu Rising Influencer ajungi de obicei la 3.000 în una până la două luni."),
             ("ul", [
                 "Prima lună: de obicei 2.000–8.000 de urmăritori noi.",
                 "Luna a doua: de obicei restul, dacă prima a adus mai puțin de 3.000.",
-                "Pe tot parcursul: 2–3 like-uri de la fiecare urmăritor nou și un comentariu la fiecare 10.",
+                "Pe tot parcursul: îi rugăm pe vizitatori să dea like la cea mai nouă postare a ta și să comenteze.",
             ]),
             ("h2", "De ce 3.000 într-o zi ar fi boți"),
             ("p", "Site-urile care vând 3.000 de urmăritori într-o zi vând boți. Nu dau like, nu comentează, sunt șterși în valuri, iar cei care rămân îți scad pe tăcute acoperirea postărilor."),
@@ -390,7 +390,7 @@ DATA = {
         "faqs": [
             ("Cât durează până la 3.000 de urmăritori reali?", "Cu Rising Influencer, de obicei una până la două luni. Oamenii reali urmăresc în ritmul lor, așa că fiecare lună e puțin diferită."),
             ("Este un pachet unic de 3.000?", "Nu. Vindem creșterea sub formă de pachete lunare de agenție; Rising Influencer costă $149.99 pe lună și îl poți anula oricând din contul tău."),
-            ("Primesc și like-uri și comentarii?", "Da, de la aceiași oameni reali: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10."),
+            ("Primesc și like-uri și comentarii?", "Da, de la aceiași oameni reali. Ele vin în mod natural de la urmăritorii tăi, de aceea pachetul nu anunță un număr pentru ele."),
         ],
     },
     "pack_5k": {
@@ -402,11 +402,11 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Branduri și creatori care vor să cumpere 5000 de urmăritori Instagram și să construiască, lună de lună, un public real. Dacă ai căutat „cumpara 5000 urmaritori instagram”, acesta este pachetul."),
             ("h2", "Cum ajungi la 5.000"),
-            ("p", "Nu vindem un pachet fix de 5.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Pro Influencer ajungi de obicei la 5.000 în una până la două luni."),
+            ("p", "Nu vindem un pachet fix de 5.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. Cu Pro Influencer ajungi de obicei la 5.000 în una până la două luni."),
             ("ul", [
                 "Prima lună cu Pro Influencer: de obicei 4.000–16.000 de urmăritori noi.",
                 "Cu Rising Influencer: de obicei una până la trei luni.",
-                "Pe parcurs: 10.000–15.000 de like-uri de la aceiași oameni.",
+                "Pe parcurs: like-uri și comentarii de la aceiași oameni.",
             ]),
             ("h2", "De ce 5.000 într-o zi ar fi boți"),
             ("p", "Site-urile care vând 5.000 de urmăritori într-o zi vând boți. Nu dau like, nu comentează, sunt șterși în valuri, iar cei care rămân îți scad pe tăcute acoperirea postărilor."),
@@ -414,7 +414,7 @@ DATA = {
         "faqs": [
             ("Cât durează până la 5.000 de urmăritori reali?", "Cu Pro Influencer, de obicei una până la două luni. Oamenii reali urmăresc în ritmul lor, așa că fiecare lună e puțin diferită."),
             ("Este un pachet unic de 5.000?", "Nu. Vindem creșterea sub formă de pachete lunare de agenție; Pro Influencer costă $279.99 pe lună și îl poți anula oricând din contul tău."),
-            ("Primesc și like-uri și comentarii?", "Da, de la aceiași oameni reali: de obicei 2–3 like-uri de la fiecare urmăritor nou și cam un comentariu la fiecare 10."),
+            ("Primesc și like-uri și comentarii?", "Da: cei care te urmăresc sunt și cei care dau like și comentează, în mod natural, fiecare atunci când are chef."),
         ],
     },
     "pack_10k": {
@@ -426,11 +426,11 @@ DATA = {
             ("h2", "Pentru cine este"),
             ("p", "Conturile care vor să cumpere 10k urmăritori Instagram și să treacă pragul cu un public care chiar există: branduri, creatori și afaceri care joacă pe termen lung."),
             ("h2", "Cum ajungi la 10.000"),
-            ("p", "Nu vindem un pachet fix de 10.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. De obicei, fiecare urmăritor nou lasă 2–3 like-uri și cam unul din 10 scrie un comentariu. Cu Pro Influencer ajungi de obicei la 10.000 de urmăritori Instagram în una până la trei luni."),
+            ("p", "Nu vindem un pachet fix de 10.000, pentru că oamenii reali decid singuri dacă te urmăresc. Vindem creșterea sub formă de pachete de agenție: în fiecare zi arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like și să comenteze. Cu Pro Influencer ajungi de obicei la 10.000 de urmăritori Instagram în una până la trei luni."),
             ("ul", [
                 "Prima lună: de obicei 4.000–16.000 de urmăritori noi.",
                 "Lunile a doua și a treia: profilul tău ajunge în continuare, zi de zi, în fața unor oameni noi.",
-                "Pe drumul spre 10k: 20.000–30.000 de like-uri și cam 1.000 de comentarii.",
+                "Pe drumul spre 10k: like-urile și comentariile vin în mod natural de la urmăritorii noi.",
             ]),
             ("h2", "De ce 10.000 într-o zi ar fi boți"),
             ("p", "Site-urile care vând 10.000 de urmăritori într-o zi vând boți. Nu dau like, nu comentează, sunt șterși în valuri, iar cei care rămân îți scad pe tăcute acoperirea postărilor."),
@@ -507,8 +507,8 @@ DATA = {
             ("ul", [
                 "Primele zile: primii urmăritori reali, like-uri și comentarii.",
                 "O lună: de obicei 1.000–4.000 de urmăritori noi cu Starter Creator, până la 4.000–16.000 cu Pro Influencer.",
-                "Like-uri: 2–3 de la fiecare urmăritor nou.",
-                "Comentarii: cam unul la fiecare 10 urmăritori noi.",
+                "Like-uri: vin în mod natural de la urmăritorii noi, fără un număr anunțat.",
+                "Comentarii: scrise de cei care au ceva de spus.",
             ]),
             ("h2", "Cum arată creșterea zilnică"),
             ("p", "Urmăritorii noi vin zilnic: în unele zile mai mulți, în altele mai puțini. Acest ritm neregulat este exact cum arată creșterea reală."),
@@ -590,11 +590,11 @@ DATA = {
             ("p", "Majoritatea site-urilor vând like-uri, vizualizări și urmăritori pe bucăți, fiecare dintr-o altă grămadă de boți. Noi facem invers: un pachet, un singur public. Tot ce aduce pachetul vine de la aceiași oameni reali. De aceea la noi poți să cumperi like-uri și urmăritori Instagram, vizualizări și comentarii doar sub formă de pachet."),
             ("h2", "Trei pachete, la fiecare 30 de zile"),
             ("ul", [
-                "Starter Creator, $79.99 pe lună: de obicei 1.000–4.000 de urmăritori noi, 2.000–12.000 de like-uri, 100–400 de comentarii, plus vizualizări.",
-                "Rising Influencer, $149.99 pe lună: de obicei 2.000–8.000 de urmăritori noi, 4.000–24.000 de like-uri, 200–800 de comentarii, plus vizualizări, cu o promovare mai puternică.",
-                "Pro Influencer, $279.99 pe lună: de obicei 4.000–16.000 de urmăritori noi, 8.000–48.000 de like-uri, 400–1.600 de comentarii, plus vizualizări, prioritate la afișare și o linie directă pe WhatsApp.",
+                "Starter Creator, $79.99 pe lună: de obicei 1.000–4.000 de urmăritori noi, cu like-uri, comentarii și vizualizări.",
+                "Rising Influencer, $149.99 pe lună: de obicei 2.000–8.000 de urmăritori noi, cu like-uri, comentarii, vizualizări și o promovare mai puternică.",
+                "Pro Influencer, $279.99 pe lună: de obicei 4.000–16.000 de urmăritori noi, cu like-uri, comentarii, vizualizări, prioritate la afișare și o linie directă pe WhatsApp.",
             ]),
-            ("p", "Toate trei împart livrarea pe 30 de zile și se reînnoiesc lunar până anulezi. Vrei like-uri și distribuiri? Distribuirile și salvările pot veni de la aceiași oameni; nu le cerem asta vizitatorilor, așa că nu dăm cifre."),
+            ("p", "Toate trei împart livrarea pe 30 de zile și se reînnoiesc lunar până anulezi. Vrei like-uri și distribuiri? Distribuirile și salvările pot veni de la aceiași oameni; nu le cerem asta vizitatorilor."),
             ("h2", "De ce pachete Instagram și nu servicii separate"),
             ("p", "Dacă vrei să cumperi comentarii și like-uri Instagram separat, sau iei urmăritori și vizualizări Instagram din locuri diferite, cifrele nu se potrivesc: 10.000 de like-uri la o postare a unui cont cu 800 de urmăritori este un semnal de alarmă pentru algoritm. Într-un pachet, like-urile, vizualizările și comentariile cresc în pas cu urmăritorii, exact cum arată creșterea reală."),
             ("h2", "Vrei like-uri și vizualizări Instagram ieftine?"),
@@ -605,24 +605,24 @@ DATA = {
             ("Ce se întâmplă dacă nu este atins obiectivul lunar de creștere?", "Ritmul de creștere poate varia de la o lună la alta. De exemplu, dacă nu atingem obiectivul de 1.000 de urmăritori noi într-o lună, înregistrăm diferența ca o creștere de completat pentru tine. Numărul nu se pierde: îl completăm în lunile următoare, în plus față de creșterea acelor luni, fără costuri suplimentare."),
             ("Ce conține fiecare pachet?", "Urmăritori reali, like-uri, vizualizări și comentarii de la aceiași oameni, pe parcursul a 30 de zile. Cu cât pachetul e mai mare, cu atât mai mulți oameni îți văd profilul."),
             ("Pot cumpăra doar vizualizări și like-uri Instagram?", "Nu. Suntem o agenție și vindem creșterea sub formă de pachete, pentru că like-urile și vizualizările care nu se potrivesc cu urmăritorii sunt un semnal fals."),
-            ("Cifrele sunt fixe?", "Sunt intervale lunare obișnuite. Oamenii reali aleg să te urmărească și să dea like, așa că fiecare lună e puțin diferită."),
+            ("Cifrele sunt fixe?", "Pentru urmăritori sunt intervale lunare obișnuite: oamenii reali aleg să te urmărească, așa că fiecare lună e puțin diferită. Like-urile și comentariile vin în mod natural de la ei, iar pachetul nu le fixează numărul."),
         ],
     },
     "likes": {
         "title": "Cumpără like-uri Instagram de la oameni reali | Pachete de agenție",
-        "description": "Cumpără like-uri Instagram de la oameni reali, nu boți: 2–3 like-uri de la fiecare urmăritor nou în pachetele noastre. Conturi reale, organic, de la $79.99 pe lună.",
+        "description": "Cumpără like-uri Instagram de la oameni reali, nu boți: ele vin în mod natural de la urmăritorii tăi noi. Conturi reale, organic, de la $79.99 pe lună.",
         "h1": ("Like-uri Instagram de la oameni reali. ", "În fiecare pachet."),
-        "lede": "Like-urile Instagram ajută doar când în spatele fiecăruia se află un om real. Nu vindem like-uri cu miile; pachetele noastre aduc oameni reali pe profilul tău, iar de la fiecare urmăritor nou vin de obicei 2–3 like-uri.",
+        "lede": "Like-urile Instagram ajută doar când în spatele fiecăruia se află un om real. Nu vindem like-uri cu miile; pachetele noastre aduc oameni reali pe profilul tău, iar like-urile vin în mod natural de la cei care te urmăresc.",
         "body": [
             ("h2", "Cum cumperi like-uri Instagram online cu Sterr"),
             ("p", "Alegi un pachet pentru influenceri, introduci numele de utilizator și locul care contează cel mai mult pentru tine, apoi plătești online, în siguranță. Din acel moment, arătăm în fiecare zi profilul tău unor oameni reali și îi rugăm să te urmărească și să dea like la cea mai nouă postare a ta. Fiecare decide singur. Cumpără like-uri Instagram acum și vezi primele în câteva zile, niciodată în câteva secunde."),
             ("h2", "Câte like-uri aduce fiecare pachet"),
             ("ul", [
-                "Starter Creator ($79.99 pe lună): de obicei 2.000–12.000 de like-uri.",
-                "Rising Influencer ($149.99 pe lună): de obicei 4.000–24.000 de like-uri, cu o promovare mai puternică.",
-                "Pro Influencer ($279.99 pe lună): de obicei 8.000–48.000 de like-uri, cu prioritate la afișare.",
+                "Starter Creator ($79.99 pe lună): arătăm zilnic profilul tău unor oameni reali și îi rugăm să dea like.",
+                "Rising Influencer ($149.99 pe lună): o promovare mai puternică, deci mai mulți oameni îți văd profilul.",
+                "Pro Influencer ($279.99 pe lună): cea mai puternică promovare a noastră, cu prioritate la afișare.",
             ]),
-            ("p", "Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem pachete cu o cantitate mică: fiecare pachet aduce oameni reali toată luna, iar noi îi rugăm să dea like la cea mai nouă postare a ta."),
+            ("p", "Niciun pachet nu fixează un total: unele postări primesc mai multe like-uri, altele mai puține. Cauți 5, 10, 25 sau 500 de like-uri? Nu vindem un număr de like-uri și nici pachete cu o cantitate mică: fiecare pachet aduce oameni reali toată luna, iar noi îi rugăm să dea like la cea mai nouă postare a ta."),
             ("h2", "Oameni reali, conturi reale, like-uri autentice"),
             ("p", "Like-uri Instagram reale, care vin cu interacțiune: like-uri autentice și organice de la conturi reale, care par reale pentru că sunt. De calitate înseamnă un om care ți-a văzut postarea și a apăsat like, nu un script. Like-urile lăsate de oameni reali sunt realiste ca număr și ca ritm: vin pe rând, nu toate în același minut."),
             ("h2", "Like-uri la video, like-uri la postări, highlight"),
@@ -650,9 +650,9 @@ DATA = {
             ("h2", "De ce se potrivește un abonament lunar"),
             ("p", "Creșterea nu se face o singură dată. Cu un abonament, profilul tău ajunge lună de lună în fața unor oameni noi, iar fiecare postare nouă devine cea la care îi rugăm să dea like. Poți anula oricând; luna deja plătită continuă până la final."),
             ("ul", [
-                "Starter Creator: de obicei 2.000–12.000 de like-uri pe lună.",
-                "Rising Influencer: de obicei 4.000–24.000 de like-uri pe lună, cu o promovare mai puternică.",
-                "Pro Influencer: de obicei 8.000–48.000 de like-uri pe lună, cu prioritate la afișare.",
+                "Starter Creator: în fiecare lună, oameni noi îți văd profilul, iar noi îi rugăm să dea like.",
+                "Rising Influencer: mai mulți oameni în fiecare lună, cu o promovare mai puternică.",
+                "Pro Influencer: cea mai puternică promovare a noastră, cu prioritate la afișare.",
             ]),
             ("h2", "Despre Trustpilot și recenzii"),
             ("p", "Înainte să cumpere auto likes pentru Instagram, mulți caută recenzii pe Trustpilot. Noi nu publicăm nicăieri recenzii inventate. Judecă-ne după prima lună: cifrele tale sunt în contul tău."),
@@ -661,7 +661,7 @@ DATA = {
         "faqs": [
             ("Vin like-uri la fiecare postare nouă?", "Toată luna îi rugăm pe vizitatorii noi să dea like la cea mai nouă postare a ta, așa că fiecărei postări noi îi vine rândul. Oamenii care te urmăresc deja o pot vedea și îi pot da like și ei."),
             ("Pot face pauză sau anula?", "Anulezi oricând din contul tău. Anularea oprește plata următoare."),
-            ("Este un abonament?", "Da, lunar. Pachetul se reînnoiește automat, iar like-urile vin de la oameni reali."),
+            ("Este un abonament?", "Da, lunar. Pachetul se reînnoiește automat, iar like-urile vin în mod natural de la cei care te urmăresc, fără un total stabilit dinainte."),
         ],
     },
     "likes_gradual": {
@@ -676,7 +676,7 @@ DATA = {
             ("ul", [
                 "Zilele 1–3: primii oameni reali îți văd profilul.",
                 "Săptămânile 1–2: like-urile cresc zilnic, pe măsură ce vin urmăritori noi.",
-                "Ziua 30: de obicei 2.000–12.000 de like-uri cu Starter Creator, mai multe cu pachetele mari.",
+                "Ziua 30: like-urile au ținut pasul cu urmăritorii noi, fără salturi.",
             ]),
             ("h2", "Like-uri care nu scad"),
             ("p", "Like-urile de la boți dispar când Instagram elimină conturile false. Like-urile de la oameni reali nu scad în valuri, pentru că în spatele fiecăruia se află un om cu propriul cont."),
@@ -705,7 +705,7 @@ DATA = {
         "faqs": [
             ("Pot alege ce Reels primesc like-uri?", "Nu. Îi rugăm pe vizitatori să dea like la cea mai nouă postare a ta; dacă e un Reel, el primește like-urile. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
             ("Oamenii mă și urmăresc?", "Mulți, da: like-urile și urmăririle vin de la aceiași oameni reali."),
-            ("Câte like-uri primește un Reel?", "Depinde de Reel și de pachet; fiecare vizitator decide singur la ce dă like."),
+            ("Câte like-uri primește un Reel?", "Nu există un număr fix: like-urile vin în mod natural de la spectatori, unele Reels adună multe, altele mai puține. Depinde de Reel și de pachet; fiecare vizitator decide singur la ce dă like."),
         ],
     },
     "views": {
@@ -784,22 +784,23 @@ DATA = {
     },
     "comments": {
         "title": "Cumpără comentarii Instagram de la oameni reali | Pachete",
-        "description": "Cumpără comentarii Instagram scrise de oameni reali: cam un comentariu la fiecare 10 urmăritori noi în pachetele noastre. Fără boți, fără copy-paste.",
+        "description": "Cumpără comentarii Instagram scrise de oameni reali: vin în mod natural cu pachetele noastre. Fără boți, fără copy-paste.",
         "h1": ("Comentarii Instagram de la oameni reali. ", "Scrise de ei, despre postarea ta."),
-        "lede": "Dacă cumperi comentarii Instagram de la un serviciu cu boți, primești aceleași cinci fraze la fiecare postare. Pachetele noastre aduc oameni reali, iar unii dintre ei comentează: de obicei unul la fiecare 10 urmăritori noi.",
+        "lede": "Dacă cumperi comentarii Instagram de la un serviciu cu boți, primești aceleași cinci fraze la fiecare postare. Pachetele noastre aduc oameni reali, iar comentariile vin în mod natural de la cei care te urmăresc.",
         "body": [
             ("h2", "Cum obții comentarii Instagram care contează"),
             ("p", "Comentarii Instagram în stil de agenție: arătăm profilul tău unor oameni reali și îi rugăm să te urmărească, să dea like la cea mai nouă postare a ta și să lase un comentariu. Unii o fac, cu propriile cuvinte. Așa obții comentarii la postări Instagram care pornesc conversații."),
             ("h2", "Câte comentarii aduce fiecare pachet"),
             ("ul", [
-                "Starter Creator: de obicei 100–400 de comentarii pe lună.",
-                "Rising Influencer: de obicei 200–800 de comentarii pe lună, cu o promovare mai puternică.",
-                "Pro Influencer: de obicei 400–1.600 de comentarii pe lună.",
+                "Starter Creator: în fiecare zi, oameni reali îți văd profilul și sunt invitați să comenteze.",
+                "Rising Influencer: mai mulți oameni, cu o promovare mai puternică.",
+                "Pro Influencer: cea mai puternică promovare a noastră.",
             ]),
+            ("p", "Niciun total nu e stabilit dinainte: unele postări stârnesc reacții, altele rămân liniștite."),
             ("h2", "Vrei să cumperi comentarii? Iată de ce nu le vindem separat"),
             ("p", "Când cumperi comentarii pe Instagram de la servicii instant, comentariile vin de la conturi fără urmăritori și fără istoric. Instagram recunoaște tiparul, la fel și vizitatorii tăi reali. Comentariile ajută doar când vin de la oameni care chiar sunt acolo. Cumpără aprecieri și comentarii împreună, nu din două locuri: altfel vin de la conturi care nu au nicio legătură între ele."),
             ("h2", "Like-uri la comentarii"),
-            ("p", "Like-urile la comentarii vin de la oameni reali care reacționează la conversația de sub postarea ta. Nu le cerem asta vizitatorilor, așa că nu dăm cifre."),
+            ("p", "Like-urile la comentarii vin de la oameni reali care reacționează la conversația de sub postarea ta. Nu le cerem asta vizitatorilor."),
             ("h2", "Din India, Pakistan, Nigeria și nu numai"),
             ("p", "Spune-ne țara sau orașul care contează cel mai mult pentru tine: India, Pakistan, Nigeria sau oricare alt loc. Încercăm mai întâi acolo. Din India poți plăti în rupii cu cardul; facturarea se face în dolari americani."),
             ("callout", "Primești comentarii reale cu fiecare pachet: de la $79.99 pe lună."),
@@ -807,7 +808,7 @@ DATA = {
         "faqs": [
             ("Voi scrieți comentariile?", "Nu. Oamenii reali își scriu singuri comentariile, de aceea sună real."),
             ("Pot alege postările?", "Nu. Îi rugăm pe vizitatori să comenteze la cea mai nouă postare a ta. Un pachet mai mare aduce mai mulți urmăritori și o promovare mai puternică."),
-            ("Fiecare postare va primi comentarii?", "Nu promitem un număr: fiecare vizitator decide dacă scrie ceva sau nu. De obicei comentează unul din 10 urmăritori noi."),
+            ("Fiecare postare va primi comentarii?", "Nu promitem un număr: fiecare vizitator decide dacă scrie ceva sau nu."),
         ],
     },
     "comments_custom": {
@@ -831,7 +832,7 @@ DATA = {
         "faqs": [
             ("Vă pot spune ce să scrie în comentarii?", "Nu. Oamenii reali scriu ce gândesc, și tocmai de aceea comentariile se potrivesc."),
             ("Oferiți comentarii de la conturi verificate?", "Nu. Să promitem comentarii de la conturi verificate sau de la vedete ar fi înșelător."),
-            ("Câte comentarii voi primi?", "De obicei unul la fiecare 10 urmăritori noi."),
+            ("Câte comentarii voi primi?", "Pachetul nu stabilește un număr. Comentariile vin în mod natural de la urmăritorii tăi: o postare care pune o întrebare primește adesea mai multe decât alta."),
         ],
     },
     "instant": {
