@@ -35,8 +35,8 @@ UI = {
     "from_price": "vanaf {price} / maand",
     "plan_items": [
         "{followers} nieuwe volgers",
-        "Likes die op een natuurlijke manier komen van de mensen die volgen",
-        "Reacties die op een natuurlijke manier komen, geschreven door echte mensen",
+        "Likes in vergelijkbare aantallen, van de mensen die volgen",
+        "Reacties in vergelijkbare aantallen, geschreven door echte mensen",
         "Views op uw posts van dezelfde mensen",
         "Verspreid over 30 dagen",
     ],
@@ -94,7 +94,7 @@ UI = {
     "canceled": "De betaling is geannuleerd. Uw abonnement staat opgeslagen in uw account; u kunt het op elk moment starten.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes en reacties horen erbij. ", "Van dezelfde echte mensen."),
-    "engagement_text": "We verkopen geen losse likes, views of reacties. Likes waar geen mens achter zit, worden door het algoritme van {platform} bestraft: u merkt het misschien niet, maar het algoritme heeft al een waarde aan uw account gegeven, dus creëer geen waarde die niet echt is. In onze pakketten vragen we dezelfde echte mensen die u volgen om ook uw nieuwste post of video te liken en een reactie achter te laten. Of ze dat doen, beslissen ze zelf.",
+    "engagement_text": "We verkopen geen losse likes, views of reacties. Likes waar geen mens achter zit, worden door het algoritme van {platform} bestraft: u merkt het misschien niet, maar het algoritme heeft al een waarde aan uw account gegeven, dus creëer geen waarde die niet echt is. In onze pakketten vragen we dezelfde echte mensen die u volgen om ook uw nieuwste post of video te liken en een reactie achter te laten. Of ze dat doen, beslissen ze zelf; meestal komen er zo met de volgers ook likes en reacties in vergelijkbare aantallen.",
     "instant_title": ("Direct betekent geen kwaliteit. ", "Direct betekent bots."),
     "instant_text": "Geen echt mens volgt een account een paar seconden na een betaling. Komen volgers direct binnen, dan zijn het bots. Onze groei is over de maand verspreid, omdat elke volger een echt mens is die uw profiel zag en ervoor koos u te volgen.",
     "bots_title": ("De verborgen straf ", "voor nepvolgers."),
