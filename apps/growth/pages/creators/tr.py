@@ -190,7 +190,7 @@ DATA = {
         "faqs": [
             ("1.000 takipçi bir ajans için çok mu az?", "Menajerlik ajansı için genellikle evet. Büyüme için ise başlamanın tam zamanı."),
             ("Küçük bir influencer markalardan kazanç elde edebilir mi?", "Evet, özellikle gerçek ve yakındaki bir kitleye değer veren yerel markalardan."),
-            ("Sterr küçük bir içerik üreticisine kaça mal olur?", "Ajans paketi aylık $79.99: genellikle 1.000–4.000 gerçek takipçi, aynı insanlardan beğeni ve yorumla birlikte."),
+            ("Sterr küçük bir içerik üreticisine kaça mal olur?", "Ajans paketi aylık $79.99: genellikle 1.000–4.000 gerçek takipçi; aynı insanlardan da çoğu zaman o kadara yakın beğeni ve yorum gelir."),
         ],
     },
 }
