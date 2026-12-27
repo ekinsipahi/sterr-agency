@@ -1,7 +1,8 @@
 """Emails for the influencer packages and accounts: Turkish notes to the team, English for the
 customer whatever language the page was in. Failures are logged, never raised. {audience},
-{one}, {profile} and {acct} are the platform's words (followers, or subscribers on YouTube); {asked} is
-what we ask the visitors of our network to do (constants.ASKED)."""
+{one}, {follow}, {profile} and {acct} are the platform's words (followers, or subscribers on YouTube); {asked} is
+what we ask the visitors of our network to do (constants.ASKED). Of what a package brings, a mail puts a
+number on the followers only: likes and comments come naturally from the people who follow (plan.py)."""
 import logging
 import math
 
@@ -38,8 +39,9 @@ PAID_BODY = (
     "Thanks for starting the {package} package for @{handle} on {platform} ({location}). We've received your "
     "payment of ${amount}, and your campaign has started.\n\n"
     "From today we show your {profile} to real people every day and ask them to {asked}. "
-    "Each of them decides. Your package is spread over every 30 days; a typical month brings {followers} new {audience}, 2-3 likes for every "
-    "new {one} and about one comment for every 10. Every {one} is a real person, so every month is a "
+    "Each of them decides. Your package is spread over every 30 days; a typical month brings {followers} new {audience}. "
+    "Likes and comments come naturally from the people who {follow}: some days bring more, some days fewer, so we don't "
+    "put a number on them. Every {one} is a real person, so every month is a "
     "little different, and nothing arrives instantly: instant {audience} are bots.\n\n"
     "You'll see your numbers in your account. We will never ask for your password; keep your {acct} public "
     "while the package runs.\n\n"
@@ -152,7 +154,8 @@ def _values(sub):
     asked = ASKED[sub.platform]["mail"].replace("{video}", "the video you named" if sub.video_url else "your latest video")
     return {"platform": sub.platform_name, "handle": sub.handle, "location": sub.location, "amount": f"{sub.amount:.2f}",
             "package": sub.get_plan_display(),
-            "audience": w["audience"], "one": w["one"], "profile": w["profile"], "acct": w["account"], "asked": asked,
+            "audience": w["audience"], "one": w["one"], "follow": w["follow"], "profile": w["profile"], "acct": w["account"],
+            "asked": asked,
             "followers": "{:,}-{:,}".format(*plan.PLAN_BY_KEY[sub.plan]["followers"]),
             "renews": _date(sub.current_period_end) if sub.current_period_end else "the same day next month",
             "account": f"{settings.SITE_URL}{reverse('growth:account')}?lang={sub.lang}",

@@ -64,13 +64,13 @@ GA4, GTM, Meta Pixel, Consent Mode v2 ve lead yaşam döngüsü olayları: [`ANA
 
 Büyüme yalnızca **paket** olarak satılır (ajans modeli). Tek başına beğeni, izlenme ya da yorum satılmaz. Üç aylık paket üç platformda da aynı (`apps/growth/plan.py`). YouTube'da "takipçi" abonedir: kod ve alan adları her platformda `followers` der, metinler YouTube'da *subscribers* der. Teslimat 30 güne yayılır, abonelik iptal edilene kadar her ay yenilenir ve ödenen ay iade edilmez:
 
-| Paket | Aylık | Takipçi / ay (tipik) | Beğeni / ay | Yorum / ay | Ek |
-|---|---|---|---|---|---|
-| Starter Creator | $79.99 | 1.000–4.000 | 2.000–12.000 | 100–400 | |
-| Rising Influencer (önerilen) | $149.99 | 2.000–8.000 | 4.000–24.000 | 200–800 | Daha güçlü tanıtım |
-| Pro Influencer | $279.99 | 4.000–16.000 | 8.000–48.000 | 400–1.600 | Öncelikli yerleşim + doğrudan WhatsApp |
+| Paket | Aylık | Takipçi / ay (tipik) | Ek |
+|---|---|---|---|
+| Starter Creator | $79.99 | 1.000–4.000 | |
+| Rising Influencer (önerilen) | $149.99 | 2.000–8.000 | Daha güçlü tanıtım |
+| Pro Influencer | $279.99 | 4.000–16.000 | Öncelikli yerleşim + doğrudan WhatsApp |
 
-Rakamlar sözü verilen sayılar değil, tipik aralıklardır. Oranlar: yeni takipçi başına 2–3 beğeni, her 10 takipçide yaklaşık 1 yorum. Başlangıç paketi 1.000–4.000 takipçi/ay alındı; diğer paketler bunun 2 ve 4 katı.
+Rakamlar sözü verilen sayılar değil, tipik aralıklardır. Başlangıç paketi 1.000–4.000 takipçi/ay alındı; diğer paketler bunun 2 ve 4 katı. **Beğeni ve yorum için hiçbir yerde sayı verilmez** (owner, 27 Aralık 2026): takip eden insanlardan doğal olarak gelir; ne toplam ne de "takipçi başına" oran yazılır. 16 dilde kontrol engeller (`validate.COUNTED`).
 
 **Sayfalar (Instagram ve TikTok: 16 dil × 29 sayfa, Instagram'da ayrıca 5 ülke sayfası; YouTube: yalnızca İngilizce, 15 sayfa; hepsi platformun ana sayfasındaki gruplu hub'dan bağlı):**
 - Takipçi: ana sayfa, real/active, pricing, "1000/2000/3000/5000/10k takipçi" sayfaları (her biri hangi paketle kaç ayda ulaşılacağını anlatır ve o paketi seçili getirir), growth agency, non-drop, hız rehberi, satın alma rehberi, legit
@@ -82,7 +82,7 @@ Rakamlar sözü verilen sayılar değil, tipik aralıklardır. Oranlar: yeni tak
 - Sayfalar (`constants.PLATFORM_PAGES`): `/en/youtube-subscribers/` (ana sayfa; ülke aramaları da burada), real, pricing, 1000 ve 10k abone (10k sayfası 50k/100k'yı da yanıtlar), growth agency, satın alma rehberi, legit, monetization rehberi, `/en/youtube-packages/`, `/en/youtube-likes-packages/`, `/en/youtube-views-packages/`, `/en/youtube-shorts-views/` (Shorts izlenme ve beğeni), `/en/youtube-comments-packages/`, `/en/youtube-instant-vs-gradual/`.
 - YouTube'a özel arayüz metinleri `apps/growth/i18n/en.py` içindeki `YOUTUBE` sözlüğündedir (subscribers, channel, video alanı); listede olmayan her şey ortak `UI`'dan gelir. Dil eklemek için o dilin i18n dosyasına `YOUTUBE`, `apps/growth/pages/youtube/<dil>.py` ve `constants.PLATFORM_LANGS` yeter.
 - Sipariş formu YouTube'da kanalın **@adını** ister (`youtube.com/@ad` linki de olur; `/channel/UC…` kabul edilmez, çünkü Linksterr @ad ile eşleştirir) ve isteğe bağlı bir **video linki** alır: yeni izleyiciler önce abone olur, sonra o videoyu izler. Video `AgencySubscription.video_url` alanında durur, abonelik API'sinde `video_url` olarak Linksterr'a gider; admin'den değiştirilebilir.
-- Metin kuralları: izlenme sayısı, izlenme saati, retention ya da para kazanma (monetization) **vaat edilmez**; abone, beğeni ve yorum için tipik aralık verilir, izlenme için verilmez. YouTube sayfaları Instagram ve TikTok'tan söz etmez (kopya kontrolü engeller).
+- Metin kuralları: izlenme sayısı, izlenme saati, retention ya da para kazanma (monetization) **vaat edilmez**; tipik aralık yalnızca abone için verilir; beğeni, yorum ve izlenme için sayı verilmez. YouTube sayfaları Instagram ve TikTok'tan söz etmez (kopya kontrolü engeller).
 - Stripe: YouTube için ayrı ürün/fiyat şart değil (ödeme sayfası fiyatı kendisi kurar). Raporlarda ayrı ürün görmek istenirse `python manage.py setup_stripe` üç YouTube fiyatını da açar.
 
 Bir sayfa bir dilde henüz yoksa o dil için yayına çıkmaz: route, hreflang, sitemap ve menü yalnızca var olan sayfaları gösterir.
@@ -96,7 +96,7 @@ Bir sayfa bir dilde henüz yoksa o dil için yayına çıkmaz: route, hreflang, 
 
 **Hesaplar ve abonelikler:**
 - Formda paket seçilir, ardından kullanıcı adı ve hedef konum girilir. Hesap için iki yol var: e-posta + şifre (hesap yoksa açılır, varsa şifreyle giriş yapılır) ya da "Google ile devam et".
-- `/account/` paneli her abonelik için şunları gösterir: durum, yenilenme ya da bitiş tarihi, bugün ve bu ay gelen takipçi, beğeni ve yorum, günlük grafik ve gün gün tablo. **Faturayı yönet / iptal et** butonu Stripe müşteri portalını açar (kart, faturalar, dönem sonunda iptal).
+- `/account/` paneli her abonelik için şunları gösterir: durum, yenilenme ya da bitiş tarihi, bugün ve bu ay gelen takipçi ile profil ziyareti (beğeni ve yorum gösterilmez, ölçülmüyor), günlük grafik ve gün gün tablo. **Faturayı yönet / iptal et** butonu Stripe müşteri portalını açar (kart, faturalar, dönem sonunda iptal).
 - `GROWTH_VERIFY_EMAIL=True` (varsayılan): ilk ödemeden önce e-posta onayı istenir (kart deneyen botlara karşı). Onay linki doğrudan Stripe ödemesine götürür. Aynı hesap ve kullanıcı adı için ödenmemiş abonelik tekrar denenirse yeni kayıt açılmaz, aynı kayıt kullanılır.
 - Admin → **Influencer paketi abonelikleri**: durum, paket, yenilenme, günlük veriler. Eski tek seferlik siparişler "Eski takipçi siparişleri"nde duruyor.
 - **Google ile giriş:** `GOOGLE_OAUTH_CLIENT_ID` / `GOOGLE_OAUTH_CLIENT_SECRET`. Redirect URI: `https://sterragency.com/account/google/complete/`.
@@ -108,7 +108,7 @@ Bir sayfa bir dilde henüz yoksa o dil için yayına çıkmaz: route, hreflang, 
 - Eşleşme: aboneliğin platformu + kullanıcı adı = Linksterr kampanyasının `category` + `cta_url` içindeki kullanıcı adı. Aynı hesabın birden çok kampanyası toplanır; sadece paketin çalıştığı günler (başlangıç → bugün ya da iptal günü) alınır.
 - Gelenler (UTC günleri): **yeni takipçi** = Linksterr'ın gösterim başına takip oranı modeliyle (gerçek takipçi sayımlarıyla kalibre) hesaplanan sayı, profil ziyaretinden fazla olamaz; **profil ziyareti** = Follow'a basıp profile gidenler; gösterim, "takip ettim" onayı ve ülkeler (müşteriye gösterilmez, dispute kanıtında kullanılır); tarihli takipçi sayımları.
 - Ne zaman çekilir: müşteri panelini açınca (abonelik başına en fazla 10 dakikada bir), dispute açılınca, admin'de "Kanıt paketi" açılınca, admin eylemi "Linksterr'dan günlük verileri çek" ve `python manage.py sync_linksterr` (isteğe bağlı günlük cron). 2 günden eski günler bir kez yazıldıktan sonra değişmez.
-- Panel: Bugün ve Bu ay (yeni takipçi, beğeni, yorum, profil ziyareti), ülkelere göre ziyaret, son 30 gün grafiği, gün gün tablo. Gösterim sayısı panelde yoktur.
+- Panel: Bugün ve Bu ay (yeni takipçi, profil ziyareti), ülkelere göre ziyaret, son 30 gün grafiği, gün gün tablo. Gösterim sayısı panelde yoktur.
 - Ters yönde Linksterr, aynı token'la `GET /growth/api/subscriptions/?status=active,past_due,canceled` listesini okur (salt okunur; yalnız ödenmiş paketler; bu token `/growth/api/stats/` yazamaz) ve kampanyaları kendisi yönetir. Abonelik her değiştiğinde (ödeme, ödeme hatası, iptal, devam, yenileme) sterr-agency `POST https://linksterr.com/user-api/v1/agency/sync/` ile Linksterr'ı hemen tetikler; Linksterr'ın cron'u yedektir:
   - ilk ödeme: kampanya **otomatik açılır** (paket ağırlığı Starter 1 / Rising 2 / Pro 4, dünya geneli; hazırlanmış taslak varsa o yayına alınır);
   - yenileme: `paid_until` uzar; dönem sonunda iptal: kampanya o gün durur; ödeme alınamadı: duraklar, ödeme gelince devam eder; abonelik bitti: kapanır; yeniden abonelik: tekrar açılır.
@@ -119,11 +119,11 @@ Bir sayfa bir dilde henüz yoksa o dil için yayına çıkmaz: route, hreflang, 
 - `GET /growth/api/subscriptions/?status=active`: büyütülecek hesaplar (id, platform, kullanıcı adı, konum, dönem bitişi, başlangıç ve güncel takipçi).
 - `POST /growth/api/stats/`: `{"subscription_id": 12, "date": "2026-11-04", "new_followers": 140, "followers": 5120}` ya da `{"updates": [...]}`. Her şeyi **getirdiğimiz takipçiden** sayıyoruz:
   - `new_followers`: o gün bizim getirdiğimiz takipçi. Gönderilmezse hesabın toplam takipçi sayısındaki fark kullanılır.
-  - Beğeni = yeni takipçi × 2,5, yorum = yeni takipçi ÷ 10 (`plan.py`). `likes` / `comments` gönderilirse gönderilen değer kullanılır.
+  - `likes` / `comments`: isteğe bağlı, yalnızca gerçekten ölçülüp gönderilirse saklanır; takipçiden hesaplanmaz ve panelde gösterilmez.
   - `followers` o günkü toplam takipçidir ve isteğe bağlıdır. Aynı gün tekrar gönderilirse yalnızca gönderilen alanlar güncellenir. `date` gönderilmezse bugünün UTC tarihi kullanılır.
   - Teslimat kanıtı (dispute için, isteğe bağlı): `impressions` (profilin gösterildiği kişi), `visits` (profile giden), `confirms` ("takip ettim" diyen) ve `countries`: `{"DE": {"impressions": 900, "visits": 210, "confirms": 95}}`.
   
-  Panel her abonelik için şunları gösterir: **Bugün** (yeni takipçi, beğeni, yorum), **Bu ay**, son 30 günün grafiği ve gün gün tablo.
+  Panel her abonelik için şunları gösterir: **Bugün** (yeni takipçi, profil ziyareti), **Bu ay**, son 30 günün grafiği ve gün gün tablo.
 
 **Bildirimler (ekibe, Türkçe):** ödeme olmadan e-posta gitmez. Ekibe giden e-postalar:
 - ilk ödeme Stripe'ta onaylanınca "Yeni … influencer paketi (ödendi)";

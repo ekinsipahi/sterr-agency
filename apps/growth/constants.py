@@ -92,7 +92,7 @@ ACCOUNT_NAV = {
 }
 
 # Version of the terms a customer accepts on the order form (Terms 2a); bump it when 2a changes.
-TERMS_VERSION = "2026-12-23"
+TERMS_VERSION = "2026-12-27"
 
 # The email "renews tomorrow" goes out in this last stretch before a renewal (last_day.py).
 LAST_DAY = timedelta(hours=24)

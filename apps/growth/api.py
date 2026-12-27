@@ -12,9 +12,10 @@ POST /growth/api/stats/                         one day's numbers or {"updates":
       "new_followers": 140, "start_followers": 4300}
      Only subscription_id is required; "date" defaults to today (UTC). Sending the same
      subscription + date again updates only the fields sent. new_followers is what we brought that day (left
-     out: the change in the follower count); likes and comments are counted from it
-     (× 2.5 and ÷ 10) unless sent. followers is the account's follower count that day. start_followers (the
-     count when the package started) defaults to the first reading's followers.
+     out: the change in the follower count). "likes" and "comments" are kept only when a system measured and
+     sent them; nothing works them out from the followers, and the dashboard doesn't show them. followers is
+     the account's follower count that day. start_followers (the count when the package started) defaults to
+     the first reading's followers.
      Delivery evidence (kept for disputes, optional): "impressions" (people shown the
      profile), "visits" (went to it), "confirms" (said they followed) and "countries":
      {"DE": {"impressions": 900, "visits": 210, "confirms": 95}, ...}.
