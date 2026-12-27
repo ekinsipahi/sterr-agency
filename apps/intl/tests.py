@@ -1,15 +1,21 @@
 import re
+from types import SimpleNamespace
 from unittest import mock
 
+from django.contrib.auth import get_user_model
 from django.core import mail
-from django.test import TestCase, override_settings
+from django.core.cache import cache
+from django.test import Client, TestCase, override_settings
 from django.utils.html import escape
 
 from apps.core.google import closed
-from apps.core.testing import closing
+from apps.core.testing import PAY_URL, closing, stripe_mock
 from apps.core.languages import INTL_CODES
+from apps.growth.content import UI
 from apps.growth.content import page_path as growth_path
+from apps.growth.models import AccountActivity, Customer
 
+from . import checkout as plans
 from .content import CONTENT, PAGE_KEYS, SECTOR_KEYS, active_codes, alternates, page_path, resolve
 from .models import FxRate, IntlLead, Market
 from .pricing import fmt, nice_round, price_for
@@ -283,27 +289,158 @@ class OfferTests(TestCase):
         self.assertNotIn('hreflang="tr"', trades.split("</head>")[0].replace('hreflang="tr" href="https://sterragency.com/tr/"', ""))
 
 
-class CheckoutTests(TestCase):
-    """'Start now' on the website plans: straight to Stripe (apps.intl.checkout)."""
+@override_settings(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x", GROWTH_VERIFY_EMAIL=True, STRIPE_3DS="",
+                   GOOGLE_OAUTH_CLIENT_ID="id", GOOGLE_OAUTH_CLIENT_SECRET="secret",
+                   EMAIL_BACKEND="django.core.mail.backends.locmem.EmailBackend")
+class PlanTests(TestCase):
+    """'Start now' on the website plans (apps.intl.checkout): an account, a confirmed address, then Stripe."""
 
-    @override_settings(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x")
-    def test_start_now_opens_stripe_with_the_plan_price(self):
-        from types import SimpleNamespace
-        with mock.patch("apps.growth.billing._client") as client:
-            create = client.return_value.v1.checkout.sessions.create
-            create.return_value = SimpleNamespace(url="https://checkout.stripe.com/x")
-            r = self.client.post("/intl/checkout/", {"plan": "momentum", "currency": "usd", "back": "/en/website-design-cost/"})
-            self.assertEqual((r.status_code, r["Location"]), (303, "https://checkout.stripe.com/x"))
-            item = create.call_args.kwargs["params"]["line_items"][0]["price_data"]
-            self.assertEqual((item["currency"], item["unit_amount"], item["recurring"]["interval"]), ("usd", 149900, "month"))
-            self.client.post("/intl/checkout/", {"plan": "trades", "currency": "gbp", "back": "/en/websites-for-plumbers-and-electricians/"})
+    CHECKOUT, SIGN_UP = "/intl/checkout/", "/account/signup/?lang=en&next=/intl/checkout/"
+    ACCOUNT = {"email": "sam@example.com", "password": "pass-word-1", "consent": "on"}
+
+    def setUp(self):
+        cache.clear()
+
+    def choose(self, plan="momentum", currency="usd", back="/en/website-design-cost/"):
+        return self.client.post(self.CHECKOUT, {"plan": plan, "currency": currency, "back": back})
+
+    def account(self, confirmed=True):
+        user = get_user_model().objects.create_user("sam@example.com", "sam@example.com", "pass-word-1")
+        Customer.objects.create(user=user, email_verified=confirmed)
+        return user
+
+    def link(self):
+        return re.search(r"https://sterragency\.com(/account/verify/\S+/)", mail.outbox[-1].body).group(1)
+
+    def test_a_confirmed_account_goes_straight_to_stripe_with_the_plan_price(self):
+        user = self.account()
+        self.client.force_login(user)
+        with stripe_mock() as stripe:
+            create = stripe.return_value.v1.checkout.sessions.create
+            r = self.choose()
+            self.assertEqual((r.status_code, r["Location"]), (303, PAY_URL))
             params = create.call_args.kwargs["params"]
-            self.assertEqual((params["line_items"][0]["price_data"]["currency"], params["line_items"][0]["price_data"]["unit_amount"]), ("gbp", 59900))
-            self.assertEqual(params["metadata"]["app"], "sterr-agency-plan")
-            r = self.client.post("/intl/checkout/", {"plan": "spark", "currency": "gbp", "back": "/en/website-design-cost/"})
-            self.assertEqual(r["Location"], "/en/website-design-cost/#contact")   # no pound price for Spark
-            self.client.post("/intl/checkout/", {"plan": "spark", "currency": "usd", "back": "https://evil.example/"})
-            self.assertTrue(create.call_args.kwargs["params"]["cancel_url"].startswith("https://sterragency.com/#"))   # never off-site
+            item = params["line_items"][0]["price_data"]
+            self.assertEqual((item["currency"], item["unit_amount"], item["recurring"]["interval"]), ("usd", 149900, "month"))
+            self.assertEqual(params["cancel_url"], "https://sterragency.com/en/website-design-cost/#pricing")
+            self.assertEqual(stripe.return_value.v1.customers.create.call_args.kwargs["params"]["email"], user.email)
+            self.choose("trades", "gbp", "/en/websites-for-plumbers-and-electricians/")
+            params = create.call_args.kwargs["params"]
+            item = params["line_items"][0]["price_data"]
+            self.assertEqual((item["currency"], item["unit_amount"]), ("gbp", 59900))
+            self.assertEqual((params["metadata"]["app"], params["metadata"]["source_page"]),
+                             ("sterr-agency-plan", "/en/websites-for-plumbers-and-electricians/"))
+            self.assertEqual(self.choose("spark", "gbp")["Location"], "/en/website-design-cost/#contact")   # no pound price for Spark
+            for away in ("https://evil.example/", "//evil.example/", "/\\evil.example/", "javascript:alert(1)", ""):
+                cache.clear()
+                AccountActivity.objects.all().delete()
+                self.choose("spark", back=away)
+                self.assertEqual(create.call_args.kwargs["params"]["cancel_url"], "https://sterragency.com/#pricing", away)   # never off-site
+
+    def test_a_visitor_opens_an_account_first_and_the_emailed_link_goes_on_to_stripe(self):
+        with stripe_mock() as stripe:
+            r = self.choose()
+            self.assertEqual(r["Location"], self.SIGN_UP)
+            page = self.client.get(r["Location"]).content.decode()
+            self.assertIn("Momentum · $1,499 / month", page)   # what they are about to pay for
+            self.assertNotIn(UI["en"]["signup_lead"], page)
+            r = self.client.post(r["Location"], {**self.ACCOUNT, "next": self.CHECKOUT})
+            self.assertEqual(r["Location"], "/account/?lang=en&verify=sent")
+            self.assertEqual((mail.outbox[-1].to, mail.outbox[-1].subject), (["sam@example.com"], "Confirm your email to start your plan"))
+            self.assertIn("secure payment for the Momentum plan, $1,499 a month", mail.outbox[-1].body)
+            stripe.assert_not_called()
+            link, phone = self.link(), Client()   # the email is read on another device
+            r = phone.get(link)
+            self.assertEqual((r.status_code, r["Location"]), (303, PAY_URL))
+            params = stripe.return_value.v1.checkout.sessions.create.call_args.kwargs["params"]
+        self.assertEqual((params["metadata"]["plan"], params["cancel_url"]), ("momentum", "https://sterragency.com/en/website-design-cost/#pricing"))
+        self.assertTrue(Customer.objects.get(user__email="sam@example.com").email_verified)
+
+    def test_signing_in_goes_on_to_stripe(self):
+        self.account()
+        self.choose("trades", "gbp")
+        page = self.client.get(self.SIGN_UP).content.decode()
+        login = "/account/login/?lang=en&next=/intl/checkout/"
+        self.assertIn(escape("/account/login/?lang=en&next=/intl/checkout/"), page)
+        self.assertContains(self.client.get(login), "Website + agency + customer acquisition · £599 / month")
+        with stripe_mock() as stripe:
+            r = self.client.post(login, {"email": "sam@example.com", "password": "pass-word-1", "next": self.CHECKOUT})
+            self.assertEqual(r["Location"], self.CHECKOUT)
+            r = self.client.get(self.CHECKOUT)
+            self.assertEqual((r.status_code, r["Location"]), (303, PAY_URL))
+            self.assertEqual(stripe.return_value.v1.checkout.sessions.create.call_args.kwargs["params"]["metadata"]["plan"], "trades")
+            self.assertEqual(self.client.get(self.CHECKOUT)["Location"], "/#pricing")   # the choice is used up
+
+    def test_google_goes_on_to_stripe_without_an_email(self):
+        self.choose()
+        self.client.get("/account/google/?lang=en&next=/intl/checkout/")
+        state = self.client.session["google_oauth"]["state"]
+        token = mock.Mock(json=mock.Mock(return_value={"access_token": "at"}))
+        person = mock.Mock(json=mock.Mock(return_value={"email": "sam@example.com", "email_verified": True}))
+        with mock.patch("apps.growth.accounts.requests.post", return_value=token), \
+                mock.patch("apps.growth.accounts.requests.get", return_value=person):
+            r = self.client.get(f"/account/google/complete/?state={state}&code=abc")
+        self.assertEqual(r["Location"], self.CHECKOUT)
+        with stripe_mock():
+            self.assertEqual(self.client.get(self.CHECKOUT)["Location"], PAY_URL)
+        self.assertEqual(mail.outbox, [])
+
+    def test_an_unconfirmed_account_gets_the_link_and_can_have_it_again(self):
+        self.client.force_login(self.account(confirmed=False))
+        with stripe_mock() as stripe:
+            self.assertEqual(self.choose()["Location"], "/account/?lang=en&verify=sent")
+            self.client.post("/account/verify-again/", {"lang": "en"})
+            self.assertEqual(len(mail.outbox), 2)
+            stripe.assert_not_called()
+            self.assertEqual(self.client.get(self.link())["Location"], PAY_URL)
+
+    def test_a_package_ordered_later_is_what_the_link_pays(self):
+        self.client.force_login(self.account(confirmed=False))
+        self.choose()
+        self.client.post("/growth/order/", {"lang": "en", "page": "main", "platform": "instagram", "plan": "rising", "handle": "@brand",
+                                            "location": "Rome", "phone": "+441234567890", "consent": "on"})
+        self.client.post("/account/verify-again/", {"lang": "en"})
+        for message in mail.outbox[-2:]:
+            self.assertIn("the Rising Influencer package (Instagram) for @brand", message.body)
+
+    def test_the_link_does_not_ask_for_the_money_twice(self):
+        user = self.account(confirmed=False)
+        self.client.force_login(user)
+        self.choose()
+        plans.on_paid({"payment_status": "paid", "subscription": "sub_x", "metadata": {"plan": "momentum", "currency": "usd"},
+                       "customer_details": {"name": "Sam", "email": user.email}})
+        with stripe_mock() as stripe:
+            self.assertEqual(self.client.get(self.link())["Location"], "/account/?lang=en&verified=1")
+            stripe.assert_not_called()
+            self.assertEqual(self.choose()["Location"], PAY_URL)   # chosen again on the page: they want another one
+
+    def test_a_refusal_comes_back_to_the_prices_with_the_reason(self):
+        self.client.force_login(self.account())
+        with stripe_mock(refused=3, customers=[SimpleNamespace(id="cus_1", metadata={
+                "site": "sterragency.com", "account": self.client.session["_auth_user_id"], "for": "plan-usd"})]):
+            for back in ("/", "/en/website-design-cost/", "/en/websites-for-plumbers-and-electricians/"):
+                r = self.choose("trades" if "plumbers" in back else "spark", back=back)
+                self.assertEqual(r["Location"], f"{back}?error=cards#pricing")
+                html = self.client.get(back + "?error=cards").content.decode()
+                self.assertEqual(html.count(UI["en"]["err_cards"]), 1)
+                self.assertLess(html.index('id="pricing"'), html.index(UI["en"]["err_cards"]))
+                self.assertNotIn("form-alert", self.client.get(back + "?error=nonsense").content.decode())
+
+    def test_nothing_chosen_or_payments_off(self):
+        self.assertEqual(self.client.get(self.CHECKOUT)["Location"], "/#pricing")
+        self.assertEqual(self.client.put(self.CHECKOUT).status_code, 405)
+        self.choose()
+        with override_settings(GROWTH_PAYMENTS=False):
+            self.assertEqual(self.client.get(self.CHECKOUT)["Location"], "/#pricing")
+            self.assertEqual(self.choose()["Location"], "/en/website-design-cost/#contact")
+        # An account opened for something else says nothing about the plan and gets the ordinary email.
+        self.assertContains(self.client.get("/account/signup/?lang=en"), UI["en"]["signup_lead"])
+        self.client.post("/account/signup/?lang=en", self.ACCOUNT)
+        self.assertEqual(mail.outbox[-1].subject, "Confirm your email")
+
+
+class CheckoutTests(TestCase):
+    """'Start now' on the website plans: the buttons and the paid plan (apps.intl.checkout)."""
 
     def test_buttons_only_when_payments_are_on(self):
         with override_settings(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x"):

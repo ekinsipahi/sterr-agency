@@ -87,6 +87,8 @@ UI = {
     "err_login": "Ten adres e-mail ma już konto, a hasło się nie zgadza. Nie pamiętasz hasła? Zresetuj je na stronie logowania.",
     "err_rate": "Zbyt wiele prób. Spróbuj ponownie później.",
     "err_payment": "Nie udało się rozpocząć płatności. Spróbuj ponownie albo napisz do nas na WhatsAppie.",
+    "err_cards": "Kilka płatności kartą zostało odrzuconych. Spróbuj ponownie za 24 godziny albo napisz do nas na WhatsAppie.",
+    "err_bot": "Nie udało się ukończyć kontroli bezpieczeństwa. Spróbuj ponownie albo napisz do nas na WhatsAppie.",
     "canceled": "Płatność została anulowana. Subskrypcja jest zapisana na Twoim koncie; możesz ją rozpocząć w dowolnym momencie.",
     # Shared blocks on the money pages
     "engagement_title": ("Polubienia i komentarze w pakiecie. ", "Od tych samych prawdziwych ludzi."),
@@ -140,7 +142,6 @@ UI = {
     "verify_sent": "Sprawdź skrzynkę: link potwierdzający jest już w drodze. Prowadzi prosto do bezpiecznej płatności.",
     "verify_done": "Twój e-mail jest potwierdzony.",
     "verify_invalid": "Ten link potwierdzający jest nieprawidłowy lub wygasł. Wyślij nowy poniżej.",
-    "acc_payment_error": "Nie udało się rozpocząć płatności. Spróbuj ponownie albo napisz do nas na WhatsAppie.",
     "acc_cancel": "Anuluj subskrypcję",
     "acc_resume": "Zachowaj subskrypcję",
     "acc_resumed": "Twoja subskrypcja trwa dalej i odnowi się automatycznie.",

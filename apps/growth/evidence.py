@@ -5,6 +5,7 @@ follows the platform (sub.words): followers and a profile, or subscribers and a 
 from django.conf import settings
 from django.urls import reverse
 
+from . import gate
 from .constants import ASKED, PROFILE_URL
 from .models import AccountActivity
 from .plan import PLAN_BY_KEY
@@ -12,7 +13,8 @@ from .plan import PLAN_BY_KEY
 TEXT_LIMIT = 19000  # Stripe allows 20,000 characters per text field
 CANCEL_WAYS = {"account": "the Cancel button in their account",
                "stripe": "the Stripe billing portal"}
-ACTIVITY = {"login": "signed in", "dashboard": "opened the growth dashboard", "cancel_page": "opened the cancel page"}
+ACTIVITY = {"login": "signed in", "dashboard": "opened the growth dashboard", "cancel_page": "opened the cancel page",
+            gate.KIND: "opened the payment page"}
 
 
 def _utc(value):

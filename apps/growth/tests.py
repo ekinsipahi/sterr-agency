@@ -34,7 +34,7 @@ from .validate import check
 WEBHOOK_SECRET = "whsec_test"
 MAIL = dict(LEAD_NOTIFY_EMAILS=["owner@example.com"], GROWTH_NOTIFY_EMAILS=["ekinsipahi8@gmail.com"],
             EMAIL_BACKEND="django.core.mail.backends.locmem.EmailBackend")
-STRIPE_ON = dict(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x", STRIPE_WEBHOOK_SECRET=WEBHOOK_SECRET, **MAIL)
+STRIPE_ON = dict(GROWTH_PAYMENTS=True, STRIPE_SECRET_KEY="sk_test_x", STRIPE_WEBHOOK_SECRET=WEBHOOK_SECRET, STRIPE_3DS="", **MAIL)
 STRIPE_OFF = dict(GROWTH_PAYMENTS=False, STRIPE_SECRET_KEY="", **MAIL)
 CODES = {lang.code for lang in LANGS}
 PERIOD_END = int((timezone.now() + timedelta(days=30)).timestamp())

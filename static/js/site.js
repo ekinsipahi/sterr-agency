@@ -235,6 +235,88 @@
     }
   });
 
+  /* ---------- Bot check on the forms (Cloudflare Turnstile, partials/bot_check.html) ----------
+     Nothing is loaded before somebody touches a form. The check runs unseen and shows itself only when it has to ask.
+     A form sent before the answer is there waits for it and then goes out with the button that was pressed. */
+  var checks = Array.prototype.map.call(document.querySelectorAll("[data-bot-check]"), function (box) {
+    return { box: box, form: box.closest("form") };
+  });
+  if (checks.length) {
+    var botApi = null;
+    // Sends the form that waits; without an answer from Cloudflare the server says what is wrong.
+    var letGo = function (c) {
+      var button = c.held;
+      clearTimeout(c.timer);
+      c.held = null;
+      c.form.removeAttribute("aria-busy");
+      if (!button) return;
+      c.go = true;
+      button.click();
+      c.go = false;
+    };
+    // Unseen, the answer takes a moment: without one after 20 seconds the form goes anyway. Whoever is asked gets the time
+    // it takes and sees the question.
+    var wait = function (c) {
+      clearTimeout(c.timer);
+      if (!c.held) return;
+      if (c.box.classList.contains("is-shown")) c.box.scrollIntoView({ block: "center" });
+      else c.timer = setTimeout(function () { letGo(c); }, 20000);
+    };
+    // The page is still here after sending, or back again: the used answer counts for nothing, ask for a new one.
+    var renew = function (c) {
+      c.sent = c.answered = false;
+      if (c.id && window.turnstile) window.turnstile.reset(c.id);
+    };
+    var start = function (c) {
+      c.touched = true;
+      if (!window.turnstile) {
+        if (botApi) return;
+        botApi = document.createElement("script");
+        botApi.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=sterrBotCheck";
+        botApi.async = true;
+        botApi.onerror = function () { botApi.remove(); botApi = null; checks.forEach(letGo); };
+        document.head.appendChild(botApi);
+        return;
+      }
+      if (c.id || !c.box.getClientRects().length) return;   // there already, or in a step that is not open yet
+      try {
+        c.id = window.turnstile.render(c.box, {
+          sitekey: c.box.dataset.botCheck, action: c.box.dataset.action, theme: "auto", appearance: "interaction-only",
+          size: c.box.clientWidth < 300 ? "compact" : "flexible",
+          callback: function () { c.answered = true; letGo(c); },
+          "expired-callback": function () { c.answered = false; },
+          "before-interactive-callback": function () { c.box.classList.add("is-shown"); wait(c); },
+          "after-interactive-callback": function () { c.box.classList.remove("is-shown"); wait(c); },
+          "unsupported-callback": function () { letGo(c); },
+          "error-callback": function () { return true; }   // it tries again by itself, c.timer ends the wait
+        });
+      } catch (err) { letGo(c); }
+    };
+    window.sterrBotCheck = function () { checks.forEach(function (c) { if (c.touched) start(c); }); };
+    ["pointerdown", "focusin", "change"].forEach(function (name) {
+      document.addEventListener(name, function (e) {
+        checks.forEach(function (c) { if (c.form.contains(e.target)) start(c); });
+      });
+    });
+    window.addEventListener("submit", function (e) {
+      var c = checks.filter(function (x) { return x.form === e.target; })[0];
+      if (!c) return;
+      if (!c.sent && (c.answered || c.go)) {
+        c.sent = true;
+        setTimeout(function () { renew(c); }, 15000);
+        return;
+      }
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      if (c.sent) return;   // a second tap: an answer counts once
+      c.held = e.submitter || c.form.querySelector("[type=submit]");
+      c.form.setAttribute("aria-busy", "true");
+      wait(c);
+      start(c);
+    }, true);
+    window.addEventListener("pageshow", function (e) { if (e.persisted) checks.forEach(renew); });
+  }
+
   /* ---------- Dental tourism inquiry form (16 languages) ---------- */
   var dform = document.querySelector("[data-dental-form]");
   if (dform) {

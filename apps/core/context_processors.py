@@ -9,7 +9,7 @@ from apps.intl.about import FOUNDER_INSTAGRAM
 from apps.intl.offers import path as offer_path
 from apps.intl.content import CLUSTER_KEYS, GUIDE_KEYS, SECTOR_KEYS, alternates, company_page, lang_links
 
-from . import google
+from . import google, turnstile
 from .company import COMPANY
 from .models import SiteSettings
 
@@ -43,6 +43,7 @@ def site(request):
         "GTM_ID": settings.GTM_ID,
         "META_PIXEL_ID": settings.META_PIXEL_ID,
         "GOOGLE_SITE_VERIFICATION": settings.GOOGLE_SITE_VERIFICATION,
+        "turnstile_key": turnstile.site_key(),            # partials/bot_check.html
         # Language menu + hreflang on the Turkish site. Pages with an equivalent in the
         # other 15 languages link to it; everything else falls back to the home pages.
         "current_lang": LANG_BY_CODE["tr"],

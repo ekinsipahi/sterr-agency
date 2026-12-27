@@ -89,6 +89,8 @@ UI = {
     "err_login": "Dit e-mailadres heeft al een account en het wachtwoord klopt niet. Vergeten? Stel het opnieuw in via de inlogpagina.",
     "err_rate": "Te veel pogingen. Probeer het later opnieuw.",
     "err_payment": "De betaling kon niet starten. Probeer het opnieuw of stuur ons een bericht via WhatsApp.",
+    "err_cards": "Meerdere kaartbetalingen zijn geweigerd. Probeer het over 24 uur opnieuw of stuur ons een bericht via WhatsApp.",
+    "err_bot": "De beveiligingscontrole is niet gelukt. Probeer het opnieuw of stuur ons een bericht via WhatsApp.",
     "canceled": "De betaling is geannuleerd. Uw abonnement staat opgeslagen in uw account; u kunt het op elk moment starten.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes en reacties horen erbij. ", "Van dezelfde echte mensen."),
@@ -142,7 +144,6 @@ UI = {
     "verify_sent": "Kijk in uw inbox: we hebben u een bevestigingslink gestuurd. Die brengt u direct naar de veilige betaling.",
     "verify_done": "Uw e-mailadres is bevestigd.",
     "verify_invalid": "Deze bevestigingslink is ongeldig of verlopen. Vraag hieronder een nieuwe aan.",
-    "acc_payment_error": "De betaling kon niet starten. Probeer het opnieuw of stuur ons een bericht via WhatsApp.",
     "acc_cancel": "Abonnement opzeggen",
     "acc_resume": "Abonnement behouden",
     "acc_resumed": "Uw abonnement loopt door en wordt automatisch verlengd.",

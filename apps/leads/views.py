@@ -3,8 +3,10 @@ from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.views.decorators.http import require_POST
 
+from apps.core import turnstile
 from apps.core.models import Package
 from apps.core.visitor import client_ip, limit_key
+from apps.growth.content import UI
 from apps.seo.cities import CITY_BY_SLUG
 
 from .forms import LeadForm
@@ -39,6 +41,8 @@ def submit(request):
     key = f"lead-rate:{limit_key(request)}"
     if cache.get(key, 0) >= RATE_LIMIT:
         form.add_error(None, "Çok fazla deneme yapıldı. Lütfen WhatsApp üzerinden bize ulaşın.")
+    if not form.errors and form.is_valid() and not turnstile.passed(request, "lead"):
+        form.add_error(None, UI["tr"]["err_bot"])
 
     if not form.errors and form.is_valid():
         lead = form.save(commit=False)

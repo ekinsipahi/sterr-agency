@@ -84,6 +84,8 @@ UI = {
     "err_login": "Den här e-postadressen har redan ett konto och lösenordet stämmer inte. Glömt det? Återställ det från inloggningssidan.",
     "err_rate": "För många försök. Försök igen senare.",
     "err_payment": "Betalningen kunde inte starta. Försök igen eller skriv till oss på WhatsApp.",
+    "err_cards": "Flera kortbetalningar nekades. Försök igen om 24 timmar eller skriv till oss på WhatsApp.",
+    "err_bot": "Säkerhetskontrollen gick inte igenom. Försök igen eller skriv till oss på WhatsApp.",
     "canceled": "Betalningen avbröts. Din prenumeration är sparad i ditt konto och du kan starta den när du vill.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes och kommentarer ingår. ", "Från samma riktiga människor."),
@@ -137,7 +139,6 @@ UI = {
     "verify_sent": "Kolla din inkorg: vi har skickat en bekräftelselänk. Den tar dig direkt till säker betalning.",
     "verify_done": "Din e-postadress är bekräftad.",
     "verify_invalid": "Bekräftelselänken är ogiltig eller har gått ut. Skicka en ny nedan.",
-    "acc_payment_error": "Betalningen kunde inte starta. Försök igen eller skriv till oss på WhatsApp.",
     "acc_cancel": "Säg upp prenumerationen",
     "acc_resume": "Behåll prenumerationen",
     "acc_resumed": "Din prenumeration fortsätter och förnyas automatiskt.",

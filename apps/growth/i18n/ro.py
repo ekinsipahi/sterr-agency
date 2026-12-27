@@ -84,6 +84,8 @@ UI = {
     "err_login": "Există deja un cont cu acest e-mail, iar parola nu se potrivește. Ai uitat-o? O poți reseta din pagina de conectare.",
     "err_rate": "Prea multe încercări. Încearcă din nou mai târziu.",
     "err_payment": "Plata nu a putut porni. Încearcă din nou sau scrie-ne pe WhatsApp.",
+    "err_cards": "Mai multe plăți cu cardul au fost refuzate. Încearcă din nou peste 24 de ore sau scrie-ne pe WhatsApp.",
+    "err_bot": "Verificarea de securitate nu a reușit. Încearcă din nou sau scrie-ne pe WhatsApp.",
     "canceled": "Plata a fost anulată. Abonamentul este salvat în contul tău; îl poți porni oricând.",
     # Shared blocks on the money pages
     "engagement_title": ("Like-urile și comentariile sunt incluse. ", "De la aceiași oameni reali."),
@@ -137,7 +139,6 @@ UI = {
     "verify_sent": "Verifică-ți inboxul: ți-am trimis un link de confirmare. Te duce direct la plata securizată.",
     "verify_done": "E-mailul tău este confirmat.",
     "verify_invalid": "Acest link de confirmare nu este valid sau a expirat. Cere unul nou mai jos.",
-    "acc_payment_error": "Plata nu a putut porni. Încearcă din nou sau scrie-ne pe WhatsApp.",
     "acc_cancel": "Anulează abonamentul",
     "acc_resume": "Păstrează abonamentul",
     "acc_resumed": "Abonamentul tău continuă și se reînnoiește automat.",

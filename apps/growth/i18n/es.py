@@ -84,6 +84,8 @@ UI = {
     "err_login": "Este email ya tiene una cuenta y la contraseña no coincide. ¿La olvidaste? Restablécela desde la página de inicio de sesión.",
     "err_rate": "Demasiados intentos. Vuelve a intentarlo más tarde.",
     "err_payment": "No se pudo iniciar el pago. Inténtalo de nuevo o escríbenos por WhatsApp.",
+    "err_cards": "Se han rechazado varios pagos con tarjeta. Inténtalo de nuevo en 24 horas o escríbenos por WhatsApp.",
+    "err_bot": "La comprobación de seguridad no se completó. Inténtalo de nuevo o escríbenos por WhatsApp.",
     "canceled": "El pago se canceló. Tu suscripción queda guardada en tu cuenta; puedes empezarla cuando quieras.",
     # Shared blocks on the money pages
     "engagement_title": ("Los likes y comentarios vienen incluidos. ", "De las mismas personas reales."),
@@ -137,7 +139,6 @@ UI = {
     "verify_sent": "Revisa tu bandeja de entrada: te hemos enviado un enlace de confirmación. Te lleva directo al pago seguro.",
     "verify_done": "Tu email está confirmado.",
     "verify_invalid": "Este enlace de confirmación no es válido o ha caducado. Pide uno nuevo abajo.",
-    "acc_payment_error": "No se pudo iniciar el pago. Inténtalo de nuevo o escríbenos por WhatsApp.",
     "acc_cancel": "Cancelar la suscripción",
     "acc_resume": "Mantener mi suscripción",
     "acc_resumed": "Tu suscripción continúa y se renueva automáticamente.",

@@ -8,8 +8,10 @@ from django.urls import reverse
 from django.utils import translation
 from django.views.decorators.http import require_POST
 
+from apps.core import turnstile
 from apps.core.models import Testimonial
 from apps.core.visitor import client_ip, limit_key
+from apps.growth.content import UI
 from apps.intl.content import company_page
 from apps.intl.content import is_active as agency_active
 from apps.intl.content import page_path as agency_path
@@ -97,6 +99,8 @@ def send(request):
         key = f"dental-rate:{limit_key(request)}"
         if cache.get(key, 0) >= RATE_LIMIT:
             form.add_error(None, ui["err_rate"])
+        if not form.errors and form.is_valid() and not turnstile.passed(request, "dental"):
+            form.add_error(None, UI[code]["err_bot"])
         if not form.errors and form.is_valid():
             inquiry = form.save(commit=False)
             inquiry.lang = code

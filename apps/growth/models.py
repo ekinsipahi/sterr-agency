@@ -286,7 +286,8 @@ class SubscriptionStat(models.Model):
 
 class AccountActivity(models.Model):
     """Sign-ins and dashboard visits of customer accounts: evidence that a customer used
-    the service (Stripe dispute access_activity_log). Dashboard visits at most once an hour."""
+    the service (Stripe dispute access_activity_log). Dashboard visits at most once an hour.
+    Opened payment pages stand here too (kind gate.KIND, not among KINDS) and are counted (gate.py)."""
 
     KINDS = [("login", "Giriş"), ("dashboard", "Panel görüntüleme"), ("cancel_page", "İptal sayfası")]
     user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name="growth_activity")

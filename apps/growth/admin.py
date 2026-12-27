@@ -4,7 +4,7 @@ from django.shortcuts import get_object_or_404, render
 from django.urls import path, reverse
 from django.utils.html import format_html
 
-from . import evidence, linksterr
+from . import evidence, gate, linksterr
 from .constants import PROFILE_URL, SITE_KEY
 from .models import AccountActivity, AgencySubscription, Customer, Dispute, FollowerOrder, StripeEvent, SubscriptionStat
 
@@ -202,7 +202,11 @@ class DisputeAdmin(admin.ModelAdmin):
 
 @admin.register(AccountActivity)
 class AccountActivityAdmin(admin.ModelAdmin):
-    list_display = ("user", "site", "kind", "ip", "at")
+    list_display = ("user", "site", "what", "ip", "at")
     list_filter = ("site", "kind")
     search_fields = ("user__email", "ip")
-    readonly_fields = ("user", "site", "kind", "ip", "user_agent", "at")
+    fields = readonly_fields = ("user", "site", "what", "ip", "user_agent", "at")
+
+    @admin.display(description="Ne", ordering="kind")
+    def what(self, obj):
+        return "Ödeme sayfası" if obj.kind == gate.KIND else obj.get_kind_display()

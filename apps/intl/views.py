@@ -1,4 +1,3 @@
-import logging
 from urllib.parse import quote
 
 from django.conf import settings
@@ -7,22 +6,24 @@ from django.http import Http404, HttpResponsePermanentRedirect
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils import translation
-from django.views.decorators.http import require_POST
+from django.utils.http import url_has_allowed_host_and_scheme
+from django.views.decorators.http import require_http_methods, require_POST
 
+from apps.core import turnstile
 from apps.core.google import closed
 from apps.core.languages import DEFAULT, LANG_BY_CODE
 from apps.core.models import Testimonial
 from apps.core.visitor import client_ip, limit_key
 from apps.dental.languages import page_path as dental_path
 from apps.growth.content import CONTENT as GROWTH_CONTENT
-from apps.growth.content import FOLLOWERS_NAV, followers_menu
+from apps.growth.content import FOLLOWERS_NAV, UI, followers_menu
 from apps.growth.content import page_path as growth_path
 from apps.leads.ga4 import hashed_user_data
 
 from .about import FOUNDER_INSTAGRAM
 from .content import (CLUSTER_KEYS, CONTENT, GUIDE_KEYS, PAGE_KEYS, ROOT_LANG, SECTOR_KEYS, alternates, company_page, fill, is_active,
                       lang_links, page_path, resolve)
-from .checkout import TIER_KEYS, enabled as checkout_enabled
+from . import checkout as plans
 from .forms import IntlLeadForm
 from .offers import AI as OFFER_AI
 from .offers import path as offer_path
@@ -31,7 +32,6 @@ from .notifications import notify_intl_lead
 from .pricing import price_for
 
 RATE_LIMIT, RATE_WINDOW = 5, 60 * 60
-logger = logging.getLogger(__name__)
 
 # Our live projects, captions come from ui[<key>].
 WORK = [
@@ -96,8 +96,8 @@ def _base_context(code, key, form=None):
                              if closed(page_path(code, f"sector:{k}")) else page_path(code, f"sector:{k}")) for k in SECTOR_KEYS],
             "guide_list": [(data["guides"][k], page_path(code, f"guide:{k}")) for k in GUIDE_KEYS],
         },
-        "tiers": [(n, t, f, amount, key) for (n, t, f), amount, key in zip(ui["tiers"], price["tiers"], TIER_KEYS)],
-        "checkout": checkout_enabled(code),   # 'Start now' buttons that open Stripe (English plans)
+        "tiers": [(n, t, f, amount, key) for (n, t, f), amount, key in zip(ui["tiers"], price["tiers"], plans.TIER_KEYS)],
+        "checkout": plans.enabled(code),   # 'Start now' buttons that lead to Stripe (English plans)
         "ai": OFFER_AI.get(code) if is_active(code) else None,   # 'Google & AI visibility' above the plans
         "work": WORK,
         "followers_nav": FOLLOWERS_NAV.get(code, ""),
@@ -108,6 +108,7 @@ def _base_context(code, key, form=None):
 
 def _render(request, code, key, form=None, status=200):
     ctx = _base_context(code, key, form)
+    ctx["refused"] = plans.refused_text(request)
     data = ctx["c"]
     kind, _, slug = key.partition(":")
     # The website pages, linked under the Google and AI block (the website pages link to each other themselves).
@@ -173,6 +174,7 @@ def offer(request, lang, key):
         "crumbs": [(p["nav"], None)] if key == "main" else [(offers.OFFERS[lang]["pages"]["main"]["nav"], offers.path(lang, "main")), (p["nav"], None)],
         "og_locale": LANG_BY_CODE[lang].og_locale,
         "money_plan": p.get("plan") or {},   # the plan whose price the currency switch changes (none on most pages)
+        "refused": plans.refused_text(request),
     })
     return render(request, "intl/offer.html", ctx)
 
@@ -193,25 +195,22 @@ def intl_page(request, lang, first=None, second=None):
     return _render(request, lang, key)
 
 
-@require_POST
+@require_http_methods(["GET", "POST"])
 def checkout(request):
-    """'Start now' on a website plan: straight to Stripe Checkout (apps.intl.checkout)."""
-    from . import checkout as plans
-
-    back = request.POST.get("back", "/")
-    if not back.startswith("/") or back.startswith("//"):
+    """'Start now' on a website plan (POST), and the way on to Stripe once the visitor has signed in (GET)."""
+    if request.method == "GET":
+        choice = plans.kept(request)
+        return plans.go_on(request, choice) if choice else redirect("/#pricing")
+    back = request.POST.get("back", "")
+    if not back.startswith("/") or not url_has_allowed_host_and_scheme(back, allowed_hosts=None):
         back = "/"
-    key, currency = request.POST.get("plan", ""), request.POST.get("currency", "usd")
-    if not plans.enabled("en") or plans.price(key, currency) is None:
+    choice = {"plan": request.POST.get("plan", ""), "currency": request.POST.get("currency", "usd"), "back": back}
+    if not plans.valid(choice):
         return redirect(f"{back}#contact")
-    try:
-        url = plans.create_session(key, currency, back, request.POST.get("source_page", ""))
-    except Exception:
-        logger.exception("Stripe checkout failed for plan %s", key)
-        return redirect(f"{back}#contact")
-    response = redirect(url)
-    response.status_code = 303
-    return response
+    if not turnstile.passed(request, "plan"):
+        return redirect(f"{back}?error=bot#pricing")
+    request.session[plans.KEPT] = choice
+    return plans.go_on(request, choice)
 
 
 @require_POST
@@ -231,6 +230,8 @@ def send(request):
         rate_key = f"intl-rate:{limit_key(request)}"
         if cache.get(rate_key, 0) >= RATE_LIMIT:
             form.add_error(None, ui["err_rate"])
+        if not form.errors and form.is_valid() and not turnstile.passed(request, "contact"):
+            form.add_error(None, UI[code]["err_bot"])
         if not form.errors and form.is_valid():
             price = price_for(code)
             lead = form.save(commit=False)

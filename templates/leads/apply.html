@@ -79,6 +79,7 @@
         <div class="field"><label for="{{ form.message.id_for_label }}">Kısaca işletmeniz ve hedefiniz</label>{{ form.message }}{{ form.message.errors }}</div>
         <label class="consent"><input type="checkbox" name="kvkk" required {% if form.kvkk.value %}checked{% endif %}><span><a href="{% url 'core:kvkk' %}" target="_blank">KVKK Aydınlatma Metni</a>'ni okudum; başvurum kapsamında benimle iletişime geçilmesini kabul ediyorum.</span></label>
         {{ form.kvkk.errors }}
+        {% include "partials/bot_check.html" with action="lead" %}
         <div class="form-nav"><button class="btn btn--ghost btn--sm" data-prev>Geri</button><button class="btn btn--signal" type="submit">Başvuruyu gönder {% include "partials/icons/arrow.svg" %}</button></div>
       </div>
     </form>

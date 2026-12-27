@@ -22,6 +22,12 @@ VERIFY_BODY = (
     "{package} package ({platform}) for @{handle}:\n\n{link}\n\n"
     "If you didn't create an account on sterragency.com, you can ignore this email."
 )
+PLAN_VERIFY_SUBJECT = "Confirm your email to start your plan"
+PLAN_VERIFY_BODY = (
+    "Hi,\n\nPlease confirm your email address. The link takes you straight to secure payment for the "
+    "{plan} plan, {price} a month:\n\n{link}\n\n"
+    "If you didn't create an account on sterragency.com, you can ignore this email."
+)
 SIGNUP_VERIFY_SUBJECT = "Confirm your email"
 SIGNUP_VERIFY_BODY = (
     "Hi,\n\nPlease confirm your email address for your Sterr Agency account:\n\n{link}\n\n"
@@ -252,7 +258,11 @@ def confirm_cancel(sub):
     return _send(_fill(CANCELED_SUBJECT, **v), _fill(CANCELED_BODY, **v), [sub.email])
 
 
-def send_verification(email, link, sub=None):
+def send_verification(email, link, sub=None, plan=None):
+    """`sub` or `plan` ((name, price) of a website plan): what the link goes on to pay."""
+    if plan:
+        name, price = plan
+        return _send(PLAN_VERIFY_SUBJECT, _fill(PLAN_VERIFY_BODY, link=link, plan=name, price=price), [email])
     if sub is None:
         return _send(SIGNUP_VERIFY_SUBJECT, _fill(SIGNUP_VERIFY_BODY, link=link), [email])
     return _send(VERIFY_SUBJECT, _fill(VERIFY_BODY, link=link, **_values(sub)), [email])

@@ -27,11 +27,11 @@
     {% if flags.verify == "invalid" %}<div class="form-alert reveal">{{ gu.verify_invalid }}</div>{% endif %}
     {% if flags.verified %}<div class="form-alert form-alert--ok reveal">{{ gu.verify_done }}</div>{% endif %}
     {% if flags.reset %}<div class="form-alert form-alert--ok reveal">{{ gu.reset_done }}</div>{% endif %}
-    {% if flags.error == "payment" %}<div class="form-alert reveal">{{ gu.acc_payment_error }}</div>{% endif %}
+    {% if refused %}<div class="form-alert reveal">{{ refused }}</div>{% endif %}
     {% if flags.resumed %}<div class="form-alert form-alert--ok reveal">{{ gu.acc_resumed }}</div>{% endif %}
     {% if needs_verify and payments and flags.verify != "sent" %}
     <div class="form-alert reveal">{{ gu.acc_unverified }}
-      <form method="post" action="{% url 'growth:verify_again' %}" style="display:inline">{% csrf_token %}<input type="hidden" name="lang" value="{{ code }}"><button class="link-btn" type="submit">{{ gu.acc_resend }}</button></form>
+      <form method="post" action="{% url 'growth:verify_again' %}" style="display:inline">{% csrf_token %}<input type="hidden" name="lang" value="{{ code }}"><button class="link-btn" type="submit">{{ gu.acc_resend }}</button>{% include "partials/bot_check.html" with action="resend" %}</form>
     </div>
     {% endif %}
 
@@ -80,10 +80,10 @@
         {% endif %}
         <div class="btn-row">
         {% if item.can_pay %}
-        <form method="post" action="{% url 'growth:pay' s.pk %}">{% csrf_token %}<input type="hidden" name="lang" value="{{ code }}"><button class="btn btn--signal btn--sm" type="submit">{{ gu.acc_pay }} · {{ item.amount }}{{ gu.per_month }}</button></form>
+        <form method="post" action="{% url 'growth:pay' s.pk %}">{% csrf_token %}<input type="hidden" name="lang" value="{{ code }}"><button class="btn btn--signal btn--sm" type="submit">{{ gu.acc_pay }} · {{ item.amount }}{{ gu.per_month }}</button>{% include "partials/bot_check.html" with action="pay" %}</form>
         {% endif %}
         {% if item.can_manage and s.status != "canceled" %}
-        <form method="post" action="{% url 'growth:billing' %}">{% csrf_token %}<input type="hidden" name="lang" value="{{ code }}"><button class="btn btn--ghost btn--sm" type="submit">{{ gu.acc_manage }}</button></form>
+        <form method="post" action="{% url 'growth:billing' %}">{% csrf_token %}<input type="hidden" name="lang" value="{{ code }}"><button class="btn btn--ghost btn--sm" type="submit">{{ gu.acc_manage }}</button>{% include "partials/bot_check.html" with action="billing" %}</form>
         {% endif %}
         {% if item.can_cancel %}
         <a class="btn btn--ghost btn--sm" href="{% url 'growth:cancel' s.pk %}?lang={{ code }}">{{ gu.acc_cancel }}</a>
@@ -127,9 +127,9 @@
 <section class="page-hero">
   <div class="container split">
     <div class="reveal">
-      <p class="eyebrow">{{ gu.eyebrow }}</p>
+      <p class="eyebrow">{% if waiting %}{{ gu.your_plan }}{% else %}{{ gu.eyebrow }}{% endif %}</p>
       <h1 class="h1">{% if mode == "login" %}{{ gu.login_title }}{% elif mode == "signup" %}{{ gu.signup_title }}{% else %}{{ gu.reset_title }}{% endif %}</h1>
-      <p class="lede">{% if mode == "login" %}{{ gu.login_lead }}{% elif mode == "signup" %}{{ gu.signup_lead }}{% else %}{{ gu.reset_lead }}{% endif %}</p>
+      <p class="lede">{% if waiting %}{{ waiting|join:" · " }} {{ gu.per_month }}{% elif mode == "login" %}{{ gu.login_lead }}{% elif mode == "signup" %}{{ gu.signup_lead }}{% else %}{{ gu.reset_lead }}{% endif %}</p>
     </div>
     <form class="form-card reveal" method="post" novalidate>
       {% csrf_token %}
@@ -145,6 +145,7 @@
       {% else %}
       <div class="field">{{ field.label_tag }}{{ field }}{{ field.errors }}</div>
       {% endif %}{% endfor %}
+      {% include "partials/bot_check.html" with action=mode %}
       <button class="btn btn--signal btn--lg mt-s" type="submit" style="width:100%">{% if mode == "login" %}{{ gu.login_submit }}{% elif mode == "signup" %}{{ gu.signup_submit }}{% elif mode == "reset_confirm" %}{{ gu.reset_save }}{% else %}{{ gu.reset_submit }}{% endif %}</button>
       {% if mode == "login" %}
       <p class="muted mt-s" style="font-size:14px"><a href="{% url 'growth:reset' %}?lang={{ code }}">{{ gu.forgot }}</a></p>

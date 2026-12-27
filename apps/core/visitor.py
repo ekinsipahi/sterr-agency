@@ -21,7 +21,11 @@ def client_ip(request):
             or _valid(meta.get("REMOTE_ADDR")))
 
 
-def limit_key(request):
-    """What a limit counts by: the address, for IPv6 the /64 network that belongs to one connection."""
-    ip = client_ip(request) or "unknown"
+def network(ip):
+    """What a limit counts an address by: itself, for IPv6 the /64 network that belongs to one connection."""
+    ip = ip or "unknown"
     return str(ipaddress.ip_network(f"{ip}/64", strict=False)) if ":" in ip else ip
+
+
+def limit_key(request):
+    return network(client_ip(request))

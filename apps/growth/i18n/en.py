@@ -87,6 +87,8 @@ UI = {
     "err_login": "This email already has an account and the password doesn't match. Forgot it? Reset it from the sign-in page.",
     "err_rate": "Too many attempts. Please try again later.",
     "err_payment": "We couldn't start the payment. Please try again or message us on WhatsApp.",
+    "err_cards": "Several card payments were refused. Please try again in 24 hours or message us on WhatsApp.",
+    "err_bot": "The security check didn't go through. Please try again or message us on WhatsApp.",
     "canceled": "Payment was canceled. Your subscription is saved in your account; you can start it any time.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes and comments come with it. ", "From the same real people."),
@@ -140,7 +142,6 @@ UI = {
     "verify_sent": "Check your inbox: we sent a confirmation link. It takes you straight to secure payment.",
     "verify_done": "Your email is confirmed.",
     "verify_invalid": "This confirmation link is invalid or has expired. Send a new one below.",
-    "acc_payment_error": "We couldn't start the payment. Please try again or message us on WhatsApp.",
     "acc_cancel": "Cancel subscription",
     "acc_resume": "Keep my subscription",
     "acc_resumed": "Your subscription continues and renews automatically.",

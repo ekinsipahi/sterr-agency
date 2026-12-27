@@ -15,12 +15,13 @@ from django.utils.dateparse import parse_datetime
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_POST
 
+from apps.core import turnstile
 from apps.core.google import answered_by, closed
 from apps.core.languages import DEFAULT, LANG_BY_CODE, is_public
 from apps.core.visitor import client_ip, limit_key
 from apps.leads.ga4 import hashed_user_data
 
-from . import billing, evidence, linksterr, promo
+from . import billing, evidence, gate, linksterr, promo
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
                       PLATFORM_NAMES, PLATFORMS, alternates, creator_alternates, creator_lang_links, creator_path, lang_links,
                       page_path, ui_for)
@@ -51,9 +52,23 @@ def shell(code):
     return ctx
 
 
-def verify_link(user, sub=None):
-    token = signing.dumps({"u": user.pk, "e": user.email, "s": sub.pk if sub else None}, salt=VERIFY_SALT)
-    return settings.SITE_URL + reverse("growth:verify", args=[token])
+def verify_link(user, sub=None, plan=None):
+    data = {"u": user.pk, "e": user.email, "s": sub.pk if sub else None}
+    if plan:
+        data["p"] = plan
+    return settings.SITE_URL + reverse("growth:verify", args=[signing.dumps(data, salt=VERIFY_SALT)])
+
+
+def confirm_first(request, code, sub=None, plan=None):
+    """The way to pay for an account whose address nobody has confirmed: the link by email, and the account page that
+    says so. The link goes on to Stripe for `sub`, a saved package, or `plan`, a chosen website plan (apps.intl.checkout)."""
+    key = f"growth-verify-mail:{request.user.pk}"
+    if cache.get(key, 0) < gate.MAILS_PER_HOUR:
+        from apps.intl.checkout import shown   # imports this module
+
+        cache.set(key, cache.get(key, 0) + 1, 60 * 60)
+        send_verification(request.user.email, verify_link(request.user, sub, plan), sub, plan and shown(plan))
+    return redirect(f"{reverse('growth:account')}?lang={code}&verify=sent")
 
 
 def _valid_page(code, page, platform):
@@ -229,17 +244,20 @@ def creators(request, lang, page):
     return render(request, "growth/creators.html", ctx)
 
 
-def start_checkout(sub, cancel_path):
-    """Create the Stripe Checkout session for a pending subscription and return its URL."""
-    query = f"?lang={sub.lang}&platform={sub.platform}&sub={sub.pk}"
-    success_url = f"{settings.SITE_URL}{reverse('growth:success')}{query}&session_id={{CHECKOUT_SESSION_ID}}"
-    customer = (AgencySubscription.objects.filter(user_id=sub.user_id).exclude(stripe_customer_id="")
-                .values_list("stripe_customer_id", flat=True).first()) if sub.user_id else ""
-    session = billing.create_checkout(sub, success_url, settings.SITE_URL + cancel_path, customer=customer or "",
-                                      note=ui_for(sub.lang, sub.platform)["policy"])
-    sub.stripe_checkout_session_id = session.id
-    sub.save(update_fields=["stripe_checkout_session_id", "updated_at"])
-    return session.url
+def start_checkout(request, sub, cancel_path):
+    """The address of a Stripe page for a saved package of the signed-in account. Raises gate.Refused."""
+    def create():
+        query = f"?lang={sub.lang}&platform={sub.platform}&sub={sub.pk}"
+        success_url = f"{settings.SITE_URL}{reverse('growth:success')}{query}&session_id={{CHECKOUT_SESSION_ID}}"
+        customer = (AgencySubscription.objects.filter(user=request.user).exclude(stripe_customer_id="")
+                    .values_list("stripe_customer_id", flat=True).first())
+        session = billing.create_checkout(sub, success_url, settings.SITE_URL + cancel_path, customer=customer or "",
+                                          note=ui_for(sub.lang, sub.platform)["policy"])
+        sub.stripe_checkout_session_id = session.id
+        sub.save(update_fields=["stripe_checkout_session_id", "updated_at"])
+        return session.url
+
+    return gate.payment_page(request, create)
 
 
 def see_other(url):
@@ -272,20 +290,23 @@ def order(request):
         form.add_error(None, gu["err_rate"])
 
     user, signed_up = request.user, False
-    if not form.errors and form.is_valid() and not user.is_authenticated and not via_google:
-        email, password = form.cleaned_data["email"], form.cleaned_data["password"]
-        User = get_user_model()
-        if User.objects.filter(username=email).exists():
-            user = authenticate(request, username=email, password=password)
-            if user is None:
-                form.add_error("password", gu["err_login"])
-        else:
-            user = User.objects.create_user(username=email, email=email, password=password)
-            Customer.objects.create(user=user, lang=code)
-            signed_up = True
+    if not form.errors and form.is_valid():
+        cache.set(rate_key, cache.get(rate_key, 0) + 1, RATE_WINDOW)   # before the password: nobody guesses them here
+        if not turnstile.passed(request, "order"):
+            form.add_error(None, gu["err_bot"])
+        elif not user.is_authenticated and not via_google:
+            email, password = form.cleaned_data["email"], form.cleaned_data["password"]
+            User = get_user_model()
+            if User.objects.filter(username=email).exists():
+                user = authenticate(request, username=email, password=password)
+                if user is None:
+                    form.add_error("password", gu["err_login"])
+            else:
+                user = User.objects.create_user(username=email, email=email, password=password)
+                Customer.objects.create(user=user, lang=code)
+                signed_up = True
     if form.errors or not form.is_valid():
         return _order_page(request, code, page_key, platform, form, 400)
-    cache.set(rate_key, cache.get(rate_key, 0) + 1, RATE_WINDOW)
 
     pending = {"platform": platform, "lang": code, "page": page_key, "ip": client_ip(request),
                "terms_at": timezone.now().isoformat(), "terms_version": TERMS_VERSION, "user_agent": request.META.get("HTTP_USER_AGENT", "")[:300],
@@ -299,18 +320,21 @@ def order(request):
         login(request, user, backend="django.contrib.auth.backends.ModelBackend")
     if signed_up:
         request.session["growth_signup"] = {"method": "email", "language": code}
-    response = place_order(request, user, pending)
-    if response is None:  # Stripe failed: show the form again with the error
-        form.add_error(None, gu["err_payment"])
-        return _order_page(request, code, page_key, platform, form, 502)
-    return response
+    try:
+        return place_order(request, user, pending)
+    except gate.Refused as refused:  # no payment page now: the form again with the reason
+        form.add_error(None, gu[refused.sentence])
+        return _order_page(request, code, page_key, platform, form, refused.status)
 
 
 def place_order(request, user, pending):
     """Create the subscription for a signed-in user and send it on: Stripe Checkout, the
-    email confirmation step, or (payments off) a request. None when Stripe can't be reached."""
+    email confirmation step, or (payments off) a request. Raises gate.Refused."""
+    from apps.intl.checkout import KEPT   # imports this module
+
+    request.session.pop(KEPT, None)   # this is what the visitor wants to pay now, not a website plan chosen before
     code, platform = pending["lang"], pending["platform"]
-    customer, _ = Customer.objects.get_or_create(user=user, defaults={"lang": code})
+    Customer.objects.get_or_create(user=user, defaults={"lang": code})
     package = plan.PLAN_BY_KEY[pending["plan"]]
     fields = {"email": user.email, "location": pending["location"], "phone": pending.get("phone", ""), "plan": package["key"], "amount": package["price"], "lang": code,
               "video_url": pending.get("video_url", "") if platform == "youtube" else "",
@@ -327,15 +351,9 @@ def place_order(request, user, pending):
             setattr(sub, name, value)
         sub.save()
     if billing.enabled():
-        if settings.GROWTH_VERIFY_EMAIL and not customer.email_verified:
-            # A confirmed email before the first payment keeps card-testing scripts out.
-            send_verification(user.email, verify_link(user, sub), sub)
-            return redirect(f"{reverse('growth:account')}?lang={code}&verify=sent")
-        try:
-            return see_other(start_checkout(sub, f"{_origin(code, pending['page'], platform)}?canceled=1#start"))
-        except Exception:
-            logger.exception("Stripe checkout failed for subscription #%s", sub.pk)
-            return None
+        if not gate.confirmed(user):
+            return confirm_first(request, code, sub)
+        return see_other(start_checkout(request, sub, f"{_origin(code, pending['page'], platform)}?canceled=1#start"))
 
     # Payments off: a request. Team email via Resend, English auto-reply to the customer.
     sub.status = "requested"
