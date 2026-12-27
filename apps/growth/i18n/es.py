@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Para creadores consolidados y marcas",
     "plan_items": [
         "{followers} seguidores nuevos",
-        "Likes que llegan de forma natural, de las personas que te siguen",
-        "Comentarios que llegan de forma natural, escritos por personas reales",
+        "Likes en cantidades parecidas, de las personas que te siguen",
+        "Comentarios en cantidades parecidas, escritos por personas reales",
         "Visualizaciones de tus publicaciones, de esas mismas personas",
         "Repartido en 30 días",
     ],
@@ -89,7 +89,7 @@ UI = {
     "canceled": "El pago se canceló. Tu suscripción queda guardada en tu cuenta; puedes empezarla cuando quieras.",
     # Shared blocks on the money pages
     "engagement_title": ("Los likes y comentarios vienen incluidos. ", "De las mismas personas reales."),
-    "engagement_text": "No vendemos likes, visualizaciones ni comentarios por separado. El algoritmo de {platform} penaliza los likes que no tienen a nadie detrás: puede que no lo notes, pero ya le ha puesto un valor a tu cuenta, así que no crees un valor que no es real. En nuestros paquetes pedimos a las mismas personas reales que te siguen que den like a tu contenido más reciente y dejen un comentario. Que lo hagan o no depende de cada persona.",
+    "engagement_text": "No vendemos likes, visualizaciones ni comentarios por separado. El algoritmo de {platform} penaliza los likes que no tienen a nadie detrás: puede que no lo notes, pero ya le ha puesto un valor a tu cuenta, así que no crees un valor que no es real. En nuestros paquetes pedimos a las mismas personas reales que te siguen que den like a tu contenido más reciente y dejen un comentario. Cada una decide por sí misma, y así junto con los seguidores llegan también likes y comentarios, por lo general en cantidades parecidas.",
     "instant_title": ("Instantáneo no significa calidad. ", "Significa bots."),
     "instant_text": "Ninguna persona real sigue una cuenta segundos después de un pago. Cuando los seguidores llegan al instante, son bots. Nuestro crecimiento se reparte a lo largo del mes porque cada seguidor es una persona real que vio tu perfil y decidió seguirte.",
     "bots_title": ("La penalización oculta ", "de los seguidores falsos."),
