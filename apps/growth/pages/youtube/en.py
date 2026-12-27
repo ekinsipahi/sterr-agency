@@ -5,7 +5,7 @@ list of pages (constants.PLATFORM_PAGES): views_reels is the Shorts page, instan
 
 What these pages never say: a number of views, likes, comments, watch hours, retention or
 monetization as something we deliver. Only subscribers have a typical monthly range; likes and
-comments come naturally from them."""
+comments come along with them, usually in similar numbers."""
 
 CARRYOVER = ("What if growth falls short of the monthly target?", "Growth can vary from month to month. For example, if we fall short of a target of 1,000 new subscribers in a month, we record the difference as growth carried forward for you. That number is not lost: we make it up in later months, on top of those months’ growth, at no extra charge.")
 
@@ -108,7 +108,7 @@ DATA = {
                 "Comments in the viewers' own words.",
                 "Views from the same people.",
             ]),
-            ("p", "Rising Influencer typically brings about twice as many subscribers, Pro Influencer about four times as many. These are estimates: some months bring more, some fewer. Likes, comments and views come naturally and have no number, because one upload draws plenty and the next one only a few."),
+            ("p", "Rising Influencer typically brings about twice as many subscribers, Pro Influencer about four times as many. These are estimates: some months bring more, some fewer. Likes and comments come along with the subscribers, usually in similar numbers, because we ask the same people for all three. Views have no number, because how long someone watches is up to them."),
             ("h2", "Buying YouTube subscribers in 2026"),
             ("p", "In 2026 YouTube recommends a video on the strength of what viewers do with it: how long they watch, whether they come back, whether they subscribe afterwards. Subscribers who never watch pull those numbers down. Nobody can sell a viral video, but subscribers who watch are what give each upload the chance to become one."),
             ("h2", "A YouTube growth agency, not a channel manager"),
@@ -159,7 +159,7 @@ DATA = {
         "lede": "If you want to buy real YouTube subscribers, ask one question: does the subscriber ever press play? Ours are people who saw your channel and chose to subscribe. Real subscribers, arriving every day.",
         "body": [
             ("h2", "What real means on YouTube"),
-            ("p", "A real subscriber is a genuine person with their own account, their own watch history and their own taste. Some watch every upload, some drop in now and then, a few comment. That mix is what an audience looks like, and it's what makes them high quality subscribers: the number matches what happens under your videos."),
+            ("p", "A real subscriber is a genuine person with their own account, their own watch history and their own taste. Some watch every upload, some drop in now and then, others like to comment. That mix is what an audience looks like, and it's what makes them high quality subscribers: the number matches what happens under your videos."),
             ("h2", "Organic, targeted, high quality"),
             ("ul", [
                 "Organic: a real person taps Subscribe, not a script. We show them your channel and ask; they decide.",
@@ -232,7 +232,7 @@ DATA = {
             CARRYOVER,
             ("How long do 1,000 real subscribers take?", "With Starter Creator, usually within the first month. Real people subscribe at their own pace, so every month is a little different."),
             ("Is it a one-time pack of 1,000?", "No. We sell growth as monthly agency packages; Starter Creator is $79.99 a month and you can cancel any time from your account."),
-            ("Do I get views and likes too?", "Yes, from the same real people: after they subscribe, we ask them to watch, like and comment. Each one decides, so the likes come naturally and we don't put a number on them."),
+            ("Do I get views and likes too?", "Yes, from the same real people: after they subscribe, we ask them to watch, like and comment. Each one decides. Likes and comments usually come in numbers similar to the new subscribers; views depend on how long your videos hold people."),
             ("Will 1,000 subscribers get me monetized?", "Not on their own. YouTube also asks for watch hours or Shorts views that only your videos can earn, and it reviews every channel itself."),
         ],
     },
@@ -249,7 +249,7 @@ DATA = {
             ("ul", [
                 "Month one: typically 4,000–16,000 new subscribers.",
                 "Months two and three: we keep showing your channel to new people every day.",
-                "On the way to 10k: likes and comments that come naturally from the people who subscribe.",
+                "On the way to 10k: likes and comments along with the subscribers, usually in similar numbers.",
             ]),
             ("h2", "50k or 100k subscribers"),
             ("p", "Looking to buy 50k YouTube subscribers, or 100,000? The honest answer is months, not minutes. At the pace of Pro Influencer, 50,000 real subscribers typically take from a few months to a year, and 100k about twice that. A site that sells 100k subscribers by tomorrow is selling accounts YouTube will remove, and YouTube reviews a channel before it sends the award for that milestone."),
@@ -390,7 +390,7 @@ DATA = {
                 "Rising Influencer, $149.99 a month: typically 2,000–8,000 new subscribers with their views, likes and comments, and stronger promotion.",
                 "Pro Influencer, $279.99 a month: typically 4,000–16,000 new subscribers with their views, likes and comments, priority placement and a direct WhatsApp line.",
             ]),
-            ("p", "All three spread delivery over 30 days and renew monthly until you cancel. We quote a range for subscribers only. Likes and comments come naturally from the people who watch, and people watch for as long as a video holds them."),
+            ("p", "All three spread delivery over 30 days and renew monthly until you cancel. We quote a range for subscribers only. Likes and comments come along with them, usually in similar numbers, because we ask the same people to subscribe, to like and to comment. Views have no range: people watch for as long as a video holds them."),
             ("h2", "Why packages and not single services"),
             ("p", "Put together from three different places, the numbers don't match: 50,000 views under a video with four comments, or 10,000 subscribers on a channel whose uploads get a few dozen views. YouTube reads those gaps, and so do viewers. In a package, views, likes, comments and subscribers come from the same people, so the numbers fit together."),
             ("h2", "What do YouTube subscribers cost?"),
@@ -413,12 +413,12 @@ DATA = {
         "title": "Buy YouTube Likes From Real Viewers | Agency Packages",
         "description": "Buy YouTube likes from real people who watched: they come naturally from subscribers in our packages. Video, music and community post likes explained. From $79.99.",
         "h1": ("YouTube likes from real viewers. ", "Inside every package."),
-        "lede": "A like on YouTube only helps when the person who gave it also watched. We don't sell likes by the thousand; they come inside our packages, together with real subscribers. They come naturally from those viewers, so a video they enjoy gets more of them.",
+        "lede": "A like on YouTube only helps when the person who gave it also watched. We don't sell likes by the thousand; they come inside our packages, together with real subscribers and usually in similar numbers, because we ask the same people for both. A video they enjoy gets more of them.",
         "body": [
             ("h2", "How to buy likes on YouTube with Sterr"),
             ("p", "Choose an influencer package, enter your channel's @handle and the country you want most, and pay securely online. From then on, we show your channel to real people every day and ask them to subscribe, watch and like. Each one decides. The first likes usually come within days, never within seconds."),
             ("h2", "How many likes each package brings"),
-            ("p", "No package has a like count, because the viewer decides whether to press the thumb. What differs is how many people come:"),
+            ("p", "We ask every new subscriber for a like as well, and each viewer decides, so the two numbers are usually similar. What you can compare is how many people come:"),
             ("ul", [
                 "Starter Creator ($79.99 a month): typically 1,000–4,000 new subscribers.",
                 "Rising Influencer ($149.99 a month): typically 2,000–8,000 new subscribers, with stronger promotion.",
@@ -515,12 +515,12 @@ DATA = {
         "title": "Buy YouTube Comments From Real Viewers | Agency Packages",
         "description": "Buy YouTube comments written by real viewers: they come naturally from the new subscribers in our influencer packages. Comment likes are up to the viewers.",
         "h1": ("YouTube comments from real viewers. ", "Written by them, about your video."),
-        "lede": "If you buy YouTube comments from a bot service, you get the same five phrases under every video. Our packages bring real people, and some of them comment. Real comments come naturally, when a video gives a viewer something to say.",
+        "lede": "If you buy YouTube comments from a bot service, you get the same five phrases under every video. Our packages bring real people, and we ask them to comment as well, so comments come along with the subscribers, usually in similar numbers, written by viewers who had something to say.",
         "body": [
             ("h2", "How to get YouTube comments that count"),
-            ("p", "We show your channel to real people and ask them to subscribe, watch and leave a comment. Some do, in their own words: a question, a joke, a timestamp they liked. Those are the comments that start threads, and a busy comment section is one of the clearest signs of a channel people care about."),
+            ("p", "We show your channel to real people and ask them to subscribe, watch and leave a comment. Those who write do it in their own words: a question, a joke, a timestamp they liked. Those are the comments that start threads, and a busy comment section is one of the clearest signs of a channel people care about."),
             ("h2", "How many comments each package brings"),
-            ("p", "Nobody can tell you in advance: a tutorial fills up with questions, a calm vlog hardly at all. So a package names the subscribers it typically brings and leaves the comments to them:"),
+            ("p", "We ask the same people for both, so a package usually brings comments in numbers similar to its new subscribers. A tutorial fills up with questions faster than a calm vlog. The range we name is the one for subscribers:"),
             ("ul", [
                 "Starter Creator: typically 1,000–4,000 new subscribers a month.",
                 "Rising Influencer: typically 2,000–8,000 new subscribers a month, with stronger promotion.",
@@ -541,7 +541,7 @@ DATA = {
         "faqs": [
             ("Do you write the comments?", "No. Real people write their own comments, which is why they sound real."),
             ("Can I choose the videos?", "One of them. Name a video when you order, and we ask new viewers to comment there. Otherwise we ask them to comment on your latest video."),
-            ("Will every video get comments?", "No number is promised: each viewer decides whether to write something. A question at the end of the video helps."),
+            ("Will every video get comments?", "We can't promise that for a single video: each viewer decides whether to write something. A question at the end of the video helps."),
             ("Can you send likes to one comment?", "No. Viewers decide which comments deserve a like, yours included."),
         ],
     },

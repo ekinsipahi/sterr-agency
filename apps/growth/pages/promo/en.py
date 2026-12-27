@@ -63,7 +63,7 @@ DATA = {
             ("h2", "Instagram promotion cost"),
             ("p", "The ads inside the app are sold in an auction, per impression or per click. What you pay depends on your audience, your country and the season, and the reach stops when the budget runs out. Our Instagram promotion pricing is fixed instead: Starter Creator at $79.99, Rising Influencer at $149.99 and Pro Influencer at $279.99 a month. When you buy Instagram promotion from us, you pay by the month, not per impression."),
             ("h2", "Instagram promotion: followers, likes and comments together"),
-            ("p", "Each package brings a typical monthly range of new followers, never a count we promise. Real people choose, so every month is a little different: one month brings more, the next a bit less. Likes and comments come naturally from the same people, so they have no range of their own. All three Instagram promotion packages run for 30 days."),
+            ("p", "Each package brings a typical monthly range of new followers, never a count we promise. Real people choose, so every month is a little different: one month brings more, the next a bit less. Likes and comments come along with the followers, usually in similar numbers, because the same visitors are asked to follow, to like and to comment. All three Instagram promotion packages run for 30 days."),
             ("h2", "Does Instagram promotion work?"),
             ("p", "It works when real people see your profile and like what they find. That is why the profile matters as much as the promotion: a clear bio, recent posts and a public account. A profile that looks alive turns visitors into followers; an empty one doesn't, whoever sends the traffic."),
             ("ul", ("Keep the account public for the whole month", "Post at least a few times while the package runs",
@@ -111,7 +111,7 @@ DATA = {
             ("ul", ("A public account for the whole month", "A few recent videos, ideally one pinned that explains who you are",
                     "A bio that tells people why to follow", "The country or city you want most: we try there first")),
             ("h2", "TikTok promotion cost and packs"),
-            ("p", "There are three TikTok promotion packages, each with one fixed price a month: Starter Creator at $79.99, Rising Influencer at $149.99 and Pro Influencer at $279.99. Every TikTok promotion pack is spread over 30 days and brings a typical monthly range of followers, never a fixed count. Likes and comments come naturally from the people who watch. All three work as TikTok promotion for followers: we ask visitors to follow you, and each one decides."),
+            ("p", "There are three TikTok promotion packages, each with one fixed price a month: Starter Creator at $79.99, Rising Influencer at $149.99 and Pro Influencer at $279.99. Every TikTok promotion pack is spread over 30 days and brings a typical monthly range of followers, never a fixed count. Likes and comments come along with the followers, usually in similar numbers. All three work as TikTok promotion for followers: we ask visitors to follow you, and each one decides."),
             ("callout", "Pick a package and add your username: the promotion starts as soon as your package is active."),
         ),
         "faqs": (
@@ -125,7 +125,7 @@ DATA = {
             ("What do the best TikTok promotion services have in common?", "They name the company behind them, work without your password and say where your profile or video will be shown. None of them promises thousands in minutes."),
             ("Is this organic TikTok promotion?", "No ad is bought and no bots are used. People do not arrive unprompted, though: we show your profile to real visitors of our own network and ask them to follow you. Each one decides."),
             ("What is the TikTok promotion price?", "Starter Creator is $79.99, Rising Influencer $149.99 and Pro Influencer $279.99 a month. The price of each package is fixed, so there is no daily budget to set."),
-            ("TikTok promotion: followers or views?", "Followers first. We ask visitors to follow you, and also to watch your latest video, like it and comment, and each one decides. So a package has a typical monthly range of followers, and no number for likes, comments or views."),
+            ("TikTok promotion: followers or views?", "Followers first. We ask visitors to follow you, and also to watch your latest video, like it and comment, and each one decides. A package has a typical monthly range of followers; likes and comments usually come in similar numbers, and views have no number."),
         ),
     },
 }

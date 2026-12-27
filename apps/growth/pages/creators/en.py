@@ -205,7 +205,7 @@ DATA = {
         "faqs": [
             ("Is 1,000 followers too small for an agency?", "For a management agency, usually yes. For growth, it's the perfect time to start."),
             ("Can a small influencer earn from brands?", "Yes, especially from local brands that value a real, nearby audience."),
-            ("What does Sterr cost for a small creator?", "The agency package is $79.99 a month: typically 1,000–4,000 real followers, with likes and comments from the same people."),
+            ("What does Sterr cost for a small creator?", "The agency package is $79.99 a month: typically 1,000–4,000 real followers, with likes and comments from the same people, usually in similar numbers."),
             ("Does influencer marketing without an agency work for small creators?", "Yes. Local brands and creator marketplaces can be contacted directly, and at the start there is little to negotiate. What a brand checks is the same either way: whether your audience is real."),
         ],
     },

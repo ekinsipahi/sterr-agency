@@ -229,11 +229,11 @@ DATA = {
             ("h2", "What one month of Starter Creator brings"),
             ("ul", [
                 "Typically 1,000–4,000 new followers.",
-                "Likes that come naturally from the same people.",
-                "Comments in their own words, from people who looked at the post first.",
+                "Likes from the same people, usually in similar numbers.",
+                "Comments too, in the words of people who looked at the post first.",
                 "Views from the same people, and sometimes a save.",
             ]),
-            ("p", "Rising Influencer typically brings about twice as many followers, Pro Influencer about four times as many. These are estimates from what real people actually do. Every follower is a person who chose to follow you, so some months bring more and some fewer. The only number we give is for followers: how many likes, comments and views a month brings depends on what you post."),
+            ("p", "Rising Influencer typically brings about twice as many followers, Pro Influencer about four times as many. These are estimates from what real people actually do. Every follower is a person who chose to follow you, so some months bring more and some fewer. The follower range is the only number we give. Likes and comments come along with the followers, because we ask the same people for all three, and each one decides."),
             ("h2", "Buy 1,000, 2,000, 5,000 or 10k Instagram followers: how long it takes"),
             ("p", "We don't sell a fixed number, because each person decides for themselves whether to follow. What you can plan is the time it usually takes:"),
             ("ul", [
@@ -306,7 +306,7 @@ DATA = {
             ("callout", "Buy Instagram followers that are real: agency packages with followers, likes and comments, from $79.99 a month."),
         ],
         "faqs": [
-            ("Will real followers also give me likes?", "Usually, yes. We also ask them to like your latest post and leave a comment. How many do depends on the post, so we don't quote a number in advance. We don't sell likes separately, because likes without a person behind them are a fake signal."),
+            ("Will real followers also give me likes?", "Yes. We also ask them to like your latest post and leave a comment, and each one decides. Likes and comments come along with the followers, usually in similar numbers. We don't sell likes separately, because likes without a person behind them are a fake signal."),
             ("What makes these high quality Instagram followers?", "They are real people who saw your profile and chose to follow. When you buy Instagram followers, high quality is about who the follower is, not how fast they arrive."),
             ("Can I buy Instagram followers targeted to a specific city?", "You can name it, and we try there first. We can't promise that everyone comes from one city: it depends on who is in our network, and the order form shows today's mix of languages."),
             ("Will I lose followers if I cancel?", "Not in waves. The people who followed you stay your followers; only new ones stop arriving. A few may unfollow over time, as on any account."),
@@ -370,7 +370,7 @@ DATA = {
             ("What if growth falls short of the monthly target?", "Growth can vary from month to month. For example, if we fall short of a target of 1,000 new followers in a month, we record the difference as growth carried forward for you. That number is not lost: we make it up in later months, on top of those months’ growth, at no extra charge."),
             ("How long do 1,000 real followers take?", "With Starter Creator, usually within the first month. Real people follow at their own pace, so every month is a little different."),
             ("Is it a one-time pack of 1,000?", "No. We sell growth as monthly agency packages; Starter Creator is $79.99 a month and you can cancel any time from your account."),
-            ("Do I get likes and comments too?", "Yes, from the same real people. They come naturally, along with your followers, so there is no set number of them."),
+            ("Do I get likes and comments too?", "Yes, from the same real people. Likes and comments come along with the followers, usually in similar numbers: we ask everyone for all three, and each one decides."),
         ],
     },
     "pack_2k": {
@@ -394,7 +394,7 @@ DATA = {
         "faqs": [
             ("How long do 2,000 real followers take?", "With Rising Influencer, usually within the first month. Real people follow at their own pace, so every month is a little different."),
             ("Is it a one-time pack of 2,000?", "No. We sell growth as monthly agency packages; Rising Influencer is $149.99 a month and you can cancel any time from your account."),
-            ("Do I get likes and comments too?", "Yes. We ask the same people to like your latest post and to comment. Each one decides, which is why there is a range for followers and none for likes."),
+            ("Do I get likes and comments too?", "Yes. We ask the same people to follow you, to like your latest post and to comment, so all three usually come in similar numbers. Each one decides."),
         ],
     },
     "pack_3k": {
@@ -418,7 +418,7 @@ DATA = {
         "faqs": [
             ("How long do 3,000 real followers take?", "With Rising Influencer, usually within one to two months. Real people follow at their own pace, so every month is a little different."),
             ("Is it a one-time pack of 3,000?", "No. We sell growth as monthly agency packages; Rising Influencer is $149.99 a month and you can cancel any time from your account."),
-            ("Do I get likes and comments too?", "Yes, both come naturally from the people who follow you. How many there are depends on what you post that month, so the package has no fixed number for them."),
+            ("Do I get likes and comments too?", "Yes, both come with the followers. The people who follow you are also asked to like your latest post and to comment, so the numbers are usually similar."),
         ],
     },
     "pack_5k": {
@@ -443,7 +443,7 @@ DATA = {
             ("How long do 5,000 real followers take?", "With Pro Influencer, usually within one to two months. Real people follow at their own pace, so every month is a little different."),
             ("Is it a one-time pack of 5,000?", "No. We sell growth as monthly agency packages; Pro Influencer is $279.99 a month and you can cancel any time from your account."),
             ("How much is 5000 Instagram followers?", "You pay by the month, not by the number. Pro Influencer is $279.99 a month and usually gets you to 5,000 within one to two months; Rising Influencer is $149.99 a month and usually takes one to three. So for 5000 Instagram followers, price and time go together. A 5000 Instagram followers package with a set count doesn't exist here, because real people decide for themselves."),
-            ("Do I get likes and comments too?", "Yes, they come with the followers. We ask people to like your latest post and to write something under it. Whether they do depends on the post, so we don't state a total."),
+            ("Do I get likes and comments too?", "Yes, they come with the followers, usually in similar numbers. We ask people to like your latest post and to write something under it, and each one decides."),
         ],
     },
     "pack_10k": {
@@ -459,7 +459,7 @@ DATA = {
             ("ul", [
                 "Month one: typically 4,000–16,000 new followers.",
                 "Months two and three: we keep showing your profile to new people every day.",
-                "On the way to 10k: likes and comments that come naturally from the people who follow.",
+                "On the way to 10k: likes and comments from the people who follow, usually in similar numbers.",
             ]),
             ("h2", "Why 10,000 in a day would be bots"),
             ("p", "Sites that sell 10,000 followers in a day are selling bots. They don't like or comment, they get deleted in waves, and the ones that stay quietly lower the reach of your posts."),
@@ -539,7 +539,7 @@ DATA = {
             ("ul", [
                 "First days: the first real followers, likes and comments.",
                 "One month: typically 1,000–4,000 new followers with Starter Creator, up to 4,000–16,000 with Pro Influencer.",
-                "Likes and comments: they come naturally from the people who follow, more on some posts than on others.",
+                "Likes and comments: along with the followers, usually in similar numbers.",
             ]),
             ("h2", "What daily growth looks like"),
             ("p", "Followers arrive spread over the month, some days more, some days fewer. That uneven rhythm is what real growth looks like."),
@@ -638,7 +638,7 @@ DATA = {
                 "Rising Influencer, $149.99 a month: typically 2,000–8,000 new followers with their likes, comments and views, and stronger promotion.",
                 "Pro Influencer, $279.99 a month: typically 4,000–16,000 new followers with their likes, comments and views, priority placement and a direct WhatsApp line.",
             ]),
-            ("p", "All three Instagram followers packages spread delivery over 30 days and renew monthly until you cancel. The ranges are for followers. Likes and comments come naturally from those people: one post gets more, another fewer, so we don't put a number on them. Shares and saves can come from the same people too; we don't ask for those."),
+            ("p", "All three Instagram followers packages spread delivery over 30 days and renew monthly until you cancel. The ranges are for followers. Likes and comments come along with them, usually in similar numbers, because we ask the same visitors to follow, to like and to comment, and each one decides. Shares and saves can come from the same people too; we don't ask for those."),
             ("h2", "Which Instagram package fits you?"),
             ("p", "If your account is new, or you want to see how strangers react to it, start with Starter Creator. Rising Influencer is for accounts that already post every week and want each post to meet more people. Pro Influencer makes sense when something is coming up, such as an opening, a launch or a collaboration, and you want to talk to us directly on the way. You can move between them by canceling one and starting another."),
             ("h2", "Why packages and not single services"),
@@ -659,7 +659,7 @@ DATA = {
         "title": "Buy Instagram Likes From Real People | Agency Packages",
         "description": "Buy Instagram likes from real people, not bots: they come naturally from the followers in our influencer packages. Real accounts, organic, from $79.99 a month.",
         "h1": ("Instagram likes from real people. ", "Inside every package."),
-        "lede": "Instagram likes only help when a real person is behind each one. You don't purchase Instagram likes by the thousand here; they come inside our packages, together with real followers. The likes come naturally from those people, more on one post and fewer on another, so no package comes with a like count.",
+        "lede": "Instagram likes only help when a real person is behind each one. You don't purchase Instagram likes by the thousand here; they come inside our packages, together with real followers and usually in similar numbers, because we ask the same people for both.",
         "body": [
             ("h2", "How to buy Instagram likes online with Sterr"),
             ("p", "Choose an influencer package, enter your username and the country you want most, and pay securely online. From then on, we show your profile to real people every day and ask them to follow you and like your latest post. Each one decides. You can buy Instagram likes now and see the first ones within days, never seconds."),
@@ -669,7 +669,7 @@ DATA = {
                 "Rising Influencer ($149.99 a month): typically 2,000–8,000 new followers, and stronger promotion, so more people see the post.",
                 "Pro Influencer ($279.99 a month): typically 4,000–16,000 new followers, with priority placement.",
             ]),
-            ("p", "Looking for 5, 10, 25 or 500 likes? We don't sell packs of a small amount: every package brings real people all month long, and we ask them to like your latest post."),
+            ("p", "Every new follower is asked for a like as well, so the two numbers usually end up close to each other. Looking for 5, 10, 25 or 500 likes? We don't sell packs of a small amount: every package brings real people all month long, and we ask them to like your latest post."),
             ("h2", "What a real Instagram like looks like"),
             ("p", "Open the list of people who liked a post. Real accounts have photos, friends and a history, and their likes come in one by one, not all in the same minute. That's what people mean by organic, genuine or high quality likes, and it's how you recognise real Instagram likes that engage. When you buy real Instagram likes here, they come from real visitors, inside a monthly package."),
             ("h2", "Instagram likes for Reels"),
@@ -718,7 +718,7 @@ DATA = {
                 "Rising Influencer: typically 2,000–8,000 new followers a month, with stronger promotion.",
                 "Pro Influencer: typically 4,000–16,000 new followers a month, with priority placement.",
             ]),
-            ("p", "How many likes that makes depends on what you post. They come naturally from the people who follow and from new visitors, so the package has a price and a range of followers, but no like count."),
+            ("p", "The likes come along with the new followers, usually in similar numbers, because everyone we bring is asked for both. Each one decides, so some posts collect more of them than others."),
             ("h2", "About Trustpilot and reviews"),
             ("p", "Before you buy Instagram auto likes, people look for Trustpilot reviews. We don't publish made-up reviews anywhere. Judge us by month one: your numbers are in your account."),
             ("callout", "Buy Instagram likes monthly with a package that renews itself."),
@@ -750,8 +750,9 @@ DATA = {
             ("ul", [
                 "Day 1–3: the first real people see your profile.",
                 "Week 1–2: likes grow every day as new followers arrive.",
-                "Day 30: typically 1,000–4,000 new followers, more with bigger packages. Their likes came naturally, post by post, which is why nobody can tell you the count on day one.",
+                "Day 30: typically 1,000–4,000 new followers, more with bigger packages.",
             ]),
+            ("p", "The likes come along with the followers, usually in similar numbers, because we ask the same people for both. Some days bring more of them, some fewer."),
             ("p", "Maybe you came to buy delayed Instagram likes, or to buy Instagram likes over 24 hours instead of all at once. It's the same wish, and we take it further: a whole month instead of a day. With gradual likes, Instagram's counter moves the way it does on any other post, some today and some more tomorrow."),
             ("h2", "Buy Instagram followers: slow delivery works the same way"),
             ("p", "Gradual Instagram followers are part of it: the likes come from people who follow you first, so the followers arrive a few at a time, for 30 days. Some sites sell the same idea as drip feed or slow delivery and then drip bots. Slow bots are still bots. Slow delivery only helps when there is a person behind each follow."),
@@ -787,7 +788,7 @@ DATA = {
         "faqs": [
             ("Can I pick which Reels get likes?", "No. We ask visitors to like your latest post, so when that is a Reel, it gets the likes. A bigger package brings more followers and stronger promotion."),
             ("Do the people also follow me?", "Many do: likes and follows come from the same real people."),
-            ("How many likes per Reel?", "It depends on the Reel and the package; each person decides whether to like it."),
+            ("How many likes per Reel?", "Nobody can say that for a single Reel, because each person decides whether to like it. Overall, likes come along with the new followers, usually in similar numbers."),
         ],
     },
     "views": {
@@ -895,12 +896,12 @@ DATA = {
         "title": "Buy Instagram Comments From Real People | Agency Packages",
         "description": "Buy Instagram comments written by real people: they come naturally from the followers in our influencer packages. No bots, no copy-paste.",
         "h1": ("Instagram comments from real people. ", "Written by them, about your post."),
-        "lede": "If you buy Instagram comments from a bot service, you get the same five phrases on every post. Our packages bring real people, and some of them comment. Real comments come naturally: one post starts a conversation, another gets a line or two, so we don't sell a number.",
+        "lede": "If you buy Instagram comments from a bot service, you get the same five phrases on every post. Our packages bring real people, and we ask them to comment as well, so comments come along with the followers, usually in similar numbers.",
         "body": [
             ("h2", "How to get Instagram comments that count"),
-            ("p", "We show your profile to real people and ask them to follow, like your latest post and leave a comment. Some of them write something, in their own words. Those are the comments that start a conversation, because someone actually looked at the post first."),
+            ("p", "We show your profile to real people and ask them to follow, like your latest post and leave a comment. Each one decides, and what they write is in their own words. Those are the comments that start a conversation, because someone actually looked at the post first."),
             ("h2", "How many comments each package brings"),
-            ("p", "No package comes with a comment count, because a person with nothing to say writes nothing. What grows with the package is the number of people we ask:"),
+            ("p", "Every new follower is asked for a comment too, so the two numbers are usually similar. The one we can name for each package is the number of followers:"),
             ("ul", [
                 "Starter Creator: typically 1,000–4,000 new followers a month.",
                 "Rising Influencer: typically 2,000–8,000 new followers a month, with stronger promotion.",
@@ -921,7 +922,7 @@ DATA = {
         "faqs": [
             ("Do you write the comments?", "No. Real people write their own comments, which is why they sound real."),
             ("Can I choose the posts?", "No. We ask visitors to comment on your latest post. A bigger package brings more followers and stronger promotion."),
-            ("Will every post get comments?", "No number is promised: each visitor decides whether to write something. A post that asks a question gives them a reason to."),
+            ("Will every post get comments?", "We can't promise that for a single post: each visitor decides whether to write something. A post that asks a question gives them a reason to."),
         ],
     },
     "comments_custom": {
@@ -945,7 +946,7 @@ DATA = {
         "faqs": [
             ("Can I tell you what the comments should say?", "No. Real people write what they think, which is exactly why the comments fit."),
             ("Do you offer comments from verified accounts?", "No. Promising comments from verified accounts or celebrities would be misleading."),
-            ("How many comments will I get?", "There is no set number. Comments come naturally from your new followers, and a post that gives them something to answer gets more of them."),
+            ("How many comments will I get?", "Comments come along with your new followers, usually in similar numbers, because we ask the same people for both. A post that gives them something to answer gets more of them."),
         ],
     },
     "instant": {
@@ -980,7 +981,7 @@ DATA = {
         "title": "How to Buy Instagram Likes From Real People | From $79.99",
         "description": "How to buy Instagram likes from real people: what each package brings, what it costs, and five checks that tell a real likes package from bots.",
         "h1": ("How to buy Instagram likes from real people. ", "Packages, prices and five checks."),
-        "lede": "How do you buy likes on Instagram without ending up with bots? There are two kinds of Instagram likes for sale: a number that lands within minutes, or likes from real people who see your posts. We only do the second. Every package brings followers and likes together, and the likes come naturally from the people who follow.",
+        "lede": "How do you buy likes on Instagram without ending up with bots? There are two kinds of Instagram likes for sale: a number that lands within minutes, or likes from real people who see your posts. We only do the second. Every package brings followers and likes together, usually in similar numbers, from the same people.",
         "minutes": 6,
         "body": [
             ("h2", "How to buy Instagram likes online with Sterr"),
@@ -991,7 +992,7 @@ DATA = {
                 "Rising Influencer ($149.99 a month): typically 2,000–8,000 new followers, with stronger promotion.",
                 "Pro Influencer ($279.99 a month): typically 4,000–16,000 new followers, with priority placement.",
             ]),
-            ("p", "You see a range for followers and none for likes. Nobody can purchase real Instagram likes by the exact number, because each visitor decides whether to tap the heart, and some posts earn it more often than others."),
+            ("p", "The ranges are for followers. We ask the same people for a like, so the two numbers are usually close. Still, nobody can purchase real Instagram likes by the exact number, because each visitor decides whether to tap the heart, and some posts earn it more often than others."),
             ("h2", "What to buy: Instagram package or loose likes?"),
             ("p", "You can't buy an Instagram package with likes alone here: each one also brings followers, views and comments from the same people. A like without a follower gives one post a number; a follower who likes today can see the next post as well. If you buy Instagram combo packages somewhere else, ask whether the likes and the followers come from the same accounts."),
             ("p", "Want to buy Instagram likes 10 or 25 at a time? We don't sell packs of a small amount, because 5, 10, 25 or 500 loose likes change nothing. If all you need is ten IG likes, buy nothing and send the post to a few friends. Likes are part of the monthly packages, so you buy Instagram packages here, not single likes."),
