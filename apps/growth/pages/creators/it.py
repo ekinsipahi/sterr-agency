@@ -154,7 +154,7 @@ DATA = {
         "faqs": [
             ("1.000 follower sono troppo pochi per un'agenzia?", "Per un'agenzia di management di solito sì. Per la crescita è il momento perfetto per iniziare."),
             ("Un profilo piccolo può guadagnare con i brand?", "Sì, soprattutto con brand locali che apprezzano un pubblico reale e vicino."),
-            ("Quanto costa Sterr per un profilo piccolo?", "Il pacchetto agenzia costa $79.99 al mese: di solito 1.000–4.000 follower reali, con like e commenti dalle stesse persone."),
+            ("Quanto costa Sterr per un profilo piccolo?", "Il pacchetto agenzia costa $79.99 al mese: di solito 1.000–4.000 follower reali, con like e commenti dalle stesse persone, di solito in numero simile a quello dei follower."),
         ],
     },
 }
