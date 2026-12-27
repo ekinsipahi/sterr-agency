@@ -259,8 +259,8 @@ DATA = {
             ("h2", "Was ein Monat Starter Creator bringt"),
             ("ul", [
                 "Typischerweise 1.000–4.000 neue Follower.",
-                "Likes unter Ihren Videos: Sie kommen ganz natürlich von den Menschen, die folgen, mal mehr, mal weniger, deshalb steht hier keine Zahl.",
-                "Kommentare, die echte Menschen selbst schreiben.",
+                "Likes unter Ihren Videos, meist in ungefähr der Zahl Ihrer neuen Follower.",
+                "Kommentare, die echte Menschen selbst schreiben, in der Regel in derselben Größenordnung.",
                 "Views derselben Menschen.",
             ]),
             ("p", "Rising Influencer bringt typischerweise etwa doppelt so viele Follower, Pro Influencer etwa viermal so viele. Das sind Schätzungen aus dem, was echte Menschen tatsächlich tun. Jeder Follower ist ein Mensch, der sich entschieden hat, Ihnen zu folgen, darum bringt mancher Monat mehr und mancher weniger. TikTok beobachtet, wie sich Ihr Publikum verhält: Echte Menschen können zuschauen, liken und kommentieren, Bot-Follower tun nichts davon."),
@@ -305,7 +305,7 @@ DATA = {
             ("callout", "Echte TikTok Follower kaufen: Agenturpakete mit Followern, Likes und Kommentaren, ab $79.99 im Monat."),
         ],
         "faqs": [
-            ("Bringen echte Follower auch Likes und Views?", "Meistens ja, aber das entscheidet jeder für sich. Wir bitten sie auch, Ihr neuestes Video anzuschauen, zu liken und zu kommentieren. Likes und Views kommen dann ganz natürlich, bei einem Video mehr, beim nächsten weniger. Wir verkaufen weder Likes noch Views einzeln, weil Zahlen ohne Menschen dahinter ein falsches Signal sind."),
+            ("Bringen echte Follower auch Likes und Views?", "Bei den Likes ja: Mit den Followern kommen auch Likes und Kommentare, üblicherweise ähnlich viele. Wir bitten dieselben Menschen, Ihr neuestes Video anzuschauen, zu liken und zu kommentieren, und jeder entscheidet selbst. Für Views nennen wir keine Zahl. Wir verkaufen weder Likes noch Views einzeln, weil Zahlen ohne Menschen dahinter ein falsches Signal sind."),
             ("Was sind hochwertige TikTok Follower?", "Es sind echte Menschen, die Ihr Profil gesehen und sich fürs Folgen entschieden haben. Qualität ist, wer hinter dem Follow steht, nicht wie schnell es geht."),
             ("Kann ich eine bestimmte Stadt wählen?", "Sie können die Stadt, die Region oder das Land nennen, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst. Dass alle aus einem Ort kommen, können wir nicht versprechen."),
             ("Kann man auf TikTok echte Follower kaufen?",
@@ -319,7 +319,7 @@ DATA = {
         "lede": "Am günstigsten sind Bots. Unsere Agenturpakete bringen echte Menschen auf Ihr Profil, und das zu einem niedrigen Monatspreis: Follower, Likes und Kommentare zusammen.",
         "body": [
             ("h2", "Unsere Preise"),
-            ("p", "Drei Influencer-Pakete, monatlich abgerechnet: Starter Creator $79.99, Rising Influencer $149.99 und Pro Influencer $279.99. Ein Monat Starter bringt typischerweise 1.000–4.000 neue Follower, Rising 2.000–8.000 und Pro 4.000–16.000. Keine Extras, keine Aufpreise für Likes, Views oder Kommentare."),
+            ("p", "Drei Influencer-Pakete, monatlich abgerechnet: Starter Creator $79.99, Rising Influencer $149.99 und Pro Influencer $279.99. Ein Monat Starter bringt typischerweise 1.000–4.000 neue Follower, Rising 2.000–8.000 und Pro 4.000–16.000. Keine Extras, keine Aufpreise für Likes, Views oder Kommentare: Likes und Kommentare kommen mit den Followern, in der Regel in ähnlicher Zahl."),
             ("h2", "Warum nicht woanders TikTok Follower günstig kaufen?"),
             ("p", "Ein Paket mit 10.000 Followern für $5 sind 10.000 Bots. Sie schauen nie, liken nie, kaufen nie, viele werden innerhalb von Wochen gelöscht, und die übrigen bringen dem Algorithmus bei, dass Ihre Videos nicht ankommen. Billige TikTok Follower kosten wenig am Anfang und viel danach."),
             ("h2", "Monatlich, jederzeit kündbar"),
@@ -358,7 +358,7 @@ DATA = {
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
             ("Wie lange dauern 1.000 echte Follower?", "Mit Starter Creator meist nicht länger als den ersten Monat. Echte Menschen folgen in ihrem eigenen Tempo, deshalb ist jeder Monat etwas anders."),
             ("Ist das ein einmaliges Paket mit 1.000?", "Nein. Wir verkaufen Wachstum als monatliche Agenturpakete; Starter Creator kostet $79.99 im Monat und ist jederzeit in Ihrem Konto kündbar."),
-            ("Bekomme ich auch Likes und Kommentare?", "Ja, von denselben echten Menschen. Beides kommt ganz natürlich, unter manchen Videos mehr, unter anderen weniger, deshalb nennt das Paket dafür keine Zahl."),
+            ("Bekomme ich auch Likes und Kommentare?", "Ja, von denselben echten Menschen, und üblicherweise in ähnlicher Zahl wie die Follower, weil wir um alles auf einmal bitten."),
             ("Kann ich auf TikTok 1000 Follower kaufen und danach kündigen?", "Ja. Sie zahlen einen Monat und kündigen in Ihrem Konto, bevor der nächste beginnt. Wer Ihnen in dieser Zeit gefolgt ist, bleibt, bis er sich selbst anders entscheidet."),
         ],
     },
@@ -383,7 +383,7 @@ DATA = {
         "faqs": [
             ("Wie lange dauern 2.000 echte Follower?", "Mit Rising Influencer meist nicht länger als den ersten Monat. Echte Menschen folgen in ihrem eigenen Tempo, deshalb ist jeder Monat etwas anders."),
             ("Ist das ein einmaliges Paket mit 2.000?", "Nein. Wir verkaufen Wachstum als monatliche Agenturpakete; Rising Influencer kostet $149.99 im Monat und ist jederzeit in Ihrem Konto kündbar."),
-            ("Bekomme ich auch Likes und Kommentare?", "Ja. Wer Ihnen folgt, kann Ihre Videos auch liken und kommentieren; das kommt ganz natürlich und fällt von Video zu Video verschieden aus."),
+            ("Bekomme ich auch Likes und Kommentare?", "Ja. Wer auf Ihr Profil kommt, wird um Follow, Like und Kommentar gebeten; meist kommen so etwa ebenso viele Likes und Kommentare wie neue Follower an."),
         ],
     },
     "pack_3k": {
@@ -407,7 +407,7 @@ DATA = {
         "faqs": [
             ("Wie lange dauern 3.000 echte Follower?", "Mit Rising Influencer meist ein bis zwei Monate. Echte Menschen folgen in ihrem eigenen Tempo, deshalb ist jeder Monat etwas anders."),
             ("Ist das ein einmaliges Paket mit 3.000?", "Nein. Wir verkaufen Wachstum als monatliche Agenturpakete; Rising Influencer kostet $149.99 im Monat und ist jederzeit in Ihrem Konto kündbar."),
-            ("Bekomme ich auch Likes und Kommentare?", "Ja, sie kommen ganz natürlich von den Menschen, die Ihnen folgen. Eine Zahl legen wir dafür nicht fest, weil jeder selbst entscheidet."),
+            ("Bekomme ich auch Likes und Kommentare?", "Ja. Sie kommen zusammen mit den Followern, in der Regel in derselben Größenordnung, auch wenn jeder selbst entscheidet."),
         ],
     },
     "pack_5k": {
@@ -431,7 +431,7 @@ DATA = {
         "faqs": [
             ("Wie lange dauern 5.000 echte Follower?", "Mit Pro Influencer meist ein bis zwei Monate. Echte Menschen folgen in ihrem eigenen Tempo, deshalb ist jeder Monat etwas anders."),
             ("Ist das ein einmaliges Paket mit 5.000?", "Nein. Wir verkaufen Wachstum als monatliche Agenturpakete; Pro Influencer kostet $279.99 im Monat und ist jederzeit in Ihrem Konto kündbar."),
-            ("Bekomme ich auch Likes und Kommentare?", "Ja. Likes und Kommentare kommen ganz natürlich mit den neuen Followern, auf dem einen Video mehr, auf dem nächsten weniger."),
+            ("Bekomme ich auch Likes und Kommentare?", "Ja, und meist ungefähr so viele, wie an Followern dazukommen."),
         ],
     },
     "pack_10k": {
@@ -447,7 +447,7 @@ DATA = {
             ("ul", [
                 "Erster Monat: typischerweise 4.000–16.000 neue Follower.",
                 "Monat zwei und drei: Wir zeigen Ihr Profil weiterhin jeden Tag neuen Menschen.",
-                "Auf dem Weg zu 10k: Likes und Kommentare kommen ganz natürlich mit.",
+                "Auf dem Weg zu 10k: Mit den Followern kommen Likes und Kommentare an, in der Regel ähnlich viele.",
             ]),
             ("h2", "Warum 10.000 an einem Tag Bots wären"),
             ("p", "Seiten, die 10.000 Follower an einem Tag verkaufen, verkaufen Bots. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Videos."),
@@ -524,7 +524,7 @@ DATA = {
             ("ul", [
                 "Erste Tage: die ersten echten Follower, Likes und Kommentare.",
                 "Ein Monat: typischerweise 1.000–4.000 neue Follower mit Starter Creator, bis zu 4.000–16.000 mit Pro Influencer.",
-                "Likes und Kommentare: Sie kommen ganz natürlich mit den neuen Followern.",
+                "Likes und Kommentare: meist so zahlreich wie die neuen Follower, und genauso nach und nach.",
             ]),
             ("h2", "Wie tägliches Wachstum aussieht"),
             ("p", "Täglich kommen neue Follower dazu, mehr an Tagen, an denen ein Video gut läuft, weniger an anderen. Genau dieser ungleichmäßige Rhythmus ist echtes Wachstum."),
@@ -627,21 +627,21 @@ DATA = {
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
             ("Was ist in jedem Paket?", "Echte Follower, Likes, Views und Kommentare von denselben Menschen, verteilt über 30 Tage. Je größer das Paket, desto mehr Menschen sehen Ihr Profil."),
             ("Kann ich TikTok Views und Likes einzeln kaufen?", "Nein. Wir sind eine Agentur und verkaufen Wachstum als Pakete, weil Likes und Views, die nicht zu Ihren Followern passen, ein falsches Signal sind."),
-            ("Sind die Zahlen fest?", "Die Follower-Spannen sind typische Monatswerte. Echte Menschen entscheiden selbst, ob sie folgen, deshalb ist jeder Monat etwas anders. Likes und Kommentare kommen ganz natürlich, dafür nennen wir keine Zahl."),
+            ("Sind die Zahlen fest?", "Die Follower-Spannen sind typische Monatswerte. Echte Menschen entscheiden selbst, ob sie folgen, deshalb ist jeder Monat etwas anders. Likes und Kommentare begleiten die neuen Follower, in der Regel in vergleichbarer Menge: Dieselben Besucher werden um alles gebeten."),
         ],
     },
     "likes": {
         "title": "TikTok Likes kaufen: echte Menschen statt Bots | ab $79.99",
         "description": "Echte TikTok Likes, hinter denen Menschen stehen und die ganz natürlich mit neuen Followern kommen. ✓ Kein Passwort ✓ Keine Bots ✓ Monatlich kündbar.",
         "h1": ("TikTok Likes von echten Menschen. ", "In jedem Paket."),
-        "lede": "TikTok Likes helfen nur, wenn hinter jedem ein echter Mensch steht. Wir verkaufen keine Likes im Tausenderpack; unsere Pakete bringen echte Menschen auf Ihr Profil, und von ihnen kommen die Likes, ganz natürlich: Manches Video bekommt mehr, manches weniger, deshalb nennt kein Paket eine Zahl.",
+        "lede": "TikTok Likes helfen nur, wenn hinter jedem ein echter Mensch steht. Wir verkaufen keine Likes im Tausenderpack; unsere Pakete bringen echte Menschen auf Ihr Profil, und mit den neuen Followern kommen ihre Likes, meist in ähnlicher Zahl.",
         "body": [
             ("h2", "TikTok Likes online kaufen bei Sterr: so geht's"),
             ("p", "Wählen Sie ein Influencer-Paket, geben Sie Ihren Benutzernamen und den Herkunftsort Ihres Publikums ein und zahlen Sie sicher online. Ab dann zeigen wir Ihr Profil jeden Tag echten Menschen und bitten sie, Ihnen zu folgen und Ihr neuestes Video zu liken. Jeder entscheidet selbst. Sie können jetzt TikTok Likes kaufen und sehen die ersten nach wenigen Tagen, nie nach Sekunden."),
             ("p", "Viele schreiben den Namen der Plattform getrennt und suchen nach „Tik Tok Likes kaufen“; bei uns kommen diese Likes immer in einem Monatspaket. Wer Tik Tok Follower kaufen will, landet im selben Paket."),
             ("h2", "Was jedes Paket für Ihre Likes tut"),
             ("ul", [
-                "Starter Creator ($79.99 im Monat): Jeden Tag bitten wir echte Menschen, Ihr neuestes Video zu liken.",
+                "Starter Creator ($79.99 im Monat): Jeden Tag bitten wir echte Menschen, Ihr neuestes Video zu liken; meist kommen ungefähr so viele Likes an wie neue Follower.",
                 "Rising Influencer ($149.99 im Monat): stärkere Promotion, also sehen mehr Menschen Ihr Profil.",
                 "Pro Influencer ($279.99 im Monat): unsere stärkste Promotion und bevorzugte Platzierung.",
             ]),
@@ -673,7 +673,7 @@ DATA = {
             ("h2", "Auto Likes, ohne die Bots"),
             ("p", "Die meisten Auto-Likes-Dienste beobachten Ihr Konto und feuern in der Sekunde, in der Sie posten, Likes von Bots ab. Unsere Auto Likes funktionieren anders: Jeden Monat zeigen wir Ihr Profil neuen echten Menschen und bitten sie, Ihnen zu folgen und Ihr neuestes Video zu liken. Die Likes kommen von Menschen, die Ihr Profil tatsächlich geöffnet haben."),
             ("h2", "Warum ein monatliches Abo passt"),
-            ("p", "Wachstum ist keine einmalige Sache. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie ein neues Video posten, bitten wir sie, genau dieses zu liken. Wie viele Likes dabei zusammenkommen, ergibt sich ganz natürlich aus den Menschen selbst; eine Zahl steht deshalb in keinem Paket. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
+            ("p", "Wachstum ist keine einmalige Sache. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie ein neues Video posten, bitten wir sie, genau dieses zu liken. Weil wir dieselben Menschen um Follow und Like bitten, liegen neue Likes und neue Follower meist nah beieinander. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
             ("ul", [
                 "Starter Creator: jeden Monat neue Menschen auf Ihrem Profil.",
                 "Rising Influencer: stärkere Promotion, also sehen mehr Menschen Ihr Profil.",
@@ -701,7 +701,7 @@ DATA = {
             ("ul", [
                 "Tag 1–3: Die ersten echten Menschen sehen Ihr Profil.",
                 "Woche 1–2: Die Likes wachsen jeden Tag, während neue Follower dazukommen.",
-                "Tag 30: Die Likes sind über den ganzen Monat ganz natürlich zusammengekommen, auf manchen Videos mehr, auf anderen weniger.",
+                "Tag 30: Die Likes sind über den ganzen Monat verteilt dazugekommen, meist in ähnlicher Zahl wie die Follower.",
             ]),
             ("h2", "Kein Drop"),
             ("p", "Bot-Likes verschwinden, wenn TikTok Fake-Konten entfernt. Likes von echten Menschen fallen nicht in Wellen weg, denn sie kommen nicht von Fake-Konten."),
@@ -730,7 +730,7 @@ DATA = {
         "faqs": [
             ("Kann ich wählen, welche Videos Likes bekommen?", "Nein. Wir bitten Besucherinnen und Besucher, Ihr neuestes Video zu liken; was sie sonst noch liken, entscheiden sie selbst. Ein größeres Paket bringt mehr Follower und stärkere Promotion."),
             ("Folgen mir die Menschen auch?", "Viele ja: Likes und Follows kommen von denselben echten Menschen."),
-            ("Wie viele Likes pro Video?", "Eine Zahl nennen wir nicht. Die Likes kommen ganz natürlich: Ob jemand likt, entscheidet jeder selbst, und das eine Video gefällt mehr als das andere."),
+            ("Wie viele Likes pro Video?", "Für das einzelne Video sagen wir nichts zu, denn jeder entscheidet selbst, ob er likt. Insgesamt kommen mit den neuen Followern in der Regel vergleichbar viele Likes."),
         ],
     },
     "views": {
@@ -811,13 +811,13 @@ DATA = {
         "title": "TikTok Kommentare kaufen von echten Menschen | Agenturpakete",
         "description": "TikTok Kommentare kaufen, geschrieben von echten Menschen: In unseren Influencer-Paketen kommen sie ganz natürlich. Keine Bots, kein Copy-Paste.",
         "h1": ("TikTok Kommentare von echten Menschen. ", "Selbst geschrieben, über Ihren Beitrag."),
-        "lede": "Wer TikTok Kommentare kaufen will und bei einem Bot-Dienst landet, bekommt unter jedem Beitrag dieselben fünf Floskeln. Unsere Pakete bringen echte Menschen, und manche davon kommentieren: Die Kommentare kommen ganz natürlich, unter einem Video mehr, unter dem nächsten weniger, deshalb nennen wir keine Zahl.",
+        "lede": "Wer TikTok Kommentare kaufen will und bei einem Bot-Dienst landet, bekommt unter jedem Beitrag dieselben fünf Floskeln. Unsere Pakete bringen echte Menschen, und mit den Followern kommen ihre Kommentare, meist in ähnlicher Zahl.",
         "body": [
             ("h2", "So bekommen Sie TikTok Kommentare, die zählen"),
             ("p", "TikTok Kommentare bekommen, auf Agenturart: Wir zeigen Ihr Profil echten Menschen und bitten sie, Ihnen zu folgen, Ihr neuestes Video zu liken und einen Kommentar zu hinterlassen. Manche schreiben dann etwas, in ihren eigenen Worten. So entstehen Kommentare unter TikTok Videos, die Gespräche anstoßen."),
             ("h2", "Was jedes Paket für Ihre Kommentare tut"),
             ("ul", [
-                "Starter Creator: Jeden Tag bitten wir echte Menschen, unter Ihrem neuesten Video zu schreiben.",
+                "Starter Creator: Jeden Tag bitten wir echte Menschen, unter Ihrem neuesten Video zu schreiben; in der Regel kommen etwa so viele Kommentare wie neue Follower.",
                 "Rising Influencer: stärkere Promotion, also sehen mehr Menschen Ihr Profil.",
                 "Pro Influencer: unsere stärkste Promotion und bevorzugte Platzierung.",
             ]),
@@ -832,7 +832,7 @@ DATA = {
         "faqs": [
             ("Schreiben Sie die Kommentare?", "Nein. Echte Menschen schreiben ihre eigenen Kommentare, deshalb klingen sie echt."),
             ("Kann ich die Beiträge wählen?", "Nein. Wir bitten Besucherinnen und Besucher, Ihr neuestes Video zu kommentieren. Ein größeres Paket bringt mehr Follower und stärkere Promotion."),
-            ("Bekommt jeder Beitrag Kommentare?", "Eine feste Zahl versprechen wir nicht: Echte Menschen entscheiden selbst, ob sie etwas schreiben."),
+            ("Bekommt jeder Beitrag Kommentare?", "Zugesagt ist das für keinen einzelnen Beitrag: Echte Menschen entscheiden selbst, ob sie etwas schreiben."),
         ],
     },
     "comments_custom": {
@@ -856,7 +856,7 @@ DATA = {
         "faqs": [
             ("Kann ich vorgeben, was in den Kommentaren stehen soll?", "Nein. Echte Menschen schreiben, was sie denken, und genau deshalb passen die Kommentare."),
             ("Bieten Sie Kommentare von verifizierten Konten an?", "Nein. Kommentare von verifizierten Konten oder Prominenten zu versprechen wäre irreführend."),
-            ("Wie viele Kommentare bekomme ich?", "Das steht vorher nicht fest. Kommentare kommen ganz natürlich: Wem Ihr Video etwas sagt, der schreibt, und das ist bei jedem Video anders."),
+            ("Wie viele Kommentare bekomme ich?", "Meist ungefähr so viele, wie Sie an Followern dazugewinnen, denn dieselben Besucher werden um beides gebeten. Wem Ihr Video etwas sagt, der schreibt."),
         ],
     },
     "instant": {
