@@ -22,7 +22,7 @@ UI = {
     "compare_cols": ("", "Øjeblikkelige følgere / bots", "Ægte følgere fra Sterr"),
     # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i én."),
-    "packages_lead": "Vi sælger vækst som pakker, sådan som et bureau arbejder. Hver pakke giver din profil besøg af rigtige mennesker, fordelt over 30 dage. De kan følge dig, se dit indhold, like og kommentere. Månedligt, opsig når som helst.",
+    "packages_lead": "Vi sælger vækst som pakker, sådan som et bureau arbejder. Hver pakke giver din profil besøg af rigtige mennesker, fordelt over 30 dage. De kan følge dig, se dit indhold, like og kommentere. Sammen med følgerne kommer der som regel likes og kommentarer i omtrent samme mængde. Månedligt, opsig når som helst.",
     "plan_label": "Influencerpakke",
     "plan_starter": "Starter Creator",
     "plan_starter_for": "Til nye og små konti",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Til etablerede skabere og brands",
     "plan_items": [
         "{followers} nye følgere",
-        "Likes, der kommer naturligt fra dem, der følger dig",
-        "Kommentarer, der kommer naturligt, skrevet af rigtige mennesker",
+        "Likes i nogenlunde samme antal, fra de mennesker, der følger dig",
+        "Kommentarer i nogenlunde samme antal, skrevet af rigtige mennesker",
         "Visninger af dine opslag fra de samme mennesker",
         "Fordelt over 30 dage",
     ],
@@ -44,7 +44,7 @@ UI = {
     "per_month": "/ md.",
     "popular": "Anbefalet",
     "from_price": "fra {price} / md.",
-    "estimate_note": "Typiske tal pr. måned, ikke et fast antal: hver følger er et rigtigt menneske, der selv vælger at følge, så hver måned er lidt forskellig.",
+    "estimate_note": "Følgerintervallet viser en typisk måned, ikke et fast antal: hver følger er et rigtigt menneske, der selv vælger at følge, så hver måned er lidt forskellig.",
     # Order form
     "form_title": "Dine oplysninger",
     "f_handle": "Brugernavn på {platform}",
@@ -89,7 +89,7 @@ UI = {
     "canceled": "Betalingen blev annulleret. Dit abonnement er gemt på din konto, og du kan starte det når som helst.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes og kommentarer følger med. ", "Fra de samme rigtige mennesker."),
-    "engagement_text": "Vi sælger ikke likes, visninger eller kommentarer for sig. Likes uden et menneske bag bliver straffet af {platform}s algoritme: du mærker det måske ikke, men algoritmen har allerede sat en værdi på din konto, så skab ikke en værdi, der ikke er ægte. I vores pakker beder vi de samme rigtige mennesker, der følger dig, om at like og kommentere det nyeste, du har postet. Om de gør det, er op til dem.",
+    "engagement_text": "Vi sælger ikke likes, visninger eller kommentarer for sig. Likes uden et menneske bag bliver straffet af {platform}s algoritme: du mærker det måske ikke, men algoritmen har allerede sat en værdi på din konto, så skab ikke en værdi, der ikke er ægte. I vores pakker beder vi de samme rigtige mennesker, der følger dig, om at like og kommentere det nyeste, du har postet. Hver især bestemmer selv, og på den måde følger der normalt lige så meget aktivitet med, som der kommer nye følgere.",
     "instant_title": ("Øjeblikkeligt betyder ikke kvalitet. ", "Det betyder bots."),
     "instant_text": "Intet rigtigt menneske følger en konto sekunder efter en betaling. Når følgere dukker op med det samme, er det bots. Vores vækst er fordelt over hele måneden, fordi hver følger er et rigtigt menneske, der har set din profil og valgt at følge dig.",
     "bots_title": ("Den skjulte straf ", "for falske følgere."),
