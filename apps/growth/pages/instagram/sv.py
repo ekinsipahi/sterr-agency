@@ -606,7 +606,7 @@ DATA = {
             ("Vad händer om månadens tillväxtmål inte nås?", "Tillväxttakten kan variera från månad till månad. Om vi till exempel inte når målet på 1 000 nya följare under en månad, registrerar vi skillnaden som tillväxt att ta igen åt dig. Antalet går inte förlorat: vi tar igen det under kommande månader, utöver de månadernas tillväxt, utan extra kostnad."),
             ("Vad ingår i varje paket?", "Äkta följare, likes, visningar och kommentarer från samma människor, utspritt över 30 dagar. Ju större paket, desto fler människor ser din profil."),
             ("Kan jag köpa Instagram-visningar och likes separat?", "Nej. Vi är en byrå och säljer tillväxt som paket, eftersom likes och visningar som inte stämmer med dina följare är en falsk signal. Köp Instagram-visningar för sig, och du får en siffra utan publik."),
-            ("Är siffrorna fasta?", "Det är typiska intervall per månad. Riktiga människor väljer själva att följa och gilla, så varje månad blir lite olika."),
+            ("Är siffrorna fasta?", "Följarsiffrorna är typiska intervall per månad. Likes och kommentarer kommer naturligt, för riktiga människor väljer själva, så varje månad blir lite olika."),
         ],
     },
     "likes": {
