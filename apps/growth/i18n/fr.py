@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Pour les créateurs et les marques bien établis",
     "plan_items": [
         "{followers} nouveaux abonnés",
-        "Des likes qui viennent naturellement des personnes qui vous suivent",
-        "Des commentaires qui viennent naturellement, écrits par de vraies personnes",
+        "Des likes en nombre comparable, de la part de ceux qui vous suivent",
+        "Des commentaires en nombre comparable, écrits par de vraies personnes",
         "Des vues sur vos publications, venant des mêmes personnes",
         "Répartis sur 30 jours",
     ],
@@ -44,7 +44,7 @@ UI = {
     "per_month": "/ mois",
     "popular": "Recommandé",
     "from_price": "dès {price} / mois",
-    "estimate_note": "Chiffres mensuels habituels, pas un nombre fixe : chaque abonné est une vraie personne qui choisit de vous suivre, donc chaque mois est un peu différent.",
+    "estimate_note": "La fourchette d'abonnés indique un mois habituel, pas un nombre fixe : chaque abonné est une vraie personne qui choisit de vous suivre, donc chaque mois est un peu différent.",
     # Order form
     "form_title": "Vos coordonnées",
     "f_handle": "Nom d'utilisateur {platform}",
@@ -89,7 +89,7 @@ UI = {
     "canceled": "Le paiement a été annulé. Votre abonnement est enregistré dans votre compte : vous pouvez le démarrer à tout moment.",
     # Shared blocks on the money pages
     "engagement_title": ("Les likes et commentaires sont inclus. ", "Venant des mêmes vraies personnes."),
-    "engagement_text": "Nous ne vendons pas de likes, de vues ni de commentaires à part. Des likes sans personne derrière sont pénalisés par l'algorithme {platform} : vous ne le sentez peut-être pas, mais l'algorithme a déjà attribué une valeur à votre compte, alors ne créez pas une valeur qui n'est pas réelle. Dans nos packs, nous demandons aux vraies personnes qui vous suivent d'aimer aussi votre contenu le plus récent et de laisser un commentaire. Qu'elles le fassent ou non, c'est leur choix.",
+    "engagement_text": "Nous ne vendons pas de likes, de vues ni de commentaires à part. Des likes sans personne derrière sont pénalisés par l'algorithme {platform} : vous ne le sentez peut-être pas, mais l'algorithme a déjà attribué une valeur à votre compte, alors ne créez pas une valeur qui n'est pas réelle. Dans nos packs, nous demandons aux vraies personnes qui vous suivent d'aimer aussi votre contenu le plus récent et de laisser un commentaire. Chacune décide pour elle-même, et avec les abonnés viennent ainsi des likes et des commentaires, en général en nombre comparable.",
     "instant_title": ("Instantané ne veut pas dire qualité. ", "Ça veut dire bots."),
     "instant_text": "Aucune vraie personne ne suit un compte quelques secondes après un paiement. Quand des abonnés arrivent instantanément, ce sont des bots. Notre croissance s'étale sur le mois, parce que chaque abonné est une vraie personne qui a vu votre profil et a choisi de vous suivre.",
     "bots_title": ("La pénalité cachée ", "des faux abonnés."),
