@@ -1,8 +1,8 @@
 """The influencer packages: monthly subscriptions, the same on Instagram, TikTok and YouTube, each
 spread over 30 days. Real people choose to follow, so the followers are a typical monthly range,
 never a count we promise: 1,000–4,000 a month in the smallest package, two and four times that in
-the bigger ones. Followers are the only number. Likes and comments come naturally from the people
-who follow; we count neither, so no page, mail or table names one (owner, 2026-12-27)."""
+the bigger ones. Followers are the only number. Likes and comments come along with them, usually in
+similar numbers; nothing counts them, so no page, mail or table names a figure (owner, 2026-12-27)."""
 from decimal import Decimal
 
 from django.utils import formats, translation

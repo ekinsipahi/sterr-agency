@@ -29,7 +29,7 @@ from .forms import clean_handle, clean_video_url, valid_handle
 from .models import AccountActivity, AgencySubscription, Customer, Dispute, StripeEvent, SubscriptionStat
 from .constants import SITE_KEY, TERMS_VERSION, has_language, pages_for
 from .plan import PLANS
-from .validate import check
+from .validate import check, counted
 
 WEBHOOK_SECRET = "whsec_test"
 MAIL = dict(LEAD_NOTIFY_EMAILS=["owner@example.com"], GROWTH_NOTIFY_EMAILS=["ekinsipahi8@gmail.com"],
@@ -72,10 +72,9 @@ class ContentTests(SimpleTestCase):
     def test_influencer_packages(self):
         self.assertEqual([p["key"] for p in PLANS], ["starter", "rising", "pro"])
         self.assertEqual([str(p["price"]) for p in PLANS], ["79.99", "149.99", "279.99"])
-        self.assertEqual(PLANS[0]["followers"], (1000, 4000))
-        for p in PLANS:  # 2–3 likes per new follower, about one comment per 10
-            self.assertEqual(p["likes"], (p["followers"][0] * 2, p["followers"][1] * 3))
-            self.assertEqual(p["comments"], (p["followers"][0] // 10, p["followers"][1] // 10))
+        self.assertEqual([p["followers"] for p in PLANS], [(1000, 4000), (2000, 8000), (4000, 16000)])
+        for p in PLANS:  # the followers are the only number: no plan carries one for likes or comments
+            self.assertEqual(set(p) - {"popular"}, {"key", "price", "followers"})
 
     def test_alternates_and_routes(self):
         alts = dict(alternates("likes", "tiktok"))
@@ -672,7 +671,9 @@ class WebhookTests(TestCase):
     def test_welcome_email_speaks_of_subscribers_on_youtube(self):
         self.checkout()
         insta = next(m for m in mail.outbox if m.subject.startswith("Your campaign has started"))
-        self.assertIn("a typical month brings 2,000-8,000 new followers, 2-3 likes for every new follower", insta.body)
+        self.assertIn("a typical month brings 2,000-8,000 new followers. Likes and comments come along with them, usually in "
+                      "similar numbers.", insta.body)
+        self.assertEqual(counted("en", insta.body), [])   # no number of likes or comments
         self.assertIn("keep your account public while the package runs", insta.body)
         self.assertIn("we show your profile to real people every day and ask them to follow you, like your latest post", insta.body)
         self.assertNotIn("watch", insta.body)  # Instagram visitors are not asked to watch anything
@@ -685,7 +686,8 @@ class WebhookTests(TestCase):
         you = next(m for m in mail.outbox if m.subject.startswith("Your campaign has started"))
         self.assertIn("for @my-channel on YouTube", you.subject)
         self.assertIn("we show your channel to real people every day and ask them to subscribe, watch your latest video, like it", you.body)
-        self.assertIn("2,000-8,000 new subscribers, 2-3 likes for every new subscriber", you.body)
+        self.assertIn("2,000-8,000 new subscribers. Likes and comments come along with them, usually in similar numbers.", you.body)
+        self.assertEqual(counted("en", you.body), [])
         self.assertIn("instant subscribers are bots", you.body)
         self.assertIn("keep your channel public while the package runs", you.body)
         self.assertNotIn("follower", you.body)
@@ -1345,7 +1347,8 @@ class StatsApiTests(TestCase):
         html = self.client.get(reverse("growth:account") + "?lang=en").content.decode()
         self.assertIn("Today", html)
         self.assertIn("+1,200", html)  # new followers today (count went 4,200 -> 5,400)
-        self.assertNotIn("<span>Likes</span>", html)  # never shown: Linksterr does not measure them
+        for word in ("Likes", "Comments"):  # never shown: Linksterr does not measure them
+            self.assertNotIn(f"<span>{word}</span>", html)
         self.assertIn("<rect", html)  # new followers per day
         self.assertIn("Day by day", html)
         self.assertIn("Renews on", html)
