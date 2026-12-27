@@ -35,8 +35,8 @@ UI = {
     "from_price": "ab {price} / Monat",
     "plan_items": [
         "{followers} neue Follower",
-        "Likes, die ganz natürlich von den Menschen kommen, die folgen",
-        "Kommentare, die ganz natürlich kommen, geschrieben von echten Menschen",
+        "Likes in ähnlicher Zahl, von den Menschen, die folgen",
+        "Kommentare in ähnlicher Zahl, von echten Menschen geschrieben",
         "Aufrufe Ihrer Beiträge von denselben Menschen",
         "Verteilt über 30 Tage",
     ],
@@ -94,7 +94,7 @@ UI = {
     "canceled": "Die Zahlung wurde abgebrochen. Ihr Abo ist in Ihrem Konto gespeichert; Sie können es jederzeit starten.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes und Kommentare inklusive. ", "Von denselben echten Menschen."),
-    "engagement_text": "Wir verkaufen keine Likes, Aufrufe oder Kommentare einzeln. Likes, hinter denen kein Mensch steht, werden vom {platform}-Algorithmus bestraft: Sie merken es vielleicht nicht, aber der Algorithmus hat Ihrem Konto längst einen Wert zugewiesen – erzeugen Sie also keinen Wert, der nicht echt ist. In unseren Paketen bitten wir dieselben echten Menschen, die Ihnen folgen, auch Ihren neuesten Beitrag zu liken und zu kommentieren. Verpflichtet ist dazu niemand.",
+    "engagement_text": "Wir verkaufen keine Likes, Aufrufe oder Kommentare einzeln. Likes, hinter denen kein Mensch steht, werden vom {platform}-Algorithmus bestraft: Sie merken es vielleicht nicht, aber der Algorithmus hat Ihrem Konto längst einen Wert zugewiesen – erzeugen Sie also keinen Wert, der nicht echt ist. In unseren Paketen bitten wir dieselben echten Menschen, die Ihnen folgen, auch Ihren neuesten Beitrag zu liken und zu kommentieren. Jeder entscheidet selbst; meist kommen so mit den Followern auch Likes und Kommentare in vergleichbarer Menge.",
     "instant_title": ("Sofort heißt nicht Qualität. ", "Sofort heißt Bots."),
     "instant_text": "Kein echter Mensch folgt einem Konto Sekunden nach einer Zahlung. Wenn Follower sofort da sind, sind es Bots. Unser Wachstum verteilt sich über den Monat, weil jeder Follower ein echter Mensch ist, der Ihr Profil gesehen und sich fürs Folgen entschieden hat.",
     "bots_title": ("Die versteckte Strafe ", "für Fake-Follower."),
