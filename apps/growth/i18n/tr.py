@@ -92,7 +92,7 @@ UI = {
     "canceled": "Ödeme iptal edildi. Aboneliğiniz hesabınızda kayıtlı; istediğiniz zaman başlatabilirsiniz.",
     # Shared blocks on the money pages
     "engagement_title": ("Beğeni ve yorum da gelir. ", "Aynı gerçek insanlardan."),
-    "engagement_text": "Beğeni, izlenme ya da yorumu tek başına satmıyoruz. Arkasında insan olmayan beğeniler {platform} algoritması tarafından cezalandırılır: siz hissetmeseniz de algoritma hesabınıza çoktan bir değer biçti, gerçek olmayan bir değer yaratmayın. Paketlerimizde, sizi takip eden aynı gerçek insanlardan en yeni gönderinizi beğenmelerini ve yorum bırakmalarını rica ediyoruz: genellikle her yeni takipçi için 2–3 beğeni ve her 10 takipçi için yaklaşık bir yorum. Kararı her biri kendisi veriyor.",
+    "engagement_text": "Beğeni, izlenme ya da yorumu tek başına satmıyoruz. Arkasında insan olmayan beğeniler {platform} algoritması tarafından cezalandırılır: siz hissetmeseniz de algoritma hesabınıza çoktan bir değer biçti, gerçek olmayan bir değer yaratmayın. Paketlerimizde, sizi takip eden aynı gerçek insanlardan en yeni gönderinizi beğenmelerini ve yorum bırakmalarını rica ediyoruz. Kararı her biri kendisi veriyor; beğeni ve yorum bu yüzden doğal olarak gelir.",
     "instant_title": ("Anında, kaliteli demek değildir. ", "Bot demektir."),
     "instant_text": "Hiçbir gerçek insan, bir ödemeden saniyeler sonra bir hesabı takip etmez. Takipçiler anında geliyorsa bunlar bottur. Bizim büyümemiz aya yayılır, çünkü her takipçi profilinizi gören ve sizi takip etmeyi seçen gerçek bir insandır.",
     "bots_title": ("Sahte takipçinin ", "gizli cezası."),
@@ -184,7 +184,7 @@ TIKTOK = {
     "packages_lead": "Aylık üç paket. Her biri gerçek insanlardan takipçi, izlenme, beğeni ve yorum getirir; bir kerede değil, 30 gün boyunca her gün. İstediğiniz an iptal edersiniz.",
     "compare_title": ("Bot satan site mi, ", "izleyen bir kitle mi?"),
     "engagement_title": ("Beğeni, izlenme ve yorum pakette. ", "Yeni takipçilerinizden gelir."),
-    "engagement_text": "Bunları bizden tek tek alamazsınız, çünkü TikTok'ta ancak birlikte bir anlamları var. On bin beğenisi olup izlenme süresi olmayan bir video herkese tuhaf gelir, en başta da algoritmaya. Pakette bunları sizi takip eden insanlardan rica ediyoruz; genellikle izler, iki üç beğeni bırakır, arada bir satır yazarlar. Yaklaşık on yeni takipçiye bir yorum düşer.",
+    "engagement_text": "Bunları bizden tek tek alamazsınız, çünkü TikTok'ta ancak birlikte bir anlamları var. On bin beğenisi olup izlenme süresi olmayan bir video herkese tuhaf gelir, en başta da algoritmaya. Pakette bunları sizi takip eden insanlardan rica ediyoruz; izleyip beğenmek de altına bir satır yazmak da onların kararı.",
     "instant_title": ("Bir dakikada bin takipçi mi? ", "Hiçbiri izlemiyor."),
     "instant_text": "En son birini nasıl takip ettiğinizi düşünün. Bir video sizi durdurdu, profili açtınız, iki video daha izlediniz. Bir insan için bu birkaç dakika, bir kalabalık için haftalar demek. Ödemeden saniyeler sonra takip eden hesap videolarınızın hiçbirini görmemiştir, görmeyecek de.",
     "bots_title": ("Botlar bir sonraki ", "videonuza ne yapar?"),
