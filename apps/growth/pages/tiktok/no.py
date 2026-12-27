@@ -252,8 +252,8 @@ DATA = {
             ("h2", "Dette gir én måned med Starter Creator"),
             ("ul", [
                 "Vanligvis 1000–4000 nye følgere.",
-                "Likes som kommer naturlig fra dem som følger deg.",
-                "Kommentarer når noen har lyst til å skrive, med egne ord.",
+                "Likes, for det meste omtrent like mange som de nye følgerne.",
+                "Kommentarer i samme størrelsesorden, skrevet med folks egne ord.",
                 "Visninger fra de samme menneskene; her oppgir vi ingen tall.",
             ]),
             ("p", "Rising Influencer gir vanligvis omtrent dobbelt så mange følgere, Pro Influencer omtrent fire ganger så mange. Dette er anslag basert på hva ekte mennesker faktisk gjør. Hver følger er et menneske som har valgt å følge deg, så noen måneder gir mer og andre mindre. TikTok følger med på hvordan publikummet ditt oppfører seg. Ekte mennesker kan se på, like og kommentere; bot-følgere gjør ikke noe av det."),
@@ -296,7 +296,7 @@ DATA = {
             ("callout", "Kjøp ekte følgere på TikTok: byråpakker med følgere, likes og kommentarer, fra $79.99 i måneden."),
         ],
         "faqs": [
-            ("Gir ekte følgere meg også likes og visninger?", "Ja, som regel. Vi ber dem også om å se den nyeste videoen din, like den og legge igjen en kommentar, men det er opp til hver enkelt. Likes kommer naturlig fra dem som følger deg, så vi setter ikke noe tall på dem. Vi selger ikke likes eller visninger separat, fordi tall uten mennesker bak er et falskt signal."),
+            ("Gir ekte følgere meg også likes og visninger?", "Ja, som regel. Vi ber dem også om å se den nyeste videoen din, like den og legge igjen en kommentar, men det er opp til hver enkelt. Vanligvis lander likes på omtrent samme antall som de nye følgerne. Vi selger ikke likes eller visninger separat, fordi tall uten mennesker bak er et falskt signal."),
             ("Hva gjør disse til TikTok-følgere av høy kvalitet?", "De er ekte mennesker som har sett profilen din og valgt å følge deg. Kvalitet handler om hvem følgeren er, ikke hvor fort følgerne kommer."),
             ("Kan jeg målrette mot en bestemt by?", "Du kan oppgi byen, regionen eller landet som er viktigst for deg, så prøver vi der først. Vi kan ikke love at alle kommer fra ett sted."),
         ],
@@ -308,7 +308,7 @@ DATA = {
         "lede": "De billigste følgerne er bots. Byråpakkene våre bringer ekte mennesker til profilen din for en lav pris per måned: følgere, likes og kommentarer samlet.",
         "body": [
             ("h2", "Prisene våre"),
-            ("p", "Tre influencerpakker, fakturert månedlig: Starter Creator $79.99, Rising Influencer $149.99 og Pro Influencer $279.99. En måned med Starter gir vanligvis 1000–4000 nye følgere, Rising 2000–8000 og Pro 4000–16 000. Ingen tillegg, ingen ekstra kostnader for likes, visninger eller kommentarer."),
+            ("p", "Tre influencerpakker, fakturert månedlig: Starter Creator $79.99, Rising Influencer $149.99 og Pro Influencer $279.99. En måned med Starter gir vanligvis 1000–4000 nye følgere, Rising 2000–8000 og Pro 4000–16 000. Likes, visninger og kommentarer koster ingenting ekstra, og likes og kommentarer følger vanligvis de nye følgerne noenlunde i antall."),
             ("h2", "Hvorfor ikke kjøpe billige TikTok-følgere et annet sted?"),
             ("p", "En pakke med 10 000 følgere for $5 er 10 000 bots. De ser aldri, liker aldri og kjøper aldri, mange slettes i løpet av uker, og de som blir igjen, lærer algoritmen at videoene dine ikke treffer. Lav kostnad nå, høy kostnad senere."),
             ("h2", "Månedlig, si opp når du vil"),
@@ -347,7 +347,7 @@ DATA = {
             ("Hva skjer hvis månedens vekstmål ikke nås?", "Veksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1 000 nye følgere i en måned, registrerer vi forskjellen som vekst vi skal ta igjen for deg. Antallet går ikke tapt: vi tar det igjen i de neste månedene, i tillegg til veksten i disse månedene, uten ekstra kostnad."),
             ("Hvor lang tid tar 1000 ekte følgere?", "Med Starter Creator som regel innen den første måneden. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 1000?", "Nei. Vi selger vekst som månedlige byråpakker; Starter Creator koster $79.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja, fra de samme ekte menneskene. Begge deler kommer naturlig, og noen videoer får mer enn andre, så pakken oppgir ikke noe antall."),
+            ("Får jeg også likes og kommentarer?", "Ja. Vi ber de samme menneskene om å følge, like og kommentere, så likes og kommentarer kommer som regel med i omtrent samme antall som følgerne."),
         ],
     },
     "pack_2k": {
@@ -371,7 +371,7 @@ DATA = {
         "faqs": [
             ("Hvor lang tid tar 2000 ekte følgere?", "Med Rising Influencer som regel innen den første måneden. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 2000?", "Nei. Vi selger vekst som månedlige byråpakker; Rising Influencer koster $149.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja, fra dem som følger deg: likes kommer naturlig, og noen av dem skriver en kommentar."),
+            ("Får jeg også likes og kommentarer?", "Ja. Med de nye følgerne kommer det vanligvis omtrent like mange likes og kommentarer, og hver enkelt avgjør selv hva de gjør."),
         ],
     },
     "pack_3k": {
@@ -395,7 +395,7 @@ DATA = {
         "faqs": [
             ("Hvor lang tid tar 3000 ekte følgere?", "Med Rising Influencer som regel én til to måneder. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 3000?", "Nei. Vi selger vekst som månedlige byråpakker; Rising Influencer koster $149.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja, de samme ekte menneskene liker og kommenterer når de har lyst, så antallet varierer fra video til video."),
+            ("Får jeg også likes og kommentarer?", "Ja. Likes og kommentarer pleier å ligge nær antallet nye følgere, fordi det er de samme ekte menneskene som står bak."),
         ],
     },
     "pack_5k": {
@@ -419,7 +419,7 @@ DATA = {
         "faqs": [
             ("Hvor lang tid tar 5000 ekte følgere?", "Med Pro Influencer som regel én til to måneder. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 5000?", "Nei. Vi selger vekst som månedlige byråpakker; Pro Influencer koster $279.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja. De som følger deg, liker og skriver i sitt eget tempo; det kommer naturlig, så pakken har ikke noe fast tall for det."),
+            ("Får jeg også likes og kommentarer?", "Ja. Regnet over hele pakken ender likes og kommentarer for det meste på nivå med følgerne, og de kommer i folks eget tempo."),
         ],
     },
     "pack_10k": {
@@ -435,7 +435,7 @@ DATA = {
             ("ul", [
                 "Første måned: vanligvis 4000–16 000 nye følgere.",
                 "Andre og tredje måned: nye mennesker ser profilen din hver dag.",
-                "På veien mot 10k: likes og kommentarer fra dem som følger deg.",
+                "På veien mot 10k: sammen med følgerne kommer det likes og kommentarer, oftest i lignende mengde.",
             ]),
             ("h2", "Hvorfor 10 000 på én dag ville vært bots"),
             ("p", "Sider som selger 10 000 følgere på én dag, selger bots. De liker ikke og kommenterer ikke, de slettes i bølger, og de som blir igjen, senker rekkevidden til videoene dine i det stille."),
@@ -512,7 +512,7 @@ DATA = {
             ("ul", [
                 "De første dagene: de første ekte følgerne, likes og kommentarene.",
                 "Én måned: vanligvis 1000–4000 nye følgere med Starter Creator, opptil 4000–16 000 med Pro Influencer.",
-                "Likes og kommentarer: de kommer naturlig etter hvert som følgerne kommer til.",
+                "Likes og kommentarer: de vokser sammen med følgerne og ligger som regel nær dem i antall.",
             ]),
             ("h2", "Slik ser daglig vekst ut"),
             ("p", "Det kommer nye følgere daglig, litt etter litt, flere på dager da en video gjør det bra, færre på andre. Den ujevne rytmen er nettopp slik ekte vekst ser ut."),
@@ -597,7 +597,7 @@ DATA = {
                 "Rising Influencer, $149.99 i måneden: vanligvis 2000–8000 nye følgere, pluss likes, kommentarer og visninger, med sterkere markedsføring.",
                 "Pro Influencer, $279.99 i måneden: vanligvis 4000–16 000 nye følgere, pluss likes, kommentarer og visninger, prioritert plassering og en direktelinje på WhatsApp.",
             ]),
-            ("p", "Alle tre fordeler leveringen over 30 dager og fornyes månedlig til du sier opp. Vil du kjøpe TikTok-likes og delinger? Delinger og lagringer kan komme fra de samme menneskene, men det ber vi ikke om, og derfor oppgir vi ingen tall."),
+            ("p", "Felles for dem er at likes og kommentarer følger med følgerne, vanligvis i omtrent samme antall. Alle tre fordeler leveringen over 30 dager og fornyes månedlig til du sier opp. Vil du kjøpe TikTok-likes og delinger? Delinger og lagringer kan komme fra de samme menneskene, men det ber vi ikke om, og derfor oppgir vi ingen tall."),
             ("h2", "Hvorfor pakker og ikke enkelttjenester"),
             ("p", "Hvis du vil kjøpe TikTok-kommentarer og likes hver for seg, eller kjøpe TikTok-følgere og visninger fra forskjellige steder, stemmer ikke tallene: 10 000 likes på et innlegg fra en konto med 800 følgere er et rødt flagg for algoritmen. I en pakke vokser likes, visninger og kommentarer i takt med følgerne dine, slik ekte vekst ser ut."),
             ("h2", "Vil du ha billige TikTok-likes og visninger?"),
@@ -608,14 +608,14 @@ DATA = {
             ("Hva skjer hvis månedens vekstmål ikke nås?", "Veksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1 000 nye følgere i en måned, registrerer vi forskjellen som vekst vi skal ta igjen for deg. Antallet går ikke tapt: vi tar det igjen i de neste månedene, i tillegg til veksten i disse månedene, uten ekstra kostnad."),
             ("Hva er med i hver pakke?", "Ekte følgere, likes, visninger og kommentarer fra de samme menneskene, fordelt over 30 dager. Jo større pakke, desto flere mennesker ser profilen din."),
             ("Kan jeg kjøpe visninger og likes på TikTok alene?", "Nei. Vi er et byrå og selger vekst som pakker, fordi likes og visninger som ikke stemmer med følgerne dine, er et falskt signal."),
-            ("Er tallene faste?", "Følgertallene er typiske månedlige spenn. Likes og kommentarer kommer naturlig, for ekte mennesker velger selv, så hver måned blir litt forskjellig."),
+            ("Er tallene faste?", "Spennet gjelder følgerne, og det er et typisk månedstall. Likes og kommentarer kommer med dem, oftest omtrent like mange, men ekte mennesker velger selv, så hver måned blir litt forskjellig."),
         ],
     },
     "likes": {
         "title": "Kjøp TikTok-likes fra ekte mennesker | Byråpakker",
         "description": "Kjøp TikTok-likes fra ekte mennesker, ikke bots: likes kommer naturlig fra dem som følger deg. Ekte kontoer, organiske likes, fra $79.99 i måneden.",
         "h1": ("TikTok-likes fra ekte mennesker. ", "I hver eneste pakke."),
-        "lede": "TikTok-likes hjelper bare når det står et ekte menneske bak hver av dem. Vi selger ikke likes i tusentall; de er en del av pakkene våre, sammen med ekte følgere. Likes kommer naturlig fra menneskene som følger deg: noen videoer får flere, andre færre, så vi oppgir ikke noe antall.",
+        "lede": "TikTok-likes hjelper bare når det står et ekte menneske bak hver av dem. Vi selger ikke likes i tusentall; de er en del av pakkene våre, sammen med ekte følgere. Sammen med følgerne kommer det likes, vanligvis i omtrent samme antall, for det er de samme besøkende vi ber om begge deler.",
         "body": [
             ("h2", "Slik kan du kjøpe TikTok-likes på nett hos Sterr"),
             ("p", "Velg en influencerpakke, skriv inn brukernavnet ditt og hvor publikummet ditt skal komme fra, og betal trygt på nett. Fra da av viser vi profilen din for ekte mennesker hver dag og ber dem om å følge deg og like den nyeste videoen din. Hver og en bestemmer selv. Du kan kjøpe TikTok-likes nå og se de første i løpet av noen dager, aldri sekunder."),
@@ -625,7 +625,7 @@ DATA = {
                 "Rising Influencer ($149.99 i måneden): flere mennesker ser profilen din, med sterkere markedsføring.",
                 "Pro Influencer ($279.99 i måneden): vår sterkeste markedsføring, med prioritert plassering.",
             ]),
-            ("p", "Leter du etter 5, 10, 25 eller 500 likes? Vi selger ikke pakker med et lite antall: hver pakke bringer ekte mennesker hele måneden, og vi ber dem om å like den nyeste videoen din. Prisen er den samme månedsprisen, uansett hvor mange videoer du har."),
+            ("p", "Leter du etter 5, 10, 25 eller 500 likes? Vi selger ikke pakker med et lite antall: hver pakke bringer ekte mennesker hele måneden, og vi ber dem om å like den nyeste videoen din. Antallet likes pleier å svare noenlunde til antallet nye følgere, så en større pakke gir også flere av dem. Prisen er den samme månedsprisen, uansett hvor mange videoer du har."),
             ("h2", "Ekte mennesker, ekte kontoer, ekte likes"),
             ("p", "Kjøpe ekte TikTok-likes som engasjerer: organiske likes fra ekte kontoer som ser ekte ut fordi de er det. Høy kvalitet betyr et menneske som så innlegget ditt og trykket like, ikke et skript. Ekte TikTok-likes er realistiske i antall og i rytme: de tikker inn litt etter litt, ikke alle på én gang."),
             ("h2", "Likes på video og likes på innlegg etter innlegg"),
@@ -653,7 +653,7 @@ DATA = {
             ("h2", "Hvorfor et månedlig abonnement passer"),
             ("p", "Vekst er ikke en engangsgreie. Med et abonnement får nye mennesker se profilen din måned etter måned, og når du legger ut en ny video, ber vi dem om å like akkurat den. Du kan si opp når du vil; måneden du har betalt for, løper ut."),
             ("ul", [
-                "Starter Creator: nye mennesker ser profilen din hver dag, og likes kommer naturlig.",
+                "Starter Creator: nye mennesker ser profilen din hver dag, og med følgerne kommer det likes, for det meste i lignende antall.",
                 "Rising Influencer: flere mennesker ser profilen din, med sterkere markedsføring.",
                 "Pro Influencer: vår sterkeste markedsføring, med prioritert plassering.",
             ]),
@@ -679,7 +679,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de første ekte menneskene ser profilen din.",
                 "Uke 1–2: likes vokser hver dag etter hvert som nye følgere kommer.",
-                "Dag 30: likes kommer naturlig fra dem som har fulgt deg underveis; større pakker når ut til flere.",
+                "Dag 30: likes har vokst i takt med følgerne, oftest omtrent like mange; større pakker når ut til flere.",
             ]),
             ("h2", "No drop"),
             ("p", "Bot-likes forsvinner når TikTok fjerner falske kontoer. Likes fra ekte mennesker faller ikke fra i bølger, fordi de ikke kommer fra slike kontoer."),
@@ -708,7 +708,7 @@ DATA = {
         "faqs": [
             ("Kan jeg velge hvilke videoer som får likes?", "Nei. Vi ber de besøkende om å like den nyeste videoen din; hva de ellers liker, bestemmer de selv. En større pakke gir flere følgere og sterkere markedsføring."),
             ("Følger menneskene meg også?", "Mange gjør det: likes og følginger kommer fra de samme ekte menneskene."),
-            ("Hvor mange likes per video?", "Det avhenger av videoen og pakken; de besøkende bestemmer selv hva de liker."),
+            ("Hvor mange likes per video?", "Vi lover ikke noe tall for en bestemt video. I løpet av en måned ender likes vanligvis nær antallet nye følgere, og de besøkende bestemmer selv hva de liker."),
         ],
     },
     "views": {
@@ -789,13 +789,13 @@ DATA = {
         "title": "Kjøp TikTok-kommentarer fra ekte mennesker | Byråpakker",
         "description": "Kjøp TikTok-kommentarer skrevet av ekte mennesker: en del av influencerpakkene våre. Ingen bots, ingen kopier-og-lim-inn.",
         "h1": ("TikTok-kommentarer fra ekte mennesker. ", "Skrevet av dem, om innlegget ditt."),
-        "lede": "Velger du å kjøpe TikTok-kommentarer fra en bot-tjeneste, får du de samme fem frasene under hvert innlegg. Pakkene våre gir ekte mennesker, og noen av dem kommenterer. Kommentarene kommer naturlig, så vi lover ikke et bestemt antall.",
+        "lede": "Velger du å kjøpe TikTok-kommentarer fra en bot-tjeneste, får du de samme fem frasene under hvert innlegg. Pakkene våre gir ekte mennesker, og noen av dem kommenterer. Sammen med følgerne kommer det kommentarer, vanligvis i omtrent samme antall.",
         "body": [
             ("h2", "Slik får du TikTok-kommentarer som teller"),
             ("p", "Få TikTok-kommentarer på byråmåten: vi viser profilen din for ekte mennesker og ber dem om å følge deg, like den nyeste videoen din og legge igjen en kommentar. Noen av dem gjør det, med egne ord. Slik kan du få kommentarer på TikTok-innlegg som starter samtaler."),
             ("h2", "Kommentarer i hver pakke"),
             ("ul", [
-                "Starter Creator: hver dag ber vi nye besøkende om å legge igjen en kommentar.",
+                "Starter Creator: hver dag ber vi nye besøkende om å legge igjen en kommentar, og de pleier å bli omtrent like mange som de nye følgerne.",
                 "Rising Influencer: flere mennesker ser profilen din, med sterkere markedsføring.",
                 "Pro Influencer: vår sterkeste markedsføring, så flest mulig ser profilen din.",
             ]),
@@ -810,7 +810,7 @@ DATA = {
         "faqs": [
             ("Skriver dere kommentarene?", "Nei. Ekte mennesker skriver sine egne kommentarer, og derfor høres de ekte ut."),
             ("Kan jeg velge innleggene?", "Nei. Vi ber de besøkende om å kommentere den nyeste videoen din. En større pakke gir flere følgere og sterkere markedsføring."),
-            ("Får hvert innlegg kommentarer?", "Vi lover ikke noe antall: de besøkende bestemmer selv om de vil skrive noe. Derfor får noen videoer flere enn andre."),
+            ("Får hvert innlegg kommentarer?", "Det kan vi ikke love for den enkelte videoen: de besøkende bestemmer selv om de vil skrive noe, så noen videoer får flere enn andre."),
         ],
     },
     "comments_custom": {
@@ -834,7 +834,7 @@ DATA = {
         "faqs": [
             ("Kan jeg bestemme hva kommentarene skal si?", "Nei. Ekte mennesker skriver det de mener, og det er nettopp derfor kommentarene passer."),
             ("Tilbyr dere kommentarer fra verifiserte kontoer?", "Nei. Å love kommentarer fra verifiserte kontoer eller kjendiser ville vært villedende."),
-            ("Hvor mange kommentarer får jeg?", "Det kan ingen si på forhånd: kommentarer kommer naturlig når noen har noe å si om videoen din."),
+            ("Hvor mange kommentarer får jeg?", "For det meste omtrent så mange som du får nye følgere. Det er likevel opp til den enkelte om det er noe å si om videoen din."),
         ],
     },
     "instant": {
