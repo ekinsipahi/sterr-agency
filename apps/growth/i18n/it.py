@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("Come ", "funziona."),
     "compare_title": ("Follower istantanei vs ", "persone reali."),
     "compare_cols": ("", "Follower istantanei / bot", "Follower reali Sterr"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Pacchetti influencer. ", "Follower, like, visualizzazioni e commenti in uno."),
     "packages_lead": "Vendiamo la crescita in pacchetti, come lavora un'agenzia. Qualunque pacchetto tu scelga, nell'arco di 30 giorni persone reali vedono il tuo profilo e le invitiamo a seguirti, mettere like e commentare. Mensile, disdici quando vuoi.",
     "plan_label": "Pacchetto influencer",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Per creator affermati e brand",
     "plan_items": [
         "{followers} nuovi follower",
-        "{likes} like: 2–3 per ogni nuovo follower",
-        "{comments} commenti scritti da persone reali",
+        "Like che arrivano in modo naturale da chi ti segue",
+        "Commenti che arrivano in modo naturale, scritti da persone reali",
         "Visualizzazioni sui tuoi post dalle stesse persone",
         "Distribuiti su 30 giorni",
     ],
@@ -44,7 +44,7 @@ UI = {
     "per_month": "/ mese",
     "popular": "Consigliato",
     "from_price": "da {price} / mese",
-    "estimate_note": "Numeri mensili tipici, non una quantità fissa: ogni follower è una persona reale che sceglie di seguirti, quindi ogni mese è un po' diverso.",
+    "estimate_note": "I follower indicati sono quelli tipici di un mese, non una quantità fissa: ogni follower è una persona reale che sceglie di seguirti, quindi ogni mese è un po' diverso.",
     # Order form
     "form_title": "I tuoi dati",
     "f_handle": "Nome utente {platform}",
@@ -87,7 +87,7 @@ UI = {
     "canceled": "Il pagamento è stato annullato. Il tuo abbonamento è salvato nel tuo account: puoi attivarlo quando vuoi.",
     # Shared blocks on the money pages
     "engagement_title": ("Like e commenti sono inclusi. ", "Dalle stesse persone reali."),
-    "engagement_text": "Non vendiamo like, visualizzazioni o commenti a parte. I like senza una persona dietro vengono penalizzati dall'algoritmo di {platform}: magari non te ne accorgi, ma l'algoritmo ha già dato un valore al tuo account, quindi non creare un valore che non è reale. Nei nostri pacchetti chiediamo alle stesse persone reali che ti seguono di mettere like al tuo contenuto più recente e di lasciare un commento: di solito 2–3 like per ogni nuovo follower e circa un commento ogni 10. Se farlo o no, lo decidono loro.",
+    "engagement_text": "Non vendiamo like, visualizzazioni o commenti a parte. I like senza una persona dietro vengono penalizzati dall'algoritmo di {platform}: magari non te ne accorgi, ma l'algoritmo ha già dato un valore al tuo account, quindi non creare un valore che non è reale. Nei nostri pacchetti chiediamo alle stesse persone reali che ti seguono di mettere like al tuo contenuto più recente e di lasciare un commento. Se farlo o no, lo decidono loro.",
     "instant_title": ("Istantaneo non significa qualità. ", "Significa bot."),
     "instant_text": "Nessuna persona reale segue un account pochi secondi dopo un pagamento. Quando i follower arrivano all'istante, sono bot. La nostra crescita si distribuisce lungo tutto il mese perché ogni follower è una persona reale che ha visto il tuo profilo e ha scelto di seguirti.",
     "bots_title": ("La penalizzazione nascosta ", "dei follower falsi."),
