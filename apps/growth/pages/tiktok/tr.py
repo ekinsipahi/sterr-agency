@@ -180,8 +180,8 @@ DATA = {
             ("p", "TikTok her yeni videoyu önce küçük bir gruba gösterir ve bu grupta kendi takipçileriniz de vardır. Onlar sonuna kadar izlerse video yayılır. Birkaç dolara bir saatte binlerce takipçi satan siteler bot gönderir; botlar izlemez, video da orada durur. Online TikTok takipçi satın alırken sorulacak soru bu yüzden kaç kişi geleceği değil, gelenlerin oynat tuşuna basıp basmayacağıdır."),
             ("p", "Biz kendi ağımızın ziyaretçileriyle çalışıyoruz. Onlara profilinizi gösterip takip etmelerini, en yeni videonuzu izlemelerini, beğenmelerini ve yorum bırakmalarını rica ediyoruz. Gerisi onlara kalmış: beğenmeyen geçip gider; takip edenlerin değerli olması da bundandır."),
             ("h2", "Starter Creator ile geçen bir ay"),
-            ("p", "Otuz güne yayılan 1.000 ile 4.000 arası yeni takipçi düşünün. Beğeniler onlardan doğal olarak gelir: biri her videoya dokunur, öteki yalnızca sevdiğine. Bir kısmı bir şey de yazar. İzlenmeler bunların üzerine eklenir; bir videoyu ne kadar izleyeceğine herkes kendisi karar verir."),
-            ("p", "Rising Influencer bu rakamları çoğu zaman ikiye, Pro Influencer dörde katlar. Videolarınız da sonucu değiştirir: üç iyi video paylaşılan ay, hiç paylaşılmayan aydan daha yüksek kapanır."),
+            ("p", "Otuz güne yayılan 1.000 ile 4.000 arası yeni takipçi düşünün. Yanlarında çoğu zaman o kadara yakın beğeni de olur: biri her videoya dokunur, öteki yalnızca sevdiğine. Yorum sayısı da genelde aynı ölçüde kalır. İzlenmeler bunların üzerine eklenir; bir videoyu ne kadar izleyeceğine herkes kendisi karar verir."),
+            ("p", "Rising Influencer bu takipçi aralığını çoğu zaman ikiye, Pro Influencer dörde katlar. Videolarınız da sonucu değiştirir: üç iyi video paylaşılan ay, hiç paylaşılmayan aydan daha yüksek kapanır."),
             ("h2", "1.000, 5 bin ve 10 bin TikTok takipçi neyi değiştirir?"),
             ("p", "TikTok'ta bazı özellikler belli takipçi sayılarında açılır, bu yüzden yuvarlak sayılar burada daha önemlidir:"),
             ("ul", [
@@ -251,7 +251,7 @@ DATA = {
             ("callout", "Gerçek, aktif takipçi satın alın: takipçi, beğeni ve yorum içeren ajans paketleri, aylık $79.99'dan başlayan fiyatlarla."),
         ],
         "faqs": [
-            ("Gerçek takipçiler videolarımı izleyip beğenir mi?", "Genellikle evet. En yeni videonuzu izlemelerini, beğenmelerini ve yorum bırakmalarını da rica ediyoruz, kararı kendileri veriyor; beğeniler takip edenlerden doğal olarak gelir. Beğeni ya da izlenmeyi ayrıca satmıyoruz, çünkü arkasında insan olmayan sayı sahte bir sinyaldir."),
+            ("Gerçek takipçiler videolarımı izleyip beğenir mi?", "Genellikle evet. En yeni videonuzu izlemelerini, beğenmelerini ve yorum bırakmalarını da rica ediyoruz, kararı kendileri veriyor; takipçilerle birlikte genelde benzer sayılarda beğeni de gelir. Beğeni ya da izlenmeyi ayrıca satmıyoruz, çünkü arkasında insan olmayan sayı sahte bir sinyaldir."),
             ("İlk gerçek takipçiler ne zaman gelir?", "Genellikle ödemeden sonraki ilk günlerde. Sonra her gün yenileri gelir, bir video iyi gittiğinde daha fazlası."),
             ("Paketi durdurursam takipçiler kalır mı?", "Evet. Sizi takip edenler, kendileri bırakmadıkça takipçiniz olarak kalır; yalnızca yeni gelenler durur."),
         ],
@@ -268,7 +268,7 @@ DATA = {
                 "Rising Influencer, aylık $149.99: genellikle 2.000–8.000 yeni takipçi, daha güçlü tanıtımla.",
                 "Pro Influencer, aylık $279.99: genellikle 4.000–16.000 yeni takipçi, öncelikli yerleşim ve doğrudan WhatsApp hattıyla.",
             ]),
-            ("p", "Aynı insanlardan gelen beğeni, izlenme ve yorum fiyata dahildir. Ek paket yok."),
+            ("p", "Aynı insanlardan, çoğunlukla takipçi sayısına yakın beğeni ve yorum gelir; izlenmeleri de fiyata dahildir. Ek paket yok."),
             ("h2", "Takipçi başına ne kadar?"),
             ("p", "Tipik aralıklarda her paket takipçi başına kabaca 2 ile 8 sent arasına gelir, beğeni ve yorumlar dahil. Kesin bir rakam değildir, çünkü takip edip etmemeye insanlar karar verir. Ama başka tekliflerle karşılaştırmak için adil bir ölçüdür."),
             ("h2", "En ucuz TikTok takipçi neden pahalıya gelir?"),
@@ -306,7 +306,7 @@ DATA = {
             ("Aylık büyüme hedefinin altında kalırsak ne olur?", "Büyümenin temposu aydan aya değişebilir. Örneğin, aylık 1.000 yeni takipçi hedefinin altında kalırsak aradaki farkı sizin için devreden büyüme olarak kaydederiz. Bu sayı kaybolmaz; sonraki aylarda o ayın büyümesine ek olarak tamamlanır. Bunun için ek ücret ödemezsiniz."),
             ("1.000 gerçek takipçi ne kadar sürer?", "Starter Creator ile genellikle ilk ay içinde. Gerçek insanlar kendi hızlarında takip eder, bu yüzden her ay biraz farklıdır."),
             ("1000 takipçi satın almak tek seferlik bir paket mi?", "Hayır. Büyümeyi aylık ajans paketleri olarak satıyoruz; Starter Creator aylık $79.99 ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
-            ("Beğeni ve yorum da gelir mi?", "Evet, aynı gerçek insanlardan. Sayısı önceden belli olmaz: neyi beğeneceğine, yazıp yazmayacağına her biri kendisi karar verir."),
+            ("Beğeni ve yorum da gelir mi?", "Gelir: çoğunlukla kaç takipçi geliyorsa ona yakın beğeni ve yorum. Neyi beğeneceğine, yazıp yazmayacağına her biri kendisi karar verir."),
         ],
     },
     "pack_2k": {
@@ -330,7 +330,7 @@ DATA = {
         "faqs": [
             ("2.000 gerçek takipçi ne kadar sürer?", "Rising Influencer ile genellikle ilk ay içinde. Gerçek insanlar kendi hızlarında takip eder, bu yüzden her ay biraz farklıdır."),
             ("2000 takipçi satın almak tek seferlik bir paket mi?", "Hayır. Büyümeyi aylık ajans paketleri olarak satıyoruz; Rising Influencer aylık $149.99 ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
-            ("Beğeni ve yorum da gelir mi?", "Evet. Takip edenler en yeni videonuzu beğenip altına yazabilir; bunlar doğal olarak gelir, bu yüzden paket bir adet söylemez."),
+            ("Beğeni ve yorum da gelir mi?", "Evet. Profilinize gelen kişiden takibin yanında beğeni ve yorum da istiyoruz, bu yüzden sayıları genelde takipçiye yakın gider. En yeni videonuzda ne yapacağı ona kalmış."),
         ],
     },
     "pack_3k": {
@@ -354,7 +354,7 @@ DATA = {
         "faqs": [
             ("3.000 gerçek takipçi ne kadar sürer?", "Rising Influencer ile genellikle bir ila iki ay içinde. Gerçek insanlar kendi hızlarında takip eder, bu yüzden her ay biraz farklıdır."),
             ("3000 takipçi satın almak tek seferlik bir paket mi?", "Hayır. Büyümeyi aylık ajans paketleri olarak satıyoruz; Rising Influencer aylık $149.99 ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
-            ("Beğeni ve yorum da gelir mi?", "Evet, aynı insanlardan doğal olarak gelir; bazı videolar daha çok, bazıları daha az alır."),
+            ("Beğeni ve yorum da gelir mi?", "Evet, takipçilerle birlikte ve çoğunlukla benzer sayıda. Kimin hangisini beğeneceği ise önceden bilinmez."),
         ],
     },
     "pack_5k": {
@@ -378,7 +378,7 @@ DATA = {
         "faqs": [
             ("5.000 gerçek takipçi ne kadar sürer?", "Pro Influencer ile genellikle bir ila iki ay içinde. Gerçek insanlar kendi hızlarında takip eder, bu yüzden her ay biraz farklıdır."),
             ("5000 takipçi satın almak tek seferlik bir paket mi?", "Hayır. Büyümeyi aylık ajans paketleri olarak satıyoruz; Pro Influencer aylık $279.99 ve hesabınızdan istediğiniz zaman iptal edebilirsiniz."),
-            ("Beğeni ve yorum da gelir mi?", "Evet. Yeni takipçilerinizden kendi akışında gelir; hangi videoda ne kadar olacağını kimse baştan bilemez."),
+            ("Beğeni ve yorum da gelir mi?", "Evet, çoğu zaman takipçi sayısına yakın ölçüde. Hangi videoya ne kadar düşeceğini kimse baştan bilemez."),
         ],
     },
     "pack_10k": {
@@ -394,7 +394,7 @@ DATA = {
             ("ul", [
                 "Birinci ay: genellikle 4.000–16.000 yeni takipçi.",
                 "İkinci ve üçüncü aylar: profilinizi her gün yeni insanlara göstermeye devam ederiz.",
-                "10k yolunda: beğeniler ve yorumlar takipçi sayısıyla birlikte doğal olarak artar.",
+                "10k yolunda: takipçi arttıkça beğeni ve yorum da genelde ona yakın sayıda birikir.",
             ]),
             ("h2", "Bir günde 10.000 takipçi neden bot olur?"),
             ("p", "Bir günde 10.000 takipçi satan siteler bot satıyordur. Beğenmez, yorum yapmazlar, dalgalar halinde silinirler; kalanlar da videolarınızın erişimini sessizce düşürür."),
@@ -477,7 +477,7 @@ DATA = {
             ("ul", [
                 "İlk günler: ilk gerçek takipçiler, beğeniler ve yorumlar.",
                 "Bir ay: Starter Creator ile genellikle 1.000–4.000 yeni takipçi, Pro Influencer ile 4.000–16.000'e kadar.",
-                "Beğeni ve yorum: takip edenlerden doğal olarak gelir, her videoda aynı olmaz.",
+                "Beğeni ve yorum: takiplerin yanında, genelde onlara yakın sayıda birikir.",
             ]),
             ("h2", "Günlük büyüme neye benzer?"),
             ("p", "Takipçiler aya yayılarak gelir; bir videonun iyi gittiği günlerde daha çok, diğer günlerde daha az. Bu düzensiz ritim, gerçek büyümenin ta kendisidir."),
@@ -530,7 +530,7 @@ DATA = {
             ("h2", "iPhone ya da Android'den nasıl alınır?"),
             ("p", "Uygulama gerekmez. Sitemizi telefonunuzun tarayıcısında açın, kullanıcı adınızı girin ve Apple Pay, Google Pay ya da kartla ödeyin."),
             ("h2", "Kaç takipçi kazanabilirsiniz?"),
-            ("p", "Bizde genellikle ayda Starter Creator ile 1.000–4.000, Pro Influencer ile 4.000–16.000; beğeni ve yorumlar da aynı insanlardan gelir. Paket sürdükçe profilinizi yeni insanlara göstermeye ve sizi takip etmelerini rica etmeye devam ederiz."),
+            ("p", "Bizde genellikle ayda Starter Creator ile 1.000–4.000, Pro Influencer ile 4.000–16.000; beğeni ve yorumlar da aynı insanlardan, çoğunlukla benzer sayıda gelir. Paket sürdükçe profilinizi yeni insanlara göstermeye ve sizi takip etmelerini rica etmeye devam ederiz."),
         ],
         "faqs": [
             ("Takipçi satın almak işe yarar mı?", "Gerçek olanlar yarayabilir: hesabınızın güvenilir görünmesini sağlar, bir kısmı da videolarınızı izler, beğenir ve yorum yapar. Botlar sadece bir sayıyı değiştirir ve size izlenme kaybettirir."),
@@ -570,13 +570,13 @@ DATA = {
         "title": "TikTok Takipçi Fiyatları ve Paketleri: Beğeni, İzlenme Dahil",
         "description": "TikTok takipçi fiyatları aylık $79.99'dan başlar: gerçek takipçi, beğeni, izlenme ve yorum tek pakette, 30 güne yayılır. İstediğiniz zaman iptal edin.",
         "h1": ("TikTok paketleri. ", "Takipçi, beğeni, izlenme ve yorum bir arada."),
-        "lede": "Biz bir ajansız; bu yüzden büyümeyi dağınık sayılar olarak değil, paketler halinde satıyoruz. Her TikTok paketinde profilinizi ağımızdaki gerçek ziyaretçilere gösterip sizi takip etmelerini, en yeni videonuzu izleyip beğenmelerini ve yorum yapmalarını rica ediyoruz.",
+        "lede": "Biz bir ajansız; bu yüzden büyümeyi dağınık sayılar olarak değil, paketler halinde satıyoruz. Her TikTok paketinde profilinizi ağımızdaki gerçek ziyaretçilere gösterip sizi takip etmelerini, en yeni videonuzu izleyip beğenmelerini ve yorum yapmalarını rica ediyoruz. Beğeni ve yorum da takipçilerle birlikte, çoğunlukla onlara yakın sayıda gelir.",
         "body": [
             ("h2", "TikTok takipçi, beğeni ve izlenme satın alırken neden tek paket?"),
             ("p", "TikTok'ta önce izlenme gelir. Biri izler, belki beğenir, profilinizi açar, sonra takip eder. Bu adımları tek tek satan siteler sırayı bozar: 3.000 izlenmesi olan bir videoda 10.000 beğeni, ya da 5.000 yeni takipçi ve tek bir fazla izlenme bile yok. Hepsini tek pakette aldığınızda aynı insanlardan gelirler ve sayılar birbirini tutar."),
             ("h2", "Her ay yenilenen üç TikTok takipçi paketi"),
             ("ul", [
-                "Starter Creator, aylık $79.99: genellikle 1.000–4.000 yeni takipçi; beğeniler, yorumlar ve izlenmeler de onlardan.",
+                "Starter Creator, aylık $79.99: genellikle 1.000–4.000 yeni takipçi; beğeni ve yorumlar genelde benzer sayıda, izlenmeler de aynı kişilerden.",
                 "Rising Influencer, aylık $149.99: genellikle 2.000–8.000 yeni takipçi ve onlardan beğeni, yorum, izlenme; üstüne daha güçlü tanıtım.",
                 "Pro Influencer, aylık $279.99: genellikle 4.000–16.000 yeni takipçi, beğeni, yorum ve izlenmeleriyle birlikte; üstüne öncelikli yerleşim ve doğrudan WhatsApp hattı.",
             ]),
@@ -602,12 +602,12 @@ DATA = {
         "title": "Gerçek İnsanlardan TikTok Beğeni Satın Al | Ajans Paketleri",
         "description": "Bot değil, gerçek insanlardan TikTok beğeni satın alın: paketlerimizde beğeniler takip edenlerden doğal olarak gelir. Gerçek hesaplar, organik, aylık $79.99'dan.",
         "h1": ("Gerçek insanlardan TikTok beğeni. ", "Her paketin içinde."),
-        "lede": "TikTok beğeni, o anda videoyu izleyen birinden gelir. Bu yüzden beğeniyi bin bin satmıyoruz: beğeni, paketlerimizde gerçek takipçiyle birlikte gelir. Beğeniler sizi takip eden insanlardan doğal olarak geldiği için paket bir beğeni sayısı yazmaz.",
+        "lede": "TikTok beğeni, o anda videoyu izleyen birinden gelir. Bu yüzden beğeniyi bin bin satmıyoruz: beğeni, paketlerimizde gerçek takipçiyle birlikte gelir. Takipçilerle birlikte çoğu zaman benzer sayıda beğeni gelir, çünkü videonuzu gösterdiğimiz kişiden takip de beğeni de istiyoruz.",
         "body": [
             ("h2", "Sterr ile online TikTok beğeni satın almak"),
             ("p", "Online TikTok beğeni satın almak bizde aylık bir paketle olur. Paketi seçin, kullanıcı adınızı yazın, kartla, Apple Pay ya da Google Pay ile ödeyin; TikTok hesabınızla ilgili başka bir şey istemeyiz. Birkaç gün içinde ilk insanlar profilinizi açar; onlardan en yeni videonuzu beğenmelerini rica ediyoruz. Yeni bir video için hemen TikTok beğeni satın almak istiyorsanız önce onu paylaşın; insanlar geldiğinde en yeni videonuz o olsun."),
             ("h2", "Her paket kaç beğeni getirir?"),
-            ("p", "Belli bir sayı yok; paketler arasındaki fark, profilinizi kaç kişinin gördüğündedir. Gelen beğeniler videolara eşit dağılmaz: beğeniyi en yeni videonuz için rica ediyoruz, bu yüzden çoğunu yeni videolar toplar; başka neye dokunacağına herkes kendisi karar verir."),
+            ("p", "Genellikle takipçi sayısına yakın; paketler arasındaki fark, profilinizi kaç kişinin gördüğündedir. Gelen beğeniler videolara eşit dağılmaz: beğeniyi en yeni videonuz için rica ediyoruz, bu yüzden çoğunu yeni videolar toplar; başka neye dokunacağına herkes kendisi karar verir."),
             ("p", "Az miktarda, 5 ya da 100 beğenilik paketler de satmıyoruz, 10 binlik paketler de. Fiyat beğeni adedine göre değil, kaç insan getirdiğimize göre değişir."),
             ("h2", "Gerçek bir TikTok beğenisi nasıl görünür?"),
             ("p", "Bildirimlerinizi açın. Her beğeninin arkasında bir isim, o ismin arkasında da kendi videoları, takip ettikleri ve bir yüzü olan bir profil vardır. Gerçek bir hesaptan gelen hakiki, organik beğeni budur; premium ya da kaliteli beğeni sözünün başka bir karşılığı yoktur. Bir yazılım da sayacı artırabilir, ama arkasında sıra sıra boş profil bırakır."),
@@ -649,7 +649,7 @@ DATA = {
             ("h2", "Aylık abonelik neden uygun?"),
             ("p", "Büyüme tek seferlik bir iş değildir. Abonelik sürdükçe profiliniz her ay yeni insanların önüne çıkar, sıra da hep en yeni videonuza gelir. Aylık TikTok beğeni satın almak istediğiniz zaman iptal edilebilir; ödemesini yaptığınız ay sonuna kadar devam eder."),
             ("ul", [
-                "Starter Creator: her ay yeni takipçiler; beğeniler onlardan doğal olarak gelir.",
+                "Starter Creator: her ay yeni takipçiler, onlarla benzer sayılarda da beğeni.",
                 "Rising Influencer: daha güçlü tanıtım, her ay profilinizi daha çok kişi görür.",
                 "Pro Influencer: en güçlü tanıtım ve öncelikli yerleşim.",
             ]),
@@ -704,7 +704,7 @@ DATA = {
         "faqs": [
             ("Hangi videoların beğeni alacağını seçebilir miyim?", "Hayır. Ricamız hep en yeni videonuz için. Daha büyük bir paket daha çok takipçi ve daha güçlü tanıtım getirir."),
             ("Bu insanlar beni takip de eder mi?", "Birçoğu eder: beğeni ve takip aynı gerçek insanlardan gelir."),
-            ("Video başına kaç beğeni gelir?", "Videoya ve pakete bağlı; beğenip beğenmeyeceğine herkes kendisi karar verir."),
+            ("Video başına kaç beğeni gelir?", "Video başına bir sayı yok. Toplamda beğeniler genellikle takipçi sayısına yakın gelir; hangisini beğeneceğine izleyen karar verir."),
         ],
     },
     "views": {
@@ -764,7 +764,7 @@ DATA = {
         ],
         "faqs": [
             ("Kaç video izlenmesi alırım?", "Videolarınıza ve paketinize bağlı. Her izleyici gerçek bir insandır ve ne kadar izleyeceğine kendisi karar verir; bu yüzden önceden sayı vermeyiz."),
-            ("Beğeni de gelir mi?", "Evet: aynı insanlardan beğeni, yorum ve takip de rica ediyoruz."),
+            ("Beğeni de gelir mi?", "Evet. İzleyenlerden beğeni, yorum ve takip de rica ediyoruz; beğeni sayısı genelde takipçilerinkine yakın olur."),
             ("İzleyicilerin nereden geleceğini seçebilir miyim?", "En çok istediğiniz ülkeyi söyleyin, önce orayı deneriz. Ağımızdaki insanların çoğu şu anda İngilizce, İspanyolca ya da Portekizce konuşuyor."),
         ],
     },
@@ -796,12 +796,12 @@ DATA = {
         "title": "Gerçek İnsanlardan TikTok Yorum Satın Al | Ajans Paketleri",
         "description": "Gerçek insanların yazdığı TikTok yorum satın alın: influencer paketlerimizde yorumlar doğal olarak gelir. Bot yok, kopyala-yapıştır yok.",
         "h1": ("Gerçek insanlardan TikTok yorumları. ", "Kendileri yazar, gönderiniz hakkında."),
-        "lede": "Bir bot hizmetinden TikTok yorum satın alırsanız her gönderide aynı beş kalıp cümleyi görürsünüz. Paketlerimiz gerçek insanlar getirir, yorumlar da onlardan doğal olarak gelir; bu yüzden bir yorum sayısı yazmıyoruz.",
+        "lede": "Bir bot hizmetinden TikTok yorum satın alırsanız her gönderide aynı beş kalıp cümleyi görürsünüz. Paketlerimiz gerçek insanlar getirir; takipçilerin yanında genellikle benzer sayıda yorum da gelir, her birini videonuzu gören biri yazar.",
         "body": [
             ("h2", "Yorumlar TikTok'ta neden daha önemli?"),
             ("p", "TikTok'ta insanlar video oynamaya devam ederken yorumları açar. Canlı bir sohbet onları daha uzun tutar ve iyi bir yoruma ayrı bir videoyla cevap verebilirsiniz. Boş ya da kopya yorumlar tersini yapar: izleyici ikisini okur ve kaydırıp geçer."),
             ("h2", "Her paket kaç TikTok yorum getirir?"),
-            ("p", "Belli bir adet yok. Kimi video insanı konuşturur, kimi izlenip geçilir; paketler arasında değişen şey tanıtımın gücüdür."),
+            ("p", "Çoğunlukla takipçi sayısına yakın: aynı kişiden hem takip etmesini hem de bir şey yazmasını istiyoruz. Paketler arasında değişen şey tanıtımın gücüdür."),
             ("ul", [
                 "Starter Creator: gerçek takipçiler ve kendi sözleriyle yazdıkları yorumlar.",
                 "Rising Influencer: daha güçlü tanıtım, profilinizi daha çok kişi görür.",
@@ -848,7 +848,7 @@ DATA = {
         "faqs": [
             ("Yorumlarda ne yazacağını size söyleyebilir miyim?", "Hayır. Gerçek insanlar ne düşünüyorsa onu yazar; yorumların gönderiye uymasının sebebi tam da bu."),
             ("Onaylı hesaplardan yorum sunuyor musunuz?", "Hayır. Onaylı hesaplardan ya da ünlülerden yorum vaat etmek yanıltıcı olurdu."),
-            ("Kaç yorum alırım?", "Baştan bir sayı söyleyemeyiz. Yorumlar, takip eden insanlardan doğal olarak gelir; her videoda aynı olmaz."),
+            ("Kaç yorum alırım?", "Genellikle kaç yeni takipçi geliyorsa ona yakın sayıda. Kimin ne yazacağı ise kendi bileceği iş."),
         ],
     },
     "instant": {
