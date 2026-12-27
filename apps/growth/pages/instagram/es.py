@@ -417,7 +417,7 @@ DATA = {
             ("h2", "Seguidores Instagram reales: qué significa eso aquí"),
             ("p", "Los seguidores reales de los que hablamos son personas auténticas, con sus propias cuentas, fotos y vidas. No solo parecen reales: lo son, y eso es lo que los convierte en seguidores de calidad. Les mostramos tu perfil y les pedimos que te sigan, den like y comenten; cada una decide. Algunas pueden acabar siendo clientes."),
             ("h2", "Seguidores que interactúan"),
-            ("p", "La interacción real no se finge: se gana con personas. Como nuestros seguidores son personas auténticas que decidieron seguirte, son seguidores activos y realistas que interactúan con lo que publicas."),
+            ("p", "La interacción real no se finge: se gana con personas. Como nuestros seguidores son personas auténticas que decidieron seguirte, son seguidores activos y realistas: dan like y comentan cuando algo les gusta."),
             ("h2", "Orgánicos, auténticos, segmentados"),
             ("ul", [
                 "Orgánicos: personas que deciden seguirte cuando les mostramos tu perfil, seguidores que interactúan con lo que publicas.",
@@ -519,7 +519,7 @@ DATA = {
             ("ul", [
                 "Primer mes: normalmente 2.000–8.000 seguidores nuevos.",
                 "Segundo mes: normalmente el resto, si el primero trajo menos de 3.000.",
-                "Todo el tiempo: a los visitantes les pedimos que den like a tu última publicación y la comenten.",
+                "Todo el tiempo: likes y comentarios de quienes te siguen.",
             ]),
             ("h2", "Por qué 3.000 en un día serían bots"),
             ("p", "Las webs que venden 3.000 seguidores en un día venden bots. No dan like ni comentan, se borran en oleadas y los que se quedan reducen en silencio el alcance de tus publicaciones."),
@@ -645,7 +645,7 @@ DATA = {
             ("ul", [
                 "Primeros días: los primeros seguidores reales, likes y comentarios.",
                 "Un mes: normalmente 1.000–4.000 seguidores nuevos con Starter Creator, hasta 4.000–16.000 con Pro Influencer.",
-                "Likes y comentarios: van al ritmo de los seguidores, normalmente en una cantidad similar, a medida que esas personas ven lo que publicas.",
+                "Likes y comentarios: llegan con los seguidores, normalmente en una cantidad similar, a medida que esas personas ven lo que publicas.",
             ]),
             ("h2", "Cómo es el crecimiento de cada día"),
             ("p", "Cada día llegan seguidores nuevos, unos días más, otros menos. Ese ritmo irregular es el aspecto del crecimiento real."),
@@ -746,7 +746,7 @@ DATA = {
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Qué incluye cada paquete?", "Seguidores reales, likes, visualizaciones y comentarios de las mismas personas, repartidos en 30 días. Cuanto mayor es el paquete, más personas ven tu perfil."),
             ("¿Puedo comprar visualizaciones y likes de Instagram por separado?", "No. Somos una agencia y vendemos el crecimiento en paquetes, porque los likes y las visualizaciones que no cuadran con tus seguidores son una señal falsa."),
-            ("¿Las cifras son fijas?", "La de seguidores es un rango mensual habitual. Junto con los seguidores llegan también likes y comentarios, por lo general en cantidades parecidas: a las mismas personas les pedimos las tres cosas y cada una decide."),
+            ("¿Las cifras son fijas?", "No. La de seguidores es un rango mensual habitual, y cada mes es un poco distinto. Junto con los seguidores llegan también likes y comentarios, por lo general en cantidades parecidas: a las mismas personas les pedimos las tres cosas y cada una decide."),
         ],
     },
     "likes": {
@@ -824,8 +824,9 @@ DATA = {
             ("ul", [
                 "Días 1–3: las primeras personas reales ven tu perfil.",
                 "Semanas 1–2: los likes crecen cada día a medida que llegan seguidores nuevos.",
-                "Día 30: los likes se han ido sumando de forma natural, sin ningún salto brusco.",
+                "Día 30: normalmente 1.000–4.000 seguidores nuevos con Starter Creator, más con los paquetes mayores.",
             ]),
+            ("p", "Los likes llegan con los seguidores, por lo general en cantidades parecidas, porque pedimos las dos cosas a las mismas personas. Unos días traen más y otros, menos."),
             ("h2", "No drop: likes que no bajan"),
             ("p", "Los likes de bots desaparecen cuando Instagram elimina cuentas falsas. Los likes de personas reales no bajan en oleadas, porque detrás de cada like hay una persona con su propia cuenta."),
             ("callout", "Elige likes graduales y reales: empieza con cualquier paquete para influencers."),
@@ -853,7 +854,7 @@ DATA = {
         "faqs": [
             ("¿Puedo elegir qué Reels reciben likes?", "No. A los visitantes les pedimos que den like a tu última publicación, así que, cuando subes un Reel, los likes van a ese Reel. Un paquete mayor trae más seguidores y una promoción más fuerte."),
             ("¿Esas personas también me siguen?", "Muchas sí: los likes y los follows vienen de las mismas personas reales."),
-            ("¿Cuántos likes por Reel?", "Para un Reel concreto no hay cifra, porque cada persona decide. En el conjunto del paquete, los likes suelen ir a la par de los seguidores."),
+            ("¿Cuántos likes por Reel?", "Para un Reel concreto no hay cifra, porque cada persona decide. En el conjunto del paquete suele haber más o menos tantos likes como seguidores nuevos."),
         ],
     },
     "views": {
@@ -907,7 +908,7 @@ DATA = {
         ],
         "faqs": [
             ("¿Cuántas visualizaciones de Reels recibiré?", "Depende de tus Reels y de tu paquete. Cada espectador es una persona real que decide cuánto tiempo mira."),
-            ("¿También llegan likes?", "Sí: a las mismas personas les pedimos que te sigan, den like y comenten."),
+            ("¿También llegan likes?", "Por lo general, sí: a las mismas personas les pedimos que te sigan, den like y comenten."),
             ("¿Puedo segmentar espectadores de India?", "Puedes decirnos el país y lo intentamos primero allí. No es una promesa."),
         ],
     },
@@ -950,6 +951,7 @@ DATA = {
                 "Rising Influencer: normalmente 2.000–8.000 seguidores nuevos al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 4.000–16.000 seguidores nuevos al mes: más personas que pueden comentar.",
             ]),
+            ("p", "En los tres, los comentarios vienen con esos seguidores y suelen ser más o menos igual de numerosos: a las mismas personas les pedimos las dos cosas."),
             ("h2", "¿Comprar comentarios en Instagram? Por qué no los vendemos sueltos"),
             ("p", "Cuando compras comentarios en Instagram a servicios instantáneos, los comentarios vienen de cuentas sin seguidores y sin historial. Instagram lee ese patrón, y tus visitantes reales también. Los comentarios solo ayudan cuando vienen de personas que de verdad están ahí."),
             ("h2", "Likes en comentarios"),

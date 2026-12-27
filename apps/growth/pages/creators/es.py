@@ -153,7 +153,7 @@ DATA = {
         "faqs": [
             ("¿1.000 seguidores es muy poco para una agencia?", "Para una agencia de representación, normalmente sí. Para crecer, es el momento perfecto para empezar."),
             ("¿Una cuenta pequeña puede ganar dinero con marcas?", "Sí, sobre todo con marcas locales que valoran un público real y cercano."),
-            ("¿Cuánto cuesta Sterr para una cuenta pequeña?", "El paquete de agencia cuesta $79.99 al mes: normalmente 1.000–4.000 seguidores reales, con likes y comentarios de esas mismas personas, por lo general en cantidades parecidas a las de los seguidores."),
+            ("¿Cuánto cuesta Sterr para una cuenta pequeña?", "El paquete de agencia cuesta $79.99 al mes: normalmente 1.000–4.000 seguidores reales, con likes y comentarios de esas mismas personas, por lo general en cantidades parecidas."),
         ],
     },
 }
