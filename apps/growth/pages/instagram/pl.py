@@ -346,11 +346,11 @@ DATA = {
             ("h2", "Co daje jeden miesiąc pakietu Starter Creator"),
             ("ul", [
                 "Zwykle 1000–4000 nowych obserwujących.",
-                "2–3 polubienia na każdego nowego obserwującego: zwykle 2000–12 000 polubień.",
-                "Mniej więcej jeden komentarz na 10 nowych obserwujących: zwykle 100–400 komentarzy.",
+                "Polubienia przychodzą naturalnie, od osób, które Cię obserwują.",
+                "Komentarze piszą prawdziwi ludzie: pod jednymi postami jest ich więcej, pod innymi mniej.",
                 "Wyświetlenia od tych samych ludzi, a czasem też zapisany post; tu nie podajemy żadnych liczb.",
             ]),
-            ("p", "Rising Influencer daje zwykle mniej więcej dwa razy tyle, a Pro Influencer około cztery razy tyle. To szacunki oparte na tym, co prawdziwi ludzie faktycznie robią. Każdy obserwujący to osoba, która sama zdecydowała się Cię obserwować, więc jeden miesiąc przynosi więcej, a inny mniej."),
+            ("p", "Rising Influencer przynosi zwykle mniej więcej dwa razy tylu obserwujących, a Pro Influencer około cztery razy tylu. To szacunki oparte na tym, co prawdziwi ludzie faktycznie robią. Każdy obserwujący to osoba, która sama zdecydowała się Cię obserwować, więc jeden miesiąc przynosi więcej, a inny mniej."),
             ("h2", "Obserwujący na Instagramie: kup miesiąc, nie liczbę"),
             ("p", "Hasło „obserwujący Instagram, kup 1000 od ręki” obiecuje liczbę, a nie ludzi. U nas płacisz za miesiąc: codziennie pokazujemy Twój profil nowym osobom i prosimy je o obserwację, a one decydują. Pakiet odnawia się, dopóki nie zrezygnujesz, więc zanim zapłacisz za kolejny miesiąc, widzisz już, ilu ludzi przyszło w poprzednim."),
             ("h2", "Jak kupić obserwujących na Instagramie w Sterr"),
@@ -366,7 +366,7 @@ DATA = {
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
             ("Czy kupowanie obserwujących w Sterr jest bezpieczne?", "Twoi nowi obserwujący to prawdziwi ludzie. Nie używamy botów ani automatycznych narzędzi, a Ty nigdy nie podajesz hasła. O tym, jak traktować dane konto, Instagram zawsze decyduje sam."),
             ("Czy obserwujący na Instagramie od Sterr są prawdziwi?", "Tak, każdy z nich to prawdziwa osoba. Dlatego wzrost rozkłada się na cały miesiąc, a nie pojawia się w minutę."),
-            ("Ilu obserwujących dostanę?", "Zwykle 1000–4000 miesięcznie ze Starter Creator, 2000–8000 z Rising Influencer i 4000–16 000 z Pro Influencer, do tego 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Prawdziwi ludzie decydują sami, więc każdy miesiąc wygląda trochę inaczej."),
+            ("Ilu obserwujących dostanę?", "Zwykle 1000–4000 miesięcznie ze Starter Creator, 2000–8000 z Rising Influencer i 4000–16 000 z Pro Influencer. Polubienia i komentarze pochodzą od tych samych osób. Prawdziwi ludzie decydują sami, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy potrzebujecie mojego hasła?", "Nigdy. Prosimy o nazwę użytkownika, nie o hasło. Dopóki pakiet działa, konto musi być publiczne."),
             ("Czy mogę wybrać, skąd pochodzą obserwujący?", "Możesz podać miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą z jednego miejsca. W formularzu zamówienia widać, jakimi językami mówią dziś ludzie w naszej sieci."),
             ("Po czym poznać dobrą stronę do kupienia obserwujących?", "Po trzech rzeczach: nigdy nie prosi o hasło, jej wzrost trwa dni i tygodnie, a nie minuty, i mówi, kim są obserwujący. Jeśli strona obiecuje tysiące w kilka minut, to są boty."),
@@ -381,7 +381,7 @@ DATA = {
             ("h2", "Co u nas znaczy „prawdziwi”"),
             ("p", "Prawdziwi obserwujący to autentyczni ludzie z własnymi kontami, zdjęciami i życiem. Nie tylko wyglądają na prawdziwych, oni są prawdziwi. Pokazujemy im Twój profil i prosimy o obserwację, polubienie i komentarz. Część z nich może też zostać klientami. Każdy decyduje sam i właśnie dlatego to obserwujący wysokiej jakości."),
             ("h2", "Zaangażowani obserwujący na Instagramie"),
-            ("p", "Prawdziwego zaangażowania nie da się podrobić, trzeba na nie zasłużyć. Nasi obserwujący to autentyczni ludzie, którzy sami decydują się Cię obserwować, więc są to aktywni obserwujący, którzy reagują: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Chcesz, żeby Twoje posty widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
+            ("p", "Prawdziwego zaangażowania nie da się podrobić, trzeba na nie zasłużyć. Nasi obserwujący to autentyczni ludzie, którzy sami decydują się Cię obserwować, więc są to aktywni obserwujący, którzy reagują: polubienia i komentarze od nich przychodzą naturalnie, raz więcej, raz mniej. Chcesz, żeby Twoje posty widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
             ("h2", "Organiczni, autentyczni, targetowani"),
             ("ul", [
                 "Organiczni: ludzie, którzy widzą Twój profil i sami decydują się Cię obserwować.",
@@ -392,7 +392,7 @@ DATA = {
             ("callout", "Kup prawdziwych obserwujących na Instagramie w pakiecie agencyjnym: obserwujący, polubienia i komentarze za $79.99 miesięcznie."),
         ],
         "faqs": [
-            ("Czy prawdziwi obserwujący dadzą mi też polubienia?", "Zwykle tak. Prosimy ich też o polubienie najnowszego posta i komentarz, a czy to zrobią, zależy od nich. Najczęściej to 2–3 polubienia na każdego nowego obserwującego. Nie sprzedajemy polubień osobno, bo lajki, za którymi nie stoi człowiek, to fałszywy sygnał."),
+            ("Czy prawdziwi obserwujący dadzą mi też polubienia?", "Zwykle tak. Prosimy ich też o polubienie najnowszego posta i komentarz, a czy to zrobią, zależy od nich. Dlatego liczby polubień nie podajemy. Nie sprzedajemy polubień osobno, bo lajki, za którymi nie stoi człowiek, to fałszywy sygnał."),
             ("Co sprawia, że to obserwujący wysokiej jakości?", "To prawdziwi ludzie, którzy zobaczyli Twój profil i sami zdecydowali się Cię obserwować. Jakość to to, kim jest obserwujący, a nie to, jak szybko się pojawia."),
             ("Czy mogę targetować konkretne miasto?", "Możesz podać miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą z jednego miejsca."),
         ],
@@ -404,7 +404,7 @@ DATA = {
         "lede": "Najtańsi obserwujący to boty. Nasze pakiety agencyjne w jednej niskiej miesięcznej cenie łączą obserwujących, polubienia i komentarze od prawdziwych ludzi.",
         "body": [
             ("h2", "Cennik"),
-            ("p", "Trzy pakiety dla influencerów, płatne miesięcznie: Starter Creator $79.99, Rising Influencer $149.99 i Pro Influencer $279.99. Miesiąc ze Starter zwykle przynosi 1000–4000 nowych obserwujących, z Rising 2000–8000, a z Pro 4000–16 000, w każdym 2–3 polubienia na nowego obserwującego i mniej więcej jeden komentarz na 10. Bez dodatków i bez dopłat za polubienia czy komentarze."),
+            ("p", "Trzy pakiety dla influencerów, płatne miesięcznie: Starter Creator $79.99, Rising Influencer $149.99 i Pro Influencer $279.99. Miesiąc ze Starter zwykle przynosi 1000–4000 nowych obserwujących, z Rising 2000–8000, a z Pro 4000–16 000. Polubienia i komentarze przychodzą naturalnie od tych samych osób, bez dodatków i dopłat."),
             ("h2", "Dlaczego nie kupić tanio obserwujących gdzie indziej?"),
             ("p", "Pakiet 10 000 obserwujących za $5 to 10 000 botów. Nigdy nie oglądają, nie lajkują i nic nie kupują, wiele z nich znika w ciągu kilku tygodni, a te, które zostają, po cichu obniżają Twój zasięg. Niski koszt na początku, wysoki koszt później."),
             ("h2", "Płatność miesięcznie, rezygnacja w każdej chwili"),
@@ -430,7 +430,7 @@ DATA = {
             ("h2", "Dla kogo"),
             ("p", "Dla nowych firm, twórców na początku drogi i wszystkich, którzy chcą kupić 1000 obserwujących na Instagramie, żeby poczuć, jak wygląda prawdziwy wzrost."),
             ("h2", "Jak dojść do 1000"),
-            ("p", "Nie sprzedajemy stałej paczki 1000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Przeciętnie każdy nowy obserwujący zostawia 2–3 polubienia, a mniej więcej co dziesiąty pisze komentarz. Ze Starter Creator do 1000 dochodzisz zwykle już w pierwszym miesiącu."),
+            ("p", "Nie sprzedajemy stałej paczki 1000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Ze Starter Creator do 1000 dochodzisz zwykle już w pierwszym miesiącu."),
             ("ul", [
                 "Pierwsze dni: pierwsi prawdziwi obserwujący, polubienia i komentarze.",
                 "Tygodnie 2–4: każdego dnia nowi obserwujący.",
@@ -443,7 +443,7 @@ DATA = {
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
             ("Ile trwa zdobycie 1000 prawdziwych obserwujących?", "Ze Starter Creator zwykle mieści się w pierwszym miesiącu. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 1k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Starter Creator kosztuje $79.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi. Przychodzą naturalnie razem z obserwacjami, więc liczby nie podajemy."),
         ],
     },
     "pack_2k": {
@@ -455,7 +455,7 @@ DATA = {
             ("h2", "Dla kogo"),
             ("p", "Dla kont, które chcą kupić 2000 obserwujących na Instagramie, żeby nowi odwiedzający widzieli ugruntowany profil, z publicznością, która naprawdę reaguje."),
             ("h2", "Jak dojść do 2000"),
-            ("p", "Nie sprzedajemy stałej paczki 2000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Przeciętnie każdy nowy obserwujący zostawia 2–3 polubienia, a mniej więcej co dziesiąty pisze komentarz. Z Rising Influencer do 2000 dochodzisz zwykle już w pierwszym miesiącu."),
+            ("p", "Nie sprzedajemy stałej paczki 2000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Z Rising Influencer do 2000 dochodzisz zwykle już w pierwszym miesiącu."),
             ("ul", [
                 "Pierwszy tydzień: pierwsi prawdziwi obserwujący, polubienia i komentarze.",
                 "Pierwszy miesiąc z Rising Influencer: zwykle 2000–8000 nowych obserwujących.",
@@ -467,7 +467,7 @@ DATA = {
         "faqs": [
             ("Ile trwa zdobycie 2000 prawdziwych obserwujących?", "Z Rising Influencer zwykle mieści się w pierwszym miesiącu. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 2k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Rising Influencer kosztuje $149.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak. Lajkują i piszą te same osoby, które przynosi pakiet: pod jednymi postami więcej, pod innymi mniej."),
         ],
     },
     "pack_3k": {
@@ -479,11 +479,11 @@ DATA = {
             ("h2", "Dla kogo"),
             ("p", "Dla firm i twórców, którzy chcą kupić 3000 obserwujących na Instagramie: to pułap, przy którym konto budzi zaufanie od pierwszego spojrzenia."),
             ("h2", "Jak dojść do 3000"),
-            ("p", "Nie sprzedajemy stałej paczki 3000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Przeciętnie każdy nowy obserwujący zostawia 2–3 polubienia, a mniej więcej co dziesiąty pisze komentarz. Z Rising Influencer do 3000 dochodzisz zwykle w ciągu jednego do dwóch miesięcy."),
+            ("p", "Nie sprzedajemy stałej paczki 3000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Każdy nowy obserwujący sam decyduje, co polubi i czy coś napisze. Z Rising Influencer do 3000 dochodzisz zwykle w ciągu jednego do dwóch miesięcy."),
             ("ul", [
                 "Pierwszy miesiąc: zwykle 2000–8000 nowych obserwujących.",
                 "Drugi miesiąc: zwykle reszta, jeśli pierwszy przyniósł mniej niż 3000.",
-                "Przez cały czas: 2–3 polubienia na nowego obserwującego i komentarz na każdych 10.",
+                "Przez cały czas: polubienia i komentarze od nowych obserwujących.",
             ]),
             ("h2", "Dlaczego 3000 w jeden dzień to boty"),
             ("p", "Strony, które sprzedają 3000 obserwujących w jeden dzień, sprzedają boty. Nie lajkują, nie komentują, są usuwane falami, a te, które zostają, po cichu obniżają zasięg Twoich postów."),
@@ -491,7 +491,7 @@ DATA = {
         "faqs": [
             ("Ile trwa zdobycie 3000 prawdziwych obserwujących?", "Z Rising Influencer zwykle od jednego do dwóch miesięcy. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 3k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Rising Influencer kosztuje $149.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak, od osób, które Cię zaobserwują. Dzieje się to naturalnie, więc niczego nie liczymy z góry."),
         ],
     },
     "pack_5k": {
@@ -503,11 +503,11 @@ DATA = {
             ("h2", "Dla kogo"),
             ("p", "Dla marek i twórców, którzy chcą kupić 5000 obserwujących na Instagramie i miesiąc po miesiącu budować prawdziwą publiczność."),
             ("h2", "Jak dojść do 5000"),
-            ("p", "Nie sprzedajemy stałej paczki 5000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Przeciętnie każdy nowy obserwujący zostawia 2–3 polubienia, a mniej więcej co dziesiąty pisze komentarz. Z Pro Influencer do 5000 dochodzisz zwykle w ciągu jednego do dwóch miesięcy."),
+            ("p", "Nie sprzedajemy stałej paczki 5000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Czy nowy obserwujący coś polubi albo skomentuje, zależy tylko od niego. Z Pro Influencer do 5000 dochodzisz zwykle w ciągu jednego do dwóch miesięcy."),
             ("ul", [
                 "Pierwszy miesiąc z Pro Influencer: zwykle 4000–16 000 nowych obserwujących.",
                 "Z Rising Influencer: zwykle od jednego do trzech miesięcy.",
-                "Po drodze: 10 000–15 000 polubień od tych samych ludzi.",
+                "Po drodze: polubienia od tych samych ludzi.",
             ]),
             ("h2", "Dlaczego 5000 w jeden dzień to boty"),
             ("p", "Strony, które sprzedają 5000 obserwujących w jeden dzień, sprzedają boty. Nie lajkują, nie komentują, są usuwane falami, a te, które zostają, po cichu obniżają zasięg Twoich postów."),
@@ -515,7 +515,7 @@ DATA = {
         "faqs": [
             ("Ile trwa zdobycie 5000 prawdziwych obserwujących?", "Z Pro Influencer zwykle od jednego do dwóch miesięcy. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 5k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Pro Influencer kosztuje $279.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi: zwykle 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak. Polubienia i komentarze od nowych obserwujących przychodzą naturalnie i z góry nie da się ich policzyć."),
         ],
     },
     "pack_10k": {
@@ -527,11 +527,11 @@ DATA = {
             ("h2", "Dla kogo"),
             ("p", "Dla kont, które chcą kupić 10k obserwujących na Instagramie i przekroczyć tę granicę z publicznością, która naprawdę istnieje: marek, twórców i firm, które myślą długoterminowo."),
             ("h2", "Jak dojść do 10 000"),
-            ("p", "Nie sprzedajemy stałej paczki 10 000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Przeciętnie każdy nowy obserwujący zostawia 2–3 polubienia, a mniej więcej co dziesiąty pisze komentarz. Z Pro Influencer do 10 000 dochodzisz zwykle w ciągu jednego do trzech miesięcy."),
+            ("p", "Nie sprzedajemy stałej paczki 10 000 obserwujących, bo prawdziwi ludzie sami decydują, czy Cię obserwować. Sprzedajemy wzrost w pakietach agencyjnych: codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy ich o obserwację, polubienie i komentarz. Każdy obserwujący sam wybiera, czy zostawić polubienie albo komentarz. Z Pro Influencer do 10 000 dochodzisz zwykle w ciągu jednego do trzech miesięcy."),
             ("ul", [
                 "Pierwszy miesiąc: zwykle 4000–16 000 nowych obserwujących.",
                 "Drugi i trzeci miesiąc: każdego dnia pokazujemy Twój profil kolejnym osobom.",
-                "W drodze do 10k: 20 000–30 000 polubień i około 1000 komentarzy.",
+                "W drodze do 10k: polubienia i komentarze od osób, które Cię obserwują.",
             ]),
             ("h2", "Dlaczego 10 000 w jeden dzień to boty"),
             ("p", "Strony, które sprzedają 10 000 obserwujących w jeden dzień, sprzedają boty. Nie lajkują, nie komentują, są usuwane falami, a te, które zostają, po cichu obniżają zasięg Twoich postów."),
@@ -612,8 +612,8 @@ DATA = {
             ("ul", [
                 "Pierwsze dni: pierwsi prawdziwi obserwujący, polubienia i komentarze.",
                 "Jeden miesiąc: zwykle 1000–4000 nowych obserwujących ze Starter Creator, do 4000–16 000 z Pro Influencer.",
-                "Polubienia: 2–3 na każdego nowego obserwującego.",
-                "Komentarze: mniej więcej jeden na 10 nowych obserwujących.",
+                "Polubienia: przychodzą naturalnie, od osób, które Cię obserwują.",
+                "Komentarze: piszą je te same osoby, pod jednymi postami więcej, pod innymi mniej.",
             ]),
             ("h2", "Jak wygląda codzienny wzrost"),
             ("p", "Nowi obserwujący przybywają codziennie, jednego dnia więcej, innego mniej. Właśnie tak nierówny rytm ma prawdziwy wzrost."),
@@ -696,11 +696,11 @@ DATA = {
             ("p", "Większość stron sprzedaje polubienia, wyświetlenia i obserwujących osobno, każde z innej sterty botów. My robimy odwrotnie: jeden pakiet, jedna publiczność. Wszystko w pakiecie pochodzi od tych samych prawdziwych ludzi. Dlatego jeśli chcesz kupić polubienia i obserwujących na Instagramie, a do tego wyświetlenia i komentarze, dostaniesz je u nas wyłącznie w pakiecie."),
             ("h2", "Trzy pakiety, co 30 dni"),
             ("ul", [
-                "Starter Creator, $79.99 miesięcznie: zwykle 1000–4000 nowych obserwujących, 2000–12 000 polubień, 100–400 komentarzy, plus wyświetlenia.",
-                "Rising Influencer, $149.99 miesięcznie: zwykle 2000–8000 nowych obserwujących, 4000–24 000 polubień, 200–800 komentarzy, plus wyświetlenia, z mocniejszą promocją profilu.",
-                "Pro Influencer, $279.99 miesięcznie: zwykle 4000–16 000 nowych obserwujących, 8000–48 000 polubień, 400–1600 komentarzy, plus wyświetlenia, priorytetowe miejsce w kolejce i bezpośrednia linia na WhatsAppie.",
+                "Starter Creator, $79.99 miesięcznie: zwykle 1000–4000 nowych obserwujących, plus wyświetlenia.",
+                "Rising Influencer, $149.99 miesięcznie: zwykle 2000–8000 nowych obserwujących, plus wyświetlenia, z mocniejszą promocją profilu.",
+                "Pro Influencer, $279.99 miesięcznie: zwykle 4000–16 000 nowych obserwujących, plus wyświetlenia, priorytetowe miejsce w kolejce i bezpośrednia linia na WhatsAppie.",
             ]),
-            ("p", "Wszystkie trzy rozkładają wzrost na 30 dni i odnawiają się co miesiąc, dopóki nie zrezygnujesz. Chcesz polubienia i udostępnienia? Udostępnienia i zapisy mogą pochodzić od tych samych osób, ale o to nie prosimy, więc nie podajemy żadnej liczby."),
+            ("p", "Wszystkie trzy rozkładają wzrost na 30 dni i odnawiają się co miesiąc, dopóki nie zrezygnujesz. Polubienia i komentarze przychodzą naturalnie od tych samych osób. Chcesz polubienia i udostępnienia? Udostępnienia i zapisy mogą pochodzić od tych samych osób, ale o to nie prosimy, więc nie podajemy żadnej liczby."),
             ("h2", "Dlaczego pakiety, a nie pojedyncze usługi"),
             ("p", "Jeśli osobno chcesz kupić komentarze i polubienia, a w innym miejscu kupić obserwujących i wyświetlenia, liczby do siebie nie pasują: 10 000 polubień pod postem konta z 800 obserwującymi to dla algorytmu czerwona flaga. W pakiecie polubienia, wyświetlenia i komentarze rosną w tym samym tempie co obserwujący, tak jak wygląda prawdziwy wzrost. Właśnie po to są pakiety dla influencerów."),
             ("h2", "Tanie polubienia i wyświetlenia?"),
@@ -716,17 +716,17 @@ DATA = {
     },
     "likes": {
         "title": "Kup polubienia na Instagramie od prawdziwych ludzi | Pakiety",
-        "description": "Kup polubienia na Instagramie od prawdziwych ludzi, nie botów: 2–3 polubienia na każdego nowego obserwującego w pakietach. Prawdziwe konta, od $79.99 miesięcznie.",
+        "description": "Kup polubienia na Instagramie od prawdziwych ludzi, nie botów: w pakietach zostawiają je osoby, które Cię obserwują. Prawdziwe konta, od $79.99 miesięcznie.",
         "h1": ("Polubienia na Instagramie od prawdziwych ludzi. ", "W każdym pakiecie."),
-        "lede": "Polubienia na Instagramie pomagają tylko wtedy, gdy za każdym stoi prawdziwa osoba. Nie sprzedajemy lajków na tysiące; są częścią naszych pakietów, razem z prawdziwymi obserwującymi: zwykle 2–3 polubienia na każdego nowego.",
+        "lede": "Polubienia na Instagramie pomagają tylko wtedy, gdy za każdym stoi prawdziwa osoba. Nie sprzedajemy lajków na tysiące; są częścią naszych pakietów, razem z prawdziwymi obserwującymi, i przychodzą naturalnie: pod jednymi postami więcej, pod innymi mniej.",
         "body": [
             ("h2", "Jak kupić polubienia online w Sterr"),
             ("p", "Wybierz pakiet dla influencerów, podaj nazwę użytkownika i miejsce, z którego ma pochodzić Twoja publiczność, i zapłać bezpiecznie online na naszej stronie. Od tej chwili codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali i polubili najnowszy post. Każdy decyduje sam. Możesz kupić lajki na Instagramie dziś i zobaczyć pierwsze w ciągu kilku dni, nigdy sekund."),
-            ("h2", "Ile polubień daje każdy pakiet"),
+            ("h2", "Co każdy pakiet robi dla polubień"),
             ("ul", [
-                "Starter Creator ($79.99 miesięcznie): zwykle 2000–12 000 polubień.",
-                "Rising Influencer ($149.99 miesięcznie): zwykle 4000–24 000 polubień, z mocniejszą promocją profilu.",
-                "Pro Influencer ($279.99 miesięcznie): zwykle 8000–48 000 polubień, z priorytetowym miejscem w kolejce.",
+                "Starter Creator ($79.99 miesięcznie): polubienia od osób, które zaobserwują Cię w tym miesiącu.",
+                "Rising Influencer ($149.99 miesięcznie): mocniejsza promocja, Twój profil widzi więcej osób.",
+                "Pro Influencer ($279.99 miesięcznie): najmocniejsza promocja i priorytetowe miejsce w kolejce.",
             ]),
             ("p", "Szukasz 5, 10, 25 albo 500 polubień? Małe paczki to nie nasz model: każdy pakiet przez cały miesiąc sprowadza prawdziwych ludzi, których prosimy o polubienie najnowszego posta. Cena zależy od pakietu, a nie od liczby lajków."),
             ("h2", "Prawdziwi ludzie, prawdziwe konta, autentyczne polubienia"),
@@ -756,16 +756,16 @@ DATA = {
             ("h2", "Dlaczego pasuje miesięczna subskrypcja"),
             ("p", "Wzrost to nie jednorazowa akcja. Dzięki subskrypcji miesiąc po miesiącu Twój profil widzą kolejni ludzie, a gdy publikujesz coś nowego, prosimy ich o polubienie właśnie tego posta. Możesz zrezygnować w dowolnym momencie; opłacony miesiąc trwa do końca."),
             ("ul", [
-                "Starter Creator: zwykle 2000–12 000 polubień miesięcznie.",
-                "Rising Influencer: zwykle 4000–24 000 polubień miesięcznie, z mocniejszą promocją profilu.",
-                "Pro Influencer: zwykle 8000–48 000 polubień miesięcznie, z priorytetowym miejscem w kolejce.",
+                "Starter Creator: polubienia od osób, które zaczynają Cię obserwować w ciągu miesiąca.",
+                "Rising Influencer: to samo z mocniejszą promocją profilu.",
+                "Pro Influencer: najmocniejsza promocja i priorytetowe miejsce w kolejce.",
             ]),
             ("h2", "Trustpilot i opinie"),
             ("p", "Zanim ktoś kupi miesięczne polubienia na Instagramie, zwykle szuka opinii na Trustpilot. Nigdzie nie publikujemy zmyślonych opinii. Oceń nas po pierwszym miesiącu: Twoje liczby są na Twoim koncie."),
             ("callout", "Miesięczne polubienia na Instagramie w pakiecie, który sam się odnawia."),
         ],
         "faqs": [
-            ("Czy polubienia przychodzą pod każdy nowy post?", "Przez cały miesiąc prosimy nowych odwiedzających, żeby polubili Twój najnowszy post, więc każdy nowy post ma swoją kolej. Osoby, które już Cię obserwują, też mogą go zobaczyć i polubić."),
+            ("Czy polubienia przychodzą pod każdy nowy post?", "Przez cały miesiąc prosimy nowych odwiedzających, żeby polubili Twój najnowszy post, więc każdy nowy post ma swoją kolej. Osoby, które już Cię obserwują, też mogą go zobaczyć i polubić. Polubienia przychodzą naturalnie, więc pod jednymi postami jest ich więcej, pod innymi mniej."),
             ("Czy mogę wstrzymać albo anulować?", "Anulujesz w dowolnym momencie na swoim koncie. Anulowanie zatrzymuje kolejną płatność."),
             ("Czy to subskrypcja?", "Tak, miesięczna. Pakiet odnawia się automatycznie, a polubienia pochodzą od prawdziwych ludzi."),
         ],
@@ -782,7 +782,7 @@ DATA = {
             ("ul", [
                 "Dni 1–3: pierwsi prawdziwi ludzie widzą Twój profil.",
                 "Tygodnie 1–2: polubień przybywa codziennie, razem z nowymi obserwującymi.",
-                "Dzień 30: zwykle 2000–12 000 polubień ze Starter Creator, więcej z większymi pakietami.",
+                "Dzień 30: miesiąc za Tobą, a polubienia przez cały ten czas przychodzą naturalnie, od osób, które Cię obserwują.",
             ]),
             ("h2", "Bez spadków"),
             ("p", "Polubienia od botów znikają, gdy Instagram usuwa fałszywe konta. Polubienia od prawdziwych ludzi nie spadają falami, bo za każdym stoi człowiek z własnym kontem."),
@@ -811,7 +811,7 @@ DATA = {
         "faqs": [
             ("Czy mogę wybrać, które rolki dostaną polubienia?", "Nie. Prosimy odwiedzających o polubienie najnowszego posta. Jeśli jest nim rolka, to ona dostaje polubienia. Większy pakiet to więcej obserwujących i mocniejsza promocja profilu."),
             ("Czy ci ludzie też mnie obserwują?", "Wielu tak: polubienia i obserwowania pochodzą od tych samych prawdziwych ludzi."),
-            ("Ile polubień na jedną rolkę?", "To zależy od rolki i pakietu; każdy sam decyduje, co polubi."),
+            ("Ile polubień na jedną rolkę?", "To zależy od rolki i pakietu; każdy sam decyduje, co polubi. Polubienia przychodzą naturalnie, więc nie da się ich policzyć z góry."),
         ],
     },
     "views": {
@@ -892,17 +892,17 @@ DATA = {
     },
     "comments": {
         "title": "Kup komentarze na Instagramie od prawdziwych ludzi | Pakiety",
-        "description": "Kup komentarze na Instagramie pisane przez prawdziwych ludzi: mniej więcej jeden komentarz na 10 nowych obserwujących w pakietach. Bez botów, bez kopiuj-wklej.",
+        "description": "Kup komentarze na Instagramie pisane przez prawdziwych ludzi: w pakietach pochodzą od osób, które Cię obserwują. Bez botów, bez kopiuj-wklej.",
         "h1": ("Komentarze na Instagramie od prawdziwych ludzi. ", "Ich słowami, o Twoim poście."),
-        "lede": "Jeśli kupujesz komentarze na Instagramie w usłudze z botami, dostajesz te same pięć zwrotów pod każdym postem. Nasze pakiety sprowadzają prawdziwych ludzi, a część z nich komentuje: zwykle jedna osoba na 10 nowych obserwujących.",
+        "lede": "Jeśli kupujesz komentarze na Instagramie w usłudze z botami, dostajesz te same pięć zwrotów pod każdym postem. Nasze pakiety sprowadzają prawdziwych ludzi, a komentarze przychodzą naturalnie: jedni piszą, inni nie.",
         "body": [
             ("h2", "Jak zdobyć komentarze, które się liczą"),
             ("p", "Po agencyjnemu wygląda to tak: pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali, polubili najnowszy post i zostawili komentarz. Część z nich coś pisze, własnymi słowami. Tak powstają komentarze pod postem, które zaczynają rozmowy."),
-            ("h2", "Ile komentarzy daje każdy pakiet"),
+            ("h2", "Co każdy pakiet robi dla komentarzy"),
             ("ul", [
-                "Starter Creator: zwykle 100–400 komentarzy miesięcznie.",
-                "Rising Influencer: zwykle 200–800 komentarzy miesięcznie, z mocniejszą promocją profilu.",
-                "Pro Influencer: zwykle 400–1600 komentarzy miesięcznie.",
+                "Starter Creator: komentarze od osób, które zaczynają Cię obserwować w ciągu miesiąca.",
+                "Rising Influencer: mocniejsza promocja, Twój profil widzi więcej osób.",
+                "Pro Influencer: najmocniejsza promocja i priorytetowe miejsce w kolejce.",
             ]),
             ("h2", "Komentarze na Instagramie do kupienia? Dlaczego nie sprzedajemy ich osobno"),
             ("p", "Gdy kupujesz komentarze w usługach „natychmiast”, pochodzą one od kont bez obserwujących i bez historii. Instagram odczytuje ten wzorzec, a Twoi prawdziwi odwiedzający też. Komentarze pomagają tylko wtedy, gdy piszą je ludzie, którzy naprawdę tam są."),
@@ -915,7 +915,7 @@ DATA = {
         "faqs": [
             ("Czy to Wy piszecie komentarze?", "Nie. Prawdziwi ludzie piszą własne komentarze i dlatego brzmią prawdziwie."),
             ("Czy mogę wybrać posty?", "Nie. Prosimy odwiedzających o komentarz pod Twoim najnowszym postem. Większy pakiet to więcej obserwujących i mocniejsza promocja profilu."),
-            ("Czy każdy post dostanie komentarze?", "Nie obiecujemy żadnej liczby: każdy odwiedzający sam decyduje, czy coś napisze. Zwykle komentuje mniej więcej jeden na 10 nowych obserwujących."),
+            ("Czy każdy post dostanie komentarze?", "Nie obiecujemy żadnej liczby: każdy odwiedzający sam decyduje, czy coś napisze. Pod jednymi postami jest ich więcej, pod innymi mniej."),
         ],
     },
     "comments_custom": {
@@ -939,7 +939,7 @@ DATA = {
         "faqs": [
             ("Czy mogę powiedzieć, co mają zawierać komentarze?", "Nie. Prawdziwi ludzie piszą to, co myślą, i właśnie dlatego komentarze pasują."),
             ("Czy oferujecie komentarze od zweryfikowanych kont?", "Nie. Obiecywanie komentarzy od zweryfikowanych kont albo celebrytów wprowadzałoby w błąd."),
-            ("Ile komentarzy dostanę?", "Zwykle jeden na każdych 10 nowych obserwujących."),
+            ("Ile komentarzy dostanę?", "Z góry nie wiadomo: komentarze przychodzą naturalnie od nowych osób, które chcą coś napisać."),
         ],
     },
     "instant": {
