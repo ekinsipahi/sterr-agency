@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("Necə ", "işləyir?"),
     "compare_title": ("Ani izləyicilər, yoxsa ", "real insanlar?"),
     "compare_cols": ("", "Ani / bot izləyicilər", "Sterr real izləyiciləri"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("İnfluenser paketləri. ", "İzləyici, bəyənmə, baxış və şərh bir yerdə."),
     "packages_lead": "Böyüməni agentlik kimi, paketlərlə satırıq. Hər paketlə 30 gün boyunca real insanlar profilinizi ziyarət edir. Aylıq, istənilən vaxt ləğv edə bilərsiniz.",
     "plan_label": "İnfluenser paketi",

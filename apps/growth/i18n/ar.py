@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("كيف ", "يعمل؟"),
     "compare_title": ("المتابعون الفوريون مقابل ", "الأشخاص الحقيقيين."),
     "compare_cols": ("", "متابعون فوريون / بوتات", "متابعو Sterr الحقيقيون"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("باقات المؤثرين. ", "متابعون وإعجابات ومشاهدات وتعليقات في باقة واحدة."),
     "packages_lead": "نبيع النمو على شكل باقات، كما تعمل أي وكالة. مع كل باقة يزور ملفك الشخصي أشخاص حقيقيون، على مدى 30 يومًا. اشتراك شهري، والإلغاء متاح في أي وقت.",
     "plan_label": "باقة المؤثرين",
