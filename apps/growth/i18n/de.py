@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("So ", "funktioniert's."),
     "compare_title": ("Sofort-Follower vs. ", "echte Menschen."),
     "compare_cols": ("", "Sofort- / Bot-Follower", "Echte Follower von Sterr"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Influencer-Pakete. ", "Follower, Likes, Aufrufe und Kommentare in einem."),
     "packages_lead": "Wir verkaufen Wachstum in Paketen, so wie eine Agentur arbeitet. Jedes Paket bringt 30 Tage lang echte Menschen auf Ihr Profil, die Ihnen folgen, liken, zuschauen und kommentieren können. Monatlich, jederzeit kündbar.",
     "plan_label": "Influencer-Paket",
@@ -35,8 +35,8 @@ UI = {
     "from_price": "ab {price} / Monat",
     "plan_items": [
         "{followers} neue Follower",
-        "{likes} Likes: 2–3 pro neuem Follower",
-        "{comments} Kommentare, geschrieben von echten Menschen",
+        "Likes, die ganz natürlich von den Menschen kommen, die folgen",
+        "Kommentare, die ganz natürlich kommen, geschrieben von echten Menschen",
         "Aufrufe Ihrer Beiträge von denselben Menschen",
         "Verteilt über 30 Tage",
     ],
@@ -92,7 +92,7 @@ UI = {
     "canceled": "Die Zahlung wurde abgebrochen. Ihr Abo ist in Ihrem Konto gespeichert; Sie können es jederzeit starten.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes und Kommentare inklusive. ", "Von denselben echten Menschen."),
-    "engagement_text": "Wir verkaufen keine Likes, Aufrufe oder Kommentare einzeln. Likes, hinter denen kein Mensch steht, werden vom {platform}-Algorithmus bestraft: Sie merken es vielleicht nicht, aber der Algorithmus hat Ihrem Konto längst einen Wert zugewiesen – erzeugen Sie also keinen Wert, der nicht echt ist. In unseren Paketen bitten wir dieselben echten Menschen, die Ihnen folgen, auch Ihren neuesten Beitrag zu liken und zu kommentieren: typischerweise 2–3 Likes pro neuem Follower und etwa ein Kommentar pro 10. Verpflichtet ist dazu niemand.",
+    "engagement_text": "Wir verkaufen keine Likes, Aufrufe oder Kommentare einzeln. Likes, hinter denen kein Mensch steht, werden vom {platform}-Algorithmus bestraft: Sie merken es vielleicht nicht, aber der Algorithmus hat Ihrem Konto längst einen Wert zugewiesen – erzeugen Sie also keinen Wert, der nicht echt ist. In unseren Paketen bitten wir dieselben echten Menschen, die Ihnen folgen, auch Ihren neuesten Beitrag zu liken und zu kommentieren. Verpflichtet ist dazu niemand.",
     "instant_title": ("Sofort heißt nicht Qualität. ", "Sofort heißt Bots."),
     "instant_text": "Kein echter Mensch folgt einem Konto Sekunden nach einer Zahlung. Wenn Follower sofort da sind, sind es Bots. Unser Wachstum verteilt sich über den Monat, weil jeder Follower ein echter Mensch ist, der Ihr Profil gesehen und sich fürs Folgen entschieden hat.",
     "bots_title": ("Die versteckte Strafe ", "für Fake-Follower."),
