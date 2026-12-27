@@ -246,8 +246,8 @@ DATA = {
             ("h2", "Wat één maand Starter Creator oplevert"),
             ("ul", [
                 "Meestal 1.000–4.000 nieuwe volgers.",
-                "Likes van de mensen die volgen: die komen op een natuurlijke manier, de ene post krijgt er meer, de andere minder, dus hier staat geen aantal.",
-                "Reacties die echte mensen zelf schrijven.",
+                "Likes van de mensen die volgen, meestal ongeveer net zoveel als er nieuwe volgers zijn.",
+                "Reacties die echte mensen zelf schrijven, doorgaans in dezelfde orde van grootte.",
                 "Views van dezelfde mensen, en soms een save.",
             ]),
             ("p", "Rising Influencer brengt meestal ongeveer twee keer zoveel volgers, Pro Influencer ongeveer vier keer zoveel. Dit zijn schattingen op basis van wat echte mensen werkelijk doen. Elke volger is iemand die ervoor koos u te volgen, dus de ene maand brengt meer en de andere minder."),
@@ -291,7 +291,7 @@ DATA = {
             ("callout", "Echte Instagram volgers kopen: bureaupakketten met volgers, likes en reacties, vanaf $79.99 per maand."),
         ],
         "faqs": [
-            ("Geven echte volgers mij ook likes?", "Meestal wel, maar die keuze maken ze zelf. We vragen ze ook om uw nieuwste post te liken en een reactie achter te laten. De likes komen dan op een natuurlijke manier, bij de ene post meer dan bij de andere. We verkopen geen losse likes, omdat likes zonder mens erachter een nepsignaal zijn."),
+            ("Geven echte volgers mij ook likes?", "Ja. Met de volgers komen ook likes en reacties, meestal in vergelijkbare aantallen: we vragen dezelfde mensen om uw nieuwste post te liken en een reactie achter te laten, en iedereen beslist zelf. We verkopen geen losse likes, omdat likes zonder mens erachter een nepsignaal zijn."),
             ("Wat zijn kwalitatieve Instagram volgers?", "Echte mensen die uw profiel zagen en ervoor kozen u te volgen. Kwaliteit gaat over wie de volger is, niet over hoe snel hij binnenkomt."),
             ("Kan ik op een specifieke stad richten?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt."),
         ],
@@ -303,7 +303,7 @@ DATA = {
         "lede": "De goedkoopste volgers zijn bots. Onze bureaupakketten brengen echte mensen naar uw profiel, en dat voor een lage maandprijs: volgers, likes en reacties samen.",
         "body": [
             ("h2", "Onze prijzen"),
-            ("p", "Drie influencerpakketten, maandelijks gefactureerd: Starter Creator $79.99, Rising Influencer $149.99 en Pro Influencer $279.99. Een maand Starter brengt meestal 1.000–4.000 nieuwe volgers, Rising 2.000–8.000 en Pro 4.000–16.000. Geen extra's, geen meerprijs voor likes of reacties."),
+            ("p", "Drie influencerpakketten, maandelijks gefactureerd: Starter Creator $79.99, Rising Influencer $149.99 en Pro Influencer $279.99. Een maand Starter brengt meestal 1.000–4.000 nieuwe volgers, Rising 2.000–8.000 en Pro 4.000–16.000. Geen extra's, geen meerprijs voor likes of reacties: die komen met de volgers mee, meestal in vergelijkbare aantallen."),
             ("h2", "Waarom niet ergens anders goedkoop Instagram volgers kopen?"),
             ("p", "Een pakket van 10.000 volgers voor $5 is 10.000 bots. Ze kijken nooit, liken nooit en kopen nooit, veel worden binnen weken verwijderd, en de rest verlaagt stilletjes uw bereik. Instagram volgers goedkoop: lage kosten vooraf, hoge kosten later."),
             ("h2", "Maandelijks, altijd opzeggen"),
@@ -342,7 +342,7 @@ DATA = {
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
             ("Hoe lang duren 1.000 echte volgers?", "Met Starter Creator meestal binnen de eerste maand. Echte mensen volgen in hun eigen tempo, dus elke maand is net iets anders."),
             ("Is het een eenmalig pakket van 1.000?", "Nee. We verkopen groei als maandelijkse bureaupakketten; Starter Creator kost $79.99 per maand en u kunt op elk moment opzeggen in uw account."),
-            ("Krijg ik ook likes en reacties?", "Ja, van dezelfde echte mensen. Allebei komen ze op een natuurlijke manier, bij de ene post meer en bij de andere minder, dus het pakket noemt daarvoor geen aantal."),
+            ("Krijg ik ook likes en reacties?", "Ja, van dezelfde echte mensen. Wie we vragen te volgen, vragen we ook om een like en een reactie, dus meestal komen die in ongeveer dezelfde aantallen als de volgers."),
         ],
     },
     "pack_2k": {
@@ -366,7 +366,7 @@ DATA = {
         "faqs": [
             ("Hoe lang duren 2.000 echte volgers?", "Met Rising Influencer meestal binnen de eerste maand. Echte mensen volgen in hun eigen tempo, dus elke maand is net iets anders."),
             ("Is het een eenmalig pakket van 2.000?", "Nee. We verkopen groei als maandelijkse bureaupakketten; Rising Influencer kost $149.99 per maand en u kunt op elk moment opzeggen in uw account."),
-            ("Krijg ik ook likes en reacties?", "Ja. Wie u volgt, kan ook liken en reageren; dat gaat op een natuurlijke manier en verschilt van post tot post."),
+            ("Krijg ik ook likes en reacties?", "Ja. We vragen elke bezoeker om te volgen, te liken en te reageren; doorgaans komen er zo ongeveer evenveel likes en reacties als nieuwe volgers bij."),
         ],
     },
     "pack_3k": {
@@ -390,7 +390,7 @@ DATA = {
         "faqs": [
             ("Hoe lang duren 3.000 echte volgers?", "Met Rising Influencer meestal binnen één tot twee maanden. Echte mensen volgen in hun eigen tempo, dus elke maand is net iets anders."),
             ("Is het een eenmalig pakket van 3.000?", "Nee. We verkopen groei als maandelijkse bureaupakketten; Rising Influencer kost $149.99 per maand en u kunt op elk moment opzeggen in uw account."),
-            ("Krijg ik ook likes en reacties?", "Ja, ze komen op een natuurlijke manier van de mensen die u volgen. Een aantal leggen we niet vast, omdat iedereen zelf beslist."),
+            ("Krijg ik ook likes en reacties?", "Ja, en meestal in dezelfde orde van grootte als de nieuwe volgers. Of iemand volgt, liket of schrijft, beslist diegene zelf."),
         ],
     },
     "pack_5k": {
@@ -414,7 +414,7 @@ DATA = {
         "faqs": [
             ("Hoe lang duren 5.000 echte volgers?", "Met Pro Influencer meestal binnen één tot twee maanden. Echte mensen volgen in hun eigen tempo, dus elke maand is net iets anders."),
             ("Is het een eenmalig pakket van 5.000?", "Nee. We verkopen groei als maandelijkse bureaupakketten; Pro Influencer kost $279.99 per maand en u kunt op elk moment opzeggen in uw account."),
-            ("Krijg ik ook likes en reacties?", "Ja. Likes en reacties komen op een natuurlijke manier met de nieuwe volgers mee, op de ene post meer dan op de volgende."),
+            ("Krijg ik ook likes en reacties?", "Ja. Naast de nieuwe volgers komen er likes en reacties binnen, meestal in vergelijkbare aantallen."),
         ],
     },
     "pack_10k": {
@@ -430,7 +430,7 @@ DATA = {
             ("ul", [
                 "Maand één: meestal 4.000–16.000 nieuwe volgers.",
                 "Maand twee en drie: we blijven uw profiel elke dag aan nieuwe mensen laten zien.",
-                "Op weg naar 10k: likes en reacties komen op een natuurlijke manier mee.",
+                "Op weg naar 10k: likes en reacties komen onderweg mee, meestal in vergelijkbare aantallen.",
             ]),
             ("h2", "Waarom 10.000 op één dag bots zouden zijn"),
             ("p", "Sites die 10.000 volgers op één dag verkopen, verkopen bots. Ze liken en reageren niet, ze worden in golven verwijderd, en wie blijft verlaagt stilletjes het bereik van uw posts."),
@@ -507,7 +507,7 @@ DATA = {
             ("ul", [
                 "Eerste dagen: de eerste echte volgers, likes en reacties.",
                 "Eén maand: meestal 1.000–4.000 nieuwe volgers met Starter Creator, tot 4.000–16.000 met Pro Influencer.",
-                "Likes en reacties: die komen op een natuurlijke manier met de nieuwe volgers mee.",
+                "Likes en reacties: die volgen het tempo van de nieuwe volgers, meestal in vergelijkbare aantallen.",
             ]),
             ("h2", "Hoe dagelijkse groei eruitziet"),
             ("p", "Er komen dagelijks nieuwe volgers bij, de ene dag meer, de andere dag minder. Dat ongelijke ritme is hoe echte groei eruitziet."),
@@ -603,20 +603,20 @@ DATA = {
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
             ("Wat zit er in elk pakket?", "Echte volgers, likes, views en reacties van dezelfde mensen, verspreid over 30 dagen. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
             ("Kan ik Instagram views en likes los kopen?", "Nee. We zijn een bureau en verkopen groei in pakketten, omdat likes en views die niet bij uw volgers passen een nepsignaal zijn. Wie alleen Instagram reacties kopen wil, of Instagram story views kopen zonder volgers, is bij ons dus aan het verkeerde adres."),
-            ("Liggen de aantallen vast?", "De volgersaantallen zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen, dus elke maand is net iets anders. Likes en reacties komen op een natuurlijke manier; daarvoor noemen we geen aantal."),
+            ("Liggen de aantallen vast?", "De volgersaantallen zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen, dus elke maand is net iets anders. Likes en reacties komen met de volgers mee, meestal in vergelijkbare aantallen, omdat we dezelfde bezoekers om alle drie vragen."),
         ],
     },
     "likes": {
         "title": "Instagram likes kopen van echte mensen | Bureaupakketten",
         "description": "Instagram likes kopen van echte mensen, geen bots: in onze influencerpakketten komen ze op een natuurlijke manier. Echte accounts, organisch, vanaf $79.99 per maand.",
         "h1": ("Instagram likes van echte mensen. ", "In elk pakket."),
-        "lede": "Instagram likes helpen alleen als er achter elke like een echt mens zit. We verkopen geen likes per duizend; onze pakketten brengen echte mensen naar uw profiel, en de likes komen van hen, op een natuurlijke manier: de ene post krijgt er meer, de andere minder, dus geen enkel pakket noemt een aantal.",
+        "lede": "Instagram likes helpen alleen als er achter elke like een echt mens zit. We verkopen geen likes per duizend; onze pakketten brengen echte mensen naar uw profiel, en met de nieuwe volgers komen ook likes, meestal in vergelijkbare aantallen.",
         "body": [
             ("h2", "Zo kunt u bij Sterr Instagram likes online kopen"),
             ("p", "Kies een influencerpakket, vul uw gebruikersnaam in en waar uw publiek vandaan moet komen, en betaal veilig online. Vanaf dan laten we uw profiel elke dag aan echte mensen zien en vragen we of ze u willen volgen en uw nieuwste post willen liken. Iedereen beslist zelf. U kunt nu Instagram likes kopen en ziet de eerste binnen enkele dagen, nooit binnen seconden."),
             ("h2", "Wat elk pakket voor uw likes doet"),
             ("ul", [
-                "Starter Creator ($79.99 per maand): elke dag vragen we echte mensen om uw nieuwste post te liken.",
+                "Starter Creator ($79.99 per maand): elke dag vragen we echte mensen om uw nieuwste post te liken; doorgaans komen er ongeveer net zoveel likes als nieuwe volgers.",
                 "Rising Influencer ($149.99 per maand): sterkere promotie, dus meer mensen zien uw profiel.",
                 "Pro Influencer ($279.99 per maand): onze sterkste promotie, en voorrang.",
             ]),
@@ -646,7 +646,7 @@ DATA = {
             ("h2", "Auto likes, zonder de bots"),
             ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste post willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische Instagram likes zonder dat er een bot aan te pas komt."),
             ("h2", "Waarom een maandabonnement past"),
-            ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe post online, dan vragen we ze om juist die te liken. Hoeveel likes dat samen worden, volgt op een natuurlijke manier uit de mensen zelf; daarom staat er in geen enkel pakket een aantal. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
+            ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe post online, dan vragen we ze om juist die te liken. Omdat we dezelfde mensen om een volg en een like vragen, liggen de likes en de nieuwe volgers meestal dicht bij elkaar. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
             ("ul", [
                 "Starter Creator: elke maand nieuwe mensen op uw profiel.",
                 "Rising Influencer: sterkere promotie, dus meer mensen zien uw profiel.",
@@ -674,7 +674,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de eerste echte mensen zien uw profiel.",
                 "Week 1–2: de likes groeien elke dag terwijl nieuwe volgers binnenkomen.",
-                "Dag 30: de likes zijn de hele maand door op een natuurlijke manier binnengekomen, op sommige posts meer dan op andere.",
+                "Dag 30: de likes zijn de hele maand door op een natuurlijke manier binnengekomen, gelijk op met de nieuwe volgers en meestal in vergelijkbare aantallen.",
             ]),
             ("h2", "No drop"),
             ("p", "Botlikes verdwijnen als Instagram nepaccounts verwijdert. Likes van echte mensen vallen niet in golven weg, omdat achter elke like een mens met een eigen account zit. Dat is no drop zonder belofte, gewoon als gevolg."),
@@ -703,7 +703,7 @@ DATA = {
         "faqs": [
             ("Kan ik kiezen welke Reels likes krijgen?", "Nee. We vragen bezoekers om uw nieuwste post te liken; is dat een Reel, dan krijgt die de likes. Een groter pakket brengt meer volgers en sterkere promotie."),
             ("Volgen die mensen mij ook?", "Velen wel: likes en volgers komen van dezelfde echte mensen."),
-            ("Hoeveel likes per Reel?", "We noemen geen aantal. De likes komen op een natuurlijke manier: iedereen beslist zelf of hij liket, en de ene Reel valt beter in de smaak dan de andere."),
+            ("Hoeveel likes per Reel?", "Voor één losse Reel beloven we niets, want iedereen beslist zelf of hij liket. Over de hele maand komen er met de nieuwe volgers meestal vergelijkbaar veel likes bij."),
         ],
     },
     "views": {
@@ -784,13 +784,13 @@ DATA = {
         "title": "Instagram reacties kopen van echte mensen | Bureaupakketten",
         "description": "Instagram reacties kopen die echte mensen schrijven: in onze influencerpakketten komen ze op een natuurlijke manier. Geen bots, geen kopieerwerk.",
         "h1": ("Instagram reacties van echte mensen. ", "Door hen geschreven, over uw post."),
-        "lede": "Wie Instagram comments kopen gaat bij een botdienst, krijgt onder elke post dezelfde vijf zinnetjes. Onze pakketten brengen echte mensen, en een deel van hen reageert: de reacties komen op een natuurlijke manier, bij de ene post meer en bij de andere minder, dus noemen we geen aantal.",
+        "lede": "Wie Instagram comments kopen gaat bij een botdienst, krijgt onder elke post dezelfde vijf zinnetjes. Onze pakketten brengen echte mensen, en met de volgers komen ook hun reacties, meestal in vergelijkbare aantallen.",
         "body": [
             ("h2", "Zo kunt u Instagram reacties krijgen die tellen"),
             ("p", "Instagram reacties krijgen op de manier van een bureau: we laten uw profiel aan echte mensen zien en vragen of ze u willen volgen, uw nieuwste post willen liken en een reactie willen achterlaten. Sommigen schrijven dan iets, in hun eigen woorden. Zo krijgt u reacties op Instagram posts die gesprekken op gang brengen."),
             ("h2", "Wat elk pakket voor uw reacties doet"),
             ("ul", [
-                "Starter Creator: elke dag vragen we echte mensen om iets onder uw nieuwste post te schrijven.",
+                "Starter Creator: elke dag vragen we echte mensen om iets onder uw nieuwste post te schrijven; meestal komen er ongeveer evenveel reacties als nieuwe volgers.",
                 "Rising Influencer: sterkere promotie, dus meer mensen zien uw profiel.",
                 "Pro Influencer: onze sterkste promotie, en voorrang.",
             ]),
@@ -805,7 +805,7 @@ DATA = {
         "faqs": [
             ("Schrijft u de reacties?", "Nee. Echte mensen schrijven hun eigen reacties, en daarom klinken ze echt."),
             ("Kan ik de posts kiezen?", "Nee. We vragen bezoekers om op uw nieuwste post te reageren. Een groter pakket brengt meer volgers en sterkere promotie."),
-            ("Krijgt elke post reacties?", "Er wordt geen aantal beloofd: echte mensen beslissen zelf of ze iets schrijven."),
+            ("Krijgt elke post reacties?", "Voor een afzonderlijke post beloven we dat niet: echte mensen beslissen zelf of ze iets schrijven."),
         ],
     },
     "comments_custom": {
@@ -829,7 +829,7 @@ DATA = {
         "faqs": [
             ("Kan ik aangeven wat de reacties moeten zeggen?", "Nee. Echte mensen schrijven wat ze denken, en precies daarom passen de reacties."),
             ("Biedt u reacties van geverifieerde accounts?", "Nee. Reacties van geverifieerde accounts of bekende namen beloven zou misleidend zijn."),
-            ("Hoeveel reacties krijg ik?", "Dat staat vooraf niet vast. Reacties komen op een natuurlijke manier: wie iets in uw post ziet, schrijft, en dat verschilt per post."),
+            ("Hoeveel reacties krijg ik?", "Meestal ongeveer net zoveel als u aan volgers wint, want dezelfde bezoekers krijgen beide vragen. Wie iets in uw post ziet, schrijft."),
         ],
     },
     "instant": {
