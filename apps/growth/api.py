@@ -62,7 +62,10 @@ def _iso(value):
 
 
 def _sub_json(s):
-    return {"id": s.pk, "platform": s.platform, "handle": s.handle, "location": s.location, "status": s.status,
+    # Linksterr writes the id as it is into the campaign's name and the team's email ("Sterr #12"): a package of another
+    # site says there whose it is ("Sterr #12 · Sterr Marketing").
+    served = settings.SERVED_SITES.get(s.site)
+    return {"id": f"{s.pk} · {served['name']}" if served else s.pk, "platform": s.platform, "handle": s.handle, "location": s.location, "status": s.status,
             # YouTube: the video Linksterr sends new viewers to ("" = the channel page).
             "video_url": s.video_url if s.platform == "youtube" else "",
             "plan": s.plan, "amount": float(s.amount), "started_at": _iso(s.started_at),

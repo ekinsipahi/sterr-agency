@@ -12,7 +12,7 @@ from .models import AgencySubscription
 from .tests import STRIPE_ON, signed, stripe_sub
 
 SHOP = "shop.example"
-SERVED = {SHOP: {"url": "https://shop.example", "plan_app": "shop-plan"}}
+SERVED = {SHOP: {"url": "https://shop.example", "plan_app": "shop-plan", "name": "The Shop"}}
 
 
 @override_settings(**{**STRIPE_ON, "LINKSTERR_AGENCY_TOKEN": "shared-key", "SERVED_SITES": SERVED})
@@ -91,7 +91,7 @@ class RelayTests(TestCase):
         with mock.patch.object(relay, "wake_soon") as wake, mock.patch("apps.growth.last_day.run_soon"):
             url = reverse("growth:api_subscriptions") + "?status=active,past_due,canceled"
             rows = self.client.get(url, HTTP_AUTHORIZATION="Bearer shared-key").json()["subscriptions"]
-        self.assertEqual({r["handle"] for r in rows}, {"shopper", "brand"})
+        self.assertEqual({r["handle"]: r["id"] for r in rows}, {"shopper": f"{self.theirs.pk} · The Shop", "brand": self.ours.pk})
         self.assertTrue(wake.called)
 
     def test_their_clock_runs_while_they_have_a_package(self):

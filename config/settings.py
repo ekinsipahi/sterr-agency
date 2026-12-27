@@ -205,7 +205,7 @@ LINKSTERR_AGENCY_TOKEN = "" if "test" in sys.argv[1:2] else env("LINKSTERR_AGENC
 # their packages to Linksterr (apps/growth/relay.py). They have the token above too. plan_app: how their website plans are
 # marked in Stripe. Empty in tests, like the token.
 SERVED_SITES = {} if "test" in sys.argv[1:2] else {
-    "sterrmarketing.com": {"url": "https://sterrmarketing.com", "plan_app": "sterrmarketing-plan"},
+    "sterrmarketing.com": {"url": "https://sterrmarketing.com", "plan_app": "sterrmarketing-plan", "name": "Sterr Marketing"},
 }
 
 # --- Languages of everything except the follower pages ------------------------
