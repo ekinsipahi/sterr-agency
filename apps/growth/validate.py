@@ -42,6 +42,129 @@ UNPROMPTED = {code: re.compile(pattern, re.I) for code, pattern in {
     "uk": r"з власної (?:волі|ініціативи)|(?:знаходять|знаходити|відкривають для себе) ваш профіль",
 }.items()}
 
+# Nothing counts the likes and comments a package brings, so followers are the only number we name (owner, 2026-12-27).
+# No ratio ("2–3 likes per new follower", "one in ten writes a comment") and no total ("2,000–12,000 likes", "300 comments
+# a month"), in digits or in words. The pages say instead that likes and comments come along, usually in similar numbers.
+# Facts pass: 5,000 likes on 900 views, from 40 to 4,000 likes in ten minutes, a platform's limits, the 20 likes one's own
+# posts get, searches such as "buy 1000 instagram likes".
+_THOUSAND = r"[.,\s]?\d{3}"
+_TO = r"\s?(?:[–—-]|\b(?:to|bis|à|a|tot|til|till|do|la|până la|до|إلى|ila|ile|ilə)\b)\s?"
+_AND = r"\s(?:and|und|et|y|e|en|og|och|a|și|и|і|й|та)\s|\sو\s?"
+_BETWEEN = r"\b(?:between|zwischen|entre|tra|fra|tussen|mellem|mellom|mellan|między|între|между|між|بين)\s"
+_REAL = (r"(?:(?:de|d['’]|instagram|tiktok|youtube|new|real|genuine|neue[nrsm]?|echte[nrs]?|nouve\w+|nuov[oi]|nieuwe|ny[aet]?|rigtige|ekte|riktiga|äkta|"
+         r"now\w+|prawdziw\w+|нов\w+|жив\w+|реальн\w+|настоящ\w+|справжн\w+|yeni|gerçek|arası)\s?){0,3}")
+_TIME = (r"(?!\s(?:minut|sekund|second|segund|secund|stunde|hour|heure|hora|ore\b|uur|uger|time|timme|tag|dag|day|jour|día|giorn|dni|zile|week|woche|"
+         r"минут|секунд|час|дн|недел|хвилин|годин|тижн|dakika|saniye|saat|gün|dəqiqə|saniyə|دقائق|ثوان|ساعات|أيام))")
+_SENTENCE_END = re.compile(r'[.!?؟]\s|"')
+# A sentence about what a platform allows.
+_LIMIT = re.compile(r"\blimi[te]|límit|blo[ck]|blocc|bloqu|sperr|grenz|grens|grænse|gräns|sınır|engel|лимит|огранич|блок|ліміт|обмеж|الحد|حظر|məhdud", re.I)
+
+
+def _ranges(lows, highs, join):
+    return "(?:" + "|".join(rf"{low}(?:{join}){high}" for low, high in zip(lows, highs)) + ")"
+
+
+# "2,000–12,000", "de 2 000 à 12 000", "between 100 and 400"; the ends of a range are at most one digit apart.
+_SPAN = ((r"\d{3}", r"\d" + _THOUSAND, r"\d\d" + _THOUSAND), (r"\d[.,\s]?\d{2,3}", r"\d{1,2}" + _THOUSAND, r"\d{2,3}" + _THOUSAND))
+_RANGE = rf"(?:(?<![\d.,]){_ranges(*_SPAN, _TO)}|{_BETWEEN}{_ranges(*_SPAN, _AND)})(?![.,]?\d)"
+_NUMBER = rf"(?<![\d.,])\d{{1,3}}(?:{_THOUSAND})*(?![.,]?\d)"
+# The likes the three packages used to name: no range of followers has these figures.
+_OLD_LIKES = rf"(?<![\d.,]){_ranges([f'{n}{_THOUSAND}' for n in (2, 4, 8)], [f'{n}{_THOUSAND}' for n in (12, 24, 48)], _TO + '|' + _AND)}(?![.,]?\d)"
+
+
+def _counted(like, comment, fan, new, per, two_three, one, ten, month, writes, tenth="", more=""):
+    noun = rf"(?:{like}|{comment})"
+    new_fan = rf"(?:(?:{new})\s(?:{fan})|(?:{fan})\s(?:{new}))"
+    ten = rf"(?:{ten})\b{_TIME}"
+    rest = r'[^.!?؟"]{0,60}?'
+    return re.compile("|".join(pattern for pattern in (
+        r"\{(?:likes|comments)\}",
+        _OLD_LIKES,
+        rf"{_RANGE}\s{_REAL}{noun}",
+        rf"{noun}\)?\s?[:(]\s?(?:[^\W\d]+\s){{0,3}}{_RANGE}(?!\s{_REAL}(?:{fan}))",
+        rf"{_NUMBER}\s{_REAL}{noun}\s(?:{month})",
+        rf"(?:Starter|Rising Influencer|Pro Influencer)\b{rest}{_NUMBER}\s{_REAL}{noun}",
+        rf"(?:{two_three})\s{_REAL}(?:{like})",
+        rf"(?:\b\d\b|\b(?:{one})\b|{two_three})\s{_REAL}{noun}\s(?:[^\W\d]+\s){{0,2}}(?:{per})\s{_REAL}(?:{fan})",
+        rf"(?:\b\d\s?[–—-]\s?\d\b|{two_three})\s(?:{per})\s{_REAL}(?:{fan})",
+        rf"(?:{comment})\s(?:{ten})",
+        rf"\b(?:{one})\s(?:{ten}\s{new_fan}|{new_fan}\s{ten})",
+        rf"\b(?:{one})\s(?:(?:{fan})\s)?{ten}{rest}(?:{writes})",
+        tenth and rf"\b(?:{tenth})\s(?:{new_fan}|{rest}(?:{writes}))",
+        more) if pattern), re.I)
+
+
+COUNTED = {code: _counted(**words) for code, words in {
+    "en": dict(like=r"likes?\b", comment=r"comments?\b", fan=r"followers?\b|subscribers?\b", new="new", per=r"(?:per|for|from|to)(?: about| roughly)?(?: every| each)?",
+               two_three=r"\b(?:2|two)\s?(?:[–—-]|to|or)\s?(?:3|three)\b", one=r"one|a|1", ten=r"(?:per|in|out of|(?:for|of|from|in)(?: about| roughly)? every) (?:10|ten)",
+               month=r"(?:a|per|each|every) (?:month|week|package)\b", writes=r"writes?\b|comments?\b|leaves?\b|likes?\b", tenth="every tenth"),
+    "tr": dict(like=r"beğeni\w*", comment=r"yorum\w*", fan=r"takipçi\w*|abone\w*", new="yeni", per="başına",
+               two_three=r"\b(?:2|iki)(?:\s?[–—-]\s?|\s(?:ila|ile|veya|ya da)\s|\s)(?:3|üç)\b", one=r"bir|biri|1", ten=r"her (?:10|on)",
+               month=r"her ay\b", writes=r"yorum|yaz|beğen",
+               more=r"(?:takipçi|abone|kişi)\w* (?:(?:başına|için) )?(?:(?:yaklaşık|ortalama|genellikle) )?(?:\d\s?[–—-]\s?\d\b|(?:2|iki) (?:3|üç)\b)|"
+                    r"\b(?:10|on) yeni (?:takipçi|abone|kişi)\w* (?:\w+ )?(?:bir|1)\w*|\b(?:10|on) (?:takipçi|abone|kişi)\w* (?:\w+ ){0,2}(?:bir|biri|1)\b[^.!?\"]{0,40}?(?:yorum|yaz|beğen)|"
+                    r"\bonda bir\w*[^.!?\"]{0,40}?(?:yorum|yaz|beğen)|\bayda (?:\w+ )?\d[\d.]* (?:beğeni|yorum)"),
+    "az": dict(like=r"bəyənmə\w*|bəyəni\w*|layk\w*", comment=r"şərh\w*", fan=r"izləyici\w*|abunəçi\w*", new="yeni", per="başına",
+               two_three=r"\b(?:2|iki)(?:\s?[–—-]\s?|\s(?:və ya|yaxud)\s|\s)(?:3|üç)\b", one=r"bir|biri|1", ten=r"hər (?:10|on)",
+               month=r"hər ay\b", writes=r"şərh|yaz|bəyən",
+               more=r"(?:izləyici|abunəçi|nəfər)\w* (?:(?:başına|üçün) )?(?:(?:təxminən|adətən) )?(?:\d\s?[–—-]\s?\d\b|(?:2|iki) (?:3|üç)\b)|"
+                    r"\b(?:10|on) yeni (?:izləyici|abunəçi|nəfər)\w* (?:\w+ )?(?:bir|1)\w*|\b(?:10|on) (?:izləyici|abunəçi|nəfər)\w* (?:\w+ ){0,2}(?:bir|biri|1)\b[^.!?\"]{0,40}?(?:şərh|yaz|bəyən)|"
+                    r"\bonda bir\w*[^.!?\"]{0,40}?(?:şərh|yaz|bəyən)|\bayda (?:\w+ )?\d[\d.]* (?:bəyənmə|şərh)"),
+    "de": dict(like=r"likes?\b", comment=r"kommentare?n?\b", fan=r"followern?\b|abonnent\w*", new=r"neue[nrsm]?", per=r"(?:pro|je|von|für)(?: jede[mnrs]?)?",
+               two_three=r"\b(?:2|zwei)\s?(?:[–—-]|bis|oder)\s?(?:3|drei)\b", one=r"ein|eine[nrm]?|1", ten=r"(?:pro|von|auf|je|unter) (?:je )?(?:10|zehn)",
+               month=r"(?:im|pro|jeden) (?:Monat|Woche|Paket)\b", writes=r"kommentier|schreib|hinterl|lik(?:t|en)\b", tenth=r"jede[rsnm]? zehnte\w*"),
+    "fr": dict(like=r"likes?\b|j['’]aime\b", comment=r"commentaires?\b", fan=r"abonnée?s?\b", new=r"nouve\w+", per=r"(?:par|pour|de|à)(?: chaque)?",
+               two_three=r"\b(?:2|deux)\s?(?:[–—-]|à|ou)\s?(?:3|trois)\b", one=r"une?|1", ten=r"(?:pour|sur|par|tous les) (?:10|dix)",
+               month=r"(?:par|chaque) (?:mois|semaine|pack)\b", writes=r"comment|écri|laiss|like"),
+    "es": dict(like=r"likes?\b|me gusta\b", comment=r"comentarios?\b", fan=r"seguidor(?:es|as?)?\b", new=r"nuev\w+", per=r"(?:por|de)(?: cada)?",
+               two_three=r"\b(?:2|dos)\s?(?:[–—-]|a|o)\s?(?:3|tres)\b", one=r"una?|uno|1", ten=r"(?:por|de|en) (?:cada )?(?:10|diez)",
+               month=r"(?:al|por|cada) (?:mes|semana|paquete)\b", writes=r"coment|escrib|deja|like"),
+    "it": dict(like=r"likes?\b|mi piace\b", comment=r"comment[oi]\b", fan=r"followers?\b|iscritt[oi]\b", new=r"nuov[oi]", per=r"(?:per|da|ogni)(?: ogni)?",
+               two_three=r"\b(?:2|due)\s?(?:[–—-]|a|o)\s?(?:3|tre)\b", one=r"una?|uno|1", ten=r"(?:ogni|su|per)(?: ogni)? (?:10|dieci)",
+               month=r"(?:al|a|per|ogni) (?:mese|settimana|pacchetto)\b", writes=r"comment|scriv|lasci|like"),
+    "nl": dict(like=r"likes?\b|vind-ik-leuks?\b", comment=r"reacties?\b|opmerking(?:en)?\b", fan=r"volgers?\b|abonnees?\b", new="nieuwe", per=r"(?:per|voor|van)(?: elke)?",
+               two_three=r"\b(?:2|twee)\s?(?:[–—-]|tot|of|à)\s?(?:3|drie)\b", one=r"één|een|1", ten=r"(?:per|op|van|voor)(?: de| elke)? (?:10|tien)",
+               month=r"(?:per|elke) (?:maand|week|pakket)\b", writes=r"reage|reactie|schrij|laat|like"),
+    "da": dict(like=r"likes?\b", comment=r"kommentar(?:er)?\b", fan=r"følgere?\b", new=r"nye?", per=r"(?:pr\.|per|for|fra)(?: hver)?",
+               two_three=r"\b(?:2|to)\s?(?:[–—-]|til|eller)\s?(?:3|tre)\b", one=r"en|én|et|1", ten=r"(?:pr\.|per|af|ud af|for hver) (?:10|ti)",
+               month=r"(?:om|pr\.|hver) (?:måneden|måned|ugen|uge|pakke)\b", writes=r"kommenter|skriv|like", tenth="hver tiende"),
+    "no": dict(like=r"likes?\b", comment=r"kommentar(?:er)?\b", fan=r"følgere?\b", new=r"nye?", per=r"(?:per|pr\.|for|fra)(?: hver)?",
+               two_three=r"\b(?:2|to)\s?(?:[–—-]|til|eller)\s?(?:3|tre)\b", one=r"en|én|ett?|1", ten=r"(?:per|pr\.|av|for hver) (?:10|ti)",
+               month=r"(?:i|per|hver) (?:måneden|måned|uken|uke|pakke)\b", writes=r"kommenter|skriv|like", tenth="hver tiende"),
+    "sv": dict(like=r"likes?\b|gillamarkering\w*", comment=r"kommentar(?:er)?\b", fan=r"följare\b", new=r"ny[at]?", per=r"(?:per|för|från)(?: varje)?",
+               two_three=r"\b(?:2|två)\s?(?:[–—-]|till|eller)\s?(?:3|tre)\b", one=r"en|ett|1", ten=r"(?:per|av|på|för var) (?:10|tio)",
+               month=r"(?:i|per|varje) (?:månaden|månad|veckan|vecka|paket)\b", writes=r"kommenter|skriv|like|gilla", tenth="var tionde"),
+    "pl": dict(like=r"polubie[nń]\w*|lajk\w*", comment=r"komentarz\w*", fan=r"obserwując\w*", new=r"now\w+", per=r"(?:na|od|za)(?: każd\w+)?",
+               two_three=r"\b(?:2\s?(?:[–—-]|do|lub)\s?3|dw(?:a|ie|óch)(?:\s?[–—-]\s?|\s(?:lub|albo|do|czy)\s|\s)trz(?:y|ech))\b", one=r"jeden|jedna|jedno|1",
+               ten=r"(?:na|z|ze)(?: każd\w+)? (?:10|dziesięciu|dziesięć)", month=r"(?:miesięcznie|tygodniowo|na miesiąc|w miesiącu|w pakiecie)\b", writes=r"koment|pisz|zostaw|lajk|polub", tenth=r"co dziesiąt\w+"),
+    "ro": dict(like=r"like-uri(?:le)?\b|like\b|aprecieri\b", comment=r"comentari(?:i|u|ul|ile)\b", fan=r"urmăritor(?:i|ul|ii)?\b", new=r"no[iu]", per=r"(?:de|la|pentru|per)(?: la)?(?: fiecare)?",
+               two_three=r"\b(?:2\s?(?:[–—-]|sau|până la)\s?3|dou[ăa](?:\s?[–—-]\s?|\s(?:sau|până la)\s|\s)trei)\b", one=r"un|unul|una|1", ten=r"(?:la|din|per)(?: fiecare)? (?:10|zece)",
+               month=r"(?:pe|în fiecare) (?:lună|săptămână|pachet)\b", writes=r"coment|scri|las[ăe]|like"),
+    "ru": dict(like=r"лайк\w*", comment=r"комментари\w*", fan=r"подписчик\w*", new=r"нов\w+", per=r"(?:на|от|за)(?: кажд\w+)?",
+               two_three=r"\b(?:2\s?(?:[–—-]|или|до)\s?3|(?:два|две|двух)(?:\s?[–—-]\s?|\s(?:или|до)\s|\s)(?:три|трёх|трех))\b", one=r"один|одна|одного|1", ten=r"(?:на|из|от)(?: кажд\w+)? (?:10|десять|десяти)",
+               month=r"(?:в месяц|в неделю|ежемесячно|в пакете)\b", writes=r"коммент|пиш|оставл|лайк", tenth=r"кажд\w+ десят\w+"),
+    "uk": dict(like=r"лайк\w*|вподобайк\w*", comment=r"коментар\w*", fan=r"підписник\w*", new=r"нов\w+", per=r"(?:на|від|за)(?: кожн\w+)?",
+               two_three=r"\b(?:2\s?(?:[–—-]|або|чи|до)\s?3|(?:два|дві|двох)(?:\s?[–—-]\s?|\s(?:або|чи|й|і|до)\s|\s)(?:три|трьох))\b", one=r"один|одна|одного|1", ten=r"(?:на|із|з|від)(?: кожн\w+)? (?:10|десять|десяти)",
+               month=r"(?:на місяць|на тиждень|щомісяця|у пакеті)\b", writes=r"комент|пиш|залиш|лайк", tenth=r"кож\w+ десят\w+"),
+    "ar": dict(like=r"إعجاب\w*", comment=r"تعليق\w*", fan=r"متابع\w*", new=r"جد\w+", per=r"لكل|من كل|عن كل",
+               two_three=r"(?:\b2\s?(?:[–—-]|إلى|أو)\s?3\b|(?:إعجابين|إعجابان|اثنين|اثنان) (?:أو|إلى) ثلاث\w*)", one=r"واحد|واحدة|1", ten=r"(?:واحد )?(?:لكل|من كل|من بين كل|من) (?:10|عشرة|عشر)",
+               month=r"شهريًا|في الشهر|أسبوعيًا|في الباقة", writes=r"علّق|علق|كتب|تعليق|إعجاب",
+               more=r"\bيعلّ?ق (?:\w+ )?واحد من (?:كل )?(?:10|عشرة)|(?:إعجابين|إعجابان) (?:أو|إلى) ثلاث\w*"),
+}.items()}
+
+
+def counted(code, text):
+    """The sentences of a text that put a number on likes or comments we bring."""
+    text, found = re.sub(r"<[^>]+>", "", text), []
+    for m in COUNTED[code].finditer(text):
+        before = _SENTENCE_END.split(text[max(0, m.start() - 300):m.start()])[-1]
+        after = _SENTENCE_END.split(text[m.end():m.end() + 300])[0]
+        sentence = (before + m.group(0) + after).strip(" \\")
+        if not _LIMIT.search(sentence) and sentence not in found:
+            found.append(sentence)
+    return found
+
+
 # A page of one platform must not talk about the others (each has its own section).
 OTHER_PLATFORMS = {"instagram": ("tiktok",), "tiktok": ("instagram",), "youtube": ("instagram", "tiktok")}
 
@@ -111,6 +234,8 @@ def check(code):
         problems.append(f"{code}: left over from the one-time packages: {stale!r}")
     for claim in sorted({m.group(0) for m in UNPROMPTED[code].finditer(everything)}):
         problems.append(f"{code}: says people act unprompted ({claim!r}); we show the profile and ask, they decide")
+    for sentence in counted(code, everything):
+        problems.append(f"{code}: puts a number on likes or comments, only followers have one: {sentence[:200]!r}")
     if FORBIDDEN.search(json.dumps([ui, extras], ensure_ascii=False)):
         problems.append(f"{code} UI: forbidden word {FORBIDDEN.search(json.dumps([ui, extras], ensure_ascii=False)).group(0)!r}")
 
@@ -172,10 +297,10 @@ PROMO_FORBIDDEN = re.compile(r"linksterr|link ?shortener|kostenlos|darmowy|darmo
 
 def check_promo(code):
     """Problems of a language's promotion pages (empty when complete and clean)."""
-    from . import promo
-
     problems = []
     try:
+        from . import promo  # it loads every language's promotion pages
+
         data = import_module(f"apps.growth.pages.promo.{code}").DATA
         ref = import_module("apps.growth.pages.promo.en").DATA
     except Exception as exc:  # noqa: BLE001 - report import/syntax errors as a problem
@@ -191,6 +316,8 @@ def check_promo(code):
             if key in ui and ph not in json.dumps(ui[key], ensure_ascii=False):
                 problems.append(f"{code} promo ui[{key!r}] lost placeholder {ph}")
     ui_text = json.dumps(ui, ensure_ascii=False)
+    for sentence in counted(code, json.dumps(data, ensure_ascii=False)):
+        problems.append(f"{code} promo: puts a number on likes or comments, only followers have one: {sentence[:200]!r}")
     for rule in (FORBIDDEN, PROMO_FORBIDDEN, UNPROMPTED[code]):
         if rule.search(ui_text):
             problems.append(f"{code} promo ui: forbidden word {rule.search(ui_text).group(0)!r}")

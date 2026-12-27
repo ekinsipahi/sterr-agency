@@ -1,9 +1,12 @@
-"""Check one or more languages of the follower pages against the English source:
+"""Check one or more languages of the follower pages and their promotion pages against the English source:
     python manage.py check_growth_copy de nl
-Imports only those languages' files, so it works while other translations are in progress."""
+Imports only those languages' files (of the promotion pages every language's), so it works while other
+translations are in progress."""
+from importlib.util import find_spec
+
 from django.core.management.base import BaseCommand, CommandError
 
-from apps.growth.validate import check
+from apps.growth.validate import check, check_promo
 
 
 class Command(BaseCommand):
@@ -17,6 +20,8 @@ class Command(BaseCommand):
         failed = False
         for code in opts["codes"]:
             problems = check(code)
+            if find_spec(f"apps.growth.pages.promo.{code}"):
+                problems += check_promo(code)
             for p in problems:
                 self.stdout.write(p)
             self.stdout.write(f"{code}: {'OK' if not problems else f'{len(problems)} problem(s)'}")
