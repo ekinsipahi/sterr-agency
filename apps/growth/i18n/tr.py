@@ -35,8 +35,8 @@ UI = {
     "from_price": "başlangıç: {price} / ay",
     "plan_items": [
         "{followers} yeni takipçi",
-        "Beğeniler, takip eden insanlardan doğal olarak gelir",
-        "Yorumlar doğal olarak gelir, gerçek insanlar yazar",
+        "Takipçilerle birlikte benzer sayılarda beğeni",
+        "Benzer sayılarda yorum, gerçek insanlar yazar",
         "Aynı insanlardan gönderilerinize izlenme",
         "30 güne yayılır",
     ],
