@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Dla uznanych twórców i marek",
     "plan_items": [
         "{followers} nowych obserwujących",
-        "Polubienia przychodzą naturalnie, od osób, które Cię obserwują",
-        "Komentarze przychodzą naturalnie, piszą je prawdziwi ludzie",
+        "Polubienia w podobnej liczbie, od tych samych osób",
+        "Komentarze w podobnej liczbie, piszą je prawdziwi ludzie",
         "Wyświetlenia Twoich postów od tych samych osób",
         "Rozłożone na 30 dni",
     ],
@@ -92,7 +92,7 @@ UI = {
     "canceled": "Płatność została anulowana. Subskrypcja jest zapisana na Twoim koncie; możesz ją rozpocząć w dowolnym momencie.",
     # Shared blocks on the money pages
     "engagement_title": ("Polubienia i komentarze w pakiecie. ", "Od tych samych prawdziwych ludzi."),
-    "engagement_text": "Nie sprzedajemy osobno polubień, wyświetleń ani komentarzy. Algorytm {platform} karze polubienia, za którymi nie stoi żaden człowiek: możesz tego nie odczuwać, ale algorytm już wycenił Twoje konto, więc nie twórz wartości, która nie jest prawdziwa. W naszych pakietach o polubienie najnowszej publikacji i komentarz prosimy tych samych prawdziwych ludzi, którzy Cię obserwują. Stąd biorą się polubienia i komentarze, dlatego nie mają z góry ustalonej liczby. Decyzja zawsze należy do nich.",
+    "engagement_text": "Nie sprzedajemy osobno polubień, wyświetleń ani komentarzy. Algorytm {platform} karze polubienia, za którymi nie stoi żaden człowiek: możesz tego nie odczuwać, ale algorytm już wycenił Twoje konto, więc nie twórz wartości, która nie jest prawdziwa. W naszych pakietach o polubienie najnowszej publikacji i komentarz prosimy tych samych prawdziwych ludzi, którzy Cię obserwują. Decyzja zawsze należy do nich; razem z obserwującymi przychodzą zwykle polubienia i komentarze w podobnej liczbie.",
     "instant_title": ("„Natychmiast” nie znaczy jakość. ", "Znaczy boty."),
     "instant_text": "Żadna prawdziwa osoba nie zaczyna obserwować konta kilka sekund po płatności. Jeśli obserwujący pojawiają się natychmiast, to są boty. Nasz wzrost rozkłada się na cały miesiąc, bo każdy obserwujący to prawdziwa osoba, która zobaczyła Twój profil i sama zdecydowała się Cię obserwować.",
     "bots_title": ("Ukryta kara ", "za fałszywych obserwujących."),
