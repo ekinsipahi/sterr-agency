@@ -65,8 +65,37 @@ REFUSED = {
     "az": ["hər yeni izləyiciyə 2–3 bəyənmə", "yeni izləyici başına 2–3", "iki-üç bəyənmə", "təxminən hər 10 yeni izləyicidən bir şərh",
            "təxminən hər 10 nəfərdən biri şərh yazır", "2.000–12.000 bəyənmə", "ayda 100–400 şərh", "ayda 5.000 bəyənmə"],
 }
+# The same ideas in words no page has had so far: a share of the new followers, "of ten one writes", a multiple of the followers.
+REWORDED = {
+    "en": ["About 10% of the new followers leave a comment.", "For every ten people who follow, one writes something.",
+           "You get roughly twice as many likes as followers.", "That is three likes per follower."],
+    "tr": ["Yeni takipçilerin yüzde 10'u yorum yazar.", "Takip eden her on kişiden biri yorum yazar.", "Takipçi sayısının iki katı beğeni alırsınız.",
+           "Bir ayda 3.000 ile 9.000 arasında beğeni gelir."],
+    "de": ["Etwa 10 % der neuen Follower schreiben einen Kommentar.", "Von zehn Followern schreibt einer einen Kommentar.",
+           "Sie bekommen etwa doppelt so viele Likes wie Follower.", "Jeder Follower lässt zwei, drei Likes da."],
+    "fr": ["Environ 10 % des nouveaux abonnés écrivent un commentaire.", "Sur dix abonnés, un écrit un commentaire.",
+           "Vous recevez environ deux fois plus de likes que d'abonnés."],
+    "es": ["Alrededor del 10 % de los seguidores nuevos escribe un comentario.", "De diez seguidores, uno escribe un comentario.",
+           "Recibes más o menos el doble de likes que de seguidores."],
+    "it": ["Circa il 10% dei nuovi follower scrive un commento.", "Su dieci follower uno scrive un commento.", "Ricevi circa il doppio dei like rispetto ai follower."],
+    "nl": ["Ongeveer 10% van de nieuwe volgers schrijft een reactie.", "Van tien volgers schrijft er één een reactie.",
+           "U krijgt ongeveer twee keer zoveel likes als volgers."],
+    "da": ["Cirka 10 % af de nye følgere skriver en kommentar.", "Ud af ti følgere skriver én en kommentar.", "Du får cirka dobbelt så mange likes som følgere."],
+    "no": ["Omtrent 10 % av de nye følgerne skriver en kommentar.", "Av ti følgere skriver én en kommentar.", "Du får omtrent dobbelt så mange likes som følgere."],
+    "sv": ["Ungefär 10 % av de nya följarna skriver en kommentar.", "Av tio följare skriver en en kommentar.", "Du får ungefär dubbelt så många likes som följare."],
+    "pl": ["Około 10% nowych obserwujących pisze komentarz.", "Na dziesięciu obserwujących jeden pisze komentarz.",
+           "Dostajesz mniej więcej dwa razy więcej polubień niż obserwujących."],
+    "ro": ["Cam 10% dintre urmăritorii noi scriu un comentariu.", "Din zece urmăritori, unul scrie un comentariu.",
+           "Primești cam de două ori mai multe like-uri decât urmăritori."],
+    "ru": ["Около 10% новых подписчиков пишут комментарий.", "Из десяти подписчиков один оставляет комментарий.", "Лайков будет примерно вдвое больше, чем подписчиков.",
+           "Вы получите в два раза больше лайков, чем подписчиков."],
+    "uk": ["Близько 10% нових підписників пишуть коментар.", "Із десяти підписників один залишає коментар.", "Ви отримаєте вдвічі більше лайків, ніж підписників."],
+    "ar": ["نحو 10% من المتابعين الجدد يكتبون تعليقًا.", "من كل عشرة متابعين يكتب واحد تعليقًا.", "تحصل على ضعف عدد الإعجابات مقارنةً بالمتابعين."],
+    "az": ["Yeni izləyicilərin 10 faizi şərh yazır.", "Hər on izləyicidən biri şərh yazır.", "İzləyici sayının iki qatı bəyənmə alırsınız."],
+}
 ALLOWED = {
-    "en": ["Likes and comments come along with the followers, usually in similar numbers.", "Likes in similar numbers, from the same people",
+    "en": ["Rising Influencer typically brings about twice as many followers, and likes and comments come with them.", "It's normal when a few percent of the followers like a post.",
+           "Likes and comments come along with the followers, usually in similar numbers.", "Likes in similar numbers, from the same people",
            "Ten thousand likes on a post from an account with 800 followers is a red flag.",
            "A video with 5,000 likes and 900 views is the easiest fake to spot.",
            "A post that jumps from 40 to 4,000 likes in ten minutes doesn't look popular; it looks bought.", "buy 1000 instagram likes",
@@ -78,55 +107,71 @@ ALLOWED = {
            "roughly 2 to 8 cents per follower, with the likes and comments included",
            "Starter Creator: $79.99 a month, typically 1,000–4,000 real followers with likes and comments included.",
            "Is there a price per 1,000 likes?", "One comment in ten minutes is normal."],
-    "tr": ["Takipçilerle birlikte, genelde benzer sayılarda beğeni ve yorum da gelir.", "Takipçilerle birlikte benzer sayılarda beğeni",
+    "tr": ["Çoğu hesapta takipçilerin yüzde birkaçının beğenmesi normaldir.", "Haftada iki üç kez paylaşın.", "İlk on yoruma siz cevap verin.",
+           "Takipçilerle birlikte, genelde benzer sayılarda beğeni ve yorum da gelir.", "Takipçilerle birlikte benzer sayılarda beğeni",
            "On dakikada 40'tan 4.000 beğeniye fırlayan bir gönderi popüler görünmez.", "5.000 beğenisi ve 900 izlenmesi olan bir video",
            "1000 instagram beğeni satın al", "genellikle ayda 1.000–4.000 gerçek takipçi, beğeni ve yorumlarıyla",
            "Yorum en fazla 2.200 karakter olabilir.", "On dakikada bir yorum yazın.", "Her 10 hesaptan biri bottur."],
-    "de": ["Mit den Followern kommen auch Likes und Kommentare, meist in ähnlicher Zahl.",
+    "de": ["Posten Sie zwei- bis dreimal pro Woche.", "Antworten Sie selbst auf die ersten zehn Kommentare.",
+           "Mit den Followern kommen auch Likes und Kommentare, meist in ähnlicher Zahl.",
            "Ein Beitrag, der in zehn Minuten von 40 auf 4.000 Likes springt, wirkt gekauft.",
            "10.000 Likes auf einem Beitrag eines Kontos mit 800 Followern", "1000 Instagram Likes kaufen",
            "typischerweise 1.000–4.000 neue Follower im Monat mit Likes und Kommentaren", "Eines von zehn Konten ist ein Bot."],
-    "fr": ["Avec les abonnés viennent aussi des likes et des commentaires, en général en nombre comparable.",
+    "fr": ["Publiez deux ou trois fois par semaine.", "Répondez vous-même aux dix premiers commentaires.",
+           "Avec les abonnés viennent aussi des likes et des commentaires, en général en nombre comparable.",
            "Une publication qui passe de 40 à 4 000 likes en dix minutes n'a pas l'air populaire.", "acheter 1000 likes instagram",
            "en général 1 000 à 4 000 nouveaux abonnés par mois, avec des likes et des commentaires"],
-    "es": ["Junto con los seguidores llegan también likes y comentarios, por lo general en cantidades parecidas.",
+    "es": ["Publica dos o tres veces por semana.", "Responde tú a los diez primeros comentarios.",
+           "Junto con los seguidores llegan también likes y comentarios, por lo general en cantidades parecidas.",
            "Una publicación que salta de 40 a 4.000 likes en diez minutos no parece popular.", "comprar 1000 likes instagram",
            "normalmente 1.000–4.000 seguidores nuevos al mes, con likes y comentarios"],
-    "it": ["Insieme ai follower arrivano anche like e commenti, di solito in numero simile.",
+    "it": ["Pubblica due o tre volte a settimana.", "Rispondi tu ai primi dieci commenti.",
+           "Insieme ai follower arrivano anche like e commenti, di solito in numero simile.",
            "Un post che passa da 40 a 4.000 like in dieci minuti non sembra popolare.", "comprare 1000 like instagram",
            "di solito 1.000–4.000 nuovi follower al mese, con like e commenti"],
-    "nl": ["Met de volgers komen ook likes en reacties, meestal in vergelijkbare aantallen.",
+    "nl": ["Post twee of drie keer per week.", "Beantwoord de eerste tien reacties zelf.",
+           "Met de volgers komen ook likes en reacties, meestal in vergelijkbare aantallen.",
            "Een post die in tien minuten van 40 naar 4.000 likes springt", "1000 instagram likes kopen",
            "meestal 1.000–4.000 nieuwe volgers per maand met likes en reacties"],
-    "da": ["Sammen med følgerne kommer der også likes og kommentarer, som regel i nogenlunde samme antal.",
+    "da": ["Slå op to-tre gange om ugen.", "Svar selv på de første ti kommentarer.",
+           "Sammen med følgerne kommer der også likes og kommentarer, som regel i nogenlunde samme antal.",
            "Et opslag, der springer fra 40 til 4.000 likes på ti minutter", "køb 1000 instagram likes"],
-    "no": ["Sammen med følgerne kommer det også likes og kommentarer, vanligvis i omtrent samme antall.",
+    "no": ["Legg ut to-tre ganger i uken.", "Svar selv på de ti første kommentarene.",
+           "Sammen med følgerne kommer det også likes og kommentarer, vanligvis i omtrent samme antall.",
            "Et innlegg som hopper fra 40 til 4000 likes på ti minutter", "kjøp 1000 likes instagram"],
-    "sv": ["Med följarna kommer också likes och kommentarer, oftast i ungefär samma antal.",
+    "sv": ["Lägg ut två-tre gånger i veckan.", "Svara själv på de första tio kommentarerna.",
+           "Med följarna kommer också likes och kommentarer, oftast i ungefär samma antal.",
            "Ett inlägg som hoppar från 40 till 4 000 likes på tio minuter", "köp 1000 likes instagram"],
-    "pl": ["Razem z obserwującymi przychodzą też polubienia i komentarze, zwykle w podobnej liczbie.",
+    "pl": ["Publikuj dwa-trzy razy w tygodniu.", "Na pierwsze dziesięć komentarzy odpowiedz osobiście.",
+           "Razem z obserwującymi przychodzą też polubienia i komentarze, zwykle w podobnej liczbie.",
            "Post, który w dziesięć minut skacze z 40 do 4000 polubień", "kup 1000 polubień na instagramie"],
-    "ro": ["Odată cu urmăritorii vin și like-uri și comentarii, de obicei în număr asemănător.",
+    "ro": ["Postează de două-trei ori pe săptămână.", "Răspunde personal la primele zece comentarii.",
+           "Odată cu urmăritorii vin și like-uri și comentarii, de obicei în număr asemănător.",
            "O postare care sare de la 40 la 4.000 de like-uri în zece minute", "cumpără 1000 like-uri instagram"],
-    "ru": ["Вместе с подписчиками приходят лайки и комментарии, обычно примерно в том же количестве.",
+    "ru": ["Публикуйте два-три раза в неделю.", "На первые десять комментариев отвечайте сами.",
+           "Вместе с подписчиками приходят лайки и комментарии, обычно примерно в том же количестве.",
            "Пост, который за десять минут подскочил с 40 до 4000 лайков", "купить 1000 лайков инстаграм"],
-    "uk": ["Разом із підписниками приходять лайки й коментарі, зазвичай приблизно в такій самій кількості.",
+    "uk": ["Публікуйте два-три рази на тиждень.", "На перші десять коментарів відповідайте самі.",
+           "Разом із підписниками приходять лайки й коментарі, зазвичай приблизно в такій самій кількості.",
            "Пост, який за десять хвилин стрибає з 40 до 4000 лайків", "купити 1000 лайків інстаграм"],
-    "ar": ["مع المتابعين تأتي أيضًا الإعجابات والتعليقات، وعادةً بأعداد مماثلة.",
+    "ar": ["انشر مرتين أو ثلاث مرات في الأسبوع.", "أجب عن أول عشرة تعليقات بنفسك.",
+           "مع المتابعين تأتي أيضًا الإعجابات والتعليقات، وعادةً بأعداد مماثلة.",
            "المنشور الذي يقفز من 40 إلى 4000 إعجاب في عشر دقائق لا يبدو رائجًا", "شراء 1000 إعجاب انستقرام",
            "عادةً من 1000 إلى 4000 متابع جديد مع الإعجابات والتعليقات"],
-    "az": ["İzləyicilərlə birlikdə, adətən oxşar sayda bəyənmə və şərh də gəlir.",
+    "az": ["Həftədə iki-üç dəfə paylaşın.", "İlk on şərhə özünüz cavab verin.",
+           "İzləyicilərlə birlikdə, adətən oxşar sayda bəyənmə və şərh də gəlir.",
            "On dəqiqəyə 40-dan 4.000 bəyənməyə sıçrayan paylaşım populyar görünmür", "1000 instagram bəyənmə almaq"],
 }
 
 
 class OnlyFollowersHaveANumberTests(SimpleTestCase):
     def test_a_number_of_likes_or_comments_is_refused(self):
-        self.assertEqual(set(REFUSED), set(UI))
-        for code, sentences in REFUSED.items():
-            for sentence in sentences:
-                with self.subTest(code=code, sentence=sentence):
-                    self.assertTrue(counted(code, sentence))
+        for cases in (REFUSED, REWORDED):
+            self.assertEqual(set(cases), set(UI))
+            for code, sentences in cases.items():
+                for sentence in sentences:
+                    with self.subTest(code=code, sentence=sentence):
+                        self.assertTrue(counted(code, sentence))
 
     def test_facts_searches_and_similar_numbers_pass(self):
         self.assertEqual(set(ALLOWED), set(COUNTED))

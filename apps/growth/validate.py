@@ -52,7 +52,7 @@ _TO = r"\s?(?:[–—-]|\b(?:to|bis|à|a|tot|til|till|do|la|până la|до|إل�
 _AND = r"\s(?:and|und|et|y|e|en|og|och|a|și|и|і|й|та)\s|\sو\s?"
 _BETWEEN = r"\b(?:between|zwischen|entre|tra|fra|tussen|mellem|mellom|mellan|między|între|между|між|بين)\s"
 _REAL = (r"(?:(?:de|d['’]|instagram|tiktok|youtube|new|real|genuine|neue[nrsm]?|echte[nrs]?|nouve\w+|nuov[oi]|nieuwe|ny[aet]?|rigtige|ekte|riktiga|äkta|"
-         r"now\w+|prawdziw\w+|нов\w+|жив\w+|реальн\w+|настоящ\w+|справжн\w+|yeni|gerçek|arası)\s?){0,3}")
+         r"now\w+|prawdziw\w+|нов\w+|жив\w+|реальн\w+|настоящ\w+|справжн\w+|yeni|gerçek|arası(?:nda)?)\s?){0,3}")
 _TIME = (r"(?!\s(?:minut|sekund|second|segund|secund|stunde|hour|heure|hora|ore\b|uur|uger|time|timme|tag|dag|day|jour|día|giorn|dni|zile|week|woche|"
          r"минут|секунд|час|дн|недел|хвилин|годин|тижн|dakika|saniye|saat|gün|dəqiqə|saniyə|دقائق|ثوان|ساعات|أيام))")
 _SENTENCE_END = re.compile(r'[.!?؟]\s|"')
@@ -72,11 +72,36 @@ _NUMBER = rf"(?<![\d.,])\d{{1,3}}(?:{_THOUSAND})*(?![.,]?\d)"
 _OLD_LIKES = rf"(?<![\d.,]){_ranges([f'{n}{_THOUSAND}' for n in (2, 4, 8)], [f'{n}{_THOUSAND}' for n in (12, 24, 48)], _TO + '|' + _AND)}(?![.,]?\d)"
 
 
-def _counted(like, comment, fan, new, per, two_three, one, ten, month, writes, tenth="", more=""):
+# The same ideas in other words: "of ten people one writes", "10% of the new followers comment", "twice as many likes as followers",
+# "three likes per follower".
+_PERCENT = r"(?:%|percent|prozent|pour cent|por ciento|per cento|procent\w*|prosent|процент\w*|відсотк\w*|faiz\w*|بالمئة|بالمائة|في المئة)"
+_MORE_WORDS = {code: dict(zip(("ten_only", "people", "times", "few"), words)) for code, words in {
+    "en": (r"10|ten", r"people|persons", r"twice|double|(?:\d|two|three|four|five) times", r"two|three|four|five"),
+    "tr": (r"10|on", r"kişi\w*|insan\w*", r"(?:\d|iki|üç|dört|beş) kat\w*", r"iki|üç|dört|beş"),
+    "az": (r"10|on", r"nəfər\w*|insan\w*", r"(?:\d|iki|üç|dörd|beş) (?:dəfə|qat)\w*", r"iki|üç|dörd|beş"),
+    "de": (r"10|zehn", r"Personen|Menschen|Leuten?", r"doppelt|(?:\d|zwei|drei|vier|fünf)-?\s?mal", r"zwei|drei|vier|fünf"),
+    "fr": (r"10|dix", r"personnes", r"double|(?:\d|deux|trois|quatre|cinq) fois", r"deux|trois|quatre|cinq"),
+    "es": (r"10|diez", r"personas", r"doble|(?:\d|dos|tres|cuatro|cinco) veces", r"dos|tres|cuatro|cinco"),
+    "it": (r"10|dieci", r"persone", r"doppio|(?:\d|due|tre|quattro|cinque) volte", r"due|tre|quattro|cinque"),
+    "nl": (r"10|tien", r"mensen|personen", r"dubbel|(?:\d|twee|drie|vier|vijf) keer", r"twee|drie|vier|vijf"),
+    "da": (r"10|ti", r"personer|mennesker", r"dobbelt|(?:\d|to|tre|fire|fem) gange", r"to|tre|fire|fem"),
+    "no": (r"10|ti", r"personer|mennesker", r"dobbelt|(?:\d|to|tre|fire|fem) ganger", r"to|tre|fire|fem"),
+    "sv": (r"10|tio", r"personer|människor", r"dubbelt|(?:\d|två|tre|fyra|fem) gånger", r"två|tre|fyra|fem"),
+    "pl": (r"10|dziesięci\w+", r"osób|osoby|osobami", r"dwukrotnie|(?:\d|dwa|trzy|cztery|pięć) razy", r"dw(?:a|ie)|trzy|cztery|pięć"),
+    "ro": (r"10|zece", r"persoane|oameni", r"dublu|de (?:\d|două|trei|patru|cinci) ori", r"două|trei|patru|cinci"),
+    "ru": (r"10|десят[ьи]", r"человек|люд\w+", r"вдвое|втрое|в (?:\d|два|три|четыре|пять) раза?", r"два|три|четыре|пять"),
+    "uk": (r"10|десят[ьи]", r"людей|людини|осіб", r"[ву]двічі|[ву]тричі|[ву] (?:\d|два|три|чотири|п['’]ять) раз\w*", r"два|три|чотири|п['’]ять"),
+    "ar": (r"10|عشرة|عشر", r"أشخاص|شخص", r"ضعفا?|ضعفي|(?:\d|ثلاثة|أربعة|خمسة) أضعاف", r"إعجابان|إعجابين|ثلاثة|أربعة|خمسة"),
+}.items()}
+
+
+def _counted(like, comment, fan, new, per, two_three, one, ten, month, writes, ten_only, people, times, few, tenth="", more=""):
     noun = rf"(?:{like}|{comment})"
     new_fan = rf"(?:(?:{new})\s(?:{fan})|(?:{fan})\s(?:{new}))"
     ten = rf"(?:{ten})\b{_TIME}"
     rest = r'[^.!?؟"]{0,60}?'
+    near = r'[^.!?؟"]{0,25}?'
+    percent = rf"(?:\d{{1,3}}\s?{_PERCENT}|yüzde\s\d{{1,3}})"
     return re.compile("|".join(pattern for pattern in (
         r"\{(?:likes|comments)\}",
         _OLD_LIKES,
@@ -85,69 +110,73 @@ def _counted(like, comment, fan, new, per, two_three, one, ten, month, writes, t
         rf"{_NUMBER}\s{_REAL}{noun}\s(?:{month})",
         rf"(?:Starter|Rising Influencer|Pro Influencer)\b{rest}{_NUMBER}\s{_REAL}{noun}",
         rf"(?:{two_three})\s{_REAL}(?:{like})",
-        rf"(?:\b\d\b|\b(?:{one})\b|{two_three})\s{_REAL}{noun}\s(?:[^\W\d]+\s){{0,2}}(?:{per})\s{_REAL}(?:{fan})",
+        rf"(?:\b\d\b|\b(?:{one}|{few})\b|{two_three})\s{_REAL}{noun}\s(?:[^\W\d]+\s){{0,2}}(?:{per})\s{_REAL}(?:{fan})",
         rf"(?:\b\d\s?[–—-]\s?\d\b|{two_three})\s(?:{per})\s{_REAL}(?:{fan})",
         rf"(?:{comment})\s(?:{ten})",
         rf"\b(?:{one})\s(?:{ten}\s{new_fan}|{new_fan}\s{ten})",
         rf"\b(?:{one})\s(?:(?:{fan})\s)?{ten}{rest}(?:{writes})",
+        rf"(?<![\d.,])(?:{ten_only})\s(?:{new_fan}|{_REAL}(?:{fan}|{people})){rest}(?:\b(?:{one})\b{near}(?:{writes})|(?:{writes})\w*\s(?:{one})\b)",
+        rf"{percent}{near}{new_fan}{rest}(?:{writes})|{new_fan}{near}{percent}{near}(?:{writes})",
+        rf"\b(?:{times})\b{near}{noun}{near}(?:{fan})|(?:{fan}){near}\b(?:{times})\s{_REAL}{noun}",
+        rf"{noun}[^.!?؟,;:\"]{{0,20}}?\b(?:{times})\b{near}(?:{fan})",
         tenth and rf"\b(?:{tenth})\s(?:{new_fan}|{rest}(?:{writes}))",
         more) if pattern), re.I)
 
 
-COUNTED = {code: _counted(**words) for code, words in {
+COUNTED = {code: _counted(**words, **_MORE_WORDS[code]) for code, words in {
     "en": dict(like=r"likes?\b", comment=r"comments?\b", fan=r"followers?\b|subscribers?\b", new="new", per=r"(?:per|for|from|to)(?: about| roughly)?(?: every| each)?",
-               two_three=r"\b(?:2|two)\s?(?:[–—-]|to|or)\s?(?:3|three)\b", one=r"one|a|1", ten=r"(?:per|in|out of|(?:for|of|from|in)(?: about| roughly)? every) (?:10|ten)",
+               two_three=r"\b(?:2|two)\s?(?:[–—,-]|to|or)\s?(?:3|three)\b", one=r"one|a|1", ten=r"(?:per|in|out of|(?:for|of|from|in)(?: about| roughly)? every) (?:10|ten)",
                month=r"(?:a|per|each|every) (?:month|week|package)\b", writes=r"writes?\b|comments?\b|leaves?\b|likes?\b", tenth="every tenth"),
     "tr": dict(like=r"beğeni\w*", comment=r"yorum\w*", fan=r"takipçi\w*|abone\w*", new="yeni", per="başına",
-               two_three=r"\b(?:2|iki)(?:\s?[–—-]\s?|\s(?:ila|ile|veya|ya da)\s|\s)(?:3|üç)\b", one=r"bir|biri|1", ten=r"her (?:10|on)",
+               two_three=r"\b(?:2|iki)(?:\s?[–—,-]\s?|\s(?:ila|ile|veya|ya da)\s|\s)(?:3|üç)\b", one=r"bir|biri|1", ten=r"her (?:10|on)",
                month=r"her ay\b", writes=r"yorum|yaz|beğen",
                more=r"(?:takipçi|abone|kişi)\w* (?:(?:başına|için) )?(?:(?:yaklaşık|ortalama|genellikle) )?(?:\d\s?[–—-]\s?\d\b|(?:2|iki) (?:3|üç)\b)|"
                     r"\b(?:10|on) yeni (?:takipçi|abone|kişi)\w* (?:\w+ )?(?:bir|1)\w*|\b(?:10|on) (?:takipçi|abone|kişi)\w* (?:\w+ ){0,2}(?:bir|biri|1)\b[^.!?\"]{0,40}?(?:yorum|yaz|beğen)|"
                     r"\bonda bir\w*[^.!?\"]{0,40}?(?:yorum|yaz|beğen)|\bayda (?:\w+ )?\d[\d.]* (?:beğeni|yorum)"),
     "az": dict(like=r"bəyənmə\w*|bəyəni\w*|layk\w*", comment=r"şərh\w*", fan=r"izləyici\w*|abunəçi\w*", new="yeni", per="başına",
-               two_three=r"\b(?:2|iki)(?:\s?[–—-]\s?|\s(?:və ya|yaxud)\s|\s)(?:3|üç)\b", one=r"bir|biri|1", ten=r"hər (?:10|on)",
+               two_three=r"\b(?:2|iki)(?:\s?[–—,-]\s?|\s(?:və ya|yaxud)\s|\s)(?:3|üç)\b", one=r"bir|biri|1", ten=r"hər (?:10|on)",
                month=r"hər ay\b", writes=r"şərh|yaz|bəyən",
                more=r"(?:izləyici|abunəçi|nəfər)\w* (?:(?:başına|üçün) )?(?:(?:təxminən|adətən) )?(?:\d\s?[–—-]\s?\d\b|(?:2|iki) (?:3|üç)\b)|"
                     r"\b(?:10|on) yeni (?:izləyici|abunəçi|nəfər)\w* (?:\w+ )?(?:bir|1)\w*|\b(?:10|on) (?:izləyici|abunəçi|nəfər)\w* (?:\w+ ){0,2}(?:bir|biri|1)\b[^.!?\"]{0,40}?(?:şərh|yaz|bəyən)|"
                     r"\bonda bir\w*[^.!?\"]{0,40}?(?:şərh|yaz|bəyən)|\bayda (?:\w+ )?\d[\d.]* (?:bəyənmə|şərh)"),
     "de": dict(like=r"likes?\b", comment=r"kommentare?n?\b", fan=r"followern?\b|abonnent\w*", new=r"neue[nrsm]?", per=r"(?:pro|je|von|für)(?: jede[mnrs]?)?",
-               two_three=r"\b(?:2|zwei)\s?(?:[–—-]|bis|oder)\s?(?:3|drei)\b", one=r"ein|eine[nrm]?|1", ten=r"(?:pro|von|auf|je|unter) (?:je )?(?:10|zehn)",
+               two_three=r"\b(?:2|zwei)\s?(?:[–—,-]|bis|oder)\s?(?:3|drei)\b", one=r"ein|eine[nrm]?|1", ten=r"(?:pro|von|auf|je|unter) (?:je )?(?:10|zehn)",
                month=r"(?:im|pro|jeden) (?:Monat|Woche|Paket)\b", writes=r"kommentier|schreib|hinterl|lik(?:t|en)\b", tenth=r"jede[rsnm]? zehnte\w*"),
     "fr": dict(like=r"likes?\b|j['’]aime\b", comment=r"commentaires?\b", fan=r"abonnée?s?\b", new=r"nouve\w+", per=r"(?:par|pour|de|à)(?: chaque)?",
-               two_three=r"\b(?:2|deux)\s?(?:[–—-]|à|ou)\s?(?:3|trois)\b", one=r"une?|1", ten=r"(?:pour|sur|par|tous les) (?:10|dix)",
+               two_three=r"\b(?:2|deux)\s?(?:[–—,-]|à|ou)\s?(?:3|trois)\b", one=r"une?|1", ten=r"(?:pour|sur|par|tous les) (?:10|dix)",
                month=r"(?:par|chaque) (?:mois|semaine|pack)\b", writes=r"comment|écri|laiss|like"),
     "es": dict(like=r"likes?\b|me gusta\b", comment=r"comentarios?\b", fan=r"seguidor(?:es|as?)?\b", new=r"nuev\w+", per=r"(?:por|de)(?: cada)?",
-               two_three=r"\b(?:2|dos)\s?(?:[–—-]|a|o)\s?(?:3|tres)\b", one=r"una?|uno|1", ten=r"(?:por|de|en) (?:cada )?(?:10|diez)",
+               two_three=r"\b(?:2|dos)\s?(?:[–—,-]|a|o)\s?(?:3|tres)\b", one=r"una?|uno|1", ten=r"(?:por|de|en) (?:cada )?(?:10|diez)",
                month=r"(?:al|por|cada) (?:mes|semana|paquete)\b", writes=r"coment|escrib|deja|like"),
     "it": dict(like=r"likes?\b|mi piace\b", comment=r"comment[oi]\b", fan=r"followers?\b|iscritt[oi]\b", new=r"nuov[oi]", per=r"(?:per|da|ogni)(?: ogni)?",
-               two_three=r"\b(?:2|due)\s?(?:[–—-]|a|o)\s?(?:3|tre)\b", one=r"una?|uno|1", ten=r"(?:ogni|su|per)(?: ogni)? (?:10|dieci)",
+               two_three=r"\b(?:2|due)\s?(?:[–—,-]|a|o)\s?(?:3|tre)\b", one=r"una?|uno|1", ten=r"(?:ogni|su|per)(?: ogni)? (?:10|dieci)",
                month=r"(?:al|a|per|ogni) (?:mese|settimana|pacchetto)\b", writes=r"comment|scriv|lasci|like"),
     "nl": dict(like=r"likes?\b|vind-ik-leuks?\b", comment=r"reacties?\b|opmerking(?:en)?\b", fan=r"volgers?\b|abonnees?\b", new="nieuwe", per=r"(?:per|voor|van)(?: elke)?",
-               two_three=r"\b(?:2|twee)\s?(?:[–—-]|tot|of|à)\s?(?:3|drie)\b", one=r"één|een|1", ten=r"(?:per|op|van|voor)(?: de| elke)? (?:10|tien)",
+               two_three=r"\b(?:2|twee)\s?(?:[–—,-]|tot|of|à)\s?(?:3|drie)\b", one=r"één|een|1", ten=r"(?:per|op|van|voor)(?: de| elke)? (?:10|tien)",
                month=r"(?:per|elke) (?:maand|week|pakket)\b", writes=r"reage|reactie|schrij|laat|like"),
-    "da": dict(like=r"likes?\b", comment=r"kommentar(?:er)?\b", fan=r"følgere?\b", new=r"nye?", per=r"(?:pr\.|per|for|fra)(?: hver)?",
-               two_three=r"\b(?:2|to)\s?(?:[–—-]|til|eller)\s?(?:3|tre)\b", one=r"en|én|et|1", ten=r"(?:pr\.|per|af|ud af|for hver) (?:10|ti)",
+    "da": dict(like=r"likes?\b", comment=r"kommentar(?:er)?\b", fan=r"følger(?:e|ne)?\b", new=r"nye?", per=r"(?:pr\.|per|for|fra)(?: hver)?",
+               two_three=r"\b(?:2|to)\s?(?:[–—,-]|til|eller)\s?(?:3|tre)\b", one=r"en|én|et|1", ten=r"(?:pr\.|per|af|ud af|for hver) (?:10|ti)",
                month=r"(?:om|pr\.|hver) (?:måneden|måned|ugen|uge|pakke)\b", writes=r"kommenter|skriv|like", tenth="hver tiende"),
-    "no": dict(like=r"likes?\b", comment=r"kommentar(?:er)?\b", fan=r"følgere?\b", new=r"nye?", per=r"(?:per|pr\.|for|fra)(?: hver)?",
-               two_three=r"\b(?:2|to)\s?(?:[–—-]|til|eller)\s?(?:3|tre)\b", one=r"en|én|ett?|1", ten=r"(?:per|pr\.|av|for hver) (?:10|ti)",
+    "no": dict(like=r"likes?\b", comment=r"kommentar(?:er)?\b", fan=r"følger(?:e|ne)?\b", new=r"nye?", per=r"(?:per|pr\.|for|fra)(?: hver)?",
+               two_three=r"\b(?:2|to)\s?(?:[–—,-]|til|eller)\s?(?:3|tre)\b", one=r"en|én|ett?|1", ten=r"(?:per|pr\.|av|for hver) (?:10|ti)",
                month=r"(?:i|per|hver) (?:måneden|måned|uken|uke|pakke)\b", writes=r"kommenter|skriv|like", tenth="hver tiende"),
-    "sv": dict(like=r"likes?\b|gillamarkering\w*", comment=r"kommentar(?:er)?\b", fan=r"följare\b", new=r"ny[at]?", per=r"(?:per|för|från)(?: varje)?",
-               two_three=r"\b(?:2|två)\s?(?:[–—-]|till|eller)\s?(?:3|tre)\b", one=r"en|ett|1", ten=r"(?:per|av|på|för var) (?:10|tio)",
+    "sv": dict(like=r"likes?\b|gillamarkering\w*", comment=r"kommentar(?:er)?\b", fan=r"följar(?:e|na)\b", new=r"ny[at]?", per=r"(?:per|för|från)(?: varje)?",
+               two_three=r"\b(?:2|två)\s?(?:[–—,-]|till|eller)\s?(?:3|tre)\b", one=r"en|ett|1", ten=r"(?:per|av|på|för var) (?:10|tio)",
                month=r"(?:i|per|varje) (?:månaden|månad|veckan|vecka|paket)\b", writes=r"kommenter|skriv|like|gilla", tenth="var tionde"),
     "pl": dict(like=r"polubie[nń]\w*|lajk\w*", comment=r"komentarz\w*", fan=r"obserwując\w*", new=r"now\w+", per=r"(?:na|od|za)(?: każd\w+)?",
-               two_three=r"\b(?:2\s?(?:[–—-]|do|lub)\s?3|dw(?:a|ie|óch)(?:\s?[–—-]\s?|\s(?:lub|albo|do|czy)\s|\s)trz(?:y|ech))\b", one=r"jeden|jedna|jedno|1",
+               two_three=r"\b(?:2\s?(?:[–—,-]|do|lub)\s?3|dw(?:a|ie|óch)(?:\s?[–—,-]\s?|\s(?:lub|albo|do|czy)\s|\s)trz(?:y|ech))\b", one=r"jeden|jedna|jedno|1",
                ten=r"(?:na|z|ze)(?: każd\w+)? (?:10|dziesięciu|dziesięć)", month=r"(?:miesięcznie|tygodniowo|na miesiąc|w miesiącu|w pakiecie)\b", writes=r"koment|pisz|zostaw|lajk|polub", tenth=r"co dziesiąt\w+"),
-    "ro": dict(like=r"like-uri(?:le)?\b|like\b|aprecieri\b", comment=r"comentari(?:i|u|ul|ile)\b", fan=r"urmăritor(?:i|ul|ii)?\b", new=r"no[iu]", per=r"(?:de|la|pentru|per)(?: la)?(?: fiecare)?",
-               two_three=r"\b(?:2\s?(?:[–—-]|sau|până la)\s?3|dou[ăa](?:\s?[–—-]\s?|\s(?:sau|până la)\s|\s)trei)\b", one=r"un|unul|una|1", ten=r"(?:la|din|per)(?: fiecare)? (?:10|zece)",
+    "ro": dict(like=r"like-uri(?:le)?\b|like\b|aprecieri\b", comment=r"comentari(?:i|u|ul|ile)\b", fan=r"urmăritor(?:i|ul|ii|ilor)?\b", new=r"no[iu]", per=r"(?:de|la|pentru|per)(?: la)?(?: fiecare)?",
+               two_three=r"\b(?:2\s?(?:[–—,-]|sau|până la)\s?3|dou[ăa](?:\s?[–—,-]\s?|\s(?:sau|până la)\s|\s)trei)\b", one=r"un|unul|una|1", ten=r"(?:la|din|per)(?: fiecare)? (?:10|zece)",
                month=r"(?:pe|în fiecare) (?:lună|săptămână|pachet)\b", writes=r"coment|scri|las[ăe]|like"),
     "ru": dict(like=r"лайк\w*", comment=r"комментари\w*", fan=r"подписчик\w*", new=r"нов\w+", per=r"(?:на|от|за)(?: кажд\w+)?",
-               two_three=r"\b(?:2\s?(?:[–—-]|или|до)\s?3|(?:два|две|двух)(?:\s?[–—-]\s?|\s(?:или|до)\s|\s)(?:три|трёх|трех))\b", one=r"один|одна|одного|1", ten=r"(?:на|из|от)(?: кажд\w+)? (?:10|десять|десяти)",
+               two_three=r"\b(?:2\s?(?:[–—,-]|или|до)\s?3|(?:два|две|двух)(?:\s?[–—,-]\s?|\s(?:или|до)\s|\s)(?:три|трёх|трех))\b", one=r"один|одна|одного|1", ten=r"(?:на|из|от)(?: кажд\w+)? (?:10|десять|десяти)",
                month=r"(?:в месяц|в неделю|ежемесячно|в пакете)\b", writes=r"коммент|пиш|оставл|лайк", tenth=r"кажд\w+ десят\w+"),
     "uk": dict(like=r"лайк\w*|вподобайк\w*", comment=r"коментар\w*", fan=r"підписник\w*", new=r"нов\w+", per=r"(?:на|від|за)(?: кожн\w+)?",
-               two_three=r"\b(?:2\s?(?:[–—-]|або|чи|до)\s?3|(?:два|дві|двох)(?:\s?[–—-]\s?|\s(?:або|чи|й|і|до)\s|\s)(?:три|трьох))\b", one=r"один|одна|одного|1", ten=r"(?:на|із|з|від)(?: кожн\w+)? (?:10|десять|десяти)",
+               two_three=r"\b(?:2\s?(?:[–—,-]|або|чи|до)\s?3|(?:два|дві|двох)(?:\s?[–—,-]\s?|\s(?:або|чи|й|і|до)\s|\s)(?:три|трьох))\b", one=r"один|одна|одного|1", ten=r"(?:на|із|з|від)(?: кожн\w+)? (?:10|десять|десяти)",
                month=r"(?:на місяць|на тиждень|щомісяця|у пакеті)\b", writes=r"комент|пиш|залиш|лайк", tenth=r"кож\w+ десят\w+"),
-    "ar": dict(like=r"إعجاب\w*", comment=r"تعليق\w*", fan=r"متابع\w*", new=r"جد\w+", per=r"لكل|من كل|عن كل",
-               two_three=r"(?:\b2\s?(?:[–—-]|إلى|أو)\s?3\b|(?:إعجابين|إعجابان|اثنين|اثنان) (?:أو|إلى) ثلاث\w*)", one=r"واحد|واحدة|1", ten=r"(?:واحد )?(?:لكل|من كل|من بين كل|من) (?:10|عشرة|عشر)",
+    "ar": dict(like=r"إعجاب\w*", comment=r"تعليق\w*", fan=r"متابع\w*", new=r"(?:ال)?جد\w+", per=r"لكل|من كل|عن كل",
+               two_three=r"(?:\b2\s?(?:[–—,-]|إلى|أو)\s?3\b|(?:إعجابين|إعجابان|اثنين|اثنان) (?:أو|إلى) ثلاث\w*)", one=r"واحد|واحدة|1", ten=r"(?:واحد )?(?:لكل|من كل|من بين كل|من) (?:10|عشرة|عشر)",
                month=r"شهريًا|في الشهر|أسبوعيًا|في الباقة", writes=r"علّق|علق|كتب|تعليق|إعجاب",
                more=r"\bيعلّ?ق (?:\w+ )?واحد من (?:كل )?(?:10|عشرة)|(?:إعجابين|إعجابان) (?:أو|إلى) ثلاث\w*"),
 }.items()}
