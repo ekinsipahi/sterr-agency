@@ -391,7 +391,7 @@ DATA = {
             ("ul", [
                 "Premier mois : en général 2 000 à 8 000 nouveaux abonnés.",
                 "Deuxième mois : en général le reste, si le premier a apporté moins de 3 000 abonnés.",
-                "Tout du long : nous demandons aux visiteurs d'aimer votre dernière publication et de la commenter.",
+                "Tout du long : les likes et les commentaires de ceux qui vous suivent.",
             ]),
             ("h2", "Pourquoi 3 000 en un jour, ce seraient des bots"),
             ("p", "Les sites qui vendent 3 000 abonnés en un jour vendent des bots. Ils n'aiment pas, ne commentent pas, sont supprimés par vagues, et ceux qui restent font baisser en silence la portée de vos publications."),
@@ -605,7 +605,7 @@ DATA = {
             ]),
             ("p", "Les trois packs répartissent la livraison sur 30 jours et se renouvellent chaque mois jusqu'à ce que vous résiliiez. Vous cherchez des likes et partages Instagram ? Les partages et les enregistrements peuvent venir des mêmes personnes ; nous ne les demandons pas aux visiteurs."),
             ("h2", "Pourquoi des packs et pas des services séparés"),
-            ("p", "Acheter des commentaires et des likes Instagram séparément, ou acheter des abonnés et des vues Instagram à différents endroits, c'est obtenir des chiffres qui ne collent pas : 10 000 likes sur une publication d'un compte de 800 abonnés, c'est un signal d'alerte pour l'algorithme. Dans un pack, likes, vues et commentaires grandissent au même rythme que vos abonnés, comme dans une vraie croissance. Et ceux qui veulent acheter des vues et des likes Instagram ailleurs en paient le prix en portée."),
+            ("p", "Acheter des commentaires et des likes Instagram séparément, ou acheter des abonnés et des vues Instagram à différents endroits, c'est obtenir des chiffres qui ne collent pas : 10 000 likes sur une publication d'un compte de 800 abonnés, c'est un signal d'alerte pour l'algorithme. Dans un pack, likes, vues et commentaires augmentent avec vos abonnés, comme dans une vraie croissance. Et ceux qui veulent acheter des vues et des likes Instagram ailleurs en paient le prix en portée."),
             ("h2", "Des likes et vues Instagram pas cher ?"),
             ("p", "Les likes et vues Instagram des services instantanés, ce sont des bots. Ils arrivent en quelques minutes, ne suivent jamais, et Instagram réduit discrètement la portée des comptes qui les utilisent. Acheter des likes et des vues Instagram à $2 le pack de bots coûte peu au départ ; nos packs coûtent plus, mais moins que la portée que vous perdriez."),
             ("callout", "Choisissez Starter Creator, Rising Influencer ou Pro Influencer et commencez à grandir en quelques jours."),
@@ -657,7 +657,7 @@ DATA = {
             ("h2", "Des auto likes, sans les bots"),
             ("p", "La plupart des services d'auto likes surveillent votre compte et déclenchent des likes de bots à la seconde où vous publiez. Chez nous, c'est différent : chaque mois, nous montrons votre profil à de nouvelles personnes, bien réelles, et leur demandons de vous suivre et d'aimer votre dernière publication. Les likes viennent de personnes qui ont vraiment ouvert votre profil."),
             ("h2", "Pourquoi un abonnement mensuel a du sens"),
-            ("p", "La croissance n'est pas un coup unique. Avec un abonnement, votre profil est présenté à de nouvelles personnes mois après mois, et chaque nouvelle publication devient celle que nous leur demandons d'aimer. Vous pouvez résilier à tout moment ; le mois déjà payé se poursuit jusqu'à son terme."),
+            ("p", "La croissance n'est pas un coup unique. Avec un abonnement, votre profil est présenté à de nouvelles personnes mois après mois, et chaque nouvelle publication devient celle que nous leur demandons d'aimer. Comme ces mêmes personnes sont invitées à vous suivre, il vient en général à peu près autant de likes que de nouveaux abonnés. Vous pouvez résilier à tout moment ; le mois déjà payé se poursuit jusqu'à son terme."),
             ("ul", [
                 "Starter Creator : chaque mois, de nouvelles personnes voient votre profil, et nous leur demandons un like.",
                 "Rising Influencer : plus de personnes chaque mois, avec une promotion plus forte.",
@@ -670,7 +670,7 @@ DATA = {
         "faqs": [
             ("Les likes arrivent-ils sur chaque nouvelle publication ?", "Tout au long du mois, nous demandons aux nouveaux visiteurs d'aimer votre dernière publication : chaque nouvelle publication a donc son tour. Les personnes qui vous suivent déjà peuvent la voir et l'aimer aussi."),
             ("Puis-je mettre en pause ou résilier ?", "Résiliez à tout moment dans votre compte. La résiliation arrête le prochain paiement."),
-            ("Est-ce un abonnement ?", "Oui, mensuel. Le pack se renouvelle automatiquement ; chaque mois, les likes accompagnent les nouveaux abonnés, d'habitude en nombre proche."),
+            ("Est-ce un abonnement ?", "Oui, mensuel. Le pack se renouvelle automatiquement ; les likes, eux, viennent de vraies personnes."),
         ],
     },
     "likes_gradual": {
@@ -685,8 +685,9 @@ DATA = {
             ("ul", [
                 "Jours 1 à 3 : les premières vraies personnes voient votre profil.",
                 "Semaines 1 à 2 : les likes augmentent chaque jour à mesure que de nouveaux abonnés arrivent.",
-                "Jour 30 : les likes ont suivi vos nouveaux abonnés, en nombre généralement comparable, sans pic.",
+                "Jour 30 : en général 1 000 à 4 000 nouveaux abonnés avec Starter Creator, plus avec les packs plus grands.",
             ]),
+            ("p", "Les likes viennent avec les abonnés, en général en nombre comparable, car nous demandons les deux aux mêmes personnes. Certains jours en apportent plus, d'autres moins."),
             ("h2", "Sans chute"),
             ("p", "Les likes de bots disparaissent quand Instagram supprime les faux comptes. Les likes de vraies personnes ne chutent pas par vagues, parce que derrière chaque like, il y a une personne avec son propre compte."),
             ("callout", "Choisissez des likes progressifs et réels : commencez avec n'importe quel pack influenceur."),
@@ -763,7 +764,7 @@ DATA = {
         ],
         "faqs": [
             ("Combien de vues Reels vais-je recevoir ?", "Cela dépend de vos Reels et de votre pack. Chaque spectateur est une vraie personne, et c'est elle qui décide combien de temps elle regarde."),
-            ("Les likes viennent-ils aussi ?", "Oui : nous demandons aux mêmes personnes de vous suivre, d'aimer et de commenter."),
+            ("Les likes viennent-ils aussi ?", "En général, oui : nous demandons aux mêmes personnes de vous suivre, d'aimer et de commenter."),
             ("Puis-je cibler des spectateurs indiens ?", "Vous pouvez indiquer le pays, et c'est là que nous essayons d'abord. Ce n'est pas une promesse."),
         ],
     },
@@ -798,7 +799,7 @@ DATA = {
         "lede": "Si vous achetez des commentaires Instagram auprès d'un service de bots, vous obtenez les cinq mêmes phrases sous chaque publication. Nos packs amènent de vraies personnes, et avec les nouveaux abonnés viennent des commentaires, le plus souvent en nombre comparable.",
         "body": [
             ("h2", "Comment avoir des commentaires Instagram qui comptent"),
-            ("p", "Avoir des commentaires Instagram à la façon d'une agence : nous montrons votre profil à de vraies personnes et leur demandons de vous suivre, d'aimer votre dernière publication et de laisser un commentaire. Certaines le font, avec leurs propres mots. Voilà comment obtenir des commentaires sur les publications Instagram qui lancent de vraies conversations."),
+            ("p", "Avoir des commentaires Instagram à la façon d'une agence : nous montrons votre profil à de vraies personnes et leur demandons de vous suivre, d'aimer votre dernière publication et de laisser un commentaire. Ce qu'elles écrivent, ce sont leurs propres mots. Voilà comment obtenir des commentaires sur les publications Instagram qui lancent de vraies conversations."),
             ("h2", "Combien de commentaires apporte chaque pack"),
             ("ul", [
                 "Starter Creator : chaque jour, de vraies personnes voient votre profil et sont invitées à commenter.",
