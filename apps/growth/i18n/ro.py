@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Pentru creatori consacrați și branduri",
     "plan_items": [
         "{followers} urmăritori noi",
-        "Like-uri care vin în mod natural de la oamenii care te urmăresc",
-        "Comentarii care vin în mod natural, scrise de oameni reali",
+        "Like-uri în număr asemănător, de la cei care te urmăresc",
+        "Comentarii în număr asemănător, scrise de oameni reali",
         "Vizualizări la postări de la aceiași oameni",
         "Pe parcursul a 30 de zile",
     ],
@@ -44,7 +44,7 @@ UI = {
     "per_month": "/ lună",
     "popular": "Recomandat",
     "from_price": "de la {price} / lună",
-    "estimate_note": "Cifre lunare obișnuite, nu un număr fix: fiecare urmăritor este un om real care alege să te urmărească, așa că fiecare lună e puțin diferită.",
+    "estimate_note": "Intervalul de urmăritori arată o lună obișnuită, nu un număr fix: fiecare urmăritor este un om real care alege să te urmărească, așa că fiecare lună e puțin diferită.",
     # Order form
     "form_title": "Datele tale",
     "f_handle": "Nume de utilizator {platform}",
@@ -89,7 +89,7 @@ UI = {
     "canceled": "Plata a fost anulată. Abonamentul este salvat în contul tău; îl poți porni oricând.",
     # Shared blocks on the money pages
     "engagement_title": ("Like-urile și comentariile sunt incluse. ", "De la aceiași oameni reali."),
-    "engagement_text": "Nu vindem separat aprecieri, vizualizări sau comentarii. Like-urile fără un om în spate sunt penalizate de algoritmul {platform}: poate nu simți, dar algoritmul a pus deja o valoare pe contul tău, așa că nu crea o valoare care nu este reală. În pachetele noastre, îi rugăm pe oamenii reali care te urmăresc să dea like și la cea mai nouă postare a ta și să lase un comentariu. Dacă o fac sau nu, hotărăsc ei.",
+    "engagement_text": "Nu vindem separat aprecieri, vizualizări sau comentarii. Like-urile fără un om în spate sunt penalizate de algoritmul {platform}: poate nu simți, dar algoritmul a pus deja o valoare pe contul tău, așa că nu crea o valoare care nu este reală. În pachetele noastre, îi rugăm pe oamenii reali care te urmăresc să dea like și la cea mai nouă postare a ta și să lase un comentariu. Fiecare hotărăște singur, iar odată cu urmăritorii vin astfel și like-uri și comentarii, de obicei în număr asemănător.",
     "instant_title": ("Instant nu înseamnă calitate. ", "Înseamnă boți."),
     "instant_text": "Niciun om real nu urmărește un cont la câteva secunde după o plată. Când urmăritorii apar instant, sunt boți. Creșterea noastră se întinde pe toată luna, pentru că fiecare urmăritor este un om real care ți-a văzut profilul și a ales să te urmărească.",
     "bots_title": ("Penalizarea ascunsă ", "a urmăritorilor falși."),
