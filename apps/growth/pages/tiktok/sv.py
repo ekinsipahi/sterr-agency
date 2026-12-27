@@ -253,8 +253,8 @@ DATA = {
             ("h2", "Det här ger en månad med Starter Creator"),
             ("ul", [
                 "Oftast 1 000–4 000 nya följare.",
-                "Likes som kommer naturligt från dem som följer dig.",
-                "Kommentarer när någon har lust att skriva, med egna ord.",
+                "Likes, för det mesta ungefär lika många som de nya följarna.",
+                "Kommentarer i samma storleksordning, skrivna med människors egna ord.",
                 "Visningar från samma människor; där anger vi ingen siffra.",
             ]),
             ("p", "Rising Influencer ger oftast ungefär dubbelt så många följare, Pro Influencer ungefär fyra gånger så många. Det här är uppskattningar utifrån vad riktiga människor faktiskt gör. Varje följare är en människa som själv har valt att följa dig, så vissa månader blir det fler och andra färre. TikTok ser hur din publik beter sig; riktiga människor kan titta, gilla och kommentera, medan bottföljare inte gör något av det."),
@@ -297,7 +297,7 @@ DATA = {
             ("callout", "Köpa TikTok-följare som är äkta: byråpaket med följare, likes och kommentarer från $79.99 i månaden."),
         ],
         "faqs": [
-            ("Ger äkta följare mig också likes och visningar?", "Ja, för det mesta. Vi ber dem också att titta på din senaste video, gilla den och lämna en kommentar. Valet är deras. Likes kommer naturligt från dem som följer dig, så vi anger ingen siffra. Vi säljer inte likes eller visningar separat, eftersom siffror utan riktiga människor bakom är en falsk signal."),
+            ("Ger äkta följare mig också likes och visningar?", "Ja, för det mesta. Vi ber dem också att titta på din senaste video, gilla den och lämna en kommentar. Valet är deras. Vanligtvis landar likes på ungefär samma antal som de nya följarna. Vi säljer inte likes eller visningar separat, eftersom siffror utan riktiga människor bakom är en falsk signal."),
             ("Vad gör dessa till TikTok-följare av hög kvalitet?", "De är riktiga människor som har sett din profil och valt att följa dig. Kvalitet handlar om vem följaren är, inte hur snabbt den kommer."),
             ("Kan jag rikta in mig på en viss stad?", "Du kan ange den stad, den region eller det land som är viktigast för dig, så försöker vi där först. Vi kan inte lova att alla kommer från en och samma plats."),
         ],
@@ -309,7 +309,7 @@ DATA = {
         "lede": "De billigaste följarna är bottar. I våra byråpaket ingår följare, likes och kommentarer från riktiga människor, till ett lågt pris i månaden.",
         "body": [
             ("h2", "Våra priser"),
-            ("p", "Tre influencerpaket som debiteras månadsvis: Starter Creator $79.99, Rising Influencer $149.99 och Pro Influencer $279.99. En månad med Starter ger oftast 1 000–4 000 nya följare, Rising 2 000–8 000 och Pro 4 000–16 000. Inga tillägg, inga extra avgifter för likes, visningar eller kommentarer."),
+            ("p", "Tre influencerpaket som debiteras månadsvis: Starter Creator $79.99, Rising Influencer $149.99 och Pro Influencer $279.99. En månad med Starter ger oftast 1 000–4 000 nya följare, Rising 2 000–8 000 och Pro 4 000–16 000. Likes, visningar och kommentarer kostar inget extra, och likes och kommentarer följer vanligtvis de nya följarna ganska nära i antal."),
             ("h2", "Varför inte köpa billiga TikTok-följare någon annanstans?"),
             ("p", "Ett paket med 10 000 följare för $5 är 10 000 bottar. De tittar aldrig, gillar aldrig och köper aldrig, många raderas inom några veckor, och de som blir kvar lär algoritmen att dina videor inte når fram. Låg kostnad i början, hög kostnad senare."),
             ("h2", "Månadsvis, säg upp när du vill"),
@@ -348,7 +348,7 @@ DATA = {
             ("Vad händer om månadens tillväxtmål inte nås?", "Tillväxttakten kan variera från månad till månad. Om vi till exempel inte når målet på 1 000 nya följare under en månad, registrerar vi skillnaden som tillväxt att ta igen åt dig. Antalet går inte förlorat: vi tar igen det under kommande månader, utöver de månadernas tillväxt, utan extra kostnad."),
             ("Hur lång tid tar 1 000 äkta följare?", "Med Starter Creator oftast inom första månaden. Riktiga människor följer i sin egen takt, så varje månad blir lite olika."),
             ("Är det ett engångspaket med 1 000?", "Nej. Vi säljer tillväxt som månadsvisa byråpaket; Starter Creator kostar $79.99 i månaden och du kan säga upp det när du vill från ditt konto."),
-            ("Får jag likes och kommentarer också?", "Ja, från samma riktiga människor. Båda delarna kommer naturligt, och vissa videor får mer än andra, så paketet anger inget antal."),
+            ("Får jag likes och kommentarer också?", "Ja. Vi ber samma människor att följa, gilla och kommentera, så likes och kommentarer kommer i regel med i ungefär samma antal som följarna."),
         ],
     },
     "pack_2k": {
@@ -372,7 +372,7 @@ DATA = {
         "faqs": [
             ("Hur lång tid tar 2 000 äkta följare?", "Med Rising Influencer oftast inom första månaden. Riktiga människor följer i sin egen takt, så varje månad blir lite olika."),
             ("Är det ett engångspaket med 2 000?", "Nej. Vi säljer tillväxt som månadsvisa byråpaket; Rising Influencer kostar $149.99 i månaden och du kan säga upp det när du vill från ditt konto."),
-            ("Får jag likes och kommentarer också?", "Ja, från dem som följer dig: likes kommer naturligt, och en del av dem skriver en kommentar."),
+            ("Får jag likes och kommentarer också?", "Ja. Med de nya följarna kommer det vanligtvis ungefär lika många likes och kommentarer, och var och en avgör själv vad de gör."),
         ],
     },
     "pack_3k": {
@@ -396,7 +396,7 @@ DATA = {
         "faqs": [
             ("Hur lång tid tar 3 000 äkta följare?", "Med Rising Influencer oftast inom en till två månader. Riktiga människor följer i sin egen takt, så varje månad blir lite olika."),
             ("Är det ett engångspaket med 3 000?", "Nej. Vi säljer tillväxt som månadsvisa byråpaket; Rising Influencer kostar $149.99 i månaden och du kan säga upp det när du vill från ditt konto."),
-            ("Får jag likes och kommentarer också?", "Ja, samma riktiga människor gillar och kommenterar när de har lust, så antalet skiftar från video till video."),
+            ("Får jag likes och kommentarer också?", "Ja. Likes och kommentarer brukar ligga nära antalet nya följare, eftersom det är samma riktiga människor som står bakom."),
         ],
     },
     "pack_5k": {
@@ -420,7 +420,7 @@ DATA = {
         "faqs": [
             ("Hur lång tid tar 5 000 äkta följare?", "Med Pro Influencer oftast inom en till två månader. Riktiga människor följer i sin egen takt, så varje månad blir lite olika."),
             ("Är det ett engångspaket med 5 000?", "Nej. Vi säljer tillväxt som månadsvisa byråpaket; Pro Influencer kostar $279.99 i månaden och du kan säga upp det när du vill från ditt konto."),
-            ("Får jag likes och kommentarer också?", "Ja. De som följer dig gillar och skriver i sin egen takt; det kommer naturligt, så paketet har ingen fast siffra för det."),
+            ("Får jag likes och kommentarer också?", "Ja. Räknat över hela paketet hamnar likes och kommentarer för det mesta i nivå med följarna, och de kommer i människors egen takt."),
         ],
     },
     "pack_10k": {
@@ -436,7 +436,7 @@ DATA = {
             ("ul", [
                 "Första månaden: oftast 4 000–16 000 nya följare.",
                 "Månad två och tre: vi fortsätter att visa din profil för nya människor, varje dag.",
-                "På vägen mot 10k: likes och kommentarer från dem som följer dig.",
+                "På vägen mot 10k: tillsammans med följarna kommer likes och kommentarer, oftast i liknande mängd.",
             ]),
             ("h2", "Varför 10 000 på en dag vore bottar"),
             ("p", "Sajter som säljer 10 000 följare på en dag säljer bottar. De gillar inte och kommenterar inte, de raderas i vågor, och de som blir kvar sänker i tysthet räckvidden för dina videor."),
@@ -513,7 +513,7 @@ DATA = {
             ("ul", [
                 "Första dagarna: de första äkta följarna, likes och kommentarerna.",
                 "En månad: oftast 1 000–4 000 nya följare med Starter Creator, upp till 4 000–16 000 med Pro Influencer.",
-                "Likes och kommentarer: de kommer naturligt i takt med att följarna kommer.",
+                "Likes och kommentarer: de växer tillsammans med följarna och ligger i regel nära dem i antal.",
             ]),
             ("h2", "Så ser tillväxt varje dag ut"),
             ("p", "Nya följare kommer varje dag, fler de dagar en video går bra, färre andra dagar. Den ojämna rytmen är precis hur verklig tillväxt ser ut."),
@@ -598,7 +598,7 @@ DATA = {
                 "Rising Influencer, $149.99 i månaden: oftast 2 000–8 000 nya följare, plus likes, kommentarer och visningar, med starkare marknadsföring.",
                 "Pro Influencer, $279.99 i månaden: oftast 4 000–16 000 nya följare, plus likes, kommentarer och visningar, prioriterad placering och en direktlinje på WhatsApp.",
             ]),
-            ("p", "Alla tre sprider leveransen över 30 dagar och förnyas varje månad tills du säger upp. Vill du köpa TikTok likes och delningar? Delningar och sparningar kan komma från samma människor, men det är inget vi ber om, så vi anger ingen siffra."),
+            ("p", "Gemensamt för dem är att likes och kommentarer följer med följarna, oftast i ungefär samma antal. Alla tre sprider leveransen över 30 dagar och förnyas varje månad tills du säger upp. Vill du köpa TikTok likes och delningar? Delningar och sparningar kan komma från samma människor, men det är inget vi ber om, så vi anger ingen siffra."),
             ("h2", "Varför paket och inte enskilda tjänster"),
             ("p", "Den som vill köpa TikTok-kommentarer och likes separat, eller köpa TikTok-följare och visningar från olika ställen, får siffror som inte stämmer: 10 000 likes på ett inlägg från ett konto med 800 följare är en varningsflagga för algoritmen. I ett paket växer likes, visningar och kommentarer i takt med dina följare, precis som verklig tillväxt ser ut. Det är också därför vi inte säljer det som andra kallar att köpa TikTok likes och visningar eller köpa TikTok-visningar och likes som lösa tjänster."),
             ("h2", "Vill du köpa billiga TikTok likes och visningar?"),
@@ -609,14 +609,14 @@ DATA = {
             ("Vad händer om månadens tillväxtmål inte nås?", "Tillväxttakten kan variera från månad till månad. Om vi till exempel inte når målet på 1 000 nya följare under en månad, registrerar vi skillnaden som tillväxt att ta igen åt dig. Antalet går inte förlorat: vi tar igen det under kommande månader, utöver de månadernas tillväxt, utan extra kostnad."),
             ("Vad ingår i varje paket?", "Äkta följare, likes, visningar och kommentarer från samma människor, utspritt över 30 dagar. Ju större paket, desto fler människor ser din profil."),
             ("Kan jag köpa TikTok-visningar och likes separat?", "Nej. Vi är en byrå och säljer tillväxt som paket, eftersom likes och visningar som inte stämmer med dina följare är en falsk signal. Att bara köpa TikTok views går alltså inte hos oss."),
-            ("Är siffrorna fasta?", "Följarsiffrorna är typiska intervall per månad. Likes och kommentarer kommer naturligt, för riktiga människor väljer själva, så varje månad blir lite olika."),
+            ("Är siffrorna fasta?", "Intervallet gäller följarna, och det är en typisk månadssiffra. Likes och kommentarer kommer med dem, oftast ungefär lika många, men riktiga människor väljer själva, så varje månad blir lite olika."),
         ],
     },
     "likes": {
         "title": "Köpa TikTok likes från riktiga människor | Byråpaket",
         "description": "Köp TikTok likes från riktiga människor, inte bottar: likes kommer naturligt från dem som följer dig. Riktiga konton, organiska, från $79.99 i månaden.",
         "h1": ("TikTok likes från riktiga människor. ", "I varje paket."),
-        "lede": "TikTok likes hjälper bara när det finns en riktig människa bakom varenda en. Vi säljer inte likes i tusental; de ingår i våra paket, tillsammans med riktiga följare. Likes kommer naturligt från människorna som följer dig: vissa videor får fler, andra färre, så vi nämner inget antal.",
+        "lede": "TikTok likes hjälper bara när det finns en riktig människa bakom varenda en. Vi säljer inte likes i tusental; de ingår i våra paket, tillsammans med riktiga följare. Tillsammans med följarna kommer likes, oftast i ungefär samma antal, för det är samma besökare vi ber om båda sakerna.",
         "body": [
             ("h2", "Så går det till att köpa TikTok likes online med Sterr"),
             ("p", "Välj ett influencerpaket, ange ditt användarnamn och var din publik ska komma från, och betala säkert online på vår sajt. Från och med då visar vi din profil för riktiga människor varje dag och ber dem följa dig och gilla din senaste video. Var och en bestämmer själv. Köp TikTok likes nu och se de första inom några dagar, aldrig sekunder."),
@@ -626,7 +626,7 @@ DATA = {
                 "Rising Influencer ($149.99 i månaden): fler människor ser din profil, med starkare marknadsföring.",
                 "Pro Influencer ($279.99 i månaden): vår starkaste marknadsföring, med prioriterad placering.",
             ]),
-            ("p", "Letar du efter 5, 10, 25 eller 500 likes? Vi säljer inga paket med ett litet antal: varje paket ger riktiga människor hela månaden, och vi ber dem gilla din senaste video. Ett pris i månaden, inga tillägg."),
+            ("p", "Letar du efter 5, 10, 25 eller 500 likes? Vi säljer inga paket med ett litet antal: varje paket ger riktiga människor hela månaden, och vi ber dem gilla din senaste video. Antalet likes brukar motsvara antalet nya följare ganska väl, så ett större paket ger också fler av dem. Ett pris i månaden, inga tillägg."),
             ("h2", "Riktiga människor, riktiga konton, äkta likes"),
             ("p", "Köpa äkta TikTok likes som engagerar: äkta, organiska likes från riktiga konton som ser äkta ut eftersom de är det. Hög kvalitet betyder en människa som såg ditt inlägg och tryckte på gilla, inte ett skript. Är dina TikTok likes äkta syns det: likes från riktiga människor är realistiska i antal och i rytm, och de droppar in efter hand, inte alla på en gång."),
             ("h2", "Videolikes och likes på inlägg efter inlägg"),
@@ -654,7 +654,7 @@ DATA = {
             ("h2", "Därför passar en prenumeration per månad"),
             ("p", "Tillväxt är ingen engångsgrej. Med en prenumeration får nya människor se din profil månad efter månad, och när du publicerar en ny video är det just den vi ber dem gilla. Du kan säga upp när du vill; månaden du har betalat för löper till sitt slut."),
             ("ul", [
-                "Starter Creator: nya människor ser din profil varje dag, och likes kommer naturligt.",
+                "Starter Creator: nya människor ser din profil varje dag, och med följarna kommer likes, för det mesta i liknande antal.",
                 "Rising Influencer: fler människor ser din profil, med starkare marknadsföring.",
                 "Pro Influencer: vår starkaste marknadsföring, med prioriterad placering.",
             ]),
@@ -680,7 +680,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de första riktiga människorna ser din profil.",
                 "Vecka 1–2: likesen växer varje dag i takt med att nya följare kommer.",
-                "Dag 30: likes kommer naturligt från dem som har följt dig längs vägen; större paket når fler.",
+                "Dag 30: likes har vuxit i takt med följarna, oftast ungefär lika många; större paket når fler.",
             ]),
             ("h2", "No drop"),
             ("p", "Bottlikes försvinner när TikTok tar bort falska konton. Likes från riktiga människor försvinner inte i vågor, eftersom de inte kommer från sådana konton. Det är den enda ärliga formen av no drop."),
@@ -709,7 +709,7 @@ DATA = {
         "faqs": [
             ("Kan jag välja vilka videor som får likes?", "Nej. Vi ber besökarna gilla din senaste video. Vad de gillar utöver det väljer de själva. Ett större paket ger fler följare och starkare marknadsföring."),
             ("Följer människorna mig också?", "Många gör det: likes och följningar kommer från samma riktiga människor."),
-            ("Hur många likes per video?", "Det beror på videon och paketet; var och en bestämmer själv."),
+            ("Hur många likes per video?", "Vi lovar ingen siffra för en viss video. Under en månad hamnar likes oftast nära antalet nya följare, och var och en bestämmer själv vad de gillar."),
         ],
     },
     "views": {
@@ -790,13 +790,13 @@ DATA = {
         "title": "Köpa TikTok-kommentarer från riktiga människor | Byråpaket",
         "description": "Köp TikTok-kommentarer skrivna av riktiga människor: en del av våra influencerpaket. Inga bottar, ingen copy-paste.",
         "h1": ("TikTok-kommentarer från riktiga människor. ", "Skrivna av dem, om ditt inlägg."),
-        "lede": "Köper du TikTok-kommentarer från en tjänst med bottar får du samma fem fraser på varje inlägg. Våra paket ger riktiga människor, och några av dem kommenterar. Kommentarerna kommer naturligt, så vi lovar inget bestämt antal.",
+        "lede": "Köper du TikTok-kommentarer från en tjänst med bottar får du samma fem fraser på varje inlägg. Våra paket ger riktiga människor, och några av dem kommenterar. Tillsammans med följarna kommer det kommentarer, oftast i ungefär samma antal.",
         "body": [
             ("h2", "Så får du TikTok-kommentarer som räknas"),
             ("p", "Få TikTok-kommentarer på byråvis: vi visar din profil för riktiga människor och ber dem följa dig, gilla din senaste video och lämna en kommentar. Några av dem skriver något, med egna ord. Så går det till att få kommentarer på TikTok-inlägg som startar samtal."),
             ("h2", "Kommentarer i varje paket"),
             ("ul", [
-                "Starter Creator: varje dag ber vi nya besökare att lämna en kommentar.",
+                "Starter Creator: varje dag ber vi nya besökare att lämna en kommentar, och de brukar bli ungefär lika många som de nya följarna.",
                 "Rising Influencer: fler människor ser din profil, med starkare marknadsföring.",
                 "Pro Influencer: vår starkaste marknadsföring, så att flest människor ser din profil.",
             ]),
@@ -811,7 +811,7 @@ DATA = {
         "faqs": [
             ("Skriver ni kommentarerna?", "Nej. Riktiga människor skriver sina egna kommentarer, och därför låter de äkta."),
             ("Kan jag välja inläggen?", "Nej. Vi ber besökarna kommentera din senaste video. Ett större paket ger fler följare och starkare marknadsföring."),
-            ("Får varje inlägg kommentarer?", "Inget antal utlovas: varje besökare bestämmer själv om hen vill skriva något. Därför får vissa videor fler än andra."),
+            ("Får varje inlägg kommentarer?", "Det kan vi inte lova för den enskilda videon: varje besökare bestämmer själv om hen vill skriva något, så vissa videor får fler än andra."),
         ],
     },
     "comments_custom": {
@@ -835,7 +835,7 @@ DATA = {
         "faqs": [
             ("Kan jag bestämma vad kommentarerna ska säga?", "Nej. Riktiga människor skriver vad de tycker, och det är just därför kommentarerna passar."),
             ("Erbjuder ni kommentarer från verifierade konton?", "Nej. Att lova kommentarer från verifierade konton eller kändisar vore vilseledande."),
-            ("Hur många kommentarer får jag?", "Det går inte att säga i förväg: kommentarer kommer naturligt när någon har något att säga om din video."),
+            ("Hur många kommentarer får jag?", "För det mesta ungefär så många som du får nya följare. Det är dock upp till var och en om det finns något att säga om din video."),
         ],
     },
     "instant": {
