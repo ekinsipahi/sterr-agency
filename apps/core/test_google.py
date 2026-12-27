@@ -21,7 +21,7 @@ from apps.works.models import CaseStudy
 
 from . import google
 from .views import CHANGED_ON, INDEXNOW_KEY, REMOVED_SECTION, _all_sections
-from .written_on import CITIES, FIRST, HEADLINES, SECOND, WRITTEN_ON
+from .written_on import CITIES, FIRST, HEADLINES, LIKES_COMMENTS, SECOND, WRITTEN_ON
 
 META = '<meta name="googlebot" content="noindex">'
 
@@ -78,15 +78,16 @@ class OpenToGoogle(TestCase):
         reopened = {path for path in everything if google.was_closed(path)}
         self.assertGreater(len(reopened), 1300)
         self.assertGreater(len(everything - reopened), 100)
-        # A page the searches were written on carries the day of its last step. The first step is listed only for pages that
-        # never left Google; no page stands in two lists or twice in one.
+        # A page whose text changed carries the day of its last step. The first step is listed only for pages that never
+        # left Google; no page stands in two lists or twice in one.
         self.assertLessEqual(set(WRITTEN_ON), everything)
-        self.assertEqual(len(WRITTEN_ON), len(FIRST) + len(SECOND) + len(CITIES) + len(HEADLINES))
+        self.assertEqual(len(WRITTEN_ON), sum(map(len, (FIRST, SECOND, CITIES, HEADLINES, LIKES_COMMENTS))))
         self.assertFalse(set(FIRST) & reopened)
         self.assertEqual(listed["/en/instagram-followers/instagram-growth-agency/"], "2026-12-24")
-        self.assertEqual(listed["/en/instagram-followers/"], "2026-12-25")
-        self.assertEqual(listed["/en/tiktok-packages/"], "2026-12-25")
-        self.assertEqual(listed["/en/custom-tiktok-comments/"], "2026-12-26")
+        self.assertEqual(listed["/en/instagram-followers/should-you-buy-instagram-followers/"], "2026-12-25")
+        self.assertEqual(listed["/en/tiktok-instant-vs-gradual/"], "2026-12-26")
+        for path in ("/en/instagram-followers/", "/en/tiktok-packages/", "/en/custom-tiktok-comments/", reverse("core:terms")):
+            self.assertEqual(listed[path], "2026-12-27", path)
         for path in ("/", "/en/about/", "/dental-tourism/"):
             self.assertEqual(listed[path], CHANGED_ON, path)
         for path, lastmod in listed.items():
