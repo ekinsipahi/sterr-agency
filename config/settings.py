@@ -201,12 +201,6 @@ GROWTH_API_TOKEN = env("GROWTH_API_TOKEN", default="")
 LINKSTERR_API_URL = env("LINKSTERR_API_URL", default="https://linksterr.com")
 # Tests never call Linksterr; the ones about it set their own token.
 LINKSTERR_AGENCY_TOKEN = "" if "test" in sys.argv[1:2] else env("LINKSTERR_AGENCY_TOKEN", default="")
-# Sites that sell through our Stripe account and keep their packages in our tables: we pass their payments on and give
-# their packages to Linksterr (apps/growth/relay.py). They have the token above too. plan_app: how their website plans are
-# marked in Stripe. Empty in tests, like the token.
-SERVED_SITES = {} if "test" in sys.argv[1:2] else {
-    "sterrmarketing.com": {"url": "https://sterrmarketing.com", "plan_app": "sterrmarketing-plan", "name": "Sterr Marketing"},
-}
 
 # --- Languages of everything except the follower pages ------------------------
 # The agency pages (home, services, industries, guides, about), the dental tourism pages and the

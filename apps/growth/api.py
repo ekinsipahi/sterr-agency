@@ -5,8 +5,7 @@ running, renewed, resumed or ended.
 
 GET  /growth/api/subscriptions/?status=active   accounts to grow, newest first (default: active;
      several: status=active,past_due,canceled; packages that ended over 90 days ago are left out;
-     the Linksterr token sees only paid packages in those three statuses, and also those of the sites
-     we work for, settings.SERVED_SITES). platform is instagram,
+     the Linksterr token sees only paid packages in those three statuses). platform is instagram,
      tiktok or youtube; a YouTube package may carry video_url, the video its viewers are sent to.
 POST /growth/api/stats/                         one day's numbers or {"updates": [...]}:
      {"subscription_id": 12, "date": "2026-11-04", "followers": 5120,
@@ -33,8 +32,7 @@ from django.utils.dateparse import parse_date
 from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_GET, require_POST
 
-from . import last_day, relay
-from .constants import SITE_KEY
+from . import last_day
 from .models import AgencySubscription, SubscriptionStat
 
 MAX_UPDATES = 500
@@ -62,10 +60,7 @@ def _iso(value):
 
 
 def _sub_json(s):
-    # Linksterr writes the id as it is into the campaign's name and the team's email ("Sterr #12"): a package of another
-    # site says there whose it is ("Sterr #12 · Sterr Marketing").
-    served = settings.SERVED_SITES.get(s.site)
-    return {"id": f"{s.pk} · {served['name']}" if served else s.pk, "platform": s.platform, "handle": s.handle, "location": s.location, "status": s.status,
+    return {"id": s.pk, "platform": s.platform, "handle": s.handle, "location": s.location, "status": s.status,
             # YouTube: the video Linksterr sends new viewers to ("" = the channel page).
             "video_url": s.video_url if s.platform == "youtube" else "",
             "plan": s.plan, "amount": float(s.amount), "started_at": _iso(s.started_at),
@@ -79,15 +74,10 @@ def subscriptions(request):
     caller = _caller(request, read_only=True)
     if caller is None:
         return JsonResponse({"error": "unauthorized"}, status=401)
-    statuses = request.GET.get("status", "active").split(",")
-    if caller == "linksterr":  # only paid packages, only what its campaigns need; also those of the sites we work for
-        qs = AgencySubscription.every_site.filter(site__in=(SITE_KEY, *settings.SERVED_SITES), status__in=statuses)
-        # A package paid for before its username is known has no account to promote yet.
-        qs = qs.filter(status__in=LINKSTERR_STATUSES).exclude(started_at=None).exclude(handle="")
+    qs = AgencySubscription.objects.filter(status__in=request.GET.get("status", "active").split(","))
+    if caller == "linksterr":  # only paid packages, only what its campaigns need
+        qs = qs.filter(status__in=LINKSTERR_STATUSES).exclude(started_at=None)
         last_day.run_soon()    # this visit comes every 15 minutes: the clock for the "renews tomorrow" emails
-        relay.wake_soon()
-    else:
-        qs = AgencySubscription.objects.filter(status__in=statuses)
     # A package that ended long ago has nothing left to stop; keeping it out keeps every running one in.
     qs = qs.exclude(status="canceled", canceled_at__lt=timezone.now() - timedelta(days=ENDED_DAYS))
     qs = qs.order_by("-started_at", "-created_at")[:MAX_SUBSCRIPTIONS]
