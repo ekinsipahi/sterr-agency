@@ -14,6 +14,7 @@ from django.core import signing
 from django.core.exceptions import PermissionDenied
 from django.core.cache import cache
 from django.contrib.admin.views.decorators import staff_member_required
+from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect, render
 from django.urls import reverse
 from django.utils import formats, timezone, translation
@@ -291,6 +292,8 @@ def _to_stripe(request, sub, code):
 
 
 def verify(request, token):
+    if request.method == "HEAD":   # a mail program looks whether the link is there: this uses up no payment page
+        return HttpResponse()
     code = _lang(request)
     try:
         data = signing.loads(token, salt=VERIFY_SALT, max_age=VERIFY_MAX_AGE)

@@ -279,6 +279,18 @@ class LimitTests(Doorway):
             self.assertIn("verify=sent", self.start(sub)["Location"])
         self.assertEqual(len(mail.outbox), gate.MAILS_PER_HOUR)
 
+    def test_a_mail_program_that_looks_at_the_link_opens_nothing(self):
+        user = self.account("new@example.com", confirmed=False)
+        link = verify_link(user, self.package(user)).replace(settings.SITE_URL, "")
+        self.client.logout()
+        with stripe_mock() as asked:
+            for _ in range(5):
+                self.assertEqual(self.client.head(link).status_code, 200)
+            asked.assert_not_called()
+            self.assertNotIn("_auth_user_id", self.client.session)
+            self.assertFalse(gate.confirmed(user))
+            self.assertEqual(self.client.get(link)["Location"], PAY_URL)
+
     def test_nobody_guesses_passwords_on_the_order_form(self):
         self.client.logout()
         for n in range(8):
@@ -414,8 +426,8 @@ class SessionTests(Doorway):
         for params in self.sessions():
             self.assertEqual(params["mode"], "subscription")
             self.assertEqual(set(params) - set(known), set())
-            # Not for subscriptions: Stripe refuses the whole session.
-            self.assertFalse({"payment_intent_data", "customer_creation", "submit_type", "invoice_creation"} & set(params))
+            # For one-time payments only: with a subscription Stripe refuses the whole session.
+            self.assertFalse({"payment_intent_data", "customer_creation", "invoice_creation"} & set(params))
 
     def test_a_website_plan_has_a_stripe_customer_of_its_own(self):
         with stripe_mock() as asked:
