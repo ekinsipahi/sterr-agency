@@ -263,8 +263,8 @@ DATA = {
             ("h2", "Ce qu'apporte un mois de Starter Creator"),
             ("ul", [
                 "En général 1 000 à 4 000 nouveaux abonnés.",
-                "Des likes : les personnes qui vous suivent les laissent naturellement, plus sur certaines publications, moins sur d'autres.",
-                "Des commentaires, écrits par les personnes qui ont quelque chose à dire.",
+                "Des likes, qui viennent avec les nouveaux abonnés, le plus souvent en quantité voisine.",
+                "Des commentaires écrits par de vraies personnes, là aussi d'ordinaire en nombre proche.",
                 "Des vues venant des mêmes personnes.",
             ]),
             ("p", "Côté abonnés, Rising Influencer apporte en général environ le double, Pro Influencer environ quatre fois plus. Ce sont des estimations fondées sur ce que font réellement de vraies personnes. Chaque abonné a choisi de vous suivre : certains mois en apportent plus, d'autres moins. TikTok observe le comportement de votre audience : de vraies personnes peuvent regarder, aimer et commenter, alors qu'un faux abonné ne fait rien de tout cela."),
@@ -307,7 +307,7 @@ DATA = {
             ("callout", "Achetez de vrais abonnés TikTok avec nos packs agence : abonnés, likes et commentaires, dès $79.99 par mois."),
         ],
         "faqs": [
-            ("De vrais abonnés vont-ils aussi m'apporter des likes et des vues ?", "En général, oui : les likes viennent naturellement de vos nouveaux abonnés, certaines vidéos en reçoivent beaucoup, d'autres moins, c'est pourquoi nous n'annonçons aucun chiffre. Nous leur demandons aussi de regarder votre dernière vidéo, de l'aimer et de laisser un commentaire, et c'est à chacun de décider. Nous ne vendons ni likes ni vues à part, car des chiffres sans personne derrière sont un faux signal."),
+            ("De vrais abonnés vont-ils aussi m'apporter des likes et des vues ?", "Pour les likes, en général oui : ils arrivent avec vos nouveaux abonnés, le plus souvent en nombre à peu près égal. Nous leur demandons aussi de regarder votre dernière vidéo, de l'aimer et de laisser un commentaire, et c'est à chacun de décider. Nous ne vendons ni likes ni vues à part, car des chiffres sans personne derrière sont un faux signal."),
             ("Qu'est-ce qui en fait des abonnés TikTok de qualité ?", "Ce sont de vraies personnes qui ont vu votre profil et choisi de vous suivre. La qualité, c'est qui est derrière l'abonnement, pas la vitesse d'arrivée."),
             ("Puis-je cibler une ville précise ?", "Vous pouvez indiquer la ville, la région ou le pays qui compte le plus pour vous, et c'est là que nous essayons d'abord. Nous ne pouvons pas promettre que tous viendront du même endroit."),
         ],
@@ -358,7 +358,7 @@ DATA = {
             ("Que se passe-t-il si l’objectif de croissance mensuel n’est pas atteint ?", "Le rythme de croissance peut varier d’un mois à l’autre. Par exemple, si nous n’atteignons pas l’objectif de 1 000 nouveaux abonnés sur un mois, nous enregistrons la différence comme une croissance à compléter pour vous. Ce nombre n’est pas perdu : nous le rattrapons les mois suivants, en plus de la croissance de ces mois, sans frais supplémentaires."),
             ("Combien de temps pour 1 000 vrais abonnés ?", "Avec Starter Creator, généralement dès le premier mois. De vraies personnes suivent à leur rythme, donc chaque mois est un peu différent."),
             ("Est-ce un pack unique de 1 000 ?", "Non. Nous vendons la croissance sous forme de packs agence mensuels ; Starter Creator coûte $79.99 par mois, résiliable à tout moment depuis votre compte."),
-            ("Ai-je aussi des likes et des commentaires ?", "Oui, venant des mêmes vraies personnes : les likes arrivent naturellement avec vos nouveaux abonnés, et certains ajoutent un commentaire."),
+            ("Ai-je aussi des likes et des commentaires ?", "Oui. Avec vos nouveaux abonnés viennent aussi leurs likes et leurs commentaires, généralement en nombre proche, et chacun décide pour lui-même."),
             ("1000 abonnés TikTok pas cher : à quoi s'attendre ?", "Un prix très bas cache le plus souvent des comptes qui ne sont pas de vraies personnes : des bots qui n'aiment pas et ne commentent pas. Nous ne prétendons pas être les moins chers : Starter Creator coûte $79.99 par mois et permet généralement d'atteindre 1 000 abonnés dès le premier mois. Certains cherchent « 1000 followers TikTok pas cher » : la réponse est la même."),
         ],
     },
@@ -383,7 +383,7 @@ DATA = {
         "faqs": [
             ("Combien de temps pour 2 000 vrais abonnés ?", "Avec Rising Influencer, généralement dès le premier mois. De vraies personnes suivent à leur rythme, donc chaque mois est un peu différent."),
             ("Est-ce un pack unique de 2 000 ?", "Non. Nous vendons la croissance sous forme de packs agence mensuels ; Rising Influencer coûte $149.99 par mois, résiliable à tout moment depuis votre compte."),
-            ("Ai-je aussi des likes et des commentaires ?", "Oui. Les personnes qui vous suivent aiment et commentent naturellement ce qui leur plaît ; certaines publications en reçoivent plus que d'autres."),
+            ("Ai-je aussi des likes et des commentaires ?", "Oui. Les mêmes visiteurs sont invités à s'abonner, à aimer et à commenter : les trois chiffres restent donc d'ordinaire assez proches, même si chacun reste libre."),
         ],
     },
     "pack_3k": {
@@ -407,7 +407,7 @@ DATA = {
         "faqs": [
             ("Combien de temps pour 3 000 vrais abonnés ?", "Avec Rising Influencer, généralement un à deux mois. De vraies personnes suivent à leur rythme, donc chaque mois est un peu différent."),
             ("Est-ce un pack unique de 3 000 ?", "Non. Nous vendons la croissance sous forme de packs agence mensuels ; Rising Influencer coûte $149.99 par mois, résiliable à tout moment depuis votre compte."),
-            ("Ai-je aussi des likes et des commentaires ?", "Oui, des mêmes vraies personnes. Ils viennent naturellement de vos abonnés, c'est pourquoi le pack n'en fixe pas le nombre."),
+            ("Ai-je aussi des likes et des commentaires ?", "Oui, des mêmes vraies personnes, et le plus souvent en nombre voisin de celui des nouveaux abonnés."),
         ],
     },
     "pack_5k": {
@@ -431,7 +431,7 @@ DATA = {
         "faqs": [
             ("Combien de temps pour 5 000 vrais abonnés ?", "Avec Pro Influencer, généralement un à deux mois. De vraies personnes suivent à leur rythme, donc chaque mois est un peu différent."),
             ("Est-ce un pack unique de 5 000 ?", "Non. Nous vendons la croissance sous forme de packs agence mensuels ; Pro Influencer coûte $279.99 par mois, résiliable à tout moment depuis votre compte."),
-            ("Ai-je aussi des likes et des commentaires ?", "Oui : les personnes qui vous suivent sont aussi celles qui aiment et commentent, naturellement, chacune quand elle en a envie."),
+            ("Ai-je aussi des likes et des commentaires ?", "Oui. Les likes et les commentaires suivent les abonnés, en général dans des quantités semblables, et chacun fait comme il veut."),
         ],
     },
     "pack_10k": {
@@ -447,7 +447,7 @@ DATA = {
             ("ul", [
                 "Premier mois : en général 4 000 à 16 000 nouveaux abonnés.",
                 "Deuxième et troisième mois : votre profil continue d'être montré chaque jour à de nouvelles personnes.",
-                "En route vers les 10k : likes et commentaires viennent naturellement de vos nouveaux abonnés.",
+                "En route vers les 10k : des likes et des commentaires arrivent avec les abonnés, d'habitude en nombre proche.",
             ]),
             ("h2", "Pourquoi 10 000 en un jour, ce seraient des bots"),
             ("p", "Les sites qui vendent 10 000 abonnés en un jour vendent des bots. Ils n'aiment pas, ne commentent pas, sont supprimés par vagues, et ceux qui restent font baisser en silence la portée de vos vidéos."),
@@ -525,8 +525,8 @@ DATA = {
             ("ul", [
                 "Premiers jours : les premiers vrais abonnés, likes et commentaires.",
                 "Un mois : en général 1 000 à 4 000 nouveaux abonnés avec Starter Creator, jusqu'à 4 000 à 16 000 avec Pro Influencer.",
-                "Likes : ils viennent naturellement de vos nouveaux abonnés, sans chiffre annoncé.",
-                "Commentaires : écrits par les personnes qui ont quelque chose à dire.",
+                "Likes : la plupart du temps, à peu près aussi nombreux que les nouveaux abonnés.",
+                "Commentaires : écrits à la main par de vraies personnes, et en général en nombre voisin eux aussi.",
             ]),
             ("h2", "À quoi ressemble une croissance au jour le jour"),
             ("p", "De nouveaux abonnés arrivent chaque jour, davantage les jours où une vidéo marche bien, moins les autres. Ce rythme irrégulier, c'est celui d'une vraie croissance."),
@@ -628,14 +628,14 @@ DATA = {
             ("Que se passe-t-il si l’objectif de croissance mensuel n’est pas atteint ?", "Le rythme de croissance peut varier d’un mois à l’autre. Par exemple, si nous n’atteignons pas l’objectif de 1 000 nouveaux abonnés sur un mois, nous enregistrons la différence comme une croissance à compléter pour vous. Ce nombre n’est pas perdu : nous le rattrapons les mois suivants, en plus de la croissance de ces mois, sans frais supplémentaires."),
             ("Que contient chaque pack ?", "De vrais abonnés, likes, vues et commentaires venant des mêmes personnes, répartis sur 30 jours. Plus le pack est grand, plus il y a de personnes qui voient votre profil."),
             ("Puis-je acheter des vues et des likes TikTok seuls ?", "Non. Nous sommes une agence et nous vendons la croissance en packs, parce que des likes et des vues qui ne correspondent pas à vos abonnés sont un faux signal."),
-            ("Les chiffres sont-ils fixes ?", "Pour les abonnés, ce sont des fourchettes mensuelles habituelles : de vraies personnes choisissent de suivre, donc chaque mois est un peu différent. Les likes et les commentaires viennent naturellement de ces personnes, et le pack n'en fixe pas le nombre."),
+            ("Les chiffres sont-ils fixes ?", "Pour les abonnés, ce sont des fourchettes mensuelles habituelles : de vraies personnes choisissent de suivre, donc chaque mois est un peu différent. Avec eux arrivent des likes et des commentaires, d'ordinaire en nombre semblable, puisque ce sont les mêmes personnes qui sont invitées."),
         ],
     },
     "likes": {
         "title": "Acheter des likes TikTok de vraies personnes | Packs agence",
         "description": "Achetez des likes TikTok de vraies personnes, pas de bots : ils viennent naturellement de vos nouveaux abonnés. Vrais comptes, dès $79.99 par mois.",
         "h1": ("Des likes TikTok de vraies personnes. ", "Dans chaque pack."),
-        "lede": "Les likes TikTok n'aident que si une vraie personne se cache derrière chacun. Nous ne vendons pas de likes au millier ; nos packs amènent de vraies personnes sur votre profil, et les likes viennent naturellement de celles qui vous suivent.",
+        "lede": "Les likes TikTok n'aident que si une vraie personne se cache derrière chacun. Nous ne vendons pas de likes au millier ; nos packs amènent de vraies personnes sur votre profil, et les likes accompagnent les nouveaux abonnés, généralement en nombre voisin.",
         "body": [
             ("h2", "Comment acheter des likes TikTok en ligne avec Sterr"),
             ("p", "Choisissez un pack influenceur, indiquez votre nom d'utilisateur et le pays ou la ville que vous visez en priorité, puis payez en ligne en toute sécurité. Dès lors, nous montrons chaque jour votre profil à de vraies personnes et leur demandons de vous suivre et d'aimer votre dernière vidéo. C'est à chacune de décider. Vous pouvez acheter des likes TikTok maintenant et voir les premiers en quelques jours, jamais en quelques secondes."),
@@ -645,7 +645,7 @@ DATA = {
                 "Rising Influencer ($149.99 par mois) : une promotion plus forte, donc plus de personnes voient votre profil.",
                 "Pro Influencer ($279.99 par mois) : notre promotion la plus forte, avec mise en avant prioritaire.",
             ]),
-            ("p", "Aucun pack ne fixe un total : certaines publications reçoivent plus de likes, d'autres moins. Vous cherchez 5, 10, 25 ou 500 likes ? Nous ne vendons ni un nombre de likes ni des packs en petite quantité : chaque pack vous amène de vraies personnes tout au long du mois, et nous leur demandons d'aimer votre dernière vidéo."),
+            ("p", "Les trois suivent la même règle : on compte en général à peu près autant de likes que de nouveaux abonnés. Vous cherchez 5, 10, 25 ou 500 likes ? Nous ne vendons ni un nombre de likes ni des packs en petite quantité : chaque pack vous amène de vraies personnes tout au long du mois, et nous leur demandons d'aimer votre dernière vidéo."),
             ("h2", "Vraies personnes, vrais comptes, likes authentiques"),
             ("p", "Acheter de vrais likes TikTok qui engagent : des likes authentiques et organiques, venant de vrais comptes qui ont l'air vrais parce qu'ils le sont. De qualité, cela veut dire une personne qui a vu votre publication et appuyé sur j'aime, pas un script. Les vrais likes TikTok laissés par de vraies personnes sont réalistes en nombre comme en rythme : ils arrivent au fur et à mesure, jamais tous d'un coup, et les comptes qui ont l'air vrais le sont vraiment."),
             ("h2", "Likes sur les vidéos et likes sur les publications"),
@@ -684,7 +684,7 @@ DATA = {
         "faqs": [
             ("Les likes arrivent-ils sur chaque nouvelle publication ?", "Tout au long du mois, nous demandons aux nouveaux visiteurs d'aimer votre dernière vidéo : chaque nouvelle vidéo a donc son tour. Les personnes qui vous suivent déjà peuvent la voir et l'aimer aussi."),
             ("Puis-je mettre en pause ou résilier ?", "Résiliez à tout moment dans votre compte. La résiliation arrête le prochain paiement."),
-            ("Est-ce un abonnement ?", "Oui, mensuel. Le pack se renouvelle automatiquement ; les likes, eux, viennent naturellement des personnes qui vous suivent, sans total fixé d'avance."),
+            ("Est-ce un abonnement ?", "Oui, mensuel. Le pack se renouvelle automatiquement ; les likes arrivent mois après mois avec les abonnés, le plus souvent en quantité comparable."),
         ],
     },
     "likes_gradual": {
@@ -699,7 +699,7 @@ DATA = {
             ("ul", [
                 "Jours 1 à 3 : les premières vraies personnes voient votre profil.",
                 "Semaines 1 à 2 : les likes augmentent chaque jour à mesure que de nouveaux abonnés arrivent.",
-                "Jour 30 : les likes ont suivi le rythme de vos nouveaux abonnés, sans pic.",
+                "Jour 30 : likes et nouveaux abonnés ont avancé ensemble, le plus souvent en nombre proche, sans pic.",
             ]),
             ("h2", "Sans chute"),
             ("p", "Les likes de bots disparaissent quand TikTok supprime les faux comptes. Les likes de vraies personnes ne chutent pas par vagues, car ils ne viennent pas de ce genre de comptes."),
@@ -729,7 +729,7 @@ DATA = {
         "faqs": [
             ("Puis-je choisir les vidéos qui reçoivent des likes ?", "Non. Nous demandons aux visiteurs d'aimer votre dernière vidéo ; pour les autres, ce sont eux qui décident. Un pack plus grand apporte plus d'abonnés et une promotion plus forte."),
             ("Ces personnes me suivent-elles aussi ?", "Beaucoup, oui : likes et abonnements viennent des mêmes vraies personnes."),
-            ("Combien de likes par vidéo ?", "Il n'y a pas de chiffre fixe : les likes viennent naturellement de vos spectateurs, une vidéo en reçoit beaucoup, une autre moins. Cela dépend de la vidéo et du pack ; chaque visiteur décide lui-même de ce qu'il aime."),
+            ("Combien de likes par vidéo ?", "Nous ne promettons rien pour une vidéo précise. Sur l'ensemble du mois, les likes viennent avec les abonnés, en général en nombre comparable ; chaque visiteur décide lui-même de ce qu'il aime."),
             ("Achat likes TikTok : quand arrivent les premiers ?", "En quelques jours, jamais en quelques secondes. Nous montrons votre profil à de vraies personnes tout au long du mois, et les likes suivent le rythme de leurs visites."),
         ],
     },
@@ -811,7 +811,7 @@ DATA = {
         "title": "Acheter des commentaires TikTok de vraies personnes",
         "description": "Des commentaires TikTok écrits par de vraies personnes : ils viennent naturellement avec nos packs influenceur. Sans bots, sans copier-coller.",
         "h1": ("Des commentaires TikTok de vraies personnes. ", "Écrits par elles, sur votre publication."),
-        "lede": "Si vous achetez des commentaires TikTok auprès d'un service de bots, vous obtenez les cinq mêmes phrases sous chaque publication. Nos packs amènent de vraies personnes, et les commentaires viennent naturellement de celles qui vous suivent.",
+        "lede": "Si vous achetez des commentaires TikTok auprès d'un service de bots, vous obtenez les cinq mêmes phrases sous chaque publication. Nos packs amènent de vraies personnes, et des commentaires arrivent avec les nouveaux abonnés, généralement en nombre proche.",
         "body": [
             ("h2", "Comment avoir des commentaires TikTok qui comptent"),
             ("p", "Avoir des commentaires TikTok à la façon d'une agence : nous montrons votre profil à de vraies personnes et leur demandons de vous suivre, d'aimer votre dernière vidéo et de laisser un commentaire. Certaines le font, avec leurs propres mots. Voilà comment obtenir des commentaires sur les publications TikTok qui lancent de vraies conversations."),
@@ -821,7 +821,7 @@ DATA = {
                 "Rising Influencer : plus de personnes, avec une promotion plus forte.",
                 "Pro Influencer : notre promotion la plus forte.",
             ]),
-            ("p", "Aucun total n'est fixé d'avance : certaines publications font réagir, d'autres restent calmes."),
+            ("p", "Quel que soit le pack, il vient d'ordinaire à peu près autant de commentaires que de nouveaux abonnés ; un pack plus grand en amène donc plus."),
             ("h2", "Des commentaires TikTok à acheter ? Pourquoi nous ne les vendons pas seuls"),
             ("p", "Acheter des commentaires sur TikTok auprès de services instantanés, c'est recevoir des commentaires de comptes sans abonnés et sans historique. TikTok reconnaît ce schéma, et vos vrais visiteurs aussi. Les commentaires n'aident que s'ils viennent de personnes réellement présentes."),
             ("h2", "Likes sur les commentaires"),
@@ -833,7 +833,7 @@ DATA = {
         "faqs": [
             ("Écrivez-vous les commentaires ?", "Non. De vraies personnes écrivent leurs propres commentaires, c'est pour cela qu'ils sonnent vrai."),
             ("Puis-je choisir les publications ?", "Non. Nous demandons aux visiteurs de commenter votre dernière vidéo. Un pack plus grand apporte plus d'abonnés et une promotion plus forte."),
-            ("Chaque publication recevra-t-elle des commentaires ?", "Aucun nombre n'est promis : chaque visiteur décide d'écrire quelque chose ou non."),
+            ("Chaque publication recevra-t-elle des commentaires ?", "Rien n'est promis pour une publication en particulier : chaque visiteur choisit d'écrire ou non."),
             ("Achat commentaire TikTok à l'unité : est-ce possible ?", "Non. Nous demandons aux visiteurs de vous suivre, d'aimer votre dernière vidéo et de laisser un commentaire, et chacun décide. Les commentaires arrivent donc avec les abonnés et les likes, dans un pack mensuel."),
             ("Peut-on acheter des commentaires TikTok français ?", "Vous pouvez indiquer la France, la Belgique, la Suisse ou une ville, et c'est là que nous essayons d'abord. La langue, elle, ne se commande pas : chacun écrit dans la sienne, et nous ne promettons pas que tous les commentaires seront en français."),
         ],
@@ -859,7 +859,7 @@ DATA = {
         "faqs": [
             ("Puis-je vous dire ce que les commentaires doivent contenir ?", "Non. De vraies personnes écrivent ce qu'elles pensent, et c'est justement pour cela que les commentaires collent."),
             ("Proposez-vous des commentaires de comptes certifiés ?", "Non. Promettre des commentaires de comptes certifiés ou de célébrités serait trompeur."),
-            ("Combien de commentaires vais-je recevoir ?", "Le pack ne fixe pas de nombre. Les commentaires viennent naturellement de vos abonnés : une publication qui pose une question en reçoit souvent plus qu'une autre."),
+            ("Combien de commentaires vais-je recevoir ?", "Le plus souvent, sur le mois, leur nombre est proche de celui des nouveaux abonnés, car les mêmes personnes sont invitées à écrire. Une publication qui pose une question en reçoit souvent plus qu'une autre."),
         ],
     },
     "instant": {
