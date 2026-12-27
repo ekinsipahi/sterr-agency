@@ -84,6 +84,8 @@ UI = {
     "err_login": "Der findes allerede en konto med denne e-mail, og adgangskoden passer ikke. Har du glemt den? Nulstil den fra login-siden.",
     "err_rate": "For mange forsøg. Prøv igen senere.",
     "err_payment": "Betalingen kunne ikke starte. Prøv igen, eller skriv til os på WhatsApp.",
+    "err_cards": "Flere kortbetalinger blev afvist. Prøv igen om 24 timer, eller skriv til os på WhatsApp.",
+    "err_bot": "Sikkerhedstjekket gik ikke igennem. Prøv igen, eller skriv til os på WhatsApp.",
     "canceled": "Betalingen blev annulleret. Dit abonnement er gemt på din konto, og du kan starte det når som helst.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes og kommentarer følger med. ", "Fra de samme rigtige mennesker."),
@@ -137,7 +139,6 @@ UI = {
     "verify_sent": "Tjek din indbakke: vi har sendt et bekræftelseslink. Det fører dig direkte til sikker betaling.",
     "verify_done": "Din e-mail er bekræftet.",
     "verify_invalid": "Bekræftelseslinket er ugyldigt eller udløbet. Send et nyt nedenfor.",
-    "acc_payment_error": "Betalingen kunne ikke starte. Prøv igen, eller skriv til os på WhatsApp.",
     "acc_cancel": "Opsig abonnementet",
     "acc_resume": "Behold abonnementet",
     "acc_resumed": "Dit abonnement fortsætter og fornyes automatisk.",

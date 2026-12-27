@@ -1,6 +1,7 @@
 {% extends "legal/_base.html" %}
 {% block meta %}{% include "partials/meta.html" with title="KVKK Aydınlatma Metni | Sterr Agency" description="6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında Sterr Technologies OÜ tarafından hazırlanan aydınlatma metni." %}{% endblock %}
 {% block legal_title %}KVKK Aydınlatma Metni{% endblock %}
+{% block legal_updated %}{% if turnstile_key %}27 Aralık 2026{% else %}{{ block.super }}{% endif %}{% endblock %}
 {% block legal_body %}
 <p>6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") md. 10 uyarınca, veri sorumlusu sıfatıyla <strong>{{ company.legal_name }}</strong> ("Sterr Agency") olarak kişisel verilerinizin işlenmesine ilişkin sizi bilgilendirmek isteriz.</p>
 
@@ -17,7 +18,7 @@
   <li><strong>Kimlik:</strong> ad, soyad.</li>
   <li><strong>İletişim:</strong> telefon numarası, e-posta adresi, il bilgisi.</li>
   <li><strong>Müşteri işlem:</strong> işletme adı, web sitesi / sosyal medya hesabı, sektör, hedef, bütçe aralığı, içerik durumu, başlangıç zamanı, mesaj içeriği.</li>
-  <li><strong>İşlem güvenliği:</strong> IP adresi, tarayıcı bilgisi, form gönderim zamanı.</li>
+  <li><strong>İşlem güvenliği:</strong> IP adresi, tarayıcı bilgisi, form gönderim zamanı.{% include "legal/_bot_check.html" %}</li>
   <li><strong>Pazarlama:</strong> başvurunun geldiği sayfa ve kampanya parametreleri (UTM), çerez verileri.</li>
 </ul>
 

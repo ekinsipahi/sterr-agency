@@ -179,8 +179,16 @@ STRIPE_WEBHOOK_SECRET = env("STRIPE_WEBHOOK_SECRET", default="")
 # Off: orders are taken as requests (team email via Resend, English auto-reply).
 # On: the order form goes to Stripe Checkout.
 GROWTH_PAYMENTS = env.bool("GROWTH_PAYMENTS", default=False)
-# A confirmed email before the first payment (keeps card-testing scripts out).
+# A confirmed email before the first payment (keeps card-testing scripts out). Off, a payment page still needs a
+# signed-in account; how many pages an account, an address and the whole site can open stands in apps/growth/gate.py.
 GROWTH_VERIFY_EMAIL = env.bool("GROWTH_VERIFY_EMAIL", default=True)
+# 3-D Secure on every payment page: automatic (Stripe decides), any (whenever the card can) or challenge (the bank always
+# asks). Not set: the influencer packages ask for "any", the website plans leave it to Stripe.
+STRIPE_3DS = env("STRIPE_3DS", default="").strip().lower()
+# Cloudflare Turnstile on the forms (apps/core/turnstile.py): on with both keys, off without them. With DEBUG only
+# Cloudflare's public test keys count. Tests set their own.
+TURNSTILE_SITE_KEY = "" if "test" in sys.argv[1:2] else env("TURNSTILE_SITE_KEY", default="").strip()
+TURNSTILE_SECRET_KEY = "" if "test" in sys.argv[1:2] else env("TURNSTILE_SECRET_KEY", default="").strip()
 LOGIN_URL = "growth:login"
 # Sign in with Google (Google Cloud → OAuth client, Web application). Authorized redirect URI:
 # https://sterragency.com/account/google/complete/

@@ -61,6 +61,12 @@ services:
         sync: false
       - key: STRIPE_WEBHOOK_SECRET
         sync: false
+      # Bot check on every form: Cloudflare → Turnstile → widget for sterragency.com, mode "Managed". Both or none: with both,
+      # no form goes through without it; without them only our own limits hold (the log says so at every start).
+      - key: TURNSTILE_SITE_KEY
+        sync: false
+      - key: TURNSTILE_SECRET_KEY
+        sync: false
       - key: GROWTH_API_TOKEN
         sync: false
       # Same value as LINKSTERR_AGENCY_TOKEN on the Linksterr service (delivery numbers for the dashboard)

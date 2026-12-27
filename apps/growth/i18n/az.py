@@ -84,6 +84,8 @@ UI = {
     "err_login": "Bu e-poçtla artıq hesab var və şifrə uyğun gəlmir. Şifrəni unutmusunuz? Giriş səhifəsindən sıfırlayın.",
     "err_rate": "Çox sayda cəhd. Bir az sonra yenidən yoxlayın.",
     "err_payment": "Ödənişi başlatmaq alınmadı. Yenidən yoxlayın və ya bizə WhatsApp-dan yazın.",
+    "err_cards": "Bir neçə kart ödənişi rədd edildi. 24 saat sonra yenidən yoxlayın və ya bizə WhatsApp-dan yazın.",
+    "err_bot": "Təhlükəsizlik yoxlaması alınmadı. Yenidən yoxlayın və ya bizə WhatsApp-dan yazın.",
     "canceled": "Ödəniş ləğv edildi. Abunəliyiniz hesabınızda saxlanılıb; istədiyiniz vaxt başlaya bilərsiniz.",
     # Shared blocks on the money pages
     "engagement_title": ("Bəyənmə və şərhlər paketə daxildir. ", "Eyni real insanlardan."),
@@ -137,7 +139,6 @@ UI = {
     "verify_sent": "E-poçtunuzu yoxlayın: təsdiq linki göndərdik. Link sizi birbaşa təhlükəsiz ödənişə aparır.",
     "verify_done": "E-poçtunuz təsdiqləndi.",
     "verify_invalid": "Bu təsdiq linki etibarsızdır və ya vaxtı bitib. Aşağıdan yenisini göndərin.",
-    "acc_payment_error": "Ödənişi başlatmaq alınmadı. Yenidən yoxlayın və ya bizə WhatsApp-dan yazın.",
     "acc_cancel": "Abunəliyi ləğv et",
     "acc_resume": "Abunəliyə davam et",
     "acc_resumed": "Abunəliyiniz davam edir və avtomatik yenilənəcək.",

@@ -33,6 +33,7 @@
       <div class="field">{{ form.message.label_tag }}{{ form.message }}{{ form.message.errors }}</div>
       <label class="consent">{{ form.consent }}<span>{{ form.consent.label }} <a href="{% url 'core:privacy' %}" hreflang="tr" target="_blank">{{ ui.privacy }}</a></span></label>
       {{ form.consent.errors }}
+      {% include "partials/bot_check.html" with action="dental" %}
       <button class="btn btn--signal btn--lg mt-s" type="submit" style="width:100%">{{ ui.f_submit }} {% include "partials/icons/arrow.svg" %}</button>
     </form>
   </div>

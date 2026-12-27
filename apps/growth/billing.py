@@ -10,8 +10,10 @@ from decimal import Decimal
 import stripe
 from django.conf import settings
 from django.core.cache import cache
+from django.utils import timezone
 
-from . import plan
+from . import gate, plan
+from .constants import SITE_KEY
 
 logger = logging.getLogger(__name__)
 
@@ -19,6 +21,7 @@ logger = logging.getLogger(__name__)
 STRIPE_LOCALES = {"en": "en", "tr": "tr", "de": "de", "nl": "nl", "fr": "fr", "it": "it", "es": "es", "pl": "pl",
                   "ru": "ru", "sv": "sv", "da": "da", "no": "nb", "ro": "ro"}
 PORTAL_TAG = "sterr-growth"  # metadata.app of the portal configuration setup_stripe creates
+THREE_D_SECURE = ("automatic", "any", "challenge")   # what Stripe knows (setting STRIPE_3DS)
 
 
 def metadata(obj):
@@ -61,8 +64,59 @@ def price_id(platform, plan_key):
     return found
 
 
+def _refused_cards(client, customer):
+    """How often a card of this customer was refused within gate.REFUSED_WINDOW: every try is a charge of its own."""
+    since = int((timezone.now() - gate.REFUSED_WINDOW).timestamp())
+    charges = client.v1.charges.list(params={"customer": customer, "created": {"gte": since}, "limit": 100}).data
+    return sum(charge.status == "failed" for charge in charges)
+
+
+def _account_customer(client, email, account, purpose, customer=""):
+    """The Stripe customer of an account, made before its first payment page: left alone Stripe makes a new one for every
+    page, and the cards refused to one account would never add up. Raises gate.Refused when they do, over everything the
+    account tried to buy. Found by our own marks, because other sites of ours share the Stripe account and may have a
+    customer with the same address."""
+    marks = {"site": SITE_KEY, "account": str(account)}
+    found = {c.id: metadata(c) for c in client.v1.customers.list(params={"email": email, "limit": 100}).data}
+    own = {key: noted for key, noted in found.items() if marks.items() <= noted.items()}
+    if sum(_refused_cards(client, key) for key in {customer, *own} - {""}) >= gate.REFUSED_CARDS:
+        raise gate.Refused("cards")
+    return (customer or next((key for key, noted in own.items() if noted.get("for") == purpose), "")
+            or client.v1.customers.create(params={"email": email, "metadata": {**marks, "for": purpose}}).id)
+
+
+def _three_d_secure(usual):
+    """STRIPE_3DS for every payment page; not set, each page asks for what it always asked for."""
+    if settings.STRIPE_3DS and settings.STRIPE_3DS not in THREE_D_SECURE:
+        logger.error("STRIPE_3DS must be one of %s; %s is used", ", ".join(THREE_D_SECURE), usual)
+        return usual
+    return settings.STRIPE_3DS or usual
+
+
+def open_session(params, email, user=None, customer="", purpose="packages", three_d_secure="automatic"):
+    """A Checkout session for a monthly subscription. Everything we sell opens its payment page here (behind
+    gate.payment_page): for one Stripe customer per account and purpose, not after too many refused cards, and it closes
+    after gate.PAGE_OPEN_FOR."""
+    client = _client()
+    if user is not None:
+        try:
+            customer = _account_customer(client, email, user.pk, purpose, customer)
+        except stripe.PermissionError:   # a key with fewer rights: the shop goes on as it did without this
+            logger.error("STRIPE_SECRET_KEY may not write customers or read charges: refused cards are not counted")
+    return client.v1.checkout.sessions.create(params={
+        "mode": "subscription",
+        "expires_at": int((timezone.now() + gate.PAGE_OPEN_FOR).timestamp()),
+        "payment_method_options": {"card": {"request_three_d_secure": _three_d_secure(three_d_secure)}},
+        # The name and address typed at the payment go onto the customer, as Stripe does with one it makes itself.
+        **({"customer": customer, "customer_update": {"name": "auto", "address": "auto"}} if customer
+           else {"customer_email": email}),
+        **params,
+    })
+
+
 def create_checkout(sub, success_url, cancel_url, customer="", note=""):
-    """`note`: the renewal and cancel terms in the page's language, shown above the pay button."""
+    """`note`: the renewal and cancel terms in the page's language, shown above the pay button.
+    `customer`: the Stripe customer of the packages this account has paid for: one portal for all of them."""
     package = plan.PLAN_BY_KEY[sub.plan]
     name = f"{sub.get_plan_display()} · {sub.platform_name} · Sterr Agency"
     metadata = {"subscription_id": str(sub.pk), "platform": sub.platform, "handle": sub.handle, "plan": sub.plan}
@@ -72,7 +126,6 @@ def create_checkout(sub, success_url, cancel_url, customer="", note=""):
         "currency": "usd", "unit_amount": plan.cents(package), "recurring": {"interval": "month"},
         "product_data": {"name": name}}}
     params = {
-        "mode": "subscription",
         "line_items": [line],
         "client_reference_id": str(sub.pk),
         "success_url": success_url,
@@ -81,17 +134,12 @@ def create_checkout(sub, success_url, cancel_url, customer="", note=""):
         "metadata": metadata,
         "subscription_data": {"metadata": metadata,
                               "description": f"{name} for @{sub.handle} ({sub.location[:80]})"},
-        # 3D Secure whenever the card supports it: a fraud chargeback on an authenticated
-        # payment is the card issuer's liability.
-        "payment_method_options": {"card": {"request_three_d_secure": "any"}},
     }
     if note:
         params["custom_text"] = {"submit": {"message": note[:1200]}}
-    if customer:
-        params["customer"] = customer  # one Stripe customer per account: one portal for all packages
-    else:
-        params["customer_email"] = sub.email
-    return _client().v1.checkout.sessions.create(params=params)
+    # 3D Secure whenever the card supports it ("any"): a fraud chargeback on an authenticated
+    # payment is the card issuer's liability.
+    return open_session(params, sub.email, user=sub.user, customer=customer, three_d_secure="any")
 
 
 def retrieve_checkout(session_id):

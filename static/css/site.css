@@ -476,6 +476,8 @@ fieldset.field legend { font-size: 14px; color: var(--muted); margin-bottom: 8px
 .compare__bad { color: var(--muted); }
 .compare__good { color: var(--text); font-weight: 600; }
 .form-alert--ok { border-color: rgba(212,255,58,.35); background: rgba(212,255,58,.07); color: var(--text); }
+.bot-check.is-shown { margin: 14px 0; }
+form[aria-busy="true"] [type="submit"] { opacity: .55; cursor: progress; }
 @media (max-width: 700px) { .stats--4 { grid-template-columns: repeat(2, 1fr); } .stats--4 .stat { padding: 22px 16px; } .stats--4 .stat:nth-child(odd) { border-right: 1px solid var(--line); } .stats--4 .stat:nth-last-child(-n+2) { border-bottom: 0; } }
 
 /* ---------- About: founder ---------- */

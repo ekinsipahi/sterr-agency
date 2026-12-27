@@ -22,17 +22,18 @@ from django.utils.http import url_has_allowed_host_and_scheme, urlsafe_base64_de
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_POST
 
+from apps.core import turnstile
 from apps.core.visitor import limit_key
+from apps.intl import checkout as plans
 
-from . import activity, billing, linksterr
+from . import activity, billing, gate, linksterr
 from .content import CONTENT, PLATFORM_NAMES, PLATFORMS, UI, page_path, platform_home, ui_for
 from .forms import LoginForm, NewPasswordForm, ResetRequestForm, SignupForm
 from .constants import PROFILE_URL
 from .models import AgencySubscription, Customer
-from .notifications import send_password_reset, send_verification
+from .notifications import send_password_reset
 from .plan import count
-from .views import (VERIFY_MAX_AGE, VERIFY_SALT, google_enabled, place_order, shell, start_checkout,
-                    sync, verify_link)
+from .views import VERIFY_MAX_AGE, VERIFY_SALT, confirm_first, google_enabled, place_order, see_other, shell, start_checkout, sync
 
 logger = logging.getLogger(__name__)
 TRIES, TRIES_WINDOW = 10, 60 * 60
@@ -70,6 +71,8 @@ def _ctx(request, code, mode, **extra):
     })
     if ctx["order_links"]:
         ctx["nav_cta_href"] = ctx["order_links"][0]["url"]
+    if mode in ("login", "signup") and (plan := _waiting(request)):
+        ctx["waiting"] = plans.shown(plan)
     ctx.update(extra)
     return ctx
 
@@ -81,6 +84,11 @@ def _next(request, code):
     return f"{reverse('growth:account')}?lang={code}"
 
 
+def _waiting(request):
+    """The website plan this visitor came to sign in for (apps.intl.checkout), or None."""
+    return plans.kept(request) if _next(request, "en") == reverse("intl:checkout") else None
+
+
 def account(request):
     code = _lang(request)
     if not request.user.is_authenticated:
@@ -88,8 +96,10 @@ def account(request):
     customer, _ = Customer.objects.get_or_create(user=request.user, defaults={"lang": code})
     activity.record(request, request.user, "dashboard")
     flags = {k: request.GET.get(k) for k in ("verify", "verified", "error", "reset", "resumed")}
+    sentence, _ = gate.SENTENCES.get(flags["error"], ("", 0))
     return render(request, "growth/account.html", _ctx(request, code, "dashboard", **_dashboard(request.user, code), customer=customer,
-                                                       flags=flags, payments=billing.enabled(), owner_email=request.user.email,
+                                                       flags=flags, refused=UI[code].get(sentence, ""), payments=billing.enabled(),
+                                                       owner_email=request.user.email,
                                                        signup_event=request.session.pop("growth_signup", None),
                                                        needs_verify=settings.GROWTH_VERIFY_EMAIL and not customer.email_verified))
 
@@ -225,6 +235,8 @@ def login_view(request):
     if request.method == "POST" and form.is_valid():
         if _limited(request, "login"):
             form.add_error(None, gu["err_rate"])
+        elif not turnstile.passed(request, "login"):
+            form.add_error(None, gu["err_bot"])
         else:
             user = authenticate(request, username=form.cleaned_data["email"], password=form.cleaned_data["password"])
             if user is None:
@@ -246,6 +258,8 @@ def signup_view(request):
         User = get_user_model()
         if _limited(request, "signup"):
             form.add_error(None, gu["err_rate"])
+        elif not turnstile.passed(request, "signup"):
+            form.add_error(None, gu["err_bot"])
         elif User.objects.filter(username=email).exists():
             form.add_error("email", gu["signup_exists"])
         else:
@@ -253,9 +267,8 @@ def signup_view(request):
             Customer.objects.create(user=user, lang=code)
             login(request, user, backend="django.contrib.auth.backends.ModelBackend")
             request.session["growth_signup"] = {"method": "email", "language": code}
-            if settings.GROWTH_VERIFY_EMAIL:
-                send_verification(email, verify_link(user))
-                return redirect(f"{reverse('growth:account')}?lang={code}&verify=sent")
+            if not gate.confirmed(user):
+                return confirm_first(request, code, plan=_waiting(request))
             return redirect(_next(request, code))
     return render(request, "growth/account.html", _ctx(request, code, "signup", form=form, next=request.GET.get("next", "")),
                   status=400 if form.errors else 200)
@@ -268,13 +281,22 @@ def logout_view(request):
     return redirect(page_path(code, "main") if code in CONTENT["instagram"] else "/")
 
 
+def _to_stripe(request, sub, code):
+    """On to Stripe for a saved package, or to the account page with the reason why not now."""
+    back = f"{reverse('growth:account')}?lang={code}"
+    try:
+        return see_other(start_checkout(request, sub, back))
+    except gate.Refused as refused:
+        return redirect(f"{back}&error={refused.why}")
+
+
 def verify(request, token):
     code = _lang(request)
     try:
         data = signing.loads(token, salt=VERIFY_SALT, max_age=VERIFY_MAX_AGE)
     except signing.BadSignature:
         return redirect(f"{reverse('growth:account')}?lang={code}&verify=invalid")
-    user = get_user_model().objects.filter(pk=data.get("u"), email=data.get("e")).first()
+    user = get_user_model().objects.filter(pk=data.get("u"), email=data.get("e"), is_active=True).first()
     if user is None:
         return redirect(f"{reverse('growth:account')}?lang={code}&verify=invalid")
     customer, _ = Customer.objects.get_or_create(user=user, defaults={"lang": code})
@@ -283,15 +305,12 @@ def verify(request, token):
     # The link proves the inbox: sign the person in (often a different browser or the phone).
     if not request.user.is_authenticated or request.user.pk != user.pk:
         login(request, user, backend="django.contrib.auth.backends.ModelBackend")
+    plan = data.get("p")
+    if plans.valid(plan) and not plans.bought(user, plan):
+        return plans.go_on(request, plan)
     sub = AgencySubscription.objects.filter(pk=data.get("s"), user=user, status="pending").first() if data.get("s") else None
     if sub is not None and billing.enabled():
-        try:
-            response = redirect(start_checkout(sub, f"{reverse('growth:account')}?lang={sub.lang}"))
-            response.status_code = 303
-            return response
-        except Exception:
-            logger.exception("Stripe checkout failed for subscription #%s", sub.pk)
-            return redirect(f"{reverse('growth:account')}?lang={code}&error=payment")
+        return _to_stripe(request, sub, sub.lang)
     return redirect(f"{reverse('growth:account')}?lang={code}&verified=1")
 
 
@@ -299,8 +318,11 @@ def verify(request, token):
 def resend_verification(request):
     code = _lang(request)
     if request.user.is_authenticated and not _limited(request, "verify"):
-        sub = AgencySubscription.objects.filter(user=request.user, status="pending").first()
-        send_verification(request.user.email, verify_link(request.user, sub), sub)
+        if not turnstile.passed(request, "resend"):
+            return redirect(f"{reverse('growth:account')}?lang={code}&error=bot")
+        plan = plans.kept(request)
+        sub = None if plan else AgencySubscription.objects.filter(user=request.user, status="pending").first()
+        return confirm_first(request, code, sub, plan)
     return redirect(f"{reverse('growth:account')}?lang={code}&verify=sent")
 
 
@@ -313,17 +335,11 @@ def pay(request, sub_id):
     sub = AgencySubscription.objects.filter(pk=sub_id, user=request.user, status="pending").first()
     if sub is None or not billing.enabled():
         return redirect(f"{reverse('growth:account')}?lang={code}")
-    customer, _ = Customer.objects.get_or_create(user=request.user, defaults={"lang": code})
-    if settings.GROWTH_VERIFY_EMAIL and not customer.email_verified:
-        send_verification(request.user.email, verify_link(request.user, sub), sub)
-        return redirect(f"{reverse('growth:account')}?lang={code}&verify=sent")
-    try:
-        response = redirect(start_checkout(sub, f"{reverse('growth:account')}?lang={code}"))
-        response.status_code = 303
-        return response
-    except Exception:
-        logger.exception("Stripe checkout failed for subscription #%s", sub.pk)
-        return redirect(f"{reverse('growth:account')}?lang={code}&error=payment")
+    if not turnstile.passed(request, "pay"):
+        return redirect(f"{reverse('growth:account')}?lang={code}&error=bot")
+    if not gate.confirmed(request.user):
+        return confirm_first(request, code, sub)
+    return _to_stripe(request, sub, code)
 
 
 def _cancelable(sub):
@@ -391,10 +407,14 @@ def billing_portal(request):
     back = f"{settings.SITE_URL}{reverse('growth:account')}?lang={code}"
     if not customer or not billing.connected():
         return redirect(back)
+    if _limited(request, "billing"):
+        return redirect(f"{back}&error=rate")
+    if not turnstile.passed(request, "billing"):
+        return redirect(f"{back}&error=bot")
+    if not gate.confirmed(request.user):
+        return confirm_first(request, code)
     try:
-        response = redirect(billing.portal_url(customer, back, code))
-        response.status_code = 303
-        return response
+        return see_other(billing.portal_url(customer, back, code))
     except Exception:
         logger.exception("Stripe portal failed for %s", request.user.pk)
         return redirect(f"{back}&error=payment")
@@ -406,14 +426,18 @@ def reset_request(request):
     form = ResetRequestForm(request.POST or None, ui=gu)
     sent = False
     if request.method == "POST" and form.is_valid():
-        if not _limited(request, "reset"):
+        limited = _limited(request, "reset")
+        if not limited and not turnstile.passed(request, "reset"):
+            form.add_error(None, gu["err_bot"])
+        else:
             user = get_user_model().objects.filter(username=form.cleaned_data["email"], is_active=True).first()
-            if user is not None:
+            if user is not None and not limited:
                 uid = urlsafe_base64_encode(force_bytes(user.pk))
                 link = settings.SITE_URL + reverse("growth:reset_confirm", args=[uid, default_token_generator.make_token(user)])
                 send_password_reset(user.email, f"{link}?lang={code}")
-        sent = True  # same answer whether or not the email has an account
-    return render(request, "growth/account.html", _ctx(request, code, "reset", form=form, sent=sent))
+            sent = True  # same answer whether or not the email has an account
+    return render(request, "growth/account.html", _ctx(request, code, "reset", form=form, sent=sent),
+                  status=400 if form.errors else 200)
 
 
 def reset_confirm(request, uidb64, token):
@@ -427,12 +451,15 @@ def reset_confirm(request, uidb64, token):
         return render(request, "growth/account.html", _ctx(request, code, "reset", form=ResetRequestForm(ui=gu), invalid=True))
     form = NewPasswordForm(request.POST or None, ui=gu)
     if request.method == "POST" and form.is_valid():
-        user.set_password(form.cleaned_data["password"])
-        user.save()
-        Customer.objects.filter(user=user).update(email_verified=True)  # the reset link came through their inbox
-        login(request, user, backend="django.contrib.auth.backends.ModelBackend")
-        return redirect(f"{reverse('growth:account')}?lang={code}&reset=1")
-    return render(request, "growth/account.html", _ctx(request, code, "reset_confirm", form=form))
+        if turnstile.passed(request, "reset_confirm"):
+            user.set_password(form.cleaned_data["password"])
+            user.save()
+            Customer.objects.filter(user=user).update(email_verified=True)  # the reset link came through their inbox
+            login(request, user, backend="django.contrib.auth.backends.ModelBackend")
+            return redirect(f"{reverse('growth:account')}?lang={code}&reset=1")
+        form.add_error(None, gu["err_bot"])
+    return render(request, "growth/account.html", _ctx(request, code, "reset_confirm", form=form),
+                  status=400 if form.errors else 200)
 
 
 # --- Sign in with Google (OpenID Connect, authorization code flow) -----------------
@@ -501,6 +528,8 @@ def google_complete(request):
     login(request, user, backend="django.contrib.auth.backends.ModelBackend")
     pending = request.session.pop("google_order", None)
     if pending:  # filled in on the order form before "Continue with Google": place it now
-        response = place_order(request, user, pending)
-        return response or redirect(f"{reverse('growth:account')}?lang={code}&error=payment")
+        try:
+            return place_order(request, user, pending)
+        except gate.Refused as refused:
+            return redirect(f"{reverse('growth:account')}?lang={code}&error={refused.why}")
     return redirect(flow.get("next") or f"{reverse('growth:account')}?lang={code}")

@@ -84,6 +84,8 @@ UI = {
     "err_login": "Cet e-mail a déjà un compte et le mot de passe ne correspond pas. Mot de passe oublié ? Réinitialisez-le depuis la page de connexion.",
     "err_rate": "Trop de tentatives. Réessayez plus tard.",
     "err_payment": "Le paiement n'a pas pu démarrer. Réessayez ou écrivez-nous sur WhatsApp.",
+    "err_cards": "Plusieurs paiements par carte ont été refusés. Réessayez dans 24 heures ou écrivez-nous sur WhatsApp.",
+    "err_bot": "La vérification de sécurité n'a pas abouti. Réessayez ou écrivez-nous sur WhatsApp.",
     "canceled": "Le paiement a été annulé. Votre abonnement est enregistré dans votre compte : vous pouvez le démarrer à tout moment.",
     # Shared blocks on the money pages
     "engagement_title": ("Les likes et commentaires sont inclus. ", "Venant des mêmes vraies personnes."),
@@ -137,7 +139,6 @@ UI = {
     "verify_sent": "Consultez votre boîte mail : nous vous avons envoyé un lien de confirmation. Il vous mène directement au paiement sécurisé.",
     "verify_done": "Votre e-mail est confirmé.",
     "verify_invalid": "Ce lien de confirmation n'est pas valide ou a expiré. Demandez-en un nouveau ci-dessous.",
-    "acc_payment_error": "Le paiement n'a pas pu démarrer. Réessayez ou écrivez-nous sur WhatsApp.",
     "acc_cancel": "Résilier l'abonnement",
     "acc_resume": "Garder mon abonnement",
     "acc_resumed": "Votre abonnement continue et se renouvelle automatiquement.",

@@ -89,6 +89,8 @@ UI = {
     "err_login": "Für diese E-Mail gibt es bereits ein Konto, und das Passwort stimmt nicht. Vergessen? Setzen Sie es über die Anmeldeseite zurück.",
     "err_rate": "Zu viele Versuche. Bitte versuchen Sie es später erneut.",
     "err_payment": "Die Zahlung konnte nicht gestartet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns auf WhatsApp.",
+    "err_cards": "Mehrere Kartenzahlungen wurden abgelehnt. Bitte versuchen Sie es in 24 Stunden erneut oder schreiben Sie uns auf WhatsApp.",
+    "err_bot": "Die Sicherheitsprüfung hat nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie uns auf WhatsApp.",
     "canceled": "Die Zahlung wurde abgebrochen. Ihr Abo ist in Ihrem Konto gespeichert; Sie können es jederzeit starten.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes und Kommentare inklusive. ", "Von denselben echten Menschen."),
@@ -142,7 +144,6 @@ UI = {
     "verify_sent": "Schauen Sie in Ihr Postfach: Wir haben Ihnen einen Bestätigungslink geschickt. Er führt Sie direkt zur sicheren Zahlung.",
     "verify_done": "Ihre E-Mail ist bestätigt.",
     "verify_invalid": "Dieser Bestätigungslink ist ungültig oder abgelaufen. Fordern Sie unten einen neuen an.",
-    "acc_payment_error": "Die Zahlung konnte nicht gestartet werden. Bitte versuchen Sie es erneut oder schreiben Sie uns auf WhatsApp.",
     "acc_cancel": "Abo kündigen",
     "acc_resume": "Abo fortsetzen",
     "acc_resumed": "Ihr Abo läuft weiter und verlängert sich automatisch.",

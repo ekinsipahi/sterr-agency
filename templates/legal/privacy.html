@@ -1,6 +1,7 @@
 {% extends "legal/_base.html" %}
 {% block meta %}{% include "partials/meta.html" with title="Gizlilik Politikası | Sterr Agency" description="Sterr Agency (Sterr Technologies OÜ) kişisel verilerinizi nasıl topladığını, kullandığını ve koruduğunu açıklayan gizlilik politikası." %}{% endblock %}
 {% block legal_title %}Gizlilik Politikası{% endblock %}
+{% block legal_updated %}{% if turnstile_key %}27 Aralık 2026{% else %}{{ block.super }}{% endif %}{% endblock %}
 {% block legal_body %}
 <p>Bu Gizlilik Politikası, <strong>{{ company.legal_name }}</strong> — Estonya'da kayıtlı bir şirket ({{ company.registry }}, sicil kodu {{ company.registry_code }}), {{ company.address }} — tarafından işletilen Sterr Agency web sitesinde ("Site") kişisel verilerin nasıl işlendiğini açıklar. Kişisel verileriniz bakımından veri sorumlusu {{ company.legal_name }}'dür. Türkiye'deki kullanıcılarımız için ayrıntılı bilgi <a href="{% url 'core:kvkk' %}">KVKK Aydınlatma Metni</a>'nde yer alır.</p>
 
@@ -8,7 +9,7 @@
 <ul>
   <li><strong>Başvuru formu:</strong> ad soyad, telefon, e-posta, işletme adı, web sitesi / sosyal medya hesabı, il, sektör, hedef, bütçe aralığı, içerik durumu, başlangıç zamanı ve mesajınız.</li>
   <li><strong>Hesap ve influencer paketleri:</strong> e-posta adresiniz ve şifrenizin geri döndürülemez özeti (şifrenin kendisi saklanmaz; Google ile girişte Google'ın doğruladığı e-posta ve adınız), Instagram, TikTok veya YouTube kullanıcı adınız (YouTube'da varsa bildirdiğiniz video bağlantısı), hedef konum, seçtiğiniz paket, abonelik durumu ve dönemleri, hesabınızın herkese açık takipçi sayısı ile günlük beğeni ve yorum sayıları. Ödemeleri Stripe işler; kart bilgileriniz bize ulaşmaz, yalnızca ödeme ve işlem numaraları saklanır. Instagram, TikTok veya YouTube (Google) şifrenizi hiçbir zaman istemeyiz.</li>
-  <li><strong>Teknik veriler:</strong> IP adresi, tarayıcı bilgisi (user agent), başvurunun gönderildiği sayfa ve varsa kampanya parametreleri (UTM).</li>
+  <li><strong>Teknik veriler:</strong> IP adresi, tarayıcı bilgisi (user agent), başvurunun gönderildiği sayfa ve varsa kampanya parametreleri (UTM).{% include "legal/_bot_check.html" %}</li>
   <li><strong>İletişim kayıtları:</strong> WhatsApp, telefon veya e-posta ile bize ulaştığınızda paylaştığınız bilgiler.</li>
   <li><strong>Ölçüm verileri:</strong> başvurunuzun ilerleme durumu (ör. görüşme planlandı, iş birliği başladı), ad veya iletişim bilgisi içermeden, yalnızca başvuru numarası ve Google Analytics tanımlayıcısıyla Google Analytics'e iletilebilir. Reklamdan geldiyseniz Google Ads tıklama kimliği (gclid) saklanır.</li>
   <li><strong>Çerezler ve analitik:</strong> Etkinleştirilmişse Google Analytics, Google Tag Manager ve Meta Pixel aracılığıyla toplanan kullanım verileri. Ayrıntılar için <a href="{% url 'core:cookies' %}">Çerez Politikası</a>.</li>
