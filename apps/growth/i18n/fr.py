@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("Comment ça ", "marche."),
     "compare_title": ("Abonnés instantanés vs ", "vraies personnes."),
     "compare_cols": ("", "Abonnés instantanés / bots", "Vrais abonnés Sterr"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Packs influenceur. ", "Abonnés, likes, vues et commentaires réunis."),
     "packages_lead": "Nous vendons la croissance sous forme de packs, comme le fait une agence. Chaque pack met votre profil sous les yeux de vraies personnes pendant 30 jours, avec une invitation à vous suivre, à aimer et à commenter. Mensuel, résiliable à tout moment.",
     "plan_label": "Pack influenceur",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Pour les créateurs et les marques bien établis",
     "plan_items": [
         "{followers} nouveaux abonnés",
-        "{likes} likes : 2 à 3 par nouvel abonné",
-        "{comments} commentaires écrits par de vraies personnes",
+        "Des likes qui viennent naturellement des personnes qui vous suivent",
+        "Des commentaires qui viennent naturellement, écrits par de vraies personnes",
         "Des vues sur vos publications, venant des mêmes personnes",
         "Répartis sur 30 jours",
     ],
@@ -87,7 +87,7 @@ UI = {
     "canceled": "Le paiement a été annulé. Votre abonnement est enregistré dans votre compte : vous pouvez le démarrer à tout moment.",
     # Shared blocks on the money pages
     "engagement_title": ("Les likes et commentaires sont inclus. ", "Venant des mêmes vraies personnes."),
-    "engagement_text": "Nous ne vendons pas de likes, de vues ni de commentaires à part. Des likes sans personne derrière sont pénalisés par l'algorithme {platform} : vous ne le sentez peut-être pas, mais l'algorithme a déjà attribué une valeur à votre compte, alors ne créez pas une valeur qui n'est pas réelle. Dans nos packs, nous demandons aux vraies personnes qui vous suivent d'aimer aussi votre contenu le plus récent et de laisser un commentaire : en général 2 à 3 likes par nouvel abonné et environ un commentaire pour 10. Qu'elles le fassent ou non, c'est leur choix.",
+    "engagement_text": "Nous ne vendons pas de likes, de vues ni de commentaires à part. Des likes sans personne derrière sont pénalisés par l'algorithme {platform} : vous ne le sentez peut-être pas, mais l'algorithme a déjà attribué une valeur à votre compte, alors ne créez pas une valeur qui n'est pas réelle. Dans nos packs, nous demandons aux vraies personnes qui vous suivent d'aimer aussi votre contenu le plus récent et de laisser un commentaire. Qu'elles le fassent ou non, c'est leur choix.",
     "instant_title": ("Instantané ne veut pas dire qualité. ", "Ça veut dire bots."),
     "instant_text": "Aucune vraie personne ne suit un compte quelques secondes après un paiement. Quand des abonnés arrivent instantanément, ce sont des bots. Notre croissance s'étale sur le mois, parce que chaque abonné est une vraie personne qui a vu votre profil et a choisi de vous suivre.",
     "bots_title": ("La pénalité cachée ", "des faux abonnés."),
