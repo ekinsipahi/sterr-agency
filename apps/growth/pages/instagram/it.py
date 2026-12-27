@@ -267,7 +267,7 @@ DATA = {
             ("h2", "Cosa porta un mese di Starter Creator"),
             ("ul", [
                 "Di solito 1.000–4.000 nuovi follower.",
-                "Like che arrivano in modo naturale da chi ti segue: alcuni post ne raccolgono di più, altri di meno.",
+                "Insieme ai follower arrivano i like di quelle persone, di solito in numero simile.",
                 "Commenti scritti da quelle persone, con parole loro.",
                 "Visualizzazioni dalle stesse persone e, a volte, qualche salvataggio. L'unico numero che stimiamo è quello dei follower.",
             ]),
@@ -313,7 +313,7 @@ DATA = {
             ("callout", "Compra follower Instagram reali: pacchetti agenzia con follower, like e commenti, da $79.99 al mese."),
         ],
         "faqs": [
-            ("I follower reali mi porteranno anche like?", "In genere sì. Chiediamo loro anche di mettere like al tuo ultimo post e di lasciare un commento, e ognuno sceglie se farlo. I like arrivano in modo naturale, quindi alcuni post ne ricevono di più e altri di meno. Non vendiamo like a parte, perché i like senza una persona dietro sono un segnale falso."),
+            ("I follower reali mi porteranno anche like?", "In genere sì. Chiediamo loro anche di mettere like al tuo ultimo post e di lasciare un commento, e ognuno sceglie se farlo. Di norma like e commenti accompagnano i follower in quantità simili. Non vendiamo like a parte, perché i like senza una persona dietro sono un segnale falso."),
             ("Cosa li rende follower Instagram di qualità?", "Sono persone reali che hanno visto il tuo profilo e hanno scelto di seguirti. La qualità è chi è il follower, non quanto in fretta arriva."),
             ("Posso puntare su una città precisa?", "Puoi indicare la città, la regione o il paese che ti interessa di più e proviamo prima lì. Non possiamo promettere che arrivino tutti da un unico posto."),
         ],
@@ -364,7 +364,7 @@ DATA = {
             ("Cosa succede se non si raggiunge l’obiettivo di crescita mensile?", "Il ritmo di crescita può variare da un mese all’altro. Ad esempio, se non raggiungiamo l’obiettivo di 1.000 nuovi follower in un mese, registriamo la differenza come crescita da recuperare per te. Quel numero non va perso: lo recuperiamo nei mesi successivi, in aggiunta alla crescita di quei mesi, senza costi aggiuntivi."),
             ("Quanto ci vuole per 1.000 follower reali?", "Con Starter Creator, di solito entro il primo mese. Le persone reali seguono con i loro tempi, quindi ogni mese è un po' diverso."),
             ("È un pacchetto unico da 1.000?", "No. Vendiamo la crescita in pacchetti agenzia mensili; Starter Creator costa $79.99 al mese e puoi disdirlo quando vuoi dal tuo account."),
-            ("Ricevo anche like e commenti?", "Sì, dalle stesse persone reali. Arrivano in modo naturale, per questo non diamo un numero né per gli uni né per gli altri."),
+            ("Ricevo anche like e commenti?", "Sì, dalle stesse persone reali. Viaggiano con i follower, di solito in un numero vicino al loro."),
         ],
     },
     "pack_2k": {
@@ -388,7 +388,7 @@ DATA = {
         "faqs": [
             ("Quanto ci vuole per 2.000 follower reali?", "Con Rising Influencer, di solito entro il primo mese. Le persone reali seguono con i loro tempi, quindi ogni mese è un po' diverso."),
             ("È un pacchetto unico da 2.000?", "No. Vendiamo la crescita in pacchetti agenzia mensili; Rising Influencer costa $149.99 al mese e puoi disdirlo quando vuoi dal tuo account."),
-            ("Ricevo anche like e commenti?", "Sì. Chi ti segue mette like e commenta in modo naturale, su alcuni post più che su altri."),
+            ("Ricevo anche like e commenti?", "Sì: con i nuovi follower arrivano like e commenti delle stesse persone, in genere in quantità paragonabili."),
         ],
     },
     "pack_3k": {
@@ -412,7 +412,7 @@ DATA = {
         "faqs": [
             ("Quanto ci vuole per 3.000 follower reali?", "Con Rising Influencer, di solito uno o due mesi. Le persone reali seguono con i loro tempi, quindi ogni mese è un po' diverso."),
             ("È un pacchetto unico da 3.000?", "No. Vendiamo la crescita in pacchetti agenzia mensili; Rising Influencer costa $149.99 al mese e puoi disdirlo quando vuoi dal tuo account."),
-            ("Ricevo anche like e commenti?", "Sì, dalle persone che ti seguono. Arrivano in modo naturale e il pacchetto non indica quanti."),
+            ("Ricevo anche like e commenti?", "Sì. Il pacchetto indica un intervallo solo per i follower; like e commenti arrivano con loro, di solito in numero simile."),
         ],
     },
     "pack_5k": {
@@ -436,7 +436,7 @@ DATA = {
         "faqs": [
             ("Quanto ci vuole per 5.000 follower reali?", "Con Pro Influencer, di solito uno o due mesi. Le persone reali seguono con i loro tempi, quindi ogni mese è un po' diverso."),
             ("È un pacchetto unico da 5.000?", "No. Vendiamo la crescita in pacchetti agenzia mensili; Pro Influencer costa $279.99 al mese e puoi disdirlo quando vuoi dal tuo account."),
-            ("Ricevo anche like e commenti?", "Sì, dalle stesse persone reali. Non c'è una quantità stabilita: ognuna decide post per post."),
+            ("Ricevo anche like e commenti?", "Sì, dalle stesse persone reali: ognuna decide, e di norma like e commenti sono numericamente vicini ai nuovi follower."),
         ],
     },
     "pack_10k": {
@@ -529,7 +529,7 @@ DATA = {
             ("ul", [
                 "Primi giorni: i primi follower reali, like e commenti.",
                 "Un mese: di solito 1.000–4.000 nuovi follower con Starter Creator, fino a 4.000–16.000 con Pro Influencer.",
-                "Like e commenti: arrivano in modo naturale, man mano che quelle persone vedono ciò che pubblichi.",
+                "Like e commenti: vanno di pari passo con i follower, di solito in numero simile, man mano che quelle persone vedono ciò che pubblichi.",
             ]),
             ("h2", "Com'è la crescita giorno per giorno"),
             ("p", "Ogni giorno arrivano nuovi follower, a volte di più, a volte di meno. Quel ritmo irregolare è proprio l'aspetto di una crescita reale."),
@@ -568,9 +568,9 @@ DATA = {
             ("p", "Con noi, di solito 1.000–4.000 al mese con Starter Creator e fino a 4.000–16.000 con Pro Influencer, con like e commenti dalle stesse persone. Finché il pacchetto è attivo, ogni mese mostriamo il tuo profilo a nuove persone e chiediamo loro di seguirti."),
         ],
         "faqs": [
-            ("Comprare follower aiuta?", "Quelli reali possono aiutare: rendono il tuo account più credibile, e alcuni mettono like e commentano. I bot cambiano solo un numero, e ti costano copertura."),
+            ("Comprare follower aiuta?", "Quelli reali possono aiutare: rendono il tuo account più credibile, e con loro arrivano anche like e commenti. I bot cambiano solo un numero, e ti costano copertura."),
             ("Posso comprare follower per un profilo privato?", "Rendi il profilo pubblico finché il pacchetto è attivo. Le persone reali non possono seguire un profilo privato senza la tua approvazione."),
-            ("Se ne accorgerà qualcuno?", "A dare nell'occhio sono i numeri che salgono di colpo e i profili vuoti. I follower reali non lasciano questi segni: arrivano un po' alla volta, alcuni mettono like e commentano, e dietro ogni profilo c'è una persona."),
+            ("Se ne accorgerà qualcuno?", "A dare nell'occhio sono i numeri che salgono di colpo e i profili vuoti. I follower reali non lasciano questi segni: arrivano un po' alla volta, portano like e commenti, e dietro ogni profilo c'è una persona."),
             ("Comprare follower Instagram: sicuro o no?", "Con i bot no. Con noi non condividi la password, non usiamo strumenti automatici e chi ti segue è una persona; come viene trattato un account lo decide però sempre Instagram."),
             ("E chi compra pagine Instagram già avviate?", "Eredita follower che avevano scelto un altro progetto, e le condizioni di Instagram non permettono di comprare o vendere un account. Noi non vendiamo profili: facciamo crescere il tuo."),
             ("Comprare follower Instagram: recensioni, di quali fidarsi?", "Di quelle con una data, che raccontano com'è andata settimane dopo e stanno su una piattaforma che il venditore non controlla. Dieci testi quasi identici dicono solo che li ha scritti la stessa mano. Poi fai una prova tu: chiedi al venditore chi sono i follower e se gli serve la tua password."),
@@ -629,14 +629,14 @@ DATA = {
             ("Cosa succede se non si raggiunge l’obiettivo di crescita mensile?", "Il ritmo di crescita può variare da un mese all’altro. Ad esempio, se non raggiungiamo l’obiettivo di 1.000 nuovi follower in un mese, registriamo la differenza come crescita da recuperare per te. Quel numero non va perso: lo recuperiamo nei mesi successivi, in aggiunta alla crescita di quei mesi, senza costi aggiuntivi."),
             ("Cosa c'è in ogni pacchetto?", "Follower, like, visualizzazioni e commenti reali dalle stesse persone, distribuiti su 30 giorni. Più grande è il pacchetto, più persone vedono il tuo profilo."),
             ("Posso comprare solo visualizzazioni e like Instagram?", "No. Siamo un'agenzia e vendiamo la crescita in pacchetti, perché like e visualizzazioni che non corrispondono ai tuoi follower sono un segnale falso. Lo stesso vale per chi vuole comprare views Instagram da sole."),
-            ("I numeri sono fissi?", "Quello dei follower è un intervallo mensile tipico. Like e commenti non hanno un numero: arrivano in modo naturale, perché ogni persona decide post per post."),
+            ("I numeri sono fissi?", "Quello dei follower è un intervallo mensile tipico. Insieme ai follower arrivano anche like e commenti, di solito in numero simile: chiediamo le tre cose alle stesse persone e ognuna decide."),
         ],
     },
     "likes": {
         "title": "Comprare like Instagram da persone reali | Pacchetti agenzia",
         "description": "Compra like Instagram da persone reali, non da bot: arrivano in modo naturale con i nostri pacchetti influencer. Account reali, organici, da $79.99 al mese.",
         "h1": ("Like Instagram da persone reali. ", "Dentro ogni pacchetto."),
-        "lede": "I like Instagram servono solo quando dietro ognuno c'è una persona reale. Non vendiamo like a migliaia; i nostri pacchetti portano persone reali sul tuo profilo, e i like arrivano da loro, in modo naturale: non promettiamo un numero.",
+        "lede": "I like Instagram servono solo quando dietro ognuno c'è una persona reale. Non vendiamo like a migliaia; i nostri pacchetti portano persone reali sul tuo profilo, e con i follower arrivano i loro like, di solito in quantità simile.",
         "body": [
             ("h2", "Come comprare like Instagram online con Sterr"),
             ("p", "Scegli un pacchetto influencer, inserisci il tuo nome utente e da dove deve arrivare il tuo pubblico, e paga online in modo sicuro sul nostro sito. Da quel momento mostriamo ogni giorno il tuo profilo a persone reali e chiediamo loro di seguirti e di mettere like al tuo ultimo post. Ognuno decide per sé. Puoi comprare like Instagram subito e vedere i primi entro pochi giorni, mai in pochi secondi."),
@@ -646,7 +646,7 @@ DATA = {
                 "Rising Influencer ($149.99 al mese): di solito 2.000–8.000 nuovi follower, con una promozione più forte.",
                 "Pro Influencer ($279.99 al mese): di solito 4.000–16.000 nuovi follower, con posizionamento prioritario.",
             ]),
-            ("p", "Alcuni post ricevono più like e altri meno, perciò nessun pacchetto ne indica la quantità."),
+            ("p", "Con tutti e tre i pacchetti, di solito i like si avvicinano per numero ai nuovi follower; l'unico intervallo indicato è quello dei follower."),
             ("p", "Cerchi 5, 10, 25 o 500 like? Non vendiamo pacchetti in piccole quantità: ogni pacchetto porta persone reali per tutto il mese, e a loro chiediamo di mettere like al tuo ultimo post."),
             ("h2", "Persone reali, account reali, like autentici"),
             ("p", "Comprare like Instagram reali che portano interazione: like autentici e organici da account reali, che sembrano reali perché lo sono. Alta qualità significa una persona che ha visto il tuo post e ha toccato il cuore, non uno script. I like Instagram reali sono realistici nel numero e nel ritmo: arrivano uno alla volta, non tutti nello stesso minuto."),
@@ -680,7 +680,7 @@ DATA = {
                 "Rising Influencer: di solito 2.000–8.000 nuovi follower al mese, con una promozione più forte.",
                 "Pro Influencer: di solito 4.000–16.000 nuovi follower al mese, con posizionamento prioritario.",
             ]),
-            ("p", "I like li mettono quelle persone in modo naturale: non stabiliamo quanti al mese né quanti per post."),
+            ("p", "Mese dopo mese i like arrivano insieme ai nuovi follower, in genere in un volume simile."),
             ("h2", "Su Trustpilot e le recensioni"),
             ("p", "Prima di comprare like Instagram mensili, molti cercano recensioni su Trustpilot. Non pubblichiamo recensioni inventate da nessuna parte. Giudicaci dal primo mese: i tuoi numeri sono nel tuo account."),
             ("callout", "Compra like Instagram mensili con un pacchetto che si rinnova da solo."),
@@ -732,7 +732,7 @@ DATA = {
         "faqs": [
             ("Posso scegliere quali Reel ricevono like?", "No. Ai visitatori chiediamo un like per il tuo post più recente: se hai appena pubblicato un Reel, il like è per quello. Un pacchetto più grande porta più follower e una promozione più forte."),
             ("Le persone mi seguono anche?", "Molte sì: like e follow arrivano dalle stesse persone reali."),
-            ("Quanti like per Reel?", "Dipende dal Reel e dal pacchetto; ogni persona decide se mettere like."),
+            ("Quanti like per Reel?", "Per un singolo Reel non c'è un numero, perché ogni persona decide. Nell'insieme del pacchetto, i like di solito sono in linea con il numero dei follower."),
             ("Visualizzazioni Reel Instagram: comprare anche quelle?", "Non a parte. Chi compra visualizzazioni Reel Instagram da sole ottiene un contatore più alto e basta. Da noi chi visita il tuo profilo trova anche i Reel, e decide se guardarli."),
             ("Comprare like Instagram reali: come si riconoscono?", "Apri l'elenco di chi ha messo like al Reel e guarda qualche profilo: foto proprie, post e follower propri sono un buon segno. E prima di comprare like su Instagram, chiedi sempre al venditore da chi arrivano."),
             ("Ha senso comprare i like su Instagram senza i follower?", "Poco. Con tanti like e pochi follower i conti non tornano, e si vede. Nei nostri pacchetti arrivano insieme, dalle stesse persone."),
@@ -820,13 +820,13 @@ DATA = {
         "title": "Comprare commenti Instagram da persone reali | Pacchetti agenzia",
         "description": "Compra commenti Instagram scritti da persone reali, che arrivano in modo naturale con i nostri pacchetti influencer. Niente bot, niente copia-incolla.",
         "h1": ("Commenti Instagram da persone reali. ", "Scritti da loro, sul tuo post."),
-        "lede": "Se compri commenti Instagram da un servizio di bot, ricevi le stesse cinque frasi su ogni post. I nostri pacchetti portano persone reali, e alcune di loro commentano. I commenti arrivano in modo naturale, quindi non promettiamo quanti.",
+        "lede": "Se compri commenti Instagram da un servizio di bot, ricevi le stesse cinque frasi su ogni post. I nostri pacchetti portano persone reali, a cui chiediamo un commento: insieme ai follower arrivano anche i commenti, di solito in numero simile.",
         "body": [
             ("h2", "Come ottenere commenti Instagram che contano"),
-            ("p", "Ottenere commenti Instagram alla maniera di un'agenzia: mostriamo il tuo profilo a persone reali e chiediamo loro di seguirti, mettere like al tuo ultimo post e lasciare un commento. Alcune scrivono qualcosa, con parole loro. Così arrivano commenti ai post Instagram che fanno partire conversazioni."),
+            ("p", "Ottenere commenti Instagram alla maniera di un'agenzia: mostriamo il tuo profilo a persone reali e chiediamo loro di seguirti, mettere like al tuo ultimo post e lasciare un commento. Ognuna decide, e chi scrive lo fa con parole sue. Così arrivano commenti ai post Instagram che fanno partire conversazioni."),
             ("h2", "Quanti commenti porta ogni pacchetto"),
             ("ul", [
-                "Starter Creator: di solito 1.000–4.000 nuovi follower al mese, e alcuni di loro commentano.",
+                "Starter Creator: di solito 1.000–4.000 nuovi follower al mese, e con loro i commenti.",
                 "Rising Influencer: di solito 2.000–8.000 nuovi follower al mese, con una promozione più forte.",
                 "Pro Influencer: di solito 4.000–16.000 nuovi follower al mese: più persone che possono commentare.",
             ]),
@@ -841,7 +841,7 @@ DATA = {
         "faqs": [
             ("Scrivete voi i commenti?", "No. Le persone reali scrivono i propri commenti, ed è per questo che suonano veri."),
             ("Posso scegliere i post?", "No. Ai visitatori chiediamo di commentare il tuo ultimo post. Un pacchetto più grande porta più follower e una promozione più forte."),
-            ("Ogni post riceverà commenti?", "Non promettiamo nessun numero: ogni visitatore decide se scrivere qualcosa, quindi alcuni post ne ricevono più di altri."),
+            ("Ogni post riceverà commenti?", "Per il singolo post non promettiamo niente: ogni visitatore decide se scrivere qualcosa, quindi alcuni post ne ricevono più di altri."),
         ],
     },
     "comments_custom": {
@@ -865,7 +865,7 @@ DATA = {
         "faqs": [
             ("Posso dirvi cosa devono dire i commenti?", "No. Le persone reali scrivono ciò che pensano, ed è proprio per questo che i commenti si adattano."),
             ("Offrite commenti da account verificati?", "No. Promettere commenti da account verificati o da celebrità sarebbe ingannevole."),
-            ("Quanti commenti riceverò?", "Non c'è una quantità stabilita. Li scrive, in modo naturale, chi vede il tuo post e ha qualcosa da dire."),
+            ("Quanti commenti riceverò?", "Di solito un numero vicino a quello dei nuovi follower. Li scrive chi vede il tuo post e ha qualcosa da dire."),
         ],
     },
     "instant": {
