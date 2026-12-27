@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Tanınmış yaradıcılar və brendlər üçün",
     "plan_items": [
         "{followers} yeni izləyici",
-        "{likes} bəyənmə: hər yeni izləyicidən 2–3",
-        "{comments} real insanların yazdığı şərh",
+        "Bəyənmələr sizi izləyən insanlardan təbii şəkildə gəlir",
+        "Şərhlər təbii şəkildə gəlir, onları real insanlar yazır",
         "Eyni insanlardan paylaşımlarınıza baxışlar",
         "30 gün ərzində",
     ],
@@ -87,7 +87,7 @@ UI = {
     "canceled": "Ödəniş ləğv edildi. Abunəliyiniz hesabınızda saxlanılıb; istədiyiniz vaxt başlaya bilərsiniz.",
     # Shared blocks on the money pages
     "engagement_title": ("Bəyənmə və şərhlər paketə daxildir. ", "Eyni real insanlardan."),
-    "engagement_text": "Bəyənmə, baxış və şərhi ayrıca satmırıq. Arxasında insan olmayan bəyənmələr {platform} alqoritmi tərəfindən cəzalandırılır: siz hiss etməsəniz də, alqoritm hesabınıza artıq bir dəyər verib, ona görə real olmayan dəyər yaratmayın. Paketlərimizdə sizi izləyən real insanlardan son paylaşımınızı bəyənmələrini və şərh yazmalarını da xahiş edirik. Adətən hər yeni izləyicidən 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh gəlir. Bəyənmək və ya şərh yazmaq isə hər kəsin öz qərarıdır.",
+    "engagement_text": "Bəyənmə, baxış və şərhi ayrıca satmırıq. Arxasında insan olmayan bəyənmələr {platform} alqoritmi tərəfindən cəzalandırılır: siz hiss etməsəniz də, alqoritm hesabınıza artıq bir dəyər verib, ona görə real olmayan dəyər yaratmayın. Paketlərimizdə sizi izləyən real insanlardan son paylaşımınızı bəyənmələrini və şərh yazmalarını da xahiş edirik. Bəyənmək və ya şərh yazmaq hər kəsin öz qərarıdır, ona görə bəyənmə və şərhlər təbii şəkildə gəlir.",
     "instant_title": ("Dərhal keyfiyyət demək deyil. ", "Bot deməkdir."),
     "instant_text": "Heç bir real insan ödənişdən saniyələr sonra hesabı izləməyə başlamır. İzləyicilər dərhal gəlirsə, onlar botdur. Bizdə böyümə bütün aya yayılır, çünki hər izləyici profilinizi görüb sizi izləməyi seçən real insandır.",
     "bots_title": ("Saxta izləyicilərin ", "gizli cəzası."),
