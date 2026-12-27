@@ -247,8 +247,8 @@ DATA = {
             ("h2", "Starter Creator ilə bir ay nə gətirir?"),
             ("ul", [
                 "Adətən 1.000–4.000 yeni izləyici.",
-                "Hər yeni izləyiciyə 2–3 bəyənmə: adətən 2.000–12.000 bəyənmə.",
-                "Təxminən hər 10 yeni izləyicidən bir şərh: adətən 100–400 şərh.",
+                "Sizi izləyənlərdən təbii şəkildə gələn bəyənmələr: bir paylaşıma çox, o birinə az.",
+                "Real insanların öz sözləri ilə yazdığı şərhlər.",
                 "Eyni insanlardan baxışlar, bəzən də yadda saxlamalar; bunlar üçün rəqəm vermirik.",
             ]),
             ("p", "Rising Influencer adətən bunun təxminən iki qatını, Pro Influencer isə dörd qatını gətirir. Bunlar real insanların əslində etdiklərinə əsaslanan təxminlərdir. Hər izləyici sizi izləməyi özü seçən insandır, ona görə bəzi aylar çox, bəzi aylar az olur."),
@@ -265,7 +265,7 @@ DATA = {
             ("Aylıq artım hədəfinə çatmasaq, nə baş verir?", "Artımın tempi aydan aya dəyişə bilər. Məsələn, bir ayda 1.000 yeni izləyici hədəfinə çatmasaq, aradakı fərqi sizin üçün növbəti aylara keçirilən artım kimi qeydə alırıq. Bu say itmir: sonrakı aylarda həmin ayların artımına əlavə olaraq tamamlanır. Bunun üçün əlavə ödəniş etmirsiniz."),
             ("Sterr-dən Instagram izləyici almaq təhlükəsizdirmi?", "Sizi izləyənlər real insanlardır: nə botdan, nə də avtomatik alətlərdən istifadə edirik, şifrənizi də heç vaxt istəmirik. Instagram-ın hansı hesaba necə yanaşacağı isə həmişə onun öz qərarıdır."),
             ("İzləyicilər realdırmı?", "Bəli, hər biri real insandır. Böyümənin bir dəqiqəyə yox, bütün aya yayılmasının səbəbi də budur."),
-            ("Neçə izləyici alıram?", "Adətən Starter Creator ilə ayda 1.000–4.000, Rising Influencer ilə 2.000–8.000, Pro Influencer ilə 4.000–16.000; hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh. Real insanlar özləri qərar verir, ona görə hər ay bir az fərqli olur."),
+            ("Neçə izləyici alıram?", "Adətən Starter Creator ilə ayda 1.000–4.000, Rising Influencer ilə 2.000–8.000, Pro Influencer ilə 4.000–16.000. Bəyənmə və şərhlər bu insanlardan təbii şəkildə gəlir. Real insanlar özləri qərar verir, ona görə hər ay bir az fərqli olur."),
             ("Şifrəm lazımdır?", "Heç vaxt. Bizə Instagram istifadəçi adınız lazımdır, şifrəniz yox. Paket davam edərkən hesabınızı açıq saxlayın."),
             ("İzləyicilərin haradan gələcəyini seçə bilərəmmi?", "Ən çox istədiyiniz şəhəri, bölgəni və ya ölkəni bizə deyə bilərsiniz, əvvəlcə oradan izləyici gətirməyə çalışırıq. Hamının bir yerdən gələcəyini vəd edə bilmərik. Şəbəkəmizdəki insanların hazırda hansı dillərdə danışdığını sifariş formasında görürsünüz."),
             ("İzləyici almaq üçün yaxşı saytı necə tanımaq olar?", "Üç şeydən: şifrənizi heç vaxt istəmir, böyümə günlər və həftələr çəkir və izləyicilərin kim olduğunu açıq deyir. Sayt dəqiqələr ərzində minlərlə izləyici vəd edirsə, onlar botdur."),
@@ -280,7 +280,7 @@ DATA = {
             ("h2", "Burada real nə deməkdir?"),
             ("p", "Real aktiv izləyicilər öz hesabı, şəkilləri və həyatı olan həqiqi insanlardır. Onlar sadəcə real görünmür, realdırlar. Onları keyfiyyətli Instagram izləyiciləri edən də budur. Onlara profilinizi göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik; qərarı özləri verir. Bəziləri müştəriniz də ola bilər."),
             ("h2", "Aktivlik göstərən Instagram izləyiciləri"),
-            ("p", "Əsl aktivliyi saxtalaşdırmaq olmur, onu yalnız insanlardan qazanmaq olar. İzləyicilərimiz sizi izləməyi özü seçən həqiqi insanlar olduğu üçün paylaşımlarınızla maraqlanan aktiv Instagram izləyiciləridir: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
+            ("p", "Əsl aktivliyi saxtalaşdırmaq olmur, onu yalnız insanlardan qazanmaq olar. İzləyicilərimiz sizi izləməyi özü seçən həqiqi insanlar olduğu üçün paylaşımlarınızla maraqlanan aktiv Instagram izləyiciləridir; bəyənmə və şərhlər də onlardan təbii şəkildə gəlir."),
             ("h2", "Orqanik, həqiqi, hədəfli"),
             ("ul", [
                 "Orqanik: profilinizi göstərdiyimiz və sizi izləməyə özü qərar verən real insanlar, skriptlər yox.",
@@ -291,7 +291,7 @@ DATA = {
             ("callout", "Real, aktiv izləyici alın: izləyici, bəyənmə və şərhlərlə agentlik paketləri, ayda $79.99-dan."),
         ],
         "faqs": [
-            ("Real izləyicilər bəyənmə də gətirir?", "Çox vaxt bəli. Onlardan son paylaşımınızı bəyənmələrini və şərh yazmalarını da xahiş edirik, bunu edib-etməmək öz seçimləridir. Adətən hər yeni izləyiciyə 2–3 bəyənmə düşür. Bəyənməni ayrıca satmırıq, çünki arxasında insan olmayan bəyənmə saxta siqnaldır."),
+            ("Real izləyicilər bəyənmə də gətirir?", "Çox vaxt bəli. Onlardan son paylaşımınızı bəyənmələrini və şərh yazmalarını da xahiş edirik, bunu edib-etməmək öz seçimləridir, ona görə bəyənmələr təbii şəkildə gəlir. Bəyənməni ayrıca satmırıq, çünki arxasında insan olmayan bəyənmə saxta siqnaldır."),
             ("Bunları keyfiyyətli Instagram izləyiciləri edən nədir?", "Profilinizi görüb sizi izləməyi seçən real insanlar olmaları. Keyfiyyət izləyicinin nə qədər tez gəlməsi deyil, kim olmasıdır."),
             ("Konkret şəhəri hədəfləyə bilərəmmi?", "Ən çox istədiyiniz şəhəri, bölgəni və ya ölkəni bizə deyə bilərsiniz, əvvəlcə oradan izləyici gətirməyə çalışırıq. Hamının bir yerdən gələcəyini vəd edə bilmərik."),
         ],
@@ -303,7 +303,7 @@ DATA = {
         "lede": "Ən ucuz izləyicilər botdur. Agentlik paketlərimiz aşağı aylıq qiymətə real insanlar gətirir: izləyici, bəyənmə və şərhlər birlikdə.",
         "body": [
             ("h2", "Instagram izləyici qiymətləri"),
-            ("p", "Aylıq ödənişli üç influenser paketi: Starter Creator $79.99, Rising Influencer $149.99 və Pro Influencer $279.99. Starter ilə bir ay adətən 1.000–4.000, Rising ilə 2.000–8.000, Pro ilə 4.000–16.000 yeni izləyici gətirir; hər birində yeni izləyici başına 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh. Əlavə xidmət yoxdur, bəyənmə və şərh üçün əlavə ödəniş yoxdur. Real böyümə üçün sərfəli qiymət budur."),
+            ("p", "Aylıq ödənişli üç influenser paketi: Starter Creator $79.99, Rising Influencer $149.99 və Pro Influencer $279.99. Starter ilə bir ay adətən 1.000–4.000, Rising ilə 2.000–8.000, Pro ilə 4.000–16.000 yeni izləyici gətirir; bəyənmə və şərhlər də bu insanlardan gəlir. Əlavə xidmət yoxdur, bəyənmə və şərh üçün əlavə ödəniş yoxdur. Real böyümə üçün sərfəli qiymət budur."),
             ("h2", "Niyə başqa yerdən ucuz Instagram izləyici almayasınız?"),
             ("p", "$5-a 10.000 izləyicilik paket 10.000 bot deməkdir. Onlar heç vaxt baxmır, bəyənmir, alış etmir; çoxu bir neçə həftəyə silinir, qalanlar isə əhatənizi səssizcə aşağı salır. Əvvəlcə ucuz izləyici, sonra baha bədəl."),
             ("h2", "Aylıq, istənilən vaxt ləğv edin"),
@@ -329,7 +329,7 @@ DATA = {
             ("h2", "Kimlər üçündür?"),
             ("p", "Yeni bizneslər, yeni başlayan kontent yaradıcıları və real böyümənin necə hiss olunduğunu görmək üçün 1000 izləyici almaq istəyən hər kəs."),
             ("h2", "1.000-ə necə çatırsınız?"),
-            ("p", "Sabit 1.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Adətən hər yeni izləyici 2–3 bəyənmə qoyur, təxminən hər 10 nəfərdən biri şərh yazır. Starter Creator ilə 1.000-ə adətən ilk ay ərzində çatırsınız."),
+            ("p", "Sabit 1.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Starter Creator ilə 1.000-ə adətən ilk ay ərzində çatırsınız."),
             ("ul", [
                 "İlk günlər: ilk real izləyicilər, bəyənmə və şərhlər.",
                 "2–4-cü həftələr: hər gün yeni izləyicilər gəlir.",
@@ -342,7 +342,7 @@ DATA = {
             ("Aylıq artım hədəfinə çatmasaq, nə baş verir?", "Artımın tempi aydan aya dəyişə bilər. Məsələn, bir ayda 1.000 yeni izləyici hədəfinə çatmasaq, aradakı fərqi sizin üçün növbəti aylara keçirilən artım kimi qeydə alırıq. Bu say itmir: sonrakı aylarda həmin ayların artımına əlavə olaraq tamamlanır. Bunun üçün əlavə ödəniş etmirsiniz."),
             ("1.000 real izləyici nə qədər çəkir?", "Starter Creator ilə adətən ilk ay ərzində. Real insanlar öz tempində izləyir, ona görə hər ay bir az fərqli olur."),
             ("Bu, birdəfəlik 1.000 izləyici paketidir?", "Xeyr. Böyüməni aylıq agentlik paketləri ilə satırıq; Starter Creator ayda $79.99-dır və istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
-            ("Bəyənmə və şərh də gəlir?", "Bəli, eyni real insanlardan: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
+            ("Bəyənmə və şərh də gəlir?", "Bəli, eyni real insanlardan. Sayı əvvəlcədən bilinmir: nəyi bəyənəcəyinə, yazıb-yazmayacağına hər kəs özü qərar verir."),
         ],
     },
     "pack_2k": {
@@ -354,7 +354,7 @@ DATA = {
             ("h2", "Kimlər üçündür?"),
             ("p", "Yeni ziyarətçilərə formalaşmış hesab kimi görünmək üçün, həqiqətən aktiv auditoriya ilə 2000 izləyici almaq istəyən hesablar."),
             ("h2", "2.000-ə necə çatırsınız?"),
-            ("p", "Sabit 2.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Adətən hər yeni izləyici 2–3 bəyənmə qoyur, təxminən hər 10 nəfərdən biri şərh yazır. Rising Influencer ilə 2.000-ə adətən ilk ay ərzində çatırsınız."),
+            ("p", "Sabit 2.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Kimin bəyənəcəyi, kimin yazacağı da onların öz işidir. Rising Influencer ilə 2.000-ə adətən ilk ay ərzində çatırsınız."),
             ("ul", [
                 "İlk həftə: ilk real izləyicilər, bəyənmə və şərhlər.",
                 "Rising Influencer ilə birinci ay: adətən 2.000–8.000 yeni izləyici.",
@@ -366,7 +366,7 @@ DATA = {
         "faqs": [
             ("2.000 real izləyici nə qədər çəkir?", "Rising Influencer ilə adətən ilk ay ərzində. Real insanlar öz tempində izləyir, ona görə hər ay bir az fərqli olur."),
             ("Bu, birdəfəlik 2.000 izləyici paketidir?", "Xeyr. Böyüməni aylıq agentlik paketləri ilə satırıq; Rising Influencer ayda $149.99-dır və istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
-            ("Bəyənmə və şərh də gəlir?", "Bəli, eyni real insanlardan: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
+            ("Bəyənmə və şərh də gəlir?", "Bəli. Sizi izləyənlər son paylaşımınızı bəyənib altında yaza da bilər; bunlar təbii şəkildə gəlir, ona görə paketdə say göstərilmir."),
         ],
     },
     "pack_3k": {
@@ -378,11 +378,11 @@ DATA = {
             ("h2", "Kimlər üçündür?"),
             ("p", "3000 izləyici almaq istəyən bizneslər və kontent yaradıcıları: bu, hesabın ilk baxışdan etibarlı görünməyə başladığı ölçüdür."),
             ("h2", "3.000-ə necə çatırsınız?"),
-            ("p", "Sabit 3.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Adətən hər yeni izləyici 2–3 bəyənmə qoyur, təxminən hər 10 nəfərdən biri şərh yazır. Rising Influencer ilə 3.000-ə adətən bir-iki ay ərzində çatırsınız."),
+            ("p", "Sabit 3.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Rising Influencer ilə 3.000-ə adətən bir-iki ay ərzində çatırsınız."),
             ("ul", [
                 "Birinci ay: adətən 2.000–8.000 yeni izləyici.",
                 "İkinci ay: birinci ay 3.000-ə çatmayıbsa, adətən qalanı gəlir.",
-                "Bütün müddət ərzində: yeni izləyici başına 2–3 bəyənmə və hər 10 izləyicidən bir şərh.",
+                "Bütün müddət ərzində: bəyənmə və şərhlər yeni izləyicilərdən təbii şəkildə gəlir.",
             ]),
             ("h2", "Niyə bir günə 3.000 bot olardı?"),
             ("p", "Bir günə 3.000 izləyici satan saytlar bot satır. Onlar bəyənmir, şərh yazmır, dalğa-dalğa silinir, qalanlar isə paylaşımlarınızın əhatəsini səssizcə aşağı salır."),
@@ -390,7 +390,7 @@ DATA = {
         "faqs": [
             ("3.000 real izləyici nə qədər çəkir?", "Rising Influencer ilə adətən bir-iki ay ərzində. Real insanlar öz tempində izləyir, ona görə hər ay bir az fərqli olur."),
             ("Bu, birdəfəlik 3.000 izləyici paketidir?", "Xeyr. Böyüməni aylıq agentlik paketləri ilə satırıq; Rising Influencer ayda $149.99-dır və istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
-            ("Bəyənmə və şərh də gəlir?", "Bəli, eyni real insanlardan: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
+            ("Bəyənmə və şərh də gəlir?", "Bəli, eyni insanlardan təbii şəkildə gəlir; bəzi paylaşımlar çox alır, bəziləri az."),
         ],
     },
     "pack_5k": {
@@ -402,11 +402,11 @@ DATA = {
             ("h2", "Kimlər üçündür?"),
             ("p", "5000 izləyici almaq və aydan-aya real auditoriya qurmaq istəyən brendlər və kontent yaradıcıları."),
             ("h2", "5.000-ə necə çatırsınız?"),
-            ("p", "Sabit 5.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Adətən hər yeni izləyici 2–3 bəyənmə qoyur, təxminən hər 10 nəfərdən biri şərh yazır. Pro Influencer ilə 5.000-ə adətən bir-iki ay ərzində çatırsınız."),
+            ("p", "Sabit 5.000 izləyicilik paket satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Bəyənmə və şərhlər izləyicilərlə birlikdə, öz axarı ilə gəlir. Pro Influencer ilə 5.000-ə adətən bir-iki ay ərzində çatırsınız."),
             ("ul", [
                 "Pro Influencer ilə birinci ay: adətən 4.000–16.000 yeni izləyici.",
                 "Rising Influencer ilə: adətən bir-üç ay.",
-                "Yol boyu: eyni insanlardan 10.000–15.000 bəyənmə.",
+                "Yol boyu: bəyənmələr də eyni insanlardan, paylaşımlarınız göründükcə gəlir.",
             ]),
             ("h2", "Niyə bir günə 5.000 bot olardı?"),
             ("p", "Bir günə 5.000 izləyici satan saytlar bot satır. Onlar bəyənmir, şərh yazmır, dalğa-dalğa silinir, qalanlar isə paylaşımlarınızın əhatəsini səssizcə aşağı salır."),
@@ -414,7 +414,7 @@ DATA = {
         "faqs": [
             ("5.000 real izləyici nə qədər çəkir?", "Pro Influencer ilə adətən bir-iki ay ərzində. Real insanlar öz tempində izləyir, ona görə hər ay bir az fərqli olur."),
             ("Bu, birdəfəlik 5.000 izləyici paketidir?", "Xeyr. Böyüməni aylıq agentlik paketləri ilə satırıq; Pro Influencer ayda $279.99-dır və istənilən vaxt hesabınızdan ləğv edə bilərsiniz."),
-            ("Bəyənmə və şərh də gəlir?", "Bəli, eyni real insanlardan: adətən hər yeni izləyiciyə 2–3 bəyənmə və təxminən hər 10 izləyicidən bir şərh."),
+            ("Bəyənmə və şərh də gəlir?", "Bəli. Yeni izləyicilərinizdən öz axarı ilə gəlir; hansı paylaşımda nə qədər olacağını heç kim əvvəlcədən bilmir."),
         ],
     },
     "pack_10k": {
@@ -426,11 +426,11 @@ DATA = {
             ("h2", "Kimlər üçündür?"),
             ("p", "10k Instagram izləyici almaq və bu həddi həqiqətən mövcud olan auditoriya ilə keçmək istəyən hesablar: uzunmüddətli düşünən brendlər, kontent yaradıcıları və bizneslər."),
             ("h2", "10.000-ə necə çatırsınız?"),
-            ("p", "Sabit 10 min izləyici paketi satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Adətən hər yeni izləyici 2–3 bəyənmə qoyur, təxminən hər 10 nəfərdən biri şərh yazır. Pro Influencer ilə 10.000-ə adətən bir-üç aya çatırsınız."),
+            ("p", "Sabit 10 min izləyici paketi satmırıq, çünki izləyib-izləməməyə real insanlar özləri qərar verir. Böyüməni agentlik paketləri ilə satırıq: profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Pro Influencer ilə 10.000-ə adətən bir-üç aya çatırsınız."),
             ("ul", [
                 "Birinci ay: adətən 4.000–16.000 yeni izləyici.",
                 "İkinci və üçüncü aylar: profilinizi hər gün yeni insanlar görür.",
-                "10k-ya gedən yolda: 20.000–30.000 bəyənmə və təxminən 1.000 şərh.",
+                "10k-ya gedən yolda: bəyənmə və şərhlər izləyici sayı ilə birlikdə təbii şəkildə artır.",
             ]),
             ("h2", "Niyə bir günə 10.000 bot olardı?"),
             ("p", "Bir günə 10.000 izləyici satan saytlar bot satır. Onlar bəyənmir, şərh yazmır, dalğa-dalğa silinir, qalanlar isə paylaşımlarınızın əhatəsini səssizcə aşağı salır."),
@@ -507,8 +507,7 @@ DATA = {
             ("ul", [
                 "İlk günlər: ilk real izləyicilər, bəyənmə və şərhlər.",
                 "Bir ay: Starter Creator ilə adətən 1.000–4.000 yeni izləyici, Pro Influencer ilə 4.000–16.000-ə qədər.",
-                "Bəyənmə: hər yeni izləyiciyə 2–3.",
-                "Şərh: təxminən hər 10 yeni izləyicidən biri.",
+                "Bəyənmə və şərhlər: sizi izləyənlərdən təbii şəkildə gəlir, hər paylaşımda eyni olmur.",
             ]),
             ("h2", "Gündəlik böyümə necə görünür?"),
             ("p", "Hər gün yeni izləyicilər gəlir: bəzi günlər çox, bəzi günlər az. Bu qeyri-bərabər ritm real böyümənin özüdür."),
@@ -590,11 +589,11 @@ DATA = {
             ("p", "Saytların çoxu bəyənmə, baxış və izləyicini ayrı-ayrılıqda, hər birini başqa bot yığınından satır. Biz əksini edirik: bir paket, bir auditoriya. Paketdəki hər şey eyni real insanlardan gəlir. Ona görə bizdə Instagram bəyənmə və izləyici al, Instagram bəyənmə və baxış al və ya şərh al seçimləri yalnız paket şəklində mümkündür."),
             ("h2", "Üç paket, hər 30 gün"),
             ("ul", [
-                "Starter Creator, ayda $79.99: adətən 1.000–4.000 yeni izləyici, 2.000–12.000 bəyənmə, 100–400 şərh, üstəlik baxışlar.",
-                "Rising Influencer, ayda $149.99: adətən 2.000–8.000 yeni izləyici, 4.000–24.000 bəyənmə, 200–800 şərh, üstəlik baxışlar, daha güclü tanıtımla.",
-                "Pro Influencer, ayda $279.99: adətən 4.000–16.000 yeni izləyici, 8.000–48.000 bəyənmə, 400–1.600 şərh, üstəlik baxışlar, prioritet yerləşdirmə və birbaşa WhatsApp xətti.",
+                "Starter Creator, ayda $79.99: adətən 1.000–4.000 yeni izləyici; bəyənmə, şərh və baxışlar da onlardan.",
+                "Rising Influencer, ayda $149.99: adətən 2.000–8.000 yeni izləyici və onlardan bəyənmə, şərh, baxış; daha güclü tanıtımla.",
+                "Pro Influencer, ayda $279.99: adətən 4.000–16.000 yeni izləyici, onların bəyənmə, şərh və baxışları ilə birlikdə, prioritet yerləşdirmə və birbaşa WhatsApp xətti.",
             ]),
-            ("p", "Üçü də çatdırılmanı 30 günə yayır və ləğv edənə qədər hər ay yenilənir. Instagram bəyənmə və paylaşım al demək istəyirsiniz? Paylaşım və yadda saxlamalar da eyni insanlardan gələ bilər; bunları onlardan xahiş etmirik, ona görə rəqəm də vermirik."),
+            ("p", "Üçü də çatdırılmanı 30 günə yayır və ləğv edənə qədər hər ay yenilənir. Instagram bəyənmə və paylaşım al demək istəyirsiniz? Paylaşım və yadda saxlamalar da eyni insanlardan gələ bilər; bunları onlardan ayrıca xahiş etmirik."),
             ("h2", "Niyə ayrı xidmətlər yox, paketlər?"),
             ("p", "Instagram şərh və bəyənmə al deyib onları ayrıca, ya da Instagram izləyici və baxış al deyib müxtəlif yerlərdən alsanız, rəqəmlər bir-birinə uyğun gəlmir: 800 izləyicisi olan hesabın paylaşımında 10.000 bəyənmə alqoritm üçün qırmızı bayraqdır. Paketdə bəyənmə, baxış və şərhlər izləyicilərinizlə addım-addım böyüyür, real böyümə də elə görünür."),
             ("h2", "Ucuz Instagram bəyənmə və baxış istəyirsiniz?"),
@@ -610,17 +609,18 @@ DATA = {
     },
     "likes": {
         "title": "Instagram bəyənmə al: real insanlardan | agentlik paketləri",
-        "description": "Bot yox, real insanlardan Instagram bəyənmə alın: influenser paketlərimizdə hər yeni izləyiciyə 2–3 bəyənmə. Real hesablar, orqanik, ayda $79.99-dan.",
+        "description": "Bot yox, real insanlardan Instagram bəyənmə alın: paketlərimizdə bəyənmələr izləyənlərdən təbii şəkildə gəlir. Real hesablar, orqanik, ayda $79.99-dan.",
         "h1": ("Real insanlardan Instagram bəyənmələri. ", "Hər paketin içində."),
-        "lede": "Instagram bəyənmə yalnız hər birinin arxasında real insan olanda kömək edir. Minlərlə bəyənmə satmırıq; paketlərimiz profilinizə real insanlar gətirir, bəyənmələr də onlardan gəlir: adətən hər yeni izləyiciyə 2–3 bəyənmə.",
+        "lede": "Instagram bəyənmə yalnız hər birinin arxasında real insan olanda kömək edir. Minlərlə bəyənmə satmırıq; paketlərimiz profilinizə real insanlar gətirir, bəyənmələr də onlardan gəlir. Bu təbii yolla olduğu üçün paketdə bəyənmə sayı yazılmır.",
         "body": [
             ("h2", "Sterr ilə onlayn Instagram bəyənmə al: necə işləyir?"),
             ("p", "İnfluenser paketi seçin, istifadəçi adınızı və ən çox istədiyiniz ölkəni və ya şəhəri daxil edin və onlayn təhlükəsiz ödəyin. Bundan sonra profilinizi hər gün real insanlara göstərir, onlardan sizi izləmələrini və son paylaşımınızı bəyənmələrini xahiş edirik; qərarı özləri verir. Instagram bəyənmə indi al və ilklərini saniyələrə yox, bir neçə günə görün."),
             ("h2", "Hər paket neçə bəyənmə gətirir?"),
+            ("p", "Konkret say yoxdur. Bir paylaşım çox bəyənilir, o biri az; paketlər arasındakı fərq profilinizi neçə nəfərin görməsindədir."),
             ("ul", [
-                "Starter Creator (ayda $79.99): adətən 2.000–12.000 bəyənmə.",
-                "Rising Influencer (ayda $149.99): adətən 4.000–24.000 bəyənmə, daha güclü tanıtımla.",
-                "Pro Influencer (ayda $279.99): adətən 8.000–48.000 bəyənmə, prioritet yerləşdirmə ilə.",
+                "Starter Creator (ayda $79.99): yeni və kiçik hesablar üçün.",
+                "Rising Influencer (ayda $149.99): daha güclü tanıtım, profilinizi daha çox insan görür.",
+                "Pro Influencer (ayda $279.99): ən güclü tanıtım və prioritet yerləşdirmə.",
             ]),
             ("p", "5, 10, 25 və ya 500 bəyənmə axtarırsınız? Kiçik say paketləri satmırıq: hər paket bütün ay boyu real insanlar gətirir, biz də onlardan son paylaşımınızı bəyənmələrini xahiş edirik."),
             ("h2", "Real insanlar, real hesablar, həqiqi bəyənmələr"),
@@ -650,9 +650,9 @@ DATA = {
             ("h2", "Niyə aylıq abunəlik uyğundur?"),
             ("p", "Böyümə birdəfəlik iş deyil. Abunəlik profilinizi aydan-aya yeni insanların qarşısına çıxarır, biz də onlardan hər dəfə ən yeni paylaşımınızı bəyənmələrini xahiş edirik. İstənilən vaxt ləğv edə bilərsiniz; ödənilmiş ay sonuna qədər davam edir."),
             ("ul", [
-                "Starter Creator: adətən ayda 2.000–12.000 bəyənmə.",
-                "Rising Influencer: adətən ayda 4.000–24.000 bəyənmə, daha güclü tanıtımla.",
-                "Pro Influencer: adətən ayda 8.000–48.000 bəyənmə, prioritet yerləşdirmə ilə.",
+                "Starter Creator: hər ay yeni izləyicilər; bəyənmələr onlardan təbii şəkildə gəlir.",
+                "Rising Influencer: daha güclü tanıtım, hər ay profilinizi daha çox insan görür.",
+                "Pro Influencer: ən güclü tanıtım və prioritet yerləşdirmə.",
             ]),
             ("h2", "Trustpilot və rəylər haqqında"),
             ("p", "Instagram avto bəyənmə almazdan əvvəl insanlar Trustpilot rəylərinə baxır. Biz heç yerdə uydurma rəy dərc etmirik. Bizi birinci aya görə qiymətləndirin: rəqəmləriniz hesabınızdadır."),
@@ -676,7 +676,7 @@ DATA = {
             ("ul", [
                 "1–3-cü günlər: ilk real insanlar profilinizi görür.",
                 "1–2-ci həftələr: yeni izləyicilər gəldikcə bəyənmələr hər gün artır.",
-                "30-cu gün: Starter Creator ilə adətən 2.000–12.000 bəyənmə, böyük paketlərlə daha çox.",
+                "30-cu gün: ay boyu gələn izləyicilər yeni paylaşımlarınızı da görür; böyük paketlərdə profilinizi daha çox insan görür.",
             ]),
             ("h2", "Düşməyən bəyənmələr"),
             ("p", "Instagram saxta hesabları silən zaman bot bəyənmələri yox olur. Real insanlardan gələn bəyənmələr dalğa-dalğa düşmür, çünki onların arxasında real hesablar var."),
@@ -784,22 +784,23 @@ DATA = {
     },
     "comments": {
         "title": "Instagram şərh al: real insanlardan | agentlik paketləri",
-        "description": "Real insanların yazdığı Instagram şərh alın: influenser paketlərimizdə təxminən hər 10 yeni izləyicidən bir şərh. Bot yox, kopyala-yapışdır yox.",
+        "description": "Real insanların yazdığı Instagram şərh alın: influenser paketlərimizdə şərhlər təbii şəkildə gəlir. Bot yox, kopyala-yapışdır yox.",
         "h1": ("Real insanlardan Instagram şərhləri. ", "Onların öz sözləri, sizin paylaşımınız haqqında."),
-        "lede": "Bot xidmətindən Instagram şərh alsanız, hər paylaşımda eyni beş ifadəni görəcəksiniz. Paketlərimiz real insanlar gətirir və onların bir qismi şərh yazır: adətən hər 10 yeni izləyicidən biri.",
+        "lede": "Bot xidmətindən Instagram şərh alsanız, hər paylaşımda eyni beş ifadəni görəcəksiniz. Paketlərimiz real insanlar gətirir və şərhlər də onlardan təbii şəkildə gəlir, ona görə şərh sayı yazmırıq.",
         "body": [
             ("h2", "Önəmli olan Instagram şərhləri almaq: necə?"),
             ("p", "Instagram şərhləri almaq agentlik yolu ilə belə olur: profilinizi real insanlara göstərir, onlardan sizi izləmələrini, son paylaşımınızı bəyənmələrini və şərh yazmalarını xahiş edirik. Bəziləri öz sözləri ilə nəsə yazır. Söhbət başladan Instagram paylaşım şərhləri məhz belə yaranır."),
             ("h2", "Hər paket neçə şərh gətirir?"),
+            ("p", "Əvvəlcədən deyiləcək rəqəm yoxdur. Bir paylaşımın altında çox adam yazır, o birinin altında bir neçə nəfər; paketlər tanıtımın gücünə görə fərqlənir."),
             ("ul", [
-                "Starter Creator: adətən ayda 100–400 şərh.",
-                "Rising Influencer: adətən ayda 200–800 şərh, daha güclü tanıtımla.",
-                "Pro Influencer: adətən ayda 400–1.600 şərh.",
+                "Starter Creator: real izləyicilər və onların öz sözləri ilə yazdığı şərhlər.",
+                "Rising Influencer: daha güclü tanıtım, profilinizi daha çox insan görür.",
+                "Pro Influencer: ən güclü tanıtım və prioritet yerləşdirmə.",
             ]),
             ("h2", "Satın almaq üçün Instagram şərhləri? Niyə onları ayrıca satmırıq"),
             ("p", "Ani xidmətlərdən Instagram-da şərh al deyəndə şərhlər izləyicisi və tarixçəsi olmayan hesablardan gəlir. Instagram bu nümunəni oxuyur, real ziyarətçiləriniz də. Şərhlər yalnız həqiqətən orada olan insanlardan gələndə kömək edir."),
             ("h2", "Şərhlərə bəyənmə"),
-            ("p", "Şərhlərə bəyənmə paylaşımınızın altındakı söhbətə reaksiya verən real insanlardan gəlir. Bunu ziyarətçilərdən xahiş etmirik, ona görə rəqəm də vermirik."),
+            ("p", "Şərhlərə bəyənmə paylaşımınızın altındakı söhbətə reaksiya verən real insanlardan gəlir. Bunu ziyarətçilərdən ayrıca xahiş etmirik."),
             ("h2", "Hindistan, Pakistan, Nigeriya və başqa ölkələrdən"),
             ("p", "Ən çox istədiyiniz ölkəni və ya şəhəri deyin: Hindistan, Pakistan, Nigeriya və ya istənilən başqa yer. Əvvəlcə oradan insan gətirməyə çalışırıq. Hindistandan kartınızla rupi ilə ödəyə bilərsiniz; hesab ABŞ dolları ilə çıxarılır."),
             ("callout", "Hər paketlə real şərhlər: ayda $79.99-dan. Instagram şərh al, amma real insanlardan."),
@@ -807,7 +808,7 @@ DATA = {
         "faqs": [
             ("Şərhləri siz yazırsınız?", "Xeyr. Real insanlar öz şərhlərini yazır, real səslənmələrinin səbəbi də budur."),
             ("Paylaşımları seçə bilərəmmi?", "Xeyr. Ziyarətçilərdən son paylaşımınıza şərh yazmalarını xahiş edirik. Daha böyük paket daha çox izləyici və daha güclü tanıtım gətirir."),
-            ("Hər paylaşım şərh alacaq?", "Heç bir say vəd edilmir: şərh yazıb-yazmamağa hər ziyarətçi özü qərar verir. Adətən hər 10 yeni izləyicidən biri şərh yazır."),
+            ("Hər paylaşım şərh alacaq?", "Heç bir say vəd edilmir: şərh yazıb-yazmamağa hər ziyarətçi özü qərar verir. Bəzi paylaşımın altı dolur, bəzisi sakit qalır."),
         ],
     },
     "comments_custom": {
@@ -831,7 +832,7 @@ DATA = {
         "faqs": [
             ("Şərhlərdə nə yazılacağını sizə deyə bilərəmmi?", "Xeyr. Real insanlar düşündüklərini yazır, şərhlərin uyğun gəlməsinin səbəbi də məhz budur."),
             ("Təsdiqlənmiş hesablardan şərh təklif edirsiniz?", "Xeyr. Təsdiqlənmiş hesablardan və ya məşhurlardan şərh vəd etmək çaşdırıcı olardı."),
-            ("Neçə şərh alacağam?", "Adətən hər 10 yeni izləyicidən bir şərh."),
+            ("Neçə şərh alacağam?", "Əvvəlcədən say demək olmur. Şərhlər sizi izləyən insanlardan təbii şəkildə gəlir; hər paylaşımda eyni olmur."),
         ],
     },
     "instant": {
