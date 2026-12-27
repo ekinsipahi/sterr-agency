@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("Jak to ", "działa."),
     "compare_title": ("Natychmiastowi obserwujący kontra ", "prawdziwi ludzie."),
     "compare_cols": ("", "Natychmiastowi obserwujący / boty", "Prawdziwi obserwujący Sterr"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Pakiety dla influencerów. ", "Obserwujący, polubienia, wyświetlenia i komentarze w jednym."),
     "packages_lead": "Sprzedajemy wzrost w pakietach, tak jak działa agencja. W każdym pakiecie Twój profil widzą prawdziwi ludzie, codziennie nowi przez 30 dni, a my zapraszamy ich do obserwowania, lajkowania i komentowania. Płatność miesięczna, rezygnacja w dowolnym momencie.",
     "plan_label": "Pakiet dla influencerów",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "Dla uznanych twórców i marek",
     "plan_items": [
         "{followers} nowych obserwujących",
-        "{likes} polubień: 2–3 na każdego nowego obserwującego",
-        "{comments} komentarzy pisanych przez prawdziwych ludzi",
+        "Polubienia przychodzą naturalnie, od osób, które Cię obserwują",
+        "Komentarze przychodzą naturalnie, piszą je prawdziwi ludzie",
         "Wyświetlenia Twoich postów od tych samych osób",
         "Rozłożone na 30 dni",
     ],
@@ -90,7 +90,7 @@ UI = {
     "canceled": "Płatność została anulowana. Subskrypcja jest zapisana na Twoim koncie; możesz ją rozpocząć w dowolnym momencie.",
     # Shared blocks on the money pages
     "engagement_title": ("Polubienia i komentarze w pakiecie. ", "Od tych samych prawdziwych ludzi."),
-    "engagement_text": "Nie sprzedajemy osobno polubień, wyświetleń ani komentarzy. Algorytm {platform} karze polubienia, za którymi nie stoi żaden człowiek: możesz tego nie odczuwać, ale algorytm już wycenił Twoje konto, więc nie twórz wartości, która nie jest prawdziwa. W naszych pakietach o polubienie najnowszej publikacji i komentarz prosimy tych samych prawdziwych ludzi, którzy Cię obserwują: zwykle to 2–3 polubienia na każdego nowego obserwującego i mniej więcej jeden komentarz na 10. Decyzja zawsze należy do nich.",
+    "engagement_text": "Nie sprzedajemy osobno polubień, wyświetleń ani komentarzy. Algorytm {platform} karze polubienia, za którymi nie stoi żaden człowiek: możesz tego nie odczuwać, ale algorytm już wycenił Twoje konto, więc nie twórz wartości, która nie jest prawdziwa. W naszych pakietach o polubienie najnowszej publikacji i komentarz prosimy tych samych prawdziwych ludzi, którzy Cię obserwują. Stąd biorą się polubienia i komentarze, dlatego nie mają z góry ustalonej liczby. Decyzja zawsze należy do nich.",
     "instant_title": ("„Natychmiast” nie znaczy jakość. ", "Znaczy boty."),
     "instant_text": "Żadna prawdziwa osoba nie zaczyna obserwować konta kilka sekund po płatności. Jeśli obserwujący pojawiają się natychmiast, to są boty. Nasz wzrost rozkłada się na cały miesiąc, bo każdy obserwujący to prawdziwa osoba, która zobaczyła Twój profil i sama zdecydowała się Cię obserwować.",
     "bots_title": ("Ukryta kara ", "za fałszywych obserwujących."),
