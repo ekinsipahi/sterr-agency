@@ -514,7 +514,7 @@ DATA = {
             ("ul", [
                 "Primer mes: normalmente 2.000–8.000 seguidores nuevos.",
                 "Segundo mes: normalmente el resto, si el primero trajo menos de 3.000.",
-                "Todo el tiempo: a los visitantes les pedimos que den like a tu última publicación y la comenten.",
+                "Todo el tiempo: a los visitantes les pedimos que den like a tu último vídeo y lo comenten.",
             ]),
             ("h2", "Por qué 3.000 en un día serían bots"),
             ("p", "Las webs que venden 3.000 seguidores en un día venden bots. No dan like ni comentan, se borran en oleadas y los que se quedan reducen en silencio el alcance de tus vídeos."),

@@ -423,7 +423,7 @@ DATA = {
             ("ul", [
                 "Primo mese: di solito 2.000–8.000 nuovi follower.",
                 "Secondo mese: di solito il resto, se il primo ne ha portati meno di 3.000.",
-                "Lungo la strada: ai visitatori chiediamo di mettere like al tuo ultimo post e di commentarlo.",
+                "Lungo la strada: ai visitatori chiediamo di mettere like al tuo ultimo video e di commentarlo.",
             ]),
             ("h2", "Perché 3.000 in un giorno sarebbero bot"),
             ("p", "I siti che vendono 3.000 follower in un giorno vendono bot. Non mettono like né commentano, vengono eliminati a ondate, e quelli che restano abbassano in silenzio la copertura dei tuoi video."),
