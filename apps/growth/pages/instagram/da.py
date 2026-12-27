@@ -341,7 +341,7 @@ DATA = {
             ("Hvad sker der, hvis månedens vækstmål ikke nås?", "Væksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1.000 nye følgere på en måned, registrerer vi forskellen som vækst, vi har til gode at levere til dig. Antallet går ikke tabt: vi indhenter det i de følgende måneder ud over de måneders vækst, uden ekstra betaling."),
             ("Hvor lang tid tager 1.000 ægte følgere?", "Med Starter Creator som regel inden for den første måned. Rigtige mennesker følger i deres eget tempo, så hver måned er lidt forskellig."),
             ("Er det en engangspakke med 1.000?", "Nej. Vi sælger vækst som månedlige bureaupakker; Starter Creator koster $79.99 om måneden, og du kan opsige når som helst fra din konto."),
-            ("Får jeg også likes og kommentarer?", "Ja, fra de samme rigtige mennesker. De kommer naturligt, og nogle opslag får flere end andre, så pakken nævner intet antal."),
+            ("Får jeg også likes og kommentarer?", "Ja, fra de samme rigtige mennesker. Begge dele kommer naturligt, og nogle opslag får flere end andre, så pakken nævner intet antal."),
             ("Kan jeg købe følgere på Instagram uden at binde mig?", "Ja. Pakken kører måned for måned, og du opsiger den i din konto, når du vil. Vil du kun prøve én måned, betaler du én gang og opsiger, før den næste begynder; dem, der fulgte dig i den tid, bliver, indtil de selv vælger noget andet."),
         ],
     },
@@ -608,9 +608,9 @@ DATA = {
     },
     "likes": {
         "title": "Køb Instagram-likes fra rigtige mennesker | Bureaupakker",
-        "description": "Køb Instagram-likes fra rigtige mennesker, ikke bots: de kommer naturligt fra dem, der følger dig. Ægte konti, organiske likes, fra $79.99 om måneden.",
+        "description": "Køb Instagram-likes fra rigtige mennesker, ikke bots: likes kommer naturligt fra dem, der følger dig. Ægte konti, organiske likes, fra $79.99 om måneden.",
         "h1": ("Instagram-likes fra rigtige mennesker. ", "I hver eneste pakke."),
-        "lede": "Instagram-likes hjælper kun, når der står et rigtigt menneske bag hvert enkelt. Vi sælger ikke likes i tusindvis; de er en del af vores pakker, sammen med ægte følgere. De kommer naturligt fra de mennesker, der følger dig: nogle opslag får flere, andre færre, så vi nævner intet antal.",
+        "lede": "Instagram-likes hjælper kun, når der står et rigtigt menneske bag hvert enkelt. Vi sælger ikke likes i tusindvis; de er en del af vores pakker, sammen med ægte følgere. Likes kommer naturligt fra de mennesker, der følger dig: nogle opslag får flere, andre færre, så vi nævner intet antal.",
         "body": [
             ("h2", "Sådan kan du købe Instagram-likes online hos Sterr"),
             ("p", "Vælg en influencerpakke, indtast dit brugernavn og hvor dit publikum skal komme fra, og betal sikkert online på vores hjemmeside. Derefter viser vi hver dag din profil for rigtige mennesker og beder dem om at følge dig og like dit nyeste opslag. Hver enkelt bestemmer selv. Køb Instagram-likes nu, og se de første inden for få dage, aldrig på sekunder."),
