@@ -20,7 +20,7 @@ UI = {
     "steps_title": ("Slik ", "fungerer det."),
     "compare_title": ("Umiddelbare følgere vs ", "ekte mennesker."),
     "compare_cols": ("", "Umiddelbare følgere / bots", "Ekte følgere fra Sterr"),
-    # Influencer packages ({followers}, {likes}, {comments} are monthly ranges)
+    # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Influencerpakker. ", "Følgere, likes, visninger og kommentarer i ett."),
     "packages_lead": "Vi selger vekst som pakker, slik et byrå jobber. Hver pakke gir profilen din besøk av ekte mennesker, fordelt over 30 dager. De kan følge deg, se innholdet ditt, like og kommentere. Månedlig, si opp når du vil.",
     "plan_label": "Influencerpakke",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "For etablerte innholdsskapere og merkevarer",
     "plan_items": [
         "{followers} nye følgere",
-        "{likes} likes: 2–3 per ny følger",
-        "{comments} kommentarer skrevet av ekte mennesker",
+        "Likes som kommer naturlig fra dem som følger deg",
+        "Kommentarer som kommer naturlig, skrevet av ekte mennesker",
         "Visninger på innleggene dine fra de samme menneskene",
         "Fordelt over 30 dager",
     ],
@@ -87,7 +87,7 @@ UI = {
     "canceled": "Betalingen ble avbrutt. Abonnementet ditt er lagret på kontoen din, og du kan starte det når du vil.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes og kommentarer følger med. ", "Fra de samme ekte menneskene."),
-    "engagement_text": "Vi selger ikke likes, visninger eller kommentarer alene. Likes uten et menneske bak blir straffet av {platform}-algoritmen: du merker det kanskje ikke, men algoritmen har allerede satt en verdi på kontoen din, så ikke skap en verdi som ikke er ekte. I pakkene våre ber vi de samme ekte menneskene som følger deg, om å like og kommentere det siste du har postet: vanligvis 2–3 likes per ny følger og omtrent én kommentar per 10. Om de gjør det, er opp til dem.",
+    "engagement_text": "Vi selger ikke likes, visninger eller kommentarer alene. Likes uten et menneske bak blir straffet av {platform}-algoritmen: du merker det kanskje ikke, men algoritmen har allerede satt en verdi på kontoen din, så ikke skap en verdi som ikke er ekte. I pakkene våre ber vi de samme ekte menneskene som følger deg, om å like og kommentere det siste du har postet. Om de gjør det, er opp til dem.",
     "instant_title": ("Umiddelbart betyr ikke kvalitet. ", "Det betyr bots."),
     "instant_text": "Ingen ekte mennesker følger en konto sekunder etter en betaling. Kommer følgerne umiddelbart, er de bots. Veksten vår er spredt utover måneden fordi hver følger er et ekte menneske som har sett profilen din og valgt å følge deg.",
     "bots_title": ("Den skjulte straffen ", "for falske følgere."),
