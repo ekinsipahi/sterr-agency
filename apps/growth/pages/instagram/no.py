@@ -254,8 +254,8 @@ DATA = {
             ("h2", "Dette gir én måned med Starter Creator"),
             ("ul", [
                 "Vanligvis 1000–4000 nye følgere.",
-                "Likes som kommer naturlig fra dem som følger deg.",
-                "Kommentarer når noen har lyst til å skrive, med egne ord.",
+                "Likes i omtrent samme antall som de nye følgerne.",
+                "Kommentarer i omtrent samme mengde, skrevet med folks egne ord.",
                 "Visninger fra de samme menneskene, og iblant en lagring; her oppgir vi ingen tall.",
             ]),
             ("p", "Rising Influencer gir vanligvis omtrent dobbelt så mange følgere, Pro Influencer omtrent fire ganger så mange. Dette er anslag basert på hva ekte mennesker faktisk gjør. Hver følger er et menneske som har valgt å følge deg, så noen måneder gir mer og andre mindre."),
@@ -298,7 +298,7 @@ DATA = {
             ("callout", "Kjøp ekte følgere på Instagram: byråpakker med følgere, likes og kommentarer, fra $79.99 i måneden."),
         ],
         "faqs": [
-            ("Gir ekte følgere meg også likes?", "Ja, som regel. Vi ber dem også om å like det nyeste innlegget ditt og legge igjen en kommentar, men det er opp til hver enkelt. Likes kommer naturlig fra dem som følger deg, så vi setter ikke noe tall på dem. Vi selger ikke likes separat, fordi likes uten et menneske bak er et falskt signal."),
+            ("Gir ekte følgere meg også likes?", "Ja, som regel. Vi ber dem også om å like det nyeste innlegget ditt og legge igjen en kommentar, men det er opp til hver enkelt. Som regel havner antallet likes nær antallet nye følgere. Vi selger ikke likes separat, fordi likes uten et menneske bak er et falskt signal."),
             ("Hva gjør disse til Instagram-følgere av høy kvalitet?", "De er ekte mennesker som har sett profilen din og valgt å følge deg. Kvalitet handler om hvem følgeren er, ikke hvor fort følgerne kommer."),
             ("Kan jeg målrette mot en bestemt by?", "Du kan oppgi byen, regionen eller landet som er viktigst for deg, så prøver vi der først. Vi kan ikke love at alle kommer fra ett sted."),
         ],
@@ -310,7 +310,7 @@ DATA = {
         "lede": "De billigste følgerne er bots. Byråpakkene våre bringer ekte mennesker til profilen din for en lav pris per måned: følgere, likes og kommentarer samlet.",
         "body": [
             ("h2", "Prisene våre"),
-            ("p", "Tre influencerpakker, fakturert månedlig: Starter Creator $79.99, Rising Influencer $149.99 og Pro Influencer $279.99. En måned med Starter gir vanligvis 1000–4000 nye følgere, Rising 2000–8000 og Pro 4000–16 000. Ingen tillegg, ingen ekstra kostnader for likes eller kommentarer."),
+            ("p", "Tre influencerpakker, fakturert månedlig: Starter Creator $79.99, Rising Influencer $149.99 og Pro Influencer $279.99. En måned med Starter gir vanligvis 1000–4000 nye følgere, Rising 2000–8000 og Pro 4000–16 000. Likes og kommentarer koster ingenting ekstra: de følger de nye følgerne, vanligvis i omtrent samme mengde."),
             ("h2", "Hvorfor ikke kjøpe billige Instagram-følgere et annet sted?"),
             ("p", "En pakke med 10 000 følgere for $5 er 10 000 bots. De ser aldri, liker aldri og kjøper aldri, mange slettes i løpet av uker, og de som blir igjen, senker rekkevidden din i det stille. Lav kostnad nå, høy kostnad senere."),
             ("h2", "Månedlig, si opp når du vil"),
@@ -349,7 +349,7 @@ DATA = {
             ("Hva skjer hvis månedens vekstmål ikke nås?", "Veksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1 000 nye følgere i en måned, registrerer vi forskjellen som vekst vi skal ta igjen for deg. Antallet går ikke tapt: vi tar det igjen i de neste månedene, i tillegg til veksten i disse månedene, uten ekstra kostnad."),
             ("Hvor lang tid tar 1000 ekte følgere?", "Med Starter Creator som regel innen den første måneden. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 1000?", "Nei. Vi selger vekst som månedlige byråpakker; Starter Creator koster $79.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja, fra de samme ekte menneskene. Begge deler kommer naturlig, og noen innlegg får mer enn andre, så pakken oppgir ikke noe antall."),
+            ("Får jeg også likes og kommentarer?", "Ja. Sammen med de nye følgerne kommer det likes og kommentarer, vanligvis i omtrent samme antall, for de samme besøkende blir bedt om alle tre tingene."),
         ],
     },
     "pack_2k": {
@@ -373,7 +373,7 @@ DATA = {
         "faqs": [
             ("Hvor lang tid tar 2000 ekte følgere?", "Med Rising Influencer som regel innen den første måneden. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 2000?", "Nei. Vi selger vekst som månedlige byråpakker; Rising Influencer koster $149.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja, fra dem som følger deg: likes kommer naturlig, og noen av dem skriver en kommentar."),
+            ("Får jeg også likes og kommentarer?", "Ja. Vi spør de samme menneskene om de vil følge, like og kommentere, så det pleier å komme omtrent like mange likes og kommentarer som følgere."),
         ],
     },
     "pack_3k": {
@@ -397,7 +397,7 @@ DATA = {
         "faqs": [
             ("Hvor lang tid tar 3000 ekte følgere?", "Med Rising Influencer som regel én til to måneder. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 3000?", "Nei. Vi selger vekst som månedlige byråpakker; Rising Influencer koster $149.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja, de samme ekte menneskene liker og kommenterer når de har lyst, så antallet varierer fra innlegg til innlegg."),
+            ("Får jeg også likes og kommentarer?", "Ja, fra de samme ekte menneskene: for det meste ligger likes og kommentarer på nivå med de nye følgerne, og hver enkelt bestemmer selv."),
         ],
     },
     "pack_5k": {
@@ -421,7 +421,7 @@ DATA = {
         "faqs": [
             ("Hvor lang tid tar 5000 ekte følgere?", "Med Pro Influencer som regel én til to måneder. Ekte mennesker følger i sitt eget tempo, så hver måned blir litt forskjellig."),
             ("Er det en engangspakke med 5000?", "Nei. Vi selger vekst som månedlige byråpakker; Pro Influencer koster $279.99 i måneden, og du kan si opp når du vil fra kontoen din."),
-            ("Får jeg også likes og kommentarer?", "Ja. De som følger deg, liker og skriver i sitt eget tempo; det kommer naturlig, så pakken har ikke noe fast tall for det."),
+            ("Får jeg også likes og kommentarer?", "Ja. Nye følgere har vanligvis med seg likes og kommentarer i samme størrelsesorden, og de kommer i folks eget tempo."),
         ],
     },
     "pack_10k": {
@@ -437,7 +437,7 @@ DATA = {
             ("ul", [
                 "Første måned: vanligvis 4000–16 000 nye følgere.",
                 "Andre og tredje måned: nye mennesker ser profilen din hver dag.",
-                "På veien mot 10k: likes og kommentarer fra dem som følger deg.",
+                "På veien mot 10k: likes og kommentarer følger med, oftest i et omfang som svarer til antallet følgere.",
             ]),
             ("h2", "Hvorfor 10 000 på én dag ville vært bots"),
             ("p", "Sider som selger 10 000 følgere på én dag, selger bots. De liker ikke og kommenterer ikke, de slettes i bølger, og de som blir igjen, senker rekkevidden til innleggene dine i det stille."),
@@ -514,7 +514,7 @@ DATA = {
             ("ul", [
                 "De første dagene: de første ekte følgerne, likes og kommentarene.",
                 "Én måned: vanligvis 1000–4000 nye følgere med Starter Creator, opptil 4000–16 000 med Pro Influencer.",
-                "Likes og kommentarer: de kommer naturlig etter hvert som følgerne kommer til.",
+                "Likes og kommentarer: de kommer etter hvert som følgerne, for det meste i en mengde som svarer til dem.",
             ]),
             ("h2", "Slik ser daglig vekst ut"),
             ("p", "Det kommer nye følgere daglig, litt etter litt, noen dager flere, andre dager færre. Den ujevne rytmen er nettopp slik ekte vekst ser ut."),
@@ -601,7 +601,7 @@ DATA = {
                 "Rising Influencer, $149.99 i måneden: vanligvis 2000–8000 nye følgere, pluss likes, kommentarer og visninger, med sterkere markedsføring.",
                 "Pro Influencer, $279.99 i måneden: vanligvis 4000–16 000 nye følgere, pluss likes, kommentarer og visninger, prioritert plassering og en direktelinje på WhatsApp.",
             ]),
-            ("p", "Alle tre fordeler leveringen over 30 dager og fornyes månedlig til du sier opp. Vil du kjøpe Instagram-likes og delinger? Delinger og lagringer kan komme fra de samme menneskene, men det ber vi ikke om, og derfor oppgir vi ingen tall."),
+            ("p", "I alle tre kommer likes og kommentarer sammen med følgerne, vanligvis i omtrent samme antall. Alle tre fordeler leveringen over 30 dager og fornyes månedlig til du sier opp. Vil du kjøpe Instagram-likes og delinger? Delinger og lagringer kan komme fra de samme menneskene, men det ber vi ikke om, og derfor oppgir vi ingen tall."),
             ("h2", "Hvorfor pakker og ikke enkelttjenester"),
             ("p", "Hvis du vil kjøpe Instagram-kommentarer og likes hver for seg, eller kjøpe Instagram-følgere og visninger fra forskjellige steder, stemmer ikke tallene: 10 000 likes på et innlegg fra en konto med 800 følgere er et rødt flagg for algoritmen. I en pakke vokser likes, visninger og kommentarer i takt med følgerne dine, slik ekte vekst ser ut."),
             ("h2", "Vil du ha billige Instagram-likes og visninger?"),
@@ -612,14 +612,14 @@ DATA = {
             ("Hva skjer hvis månedens vekstmål ikke nås?", "Veksten kan variere fra måned til måned. Hvis vi for eksempel ikke når målet om 1 000 nye følgere i en måned, registrerer vi forskjellen som vekst vi skal ta igjen for deg. Antallet går ikke tapt: vi tar det igjen i de neste månedene, i tillegg til veksten i disse månedene, uten ekstra kostnad."),
             ("Hva er med i hver pakke?", "Ekte følgere, likes, visninger og kommentarer fra de samme menneskene, fordelt over 30 dager. Jo større pakke, desto flere mennesker ser profilen din."),
             ("Kan jeg kjøpe visninger og likes på Instagram alene?", "Nei. Vi er et byrå og selger vekst som pakker, fordi likes og visninger som ikke stemmer med følgerne dine, er et falskt signal."),
-            ("Er tallene faste?", "Følgertallene er typiske månedlige spenn. Likes og kommentarer kommer naturlig, for ekte mennesker velger selv, så hver måned blir litt forskjellig."),
+            ("Er tallene faste?", "Bare følgerne har et tall, og det er et typisk månedlig spenn. Likes og kommentarer kommer med dem, for det meste omtrent like mange, men ekte mennesker velger selv, så hver måned blir litt forskjellig."),
         ],
     },
     "likes": {
         "title": "Kjøp Instagram-likes fra ekte mennesker | Byråpakker",
         "description": "Kjøp Instagram-likes fra ekte mennesker, ikke bots: likes kommer naturlig fra dem som følger deg. Ekte kontoer, organiske likes, fra $79.99 i måneden.",
         "h1": ("Instagram-likes fra ekte mennesker. ", "I hver eneste pakke."),
-        "lede": "Instagram-likes hjelper bare når det står et ekte menneske bak hver av dem. Vi selger ikke likes i tusentall; de er en del av pakkene våre, sammen med ekte følgere. Likes kommer naturlig fra menneskene som følger deg: noen innlegg får flere, andre færre, så vi oppgir ikke noe antall.",
+        "lede": "Instagram-likes hjelper bare når det står et ekte menneske bak hver av dem. Vi selger ikke likes i tusentall; de er en del av pakkene våre, sammen med ekte følgere. Med de nye følgerne kommer det også likes, vanligvis i omtrent samme antall, fordi de samme besøkende blir spurt om begge deler.",
         "body": [
             ("h2", "Slik kan du kjøpe Instagram-likes på nett hos Sterr"),
             ("p", "Velg en influencerpakke, skriv inn brukernavnet ditt og hvor publikummet ditt skal komme fra, og betal trygt på nett. Fra da av viser vi profilen din for ekte mennesker hver dag og ber dem om å følge deg og like det nyeste innlegget ditt. Hver og en bestemmer selv. Du kan kjøpe Instagram-likes nå og se de første i løpet av noen dager, aldri sekunder."),
@@ -629,7 +629,7 @@ DATA = {
                 "Rising Influencer ($149.99 i måneden): flere mennesker ser profilen din, med sterkere markedsføring.",
                 "Pro Influencer ($279.99 i måneden): vår sterkeste markedsføring, med prioritert plassering.",
             ]),
-            ("p", "Leter du etter 5, 10, 25 eller 500 likes? Vi selger ikke pakker med et lite antall: hver pakke bringer ekte mennesker hele måneden, og vi ber dem om å like det nyeste innlegget ditt. Prisen er den samme månedsprisen, uansett hvor mange innlegg du har."),
+            ("p", "Leter du etter 5, 10, 25 eller 500 likes? Vi selger ikke pakker med et lite antall: hver pakke bringer ekte mennesker hele måneden, og vi ber dem om å like det nyeste innlegget ditt. Hvor mange likes det blir, pleier å følge antallet nye følgere noenlunde, uansett hvilken pakke du velger. Prisen er den samme månedsprisen, uansett hvor mange innlegg du har."),
             ("h2", "Ekte mennesker, ekte kontoer, ekte likes"),
             ("p", "Kjøpe ekte Instagram-likes som engasjerer: organiske likes fra ekte kontoer som ser ekte ut fordi de er det. Høy kvalitet betyr et menneske som så innlegget ditt og trykket like, ikke et skript. Ekte Instagram-likes er realistiske i antall og i rytme: de kommer én etter én, ikke alle i samme minutt."),
             ("h2", "Likes på video, likes på innlegg, høydepunkter"),
@@ -657,7 +657,7 @@ DATA = {
             ("h2", "Hvorfor et månedlig abonnement passer"),
             ("p", "Vekst er ikke en engangsgreie. Med et abonnement får nye mennesker se profilen din måned etter måned, og når du legger ut et nytt innlegg, ber vi dem om å like akkurat det. Du kan si opp når du vil; måneden du har betalt for, løper ut."),
             ("ul", [
-                "Starter Creator: nye mennesker ser profilen din hver dag, og likes kommer naturlig.",
+                "Starter Creator: nye mennesker ser profilen din hver dag, og likes kommer med de nye følgerne, oftest i omtrent samme antall.",
                 "Rising Influencer: flere mennesker ser profilen din, med sterkere markedsføring.",
                 "Pro Influencer: vår sterkeste markedsføring, med prioritert plassering.",
             ]),
@@ -683,7 +683,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de første ekte menneskene ser profilen din.",
                 "Uke 1–2: likes vokser hver dag etter hvert som nye følgere kommer.",
-                "Dag 30: likes kommer naturlig fra dem som har fulgt deg underveis; større pakker når ut til flere.",
+                "Dag 30: likes har holdt følge med veksten i følgere, for det meste i lignende antall; større pakker når ut til flere.",
             ]),
             ("h2", "No drop"),
             ("p", "Bot-likes forsvinner når Instagram fjerner falske kontoer. Likes fra ekte mennesker faller ikke fra i bølger, fordi det står et menneske med egen konto bak hver like."),
@@ -712,7 +712,7 @@ DATA = {
         "faqs": [
             ("Kan jeg velge hvilke Reels som får likes?", "Nei. Vi ber de besøkende om å like det nyeste innlegget ditt. Er det en Reel, er det den som får likes. En større pakke gir flere følgere og sterkere markedsføring."),
             ("Følger menneskene meg også?", "Mange gjør det: likes og følginger kommer fra de samme ekte menneskene."),
-            ("Hvor mange likes per Reel?", "Det avhenger av Reelen og pakken; de besøkende bestemmer selv hva de liker."),
+            ("Hvor mange likes per Reel?", "For den enkelte Reelen lover vi ingenting. Sett over måneden kommer det vanligvis omtrent like mange likes som nye følgere, og de besøkende bestemmer selv hva de liker."),
         ],
     },
     "views": {
@@ -793,13 +793,13 @@ DATA = {
         "title": "Kjøp Instagram-kommentarer fra ekte mennesker | Byråpakker",
         "description": "Kjøp Instagram-kommentarer skrevet av ekte mennesker: en del av influencerpakkene våre. Ingen bots, ingen kopier-og-lim-inn.",
         "h1": ("Instagram-kommentarer fra ekte mennesker. ", "Skrevet av dem, om innlegget ditt."),
-        "lede": "Velger du å kjøpe Instagram-kommentarer fra en bot-tjeneste, får du de samme fem frasene under hvert innlegg. Pakkene våre gir ekte mennesker, og noen av dem kommenterer. Kommentarene kommer naturlig, så vi lover ikke et bestemt antall.",
+        "lede": "Velger du å kjøpe Instagram-kommentarer fra en bot-tjeneste, får du de samme fem frasene under hvert innlegg. Pakkene våre gir ekte mennesker, og noen av dem kommenterer. Sammen med de nye følgerne kommer det også kommentarer, vanligvis i omtrent samme antall.",
         "body": [
             ("h2", "Slik får du Instagram-kommentarer som teller"),
             ("p", "Få Instagram-kommentarer på byråmåten: vi viser profilen din for ekte mennesker og ber dem om å følge deg, like det nyeste innlegget ditt og legge igjen en kommentar. Noen av dem gjør det, med egne ord. Slik kan du få kommentarer på Instagram-innlegg som starter samtaler."),
             ("h2", "Kommentarer i hver pakke"),
             ("ul", [
-                "Starter Creator: hver dag ber vi nye besøkende om å legge igjen en kommentar.",
+                "Starter Creator: hver dag ber vi nye besøkende om å legge igjen en kommentar, og det blir oftest omtrent like mange som det kommer nye følgere.",
                 "Rising Influencer: flere mennesker ser profilen din, med sterkere markedsføring.",
                 "Pro Influencer: vår sterkeste markedsføring, så flest mulig ser profilen din.",
             ]),
@@ -814,7 +814,7 @@ DATA = {
         "faqs": [
             ("Skriver dere kommentarene?", "Nei. Ekte mennesker skriver sine egne kommentarer, og derfor høres de ekte ut."),
             ("Kan jeg velge innleggene?", "Nei. Vi ber de besøkende om å kommentere det nyeste innlegget ditt. En større pakke gir flere følgere og sterkere markedsføring."),
-            ("Får hvert innlegg kommentarer?", "Vi lover ikke noe antall: de besøkende bestemmer selv om de vil skrive noe. Derfor får noen innlegg flere enn andre."),
+            ("Får hvert innlegg kommentarer?", "Det kan vi ikke love for hvert enkelt innlegg: de besøkende bestemmer selv om de vil skrive noe, så noen innlegg får flere enn andre."),
         ],
     },
     "comments_custom": {
@@ -838,7 +838,7 @@ DATA = {
         "faqs": [
             ("Kan jeg bestemme hva kommentarene skal si?", "Nei. Ekte mennesker skriver det de mener, og det er nettopp derfor kommentarene passer."),
             ("Tilbyr dere kommentarer fra verifiserte kontoer?", "Nei. Å love kommentarer fra verifiserte kontoer eller kjendiser ville vært villedende."),
-            ("Hvor mange kommentarer får jeg?", "Det kan ingen si på forhånd: kommentarer kommer naturlig når noen har noe å si om innlegget ditt."),
+            ("Hvor mange kommentarer får jeg?", "Vanligvis omtrent like mange som du får nye følgere. Hver enkelt avgjør likevel selv om de har noe å si om innlegget ditt."),
         ],
     },
     "instant": {
