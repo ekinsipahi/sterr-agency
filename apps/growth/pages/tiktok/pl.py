@@ -398,7 +398,7 @@ DATA = {
             ("h2", "Co u nas znaczy „prawdziwi”"),
             ("p", "Prawdziwi obserwujący to autentyczni ludzie z własnymi kontami, filmami i życiem. Nie tylko wyglądają na prawdziwych, oni są prawdziwi. Pokazujemy im Twój profil i prosimy, żeby Cię zaobserwowali, obejrzeli najnowszy film, polubili go i skomentowali. Część z nich może też zostać klientami. Każdy decyduje sam i właśnie dlatego to obserwujący wysokiej jakości."),
             ("h2", "Zaangażowani obserwujący na TikToku"),
-            ("p", "Prawdziwego zaangażowania nie da się podrobić, trzeba na nie zasłużyć. Nasi obserwujący to autentyczni ludzie, którzy sami decydują się Cię obserwować, więc są to aktywni obserwujący, którzy reagują na Twoje filmy: polubień i komentarzy od nich zbiera się zwykle mniej więcej tyle, ilu ich jest. Chcesz, żeby Twoje filmy widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
+            ("p", "Prawdziwego zaangażowania nie da się podrobić, trzeba na nie zasłużyć. Nasi obserwujący to autentyczni ludzie, którzy sami decydują się Cię obserwować, więc są to aktywni obserwujący, którzy reagują na Twoje filmy: polubień i komentarzy od nich zbiera się zwykle mniej więcej tyle, ile obserwacji. Chcesz, żeby Twoje filmy widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
             ("h2", "Organiczni, autentyczni, targetowani"),
             ("ul", [
                 "Organiczni: ludzie, którzy widzą Twój profil, sami decydują się Cię obserwować i reagują na to, co publikujesz.",
