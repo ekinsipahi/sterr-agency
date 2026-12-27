@@ -371,7 +371,7 @@ DATA = {
             ("h2", "Lo que trae un mes de Starter Creator"),
             ("ul", [
                 "Normalmente 1.000–4.000 seguidores nuevos.",
-                "Likes que llegan de forma natural de quienes te siguen: unas publicaciones reciben más y otras menos.",
+                "Likes de quienes te siguen: lo habitual es que su número se parezca al de seguidores nuevos.",
                 "Comentarios escritos por esas personas, con sus propias palabras.",
                 "Visualizaciones de esas mismas personas. La única cifra que estimamos es la de seguidores.",
             ]),
@@ -423,7 +423,7 @@ DATA = {
             ("callout", "Compra seguidores reales en TikTok: paquetes de agencia con seguidores, likes y comentarios desde $79.99 al mes."),
         ],
         "faqs": [
-            ("¿Los seguidores reales también me darán likes y visualizaciones?", "Por lo general, sí. Les pedimos que miren tu último vídeo, le den like y dejen un comentario, y cada uno decide. Los likes llegan de forma natural, así que unas publicaciones reciben más y otras menos. No vendemos likes ni visualizaciones por separado, porque las cifras sin personas detrás son una señal falsa."),
+            ("¿Los seguidores reales también me darán likes y visualizaciones?", "Por lo general, sí. Les pedimos que miren tu último vídeo, le den like y dejen un comentario, y cada uno decide. Con los seguidores suelen venir likes y comentarios en un número parecido. No vendemos likes ni visualizaciones por separado, porque las cifras sin personas detrás son una señal falsa."),
             ("¿Qué los convierte en seguidores de calidad?", "Son personas reales que vieron tu perfil y decidieron seguirte. La calidad está en quién es el seguidor, no en lo rápido que llega."),
             ("¿Puedo elegir una ciudad concreta?", "Puedes decirnos la ciudad, la región o el país que más te interesa y lo intentamos primero allí. No podemos prometer que todos vengan de un mismo lugar."),
         ],
@@ -474,7 +474,7 @@ DATA = {
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Cuánto tardan 1000 seguidores TikTok reales?", "Con Starter Creator, normalmente en el primer mes. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 1.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Starter Creator cuesta $79.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. Llegan de forma natural, por eso no damos una cifra de ninguno de los dos."),
+            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. Acompañan a los seguidores y, por lo general, en un volumen similar."),
         ],
     },
     "pack_2k": {
@@ -498,7 +498,7 @@ DATA = {
         "faqs": [
             ("¿Cuánto tardan 2000 seguidores TikTok reales?", "Con Rising Influencer, normalmente en el primer mes. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 2.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Rising Influencer cuesta $149.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí. Quienes te siguen dan likes y comentan de forma natural, en unas publicaciones más que en otras."),
+            ("¿También recibo likes y comentarios?", "Sí: con los seguidores nuevos llegan likes y comentarios de esas personas, normalmente en cantidades parecidas."),
         ],
     },
     "pack_3k": {
@@ -522,7 +522,7 @@ DATA = {
         "faqs": [
             ("¿Cuánto tardan 3000 seguidores TikTok reales?", "Con Rising Influencer, normalmente en uno o dos meses. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 3.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Rising Influencer cuesta $149.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí, de las personas que te siguen. Vienen de forma natural y el paquete no indica cuántos."),
+            ("¿También recibo likes y comentarios?", "Sí. De los seguidores damos un rango; los likes y los comentarios llegan con ellos, habitualmente en un número parecido."),
         ],
     },
     "pack_5k": {
@@ -546,7 +546,7 @@ DATA = {
         "faqs": [
             ("¿Cuánto tardan 5000 seguidores TikTok reales?", "Con Pro Influencer, normalmente en uno o dos meses. Las personas reales siguen a su ritmo, así que cada mes es un poco distinto."),
             ("¿Es un paquete único de 5.000?", "No. Vendemos el crecimiento en paquetes de agencia mensuales; Pro Influencer cuesta $279.99 al mes y puedes cancelar cuando quieras desde tu cuenta."),
-            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. No hay una cantidad fijada: cada una decide en cada publicación."),
+            ("¿También recibo likes y comentarios?", "Sí, de las mismas personas reales. Cada una decide, y lo normal es que haya más o menos tantos likes y comentarios como seguidores nuevos."),
         ],
     },
     "pack_10k": {
@@ -639,7 +639,7 @@ DATA = {
             ("ul", [
                 "Primeros días: los primeros seguidores reales, likes y comentarios.",
                 "Un mes: normalmente 1.000–4.000 seguidores nuevos con Starter Creator, hasta 4.000–16.000 con Pro Influencer.",
-                "Likes y comentarios: llegan de forma natural a medida que esas personas ven lo que publicas.",
+                "Likes y comentarios: suelen avanzar a la par de los seguidores, a medida que esas personas ven tus vídeos.",
             ]),
             ("h2", "Cómo es el crecimiento de cada día"),
             ("p", "Cada día llegan seguidores nuevos: más cuando un vídeo funciona bien y menos el resto de los días. Ese ritmo irregular es el aspecto del crecimiento real."),
@@ -677,10 +677,10 @@ DATA = {
             ("p", "Con nosotros, normalmente 1.000–4.000 al mes con Starter Creator y hasta 4.000–16.000 con Pro Influencer, con likes y comentarios de esas mismas personas. Mientras mantengas el paquete, mostramos tu perfil a personas nuevas todos los meses y les pedimos que te sigan."),
         ],
         "faqs": [
-            ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, y algunos miran tus vídeos, dan like y comentan. Los bots solo cambian un número y te cuestan visualizaciones."),
+            ("¿Sirve de algo comprar seguidores?", "Los reales pueden ayudar: tu cuenta inspira más confianza, pueden mirar tus vídeos y con ellos llegan también likes y comentarios. Los bots solo cambian un número y te cuestan visualizaciones."),
             ("¿Puedo comprar seguidores para una cuenta privada?", "Haz pública la cuenta mientras el paquete esté activo. Las personas reales no pueden seguir una cuenta privada sin tu aprobación."),
             ("¿Puedo comprar seguidores en TikTok sin dar mi contraseña?", "Sí, y conviene que sea así. Para mostrar tu perfil a otras personas basta con tu usuario y una cuenta pública; si una web te pide la contraseña, no la des."),
-            ("¿Se va a notar?", "Con bots, sí: el contador salta de un día para otro y las visualizaciones no acompañan. Los seguidores reales no dan esas señales: llegan poco a poco, algunos miran tus vídeos y comentan, y cada perfil tiene detrás a una persona."),
+            ("¿Se va a notar?", "Con bots, sí: el contador salta de un día para otro y las visualizaciones no acompañan. Los seguidores reales no dan esas señales: llegan poco a poco, traen likes y comentarios, y cada perfil tiene detrás a una persona."),
             ("Comprar seguidores TikTok: opiniones, ¿cuáles conviene mirar?", "Fíjate en las que tienen fecha, cuentan con detalle lo que pasó semanas después y están en una plataforma que el vendedor no controla. Desconfía de los textos casi iguales y de los elogios sin detalles. Y comprueba los hechos: una web fiable no pide tu contraseña ni promete miles de seguidores en minutos."),
             ("¿Qué pasa si compro seguidores en TikTok y luego dejo de pagar?", "El paquete termina con el mes que ya has pagado y dejamos de mostrar tu perfil. Quienes te siguen son personas reales, así que se quedan o se van como cualquier otro seguidor, según lo que publiques."),
         ],
@@ -738,14 +738,14 @@ DATA = {
             ("¿Qué pasa si no se alcanza el objetivo de crecimiento mensual?", "El ritmo de crecimiento puede variar de un mes a otro. Por ejemplo, si no alcanzamos el objetivo de 1.000 nuevos seguidores en un mes, registramos la diferencia como crecimiento pendiente para ti. Esa cantidad no se pierde: la completamos en los meses siguientes, además del crecimiento de esos meses, sin coste adicional."),
             ("¿Qué incluye cada paquete?", "Seguidores reales, likes, visualizaciones y comentarios de las mismas personas, repartidos en 30 días. Cuanto mayor es el paquete, más personas ven tu perfil."),
             ("¿Puedo comprar visualizaciones y likes de TikTok por separado?", "No. Somos una agencia y vendemos el crecimiento en paquetes, porque los likes y las visualizaciones que no cuadran con tus seguidores son una señal falsa."),
-            ("¿Las cifras son fijas?", "La de seguidores es un rango mensual habitual. Los likes y los comentarios no tienen cifra: llegan de forma natural, porque cada persona decide en cada publicación."),
+            ("¿Las cifras son fijas?", "La de seguidores es un rango mensual habitual. Los likes y los comentarios acompañan a los seguidores, por lo general en cantidades parecidas, ya que las mismas personas reciben las tres peticiones y cada una decide."),
         ],
     },
     "likes": {
         "title": "Comprar likes TikTok de personas reales | Paquetes de agencia",
         "description": "Compra likes de TikTok de personas reales, no de bots: llegan de forma natural con nuestros paquetes. Cuentas reales, orgánicos, desde $79.99 al mes.",
         "h1": ("Likes de TikTok de personas reales. ", "Dentro de cada paquete."),
-        "lede": "Los likes de TikTok solo ayudan cuando hay una persona real detrás de cada uno. No vendemos likes por miles; nuestros paquetes traen personas reales a tu perfil, y de ellas vienen los likes, de forma natural: no prometemos ninguna cifra.",
+        "lede": "Los likes de TikTok solo ayudan cuando hay una persona real detrás de cada uno. No vendemos likes por miles; nuestros paquetes traen personas reales a tu perfil, y junto a los seguidores llegan likes y comentarios, por lo general en un número parecido.",
         "body": [
             ("h2", "Cómo comprar likes de TikTok online con Sterr"),
             ("p", "Elige un paquete para influencers, escribe tu usuario y de dónde debe venir tu público, y paga online de forma segura en nuestra web. A partir de ahí, mostramos tu perfil a personas reales cada día y les pedimos que te sigan y den like a tu último vídeo. Cada una decide. Puedes comprar likes de TikTok ahora y ver los primeros en pocos días, nunca en segundos."),
@@ -755,7 +755,7 @@ DATA = {
                 "Rising Influencer ($149.99 al mes): normalmente 2.000–8.000 seguidores nuevos, con una promoción más fuerte.",
                 "Pro Influencer ($279.99 al mes): normalmente 4.000–16.000 seguidores nuevos, con posición prioritaria.",
             ]),
-            ("p", "Unas publicaciones reciben más likes y otras menos, por eso ningún paquete indica una cantidad."),
+            ("p", "En cualquiera de los tres, los likes normalmente igualan más o menos a los seguidores nuevos; el rango que indicamos es solo de seguidores."),
             ("p", "¿Buscas 5, 10, 25 o 500 likes? No vendemos packs de una pequeña cantidad: cada paquete trae personas reales durante todo el mes, y les pedimos que den like a tu último vídeo."),
             ("h2", "Personas reales, cuentas reales, likes auténticos"),
             ("p", "Comprar likes reales de TikTok que interactúan: likes auténticos y orgánicos de cuentas reales que parecen reales porque lo son. Alta calidad significa una persona que vio tu publicación y tocó like, no un script. Los likes TikTok reales que deja la gente son realistas en cantidad y en ritmo: van llegando poco a poco, nunca todos de golpe."),
@@ -788,7 +788,7 @@ DATA = {
                 "Rising Influencer: normalmente 2.000–8.000 seguidores nuevos al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 4.000–16.000 seguidores nuevos al mes, con posición prioritaria.",
             ]),
-            ("p", "Los likes los ponen esas personas de forma natural: no fijamos cuántos por mes ni por publicación."),
+            ("p", "Mes a mes, los likes llegan con los seguidores nuevos y habitualmente en un volumen parecido."),
             ("h2", "Sobre Trustpilot y las opiniones"),
             ("p", "Antes de comprar likes automáticos de TikTok, mucha gente busca opiniones en Trustpilot. No publicamos opiniones inventadas en ningún sitio. Júzganos por el primer mes: tus cifras están en tu cuenta."),
             ("callout", "Comprar likes de TikTok mensuales con un paquete que se renueva solo."),
@@ -840,7 +840,7 @@ DATA = {
         "faqs": [
             ("¿Puedo elegir qué vídeos reciben likes?", "No. A los visitantes les pedimos que den like a tu último vídeo; a qué más dan like lo deciden ellos. Un paquete mayor trae más seguidores y una promoción más fuerte."),
             ("¿Esas personas también me siguen?", "Muchas sí: los likes y los follows vienen de las mismas personas reales."),
-            ("¿Cuántos likes por vídeo?", "Depende del vídeo y del paquete; cada persona decide si da like."),
+            ("¿Cuántos likes por vídeo?", "Para un vídeo concreto no hay cifra, porque depende de cada persona. En todo el paquete, lo habitual es que haya un número de likes parecido al de seguidores nuevos."),
         ],
     },
     "views": {
@@ -921,13 +921,13 @@ DATA = {
         "title": "Comprar comentarios TikTok de personas reales | Paquetes",
         "description": "Compra comentarios de TikTok escritos por personas reales, que llegan de forma natural con tus seguidores nuevos. Sin bots ni copiar y pegar.",
         "h1": ("Comentarios de TikTok de personas reales. ", "Escritos por ellas, sobre tu publicación."),
-        "lede": "Si vas a comprar comentarios de TikTok a un servicio de bots, recibes las mismas cinco frases en cada publicación. Nuestros paquetes traen personas reales, y algunas comentan. Los comentarios llegan de forma natural, así que no prometemos cuántos.",
+        "lede": "Si vas a comprar comentarios de TikTok a un servicio de bots, recibes las mismas cinco frases en cada publicación. Nuestros paquetes traen personas reales a las que pedimos un comentario, y los comentarios acompañan a los seguidores, por lo general en un número parecido.",
         "body": [
             ("h2", "Cómo conseguir comentarios en TikTok que cuenten"),
-            ("p", "Conseguir comentarios en TikTok al estilo de una agencia: mostramos tu perfil a personas reales y les pedimos que te sigan, den like a tu último vídeo y dejen un comentario. Algunas escriben algo, con sus propias palabras. Así se consiguen comentarios en publicaciones de TikTok que abren conversaciones."),
+            ("p", "Conseguir comentarios en TikTok al estilo de una agencia: mostramos tu perfil a personas reales y les pedimos que te sigan, den like a tu último vídeo y dejen un comentario. Quien escribe lo hace con sus propias palabras. Así se consiguen comentarios en publicaciones de TikTok que abren conversaciones."),
             ("h2", "Cuántos comentarios trae cada paquete"),
             ("ul", [
-                "Starter Creator: normalmente 1.000–4.000 seguidores nuevos al mes, y algunos de ellos comentan.",
+                "Starter Creator: normalmente 1.000–4.000 seguidores nuevos al mes, y los comentarios que llegan con ellos.",
                 "Rising Influencer: normalmente 2.000–8.000 seguidores nuevos al mes, con una promoción más fuerte.",
                 "Pro Influencer: normalmente 4.000–16.000 seguidores nuevos al mes: más personas que pueden comentar.",
             ]),
@@ -942,7 +942,7 @@ DATA = {
         "faqs": [
             ("¿Escribís vosotros los comentarios?", "No. Las personas reales escriben sus propios comentarios, por eso suenan reales."),
             ("¿Puedo elegir las publicaciones?", "No. Pedimos a los visitantes que comenten tu último vídeo. Un paquete mayor trae más seguidores y una promoción más fuerte."),
-            ("¿Todas las publicaciones recibirán comentarios?", "No prometemos ninguna cifra: cada visitante decide si escribe algo, así que unas publicaciones reciben más comentarios que otras."),
+            ("¿Todas las publicaciones recibirán comentarios?", "No podemos prometerlo para cada publicación: cada visitante decide si escribe algo, así que unas reciben más comentarios que otras."),
         ],
     },
     "comments_custom": {
@@ -966,7 +966,7 @@ DATA = {
         "faqs": [
             ("¿Puedo deciros qué deben decir los comentarios?", "No. Las personas reales escriben lo que piensan, y justo por eso los comentarios encajan."),
             ("¿Ofrecéis comentarios de cuentas verificadas?", "No. Prometer comentarios de cuentas verificadas o de famosos sería engañoso."),
-            ("¿Cuántos comentarios recibiré?", "No hay una cantidad fijada. Los escriben, de forma natural, quienes ven tu publicación y tienen algo que decir."),
+            ("¿Cuántos comentarios recibiré?", "Lo habitual es que lleguen en un número parecido al de seguidores nuevos. Los escriben quienes ven tu publicación y tienen algo que decir."),
         ],
     },
     "instant": {
