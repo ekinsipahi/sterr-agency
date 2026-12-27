@@ -266,7 +266,7 @@ DATA = {
             ("ul", [
                 "Typischerweise 1.000–4.000 neue Follower.",
                 "Likes von den Menschen, die folgen, in der Regel ähnlich viele wie neue Follower.",
-                "Kommentare, die echte Menschen selbst schreiben, auch davon meist etwa so viele.",
+                "Kommentare, die echte Menschen selbst schreiben, auch sie meist in ähnlicher Zahl.",
                 "Aufrufe derselben Menschen, manchmal auch eine Speicherung.",
             ]),
             ("p", "Rising Influencer bringt typischerweise etwa doppelt so viele Follower, Pro Influencer etwa viermal so viele. Das sind Schätzungen aus dem, was echte Menschen tatsächlich tun. Jeder Follower ist ein Mensch, der sich entschieden hat, Ihnen zu folgen, darum bringt mancher Monat mehr und mancher weniger."),
@@ -404,7 +404,7 @@ DATA = {
             ("ul", [
                 "Erster Monat: typischerweise 2.000–8.000 neue Follower.",
                 "Zweiter Monat: meist der Rest, falls der erste weniger als 3.000 gebracht hat.",
-                "Die ganze Zeit: Wir bitten die Menschen, auch Ihren neuesten Beitrag zu liken und zu kommentieren.",
+                "Die ganze Zeit: Likes und Kommentare von den Menschen, die Ihnen folgen.",
             ]),
             ("h2", "Warum 3.000 an einem Tag Bots wären"),
             ("p", "Seiten, die 3.000 Follower an einem Tag verkaufen, verkaufen Bots. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Beiträge."),
@@ -452,7 +452,7 @@ DATA = {
             ("ul", [
                 "Erster Monat: typischerweise 4.000–16.000 neue Follower.",
                 "Monat zwei und drei: Wir zeigen Ihr Profil weiterhin jeden Tag neuen Menschen.",
-                "Auf dem Weg zu 10k: Likes und Kommentare kommen dabei mit, meist in ähnlicher Zahl.",
+                "Auf dem Weg zu 10k: Likes und Kommentare kommen mit den Followern, meist in ähnlicher Zahl.",
             ]),
             ("h2", "Warum 10.000 an einem Tag Bots wären"),
             ("p", "Seiten, die 10.000 Follower an einem Tag verkaufen, verkaufen Bots. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Beiträge."),
@@ -529,7 +529,7 @@ DATA = {
             ("ul", [
                 "Erste Tage: die ersten echten Follower, Likes und Kommentare.",
                 "Ein Monat: typischerweise 1.000–4.000 neue Follower mit Starter Creator, bis zu 4.000–16.000 mit Pro Influencer.",
-                "Likes und Kommentare: Sie begleiten die neuen Follower, in der Regel in vergleichbarer Menge.",
+                "Likes und Kommentare: Sie kommen mit den neuen Followern, in der Regel in vergleichbarer Menge.",
             ]),
             ("h2", "Wie tägliches Wachstum aussieht"),
             ("p", "Täglich kommen neue Follower dazu, an manchen Tagen mehr, an anderen weniger. Genau dieser ungleichmäßige Rhythmus ist echtes Wachstum."),
@@ -625,7 +625,7 @@ DATA = {
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
             ("Was ist in jedem Paket?", "Echte Follower, Likes, Views und Kommentare von denselben Menschen, verteilt über 30 Tage. Je größer das Paket, desto mehr Menschen sehen Ihr Profil."),
             ("Kann ich Instagram Views und Likes einzeln kaufen?", "Nein. Wir sind eine Agentur und verkaufen Wachstum als Pakete, weil Likes und Views, die nicht zu Ihren Followern passen, ein falsches Signal sind."),
-            ("Sind die Zahlen fest?", "Die Follower-Spannen sind typische Monatswerte. Echte Menschen entscheiden selbst, ob sie folgen, deshalb ist jeder Monat etwas anders. Likes und Kommentare kommen mit den Followern, meist in ähnlicher Zahl, weil dieselben Besucher um alles drei gebeten werden."),
+            ("Sind die Zahlen fest?", "Die Follower-Spannen sind typische Monatswerte. Echte Menschen entscheiden selbst, ob sie folgen, deshalb ist jeder Monat etwas anders. Likes und Kommentare kommen mit den Followern, meist in ähnlicher Zahl, weil wir dieselben Menschen um Follow, Like und Kommentar bitten."),
         ],
     },
     "likes": {
@@ -671,7 +671,7 @@ DATA = {
             ("h2", "Auto Likes, ohne die Bots"),
             ("p", "Die meisten Auto-Likes-Dienste beobachten Ihr Konto und feuern in der Sekunde, in der Sie posten, Likes von Bots ab. Unsere Auto Likes funktionieren anders: Jeden Monat zeigen wir Ihr Profil neuen echten Menschen und bitten sie, Ihnen zu folgen und Ihren neuesten Beitrag zu liken. Die Likes kommen von Menschen, die Ihr Profil tatsächlich geöffnet haben. Echte Instagram Likes kaufen Sie bei uns also nicht pro Beitrag, sondern pro Monat."),
             ("h2", "Warum ein monatliches Abo passt"),
-            ("p", "Wachstum ist keine einmalige Sache: Wer regelmäßig Instagram Likes bekommen möchte, braucht auch jeden Monat neue Menschen auf dem Profil. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie etwas Neues posten, bitten wir sie, genau diesen Beitrag zu liken. Dieselben Besucher werden um den Follow und um den Like gebeten, deshalb kommen Monat für Monat meist ähnlich viele Likes wie neue Follower zusammen. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
+            ("p", "Wachstum ist keine einmalige Sache: Wer regelmäßig Instagram Likes bekommen möchte, braucht auch jeden Monat neue Menschen auf dem Profil. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie etwas Neues posten, bitten wir sie, genau diesen Beitrag zu liken. Dieselben Menschen werden um den Follow und um den Like gebeten, deshalb kommen meist ähnlich viele Likes wie neue Follower zusammen. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
             ("ul", [
                 "Starter Creator: jeden Monat neue Menschen auf Ihrem Profil.",
                 "Rising Influencer: stärkere Promotion, also sehen mehr Menschen Ihr Profil.",
@@ -702,8 +702,9 @@ DATA = {
             ("ul", [
                 "Tag 1–3: Die ersten echten Menschen sehen Ihr Profil.",
                 "Woche 1–2: Die Likes wachsen jeden Tag, während neue Follower dazukommen.",
-                "Tag 30: Die Likes sind ganz natürlich über den ganzen Monat zusammengekommen, an der Seite der neuen Follower und meist in ähnlicher Zahl.",
+                "Tag 30: typischerweise 1.000–4.000 neue Follower mit Starter Creator, mehr mit größeren Paketen.",
             ]),
+            ("p", "Die Likes kommen mit den Followern, meist in ähnlicher Zahl, weil wir dieselben Menschen um beides bitten. An manchen Tagen sind es mehr, an anderen weniger."),
             ("h2", "Kein Drop"),
             ("p", "Bot-Likes verschwinden, wenn Instagram Fake-Konten entfernt. Likes von echten Menschen fallen nicht in Wellen weg, weil hinter jedem Like ein Mensch mit eigenem Konto steht."),
             ("callout", "Wählen Sie schrittweise, echte Likes: Starten Sie mit einem beliebigen Influencer-Paket."),
@@ -821,7 +822,7 @@ DATA = {
         "lede": "Wer Instagram Kommentare kaufen will und bei einem Bot-Dienst landet, bekommt unter jedem Beitrag dieselben fünf Floskeln. Unsere Pakete bringen echte Menschen, und mit den Followern kommen auch ihre Kommentare, meist in ähnlicher Zahl.",
         "body": [
             ("h2", "So bekommen Sie Instagram Kommentare, die zählen"),
-            ("p", "Instagram Kommentare bekommen, auf Agenturart: Wir zeigen Ihr Profil echten Menschen und bitten sie, Ihnen zu folgen, Ihren neuesten Beitrag zu liken und einen Kommentar zu hinterlassen. Manche schreiben dann etwas, in ihren eigenen Worten. So entstehen Kommentare unter Instagram Beiträgen, die Gespräche anstoßen."),
+            ("p", "Instagram Kommentare bekommen, auf Agenturart: Wir zeigen Ihr Profil echten Menschen und bitten sie, Ihnen zu folgen, Ihren neuesten Beitrag zu liken und einen Kommentar zu hinterlassen. Ob und was sie schreiben, entscheiden sie selbst. So entstehen Kommentare unter Instagram Beiträgen, die Gespräche anstoßen."),
             ("p", "Manche suchen mit dem englischen Wort und wollen „Instagram Comments kaufen“; bei uns gibt es diese Kommentare nur im Monatspaket."),
             ("h2", "Was jedes Paket für Ihre Kommentare tut"),
             ("ul", [
@@ -865,7 +866,7 @@ DATA = {
         "faqs": [
             ("Kann ich vorgeben, was in den Kommentaren stehen soll?", "Nein. Echte Menschen schreiben, was sie denken, und genau deshalb passen die Kommentare."),
             ("Bieten Sie Kommentare von verifizierten Konten an?", "Nein. Kommentare von verifizierten Konten oder Prominenten zu versprechen wäre irreführend."),
-            ("Wie viele Kommentare bekomme ich?", "In der Regel ähnlich viele, wie Sie Follower dazugewinnen: Dieselben Besucher werden um beides gebeten. Wem Ihr Beitrag etwas sagt, der schreibt."),
+            ("Wie viele Kommentare bekomme ich?", "In der Regel etwa so viele, wie Sie Follower dazugewinnen: Dieselben Menschen werden um beides gebeten. Wem Ihr Beitrag etwas sagt, der schreibt."),
         ],
     },
     "instant": {

@@ -259,7 +259,7 @@ DATA = {
             ("h2", "Was ein Monat Starter Creator bringt"),
             ("ul", [
                 "Typischerweise 1.000–4.000 neue Follower.",
-                "Likes unter Ihren Videos, meist in ungefähr der Zahl Ihrer neuen Follower.",
+                "Likes unter Ihren Videos, meist etwa so viele wie neue Follower.",
                 "Kommentare, die echte Menschen selbst schreiben, in der Regel in derselben Größenordnung.",
                 "Views derselben Menschen.",
             ]),
@@ -305,7 +305,7 @@ DATA = {
             ("callout", "Echte TikTok Follower kaufen: Agenturpakete mit Followern, Likes und Kommentaren, ab $79.99 im Monat."),
         ],
         "faqs": [
-            ("Bringen echte Follower auch Likes und Views?", "Bei den Likes ja: Mit den Followern kommen auch Likes und Kommentare, üblicherweise ähnlich viele. Wir bitten dieselben Menschen, Ihr neuestes Video anzuschauen, zu liken und zu kommentieren, und jeder entscheidet selbst. Für Views nennen wir keine Zahl. Wir verkaufen weder Likes noch Views einzeln, weil Zahlen ohne Menschen dahinter ein falsches Signal sind."),
+            ("Bringen echte Follower auch Likes und Views?", "Ja. Mit den Followern kommen auch Likes und Kommentare, üblicherweise ähnlich viele: Wir bitten dieselben Menschen, Ihr neuestes Video anzuschauen, zu liken und zu kommentieren, und jeder entscheidet selbst. Nur für Views nennen wir keine Zahl. Wir verkaufen weder Likes noch Views einzeln, weil Zahlen ohne Menschen dahinter ein falsches Signal sind."),
             ("Was sind hochwertige TikTok Follower?", "Es sind echte Menschen, die Ihr Profil gesehen und sich fürs Folgen entschieden haben. Qualität ist, wer hinter dem Follow steht, nicht wie schnell es geht."),
             ("Kann ich eine bestimmte Stadt wählen?", "Sie können die Stadt, die Region oder das Land nennen, das Ihnen am wichtigsten ist, und wir versuchen es dort zuerst. Dass alle aus einem Ort kommen, können wir nicht versprechen."),
             ("Kann man auf TikTok echte Follower kaufen?",
@@ -358,7 +358,7 @@ DATA = {
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
             ("Wie lange dauern 1.000 echte Follower?", "Mit Starter Creator meist nicht länger als den ersten Monat. Echte Menschen folgen in ihrem eigenen Tempo, deshalb ist jeder Monat etwas anders."),
             ("Ist das ein einmaliges Paket mit 1.000?", "Nein. Wir verkaufen Wachstum als monatliche Agenturpakete; Starter Creator kostet $79.99 im Monat und ist jederzeit in Ihrem Konto kündbar."),
-            ("Bekomme ich auch Likes und Kommentare?", "Ja, von denselben echten Menschen, und üblicherweise in ähnlicher Zahl wie die Follower, weil wir um alles auf einmal bitten."),
+            ("Bekomme ich auch Likes und Kommentare?", "Ja, von denselben echten Menschen, und üblicherweise in ähnlicher Zahl wie die Follower. Wir bitten sie um alles drei, und jeder entscheidet selbst."),
             ("Kann ich auf TikTok 1000 Follower kaufen und danach kündigen?", "Ja. Sie zahlen einen Monat und kündigen in Ihrem Konto, bevor der nächste beginnt. Wer Ihnen in dieser Zeit gefolgt ist, bleibt, bis er sich selbst anders entscheidet."),
         ],
     },
@@ -399,7 +399,7 @@ DATA = {
             ("ul", [
                 "Erster Monat: typischerweise 2.000–8.000 neue Follower.",
                 "Zweiter Monat: meist der Rest, falls der erste weniger als 3.000 gebracht hat.",
-                "Die ganze Zeit: Wir bitten die Menschen, auch Ihr neuestes Video zu liken und zu kommentieren.",
+                "Die ganze Zeit: Wer Ihnen folgt, wird auch um einen Like und einen Kommentar gebeten.",
             ]),
             ("h2", "Warum 3.000 an einem Tag Bots wären"),
             ("p", "Seiten, die 3.000 Follower an einem Tag verkaufen, verkaufen Bots. Sie liken und kommentieren nicht, sie werden in Wellen gelöscht, und die übrigen senken leise die Reichweite Ihrer Videos."),
@@ -524,7 +524,7 @@ DATA = {
             ("ul", [
                 "Erste Tage: die ersten echten Follower, Likes und Kommentare.",
                 "Ein Monat: typischerweise 1.000–4.000 neue Follower mit Starter Creator, bis zu 4.000–16.000 mit Pro Influencer.",
-                "Likes und Kommentare: meist so zahlreich wie die neuen Follower, und genauso nach und nach.",
+                "Likes und Kommentare: meist ähnlich zahlreich wie die neuen Follower, und genauso nach und nach.",
             ]),
             ("h2", "Wie tägliches Wachstum aussieht"),
             ("p", "Täglich kommen neue Follower dazu, mehr an Tagen, an denen ein Video gut läuft, weniger an anderen. Genau dieser ungleichmäßige Rhythmus ist echtes Wachstum."),
@@ -627,7 +627,7 @@ DATA = {
             ("Was passiert, wenn das monatliche Wachstumsziel nicht erreicht wird?", "Das Wachstum kann von Monat zu Monat schwanken. Wenn wir beispielsweise das Ziel von 1.000 neuen Followern in einem Monat nicht erreichen, halten wir die Differenz als ausstehendes Wachstum für Sie fest. Diese Zahl geht nicht verloren: Wir holen sie in den folgenden Monaten zusätzlich zum jeweiligen Monatswachstum nach. Dafür entstehen Ihnen keine zusätzlichen Kosten."),
             ("Was ist in jedem Paket?", "Echte Follower, Likes, Views und Kommentare von denselben Menschen, verteilt über 30 Tage. Je größer das Paket, desto mehr Menschen sehen Ihr Profil."),
             ("Kann ich TikTok Views und Likes einzeln kaufen?", "Nein. Wir sind eine Agentur und verkaufen Wachstum als Pakete, weil Likes und Views, die nicht zu Ihren Followern passen, ein falsches Signal sind."),
-            ("Sind die Zahlen fest?", "Die Follower-Spannen sind typische Monatswerte. Echte Menschen entscheiden selbst, ob sie folgen, deshalb ist jeder Monat etwas anders. Likes und Kommentare begleiten die neuen Follower, in der Regel in vergleichbarer Menge: Dieselben Besucher werden um alles gebeten."),
+            ("Sind die Zahlen fest?", "Die Follower-Spannen sind typische Monatswerte. Echte Menschen entscheiden selbst, ob sie folgen, deshalb ist jeder Monat etwas anders. Likes und Kommentare kommen mit den neuen Followern, in der Regel in vergleichbarer Menge: Wir bitten dieselben Menschen um alles drei."),
         ],
     },
     "likes": {
@@ -673,7 +673,7 @@ DATA = {
             ("h2", "Auto Likes, ohne die Bots"),
             ("p", "Die meisten Auto-Likes-Dienste beobachten Ihr Konto und feuern in der Sekunde, in der Sie posten, Likes von Bots ab. Unsere Auto Likes funktionieren anders: Jeden Monat zeigen wir Ihr Profil neuen echten Menschen und bitten sie, Ihnen zu folgen und Ihr neuestes Video zu liken. Die Likes kommen von Menschen, die Ihr Profil tatsächlich geöffnet haben."),
             ("h2", "Warum ein monatliches Abo passt"),
-            ("p", "Wachstum ist keine einmalige Sache. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie ein neues Video posten, bitten wir sie, genau dieses zu liken. Weil wir dieselben Menschen um Follow und Like bitten, liegen neue Likes und neue Follower meist nah beieinander. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
+            ("p", "Wachstum ist keine einmalige Sache. Mit einem Abo bekommen Monat für Monat neue Menschen Ihr Profil zu sehen, und sobald Sie ein neues Video posten, bitten wir sie, genau dieses zu liken. Weil wir dieselben Menschen um Follow und Like bitten, liegen die Zahl der Likes und die Zahl der neuen Follower meist nah beieinander. Sie können jederzeit kündigen; der bezahlte Monat läuft bis zu seinem Ende."),
             ("ul", [
                 "Starter Creator: jeden Monat neue Menschen auf Ihrem Profil.",
                 "Rising Influencer: stärkere Promotion, also sehen mehr Menschen Ihr Profil.",
@@ -701,8 +701,9 @@ DATA = {
             ("ul", [
                 "Tag 1–3: Die ersten echten Menschen sehen Ihr Profil.",
                 "Woche 1–2: Die Likes wachsen jeden Tag, während neue Follower dazukommen.",
-                "Tag 30: Die Likes sind über den ganzen Monat verteilt dazugekommen, meist in ähnlicher Zahl wie die Follower.",
+                "Tag 30: typischerweise 1.000–4.000 neue Follower mit Starter Creator, mehr mit größeren Paketen.",
             ]),
+            ("p", "Zusammen mit den Followern kommen die Likes, in der Regel ungefähr ebenso viele. Wie viele es an einem einzelnen Tag sind, ist verschieden."),
             ("h2", "Kein Drop"),
             ("p", "Bot-Likes verschwinden, wenn TikTok Fake-Konten entfernt. Likes von echten Menschen fallen nicht in Wellen weg, denn sie kommen nicht von Fake-Konten."),
             ("callout", "Wählen Sie schrittweise, echte Likes: Starten Sie mit einem beliebigen Influencer-Paket."),
@@ -814,7 +815,7 @@ DATA = {
         "lede": "Wer TikTok Kommentare kaufen will und bei einem Bot-Dienst landet, bekommt unter jedem Beitrag dieselben fünf Floskeln. Unsere Pakete bringen echte Menschen, und mit den Followern kommen ihre Kommentare, meist in ähnlicher Zahl.",
         "body": [
             ("h2", "So bekommen Sie TikTok Kommentare, die zählen"),
-            ("p", "TikTok Kommentare bekommen, auf Agenturart: Wir zeigen Ihr Profil echten Menschen und bitten sie, Ihnen zu folgen, Ihr neuestes Video zu liken und einen Kommentar zu hinterlassen. Manche schreiben dann etwas, in ihren eigenen Worten. So entstehen Kommentare unter TikTok Videos, die Gespräche anstoßen."),
+            ("p", "TikTok Kommentare bekommen, auf Agenturart: Wir zeigen Ihr Profil echten Menschen und bitten sie, Ihnen zu folgen, Ihr neuestes Video zu liken und einen Kommentar zu hinterlassen. Was sie schreiben, sind ihre eigenen Worte. So entstehen Kommentare unter TikTok Videos, die Gespräche anstoßen."),
             ("h2", "Was jedes Paket für Ihre Kommentare tut"),
             ("ul", [
                 "Starter Creator: Jeden Tag bitten wir echte Menschen, unter Ihrem neuesten Video zu schreiben; in der Regel kommen etwa so viele Kommentare wie neue Follower.",
@@ -856,7 +857,7 @@ DATA = {
         "faqs": [
             ("Kann ich vorgeben, was in den Kommentaren stehen soll?", "Nein. Echte Menschen schreiben, was sie denken, und genau deshalb passen die Kommentare."),
             ("Bieten Sie Kommentare von verifizierten Konten an?", "Nein. Kommentare von verifizierten Konten oder Prominenten zu versprechen wäre irreführend."),
-            ("Wie viele Kommentare bekomme ich?", "Meist ungefähr so viele, wie Sie an Followern dazugewinnen, denn dieselben Besucher werden um beides gebeten. Wem Ihr Video etwas sagt, der schreibt."),
+            ("Wie viele Kommentare bekomme ich?", "Meist ungefähr so viele, wie Sie an Followern dazugewinnen, denn dieselben Menschen werden um beides gebeten. Wem Ihr Video etwas sagt, der schreibt."),
         ],
     },
     "instant": {
