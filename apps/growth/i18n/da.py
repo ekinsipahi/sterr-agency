@@ -89,7 +89,7 @@ UI = {
     "canceled": "Betalingen blev annulleret. Dit abonnement er gemt på din konto, og du kan starte det når som helst.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes og kommentarer følger med. ", "Fra de samme rigtige mennesker."),
-    "engagement_text": "Vi sælger ikke likes, visninger eller kommentarer for sig. Likes uden et menneske bag bliver straffet af {platform}s algoritme: du mærker det måske ikke, men algoritmen har allerede sat en værdi på din konto, så skab ikke en værdi, der ikke er ægte. I vores pakker beder vi de samme rigtige mennesker, der følger dig, om at like og kommentere det nyeste, du har postet. Hver især bestemmer selv, og på den måde følger der normalt lige så meget aktivitet med, som der kommer nye følgere.",
+    "engagement_text": "Vi sælger ikke likes, visninger eller kommentarer for sig. Likes uden et menneske bag bliver straffet af {platform}s algoritme: du mærker det måske ikke, men algoritmen har allerede sat en værdi på din konto, så skab ikke en værdi, der ikke er ægte. I vores pakker beder vi de samme rigtige mennesker, der følger dig, om at like og kommentere det nyeste, du har postet. Hver især bestemmer selv, og som regel ender likes og kommentarer på niveau med antallet af nye følgere.",
     "instant_title": ("Øjeblikkeligt betyder ikke kvalitet. ", "Det betyder bots."),
     "instant_text": "Intet rigtigt menneske følger en konto sekunder efter en betaling. Når følgere dukker op med det samme, er det bots. Vores vækst er fordelt over hele måneden, fordi hver følger er et rigtigt menneske, der har set din profil og valgt at følge dig.",
     "bots_title": ("Den skjulte straf ", "for falske følgere."),

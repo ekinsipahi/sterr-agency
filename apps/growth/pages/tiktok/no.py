@@ -679,7 +679,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de første ekte menneskene ser profilen din.",
                 "Uke 1–2: likes vokser hver dag etter hvert som nye følgere kommer.",
-                "Dag 30: likes har vokst i takt med følgerne, oftest omtrent like mange; større pakker når ut til flere.",
+                "Dag 30: nye likes følger fremdeles med de nye følgerne, oftest omtrent like mange; større pakker når ut til flere.",
             ]),
             ("h2", "No drop"),
             ("p", "Bot-likes forsvinner når TikTok fjerner falske kontoer. Likes fra ekte mennesker faller ikke fra i bølger, fordi de ikke kommer fra slike kontoer."),

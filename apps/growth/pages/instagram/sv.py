@@ -681,7 +681,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de första riktiga människorna ser din profil.",
                 "Vecka 1–2: likesen växer varje dag i takt med att nya följare kommer.",
-                "Dag 30: likes har hållit jämna steg med de nya följarna, för det mesta i liknande antal; större paket når fler.",
+                "Dag 30: likes kommer fortfarande tillsammans med följarna, för det mesta i liknande antal; större paket når fler.",
             ]),
             ("h2", "No drop"),
             ("p", "Bottlikes försvinner när Instagram tar bort falska konton. Likes från riktiga människor försvinner inte i vågor, eftersom det finns en människa med eget konto bakom varje like. Det är den enda ärliga formen av no drop."),

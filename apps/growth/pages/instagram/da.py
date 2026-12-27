@@ -674,7 +674,7 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de første rigtige mennesker ser din profil.",
                 "Uge 1–2: likes vokser hver dag, efterhånden som nye følgere kommer til.",
-                "Dag 30: likes har fulgt følgertilvæksten, for det meste i lignende antal; større pakker når ud til flere.",
+                "Dag 30: likes kommer stadig sammen med følgerne, for det meste i lignende antal; større pakker når ud til flere.",
             ]),
             ("h2", "Likes, der ikke forsvinder"),
             ("p", "Likes fra bots forsvinder, når Instagram fjerner falske konti. Likes fra rigtige mennesker forsvinder ikke i bølger, for bag hvert like står et menneske med sin egen konto."),
