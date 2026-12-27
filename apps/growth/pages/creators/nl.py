@@ -153,7 +153,7 @@ DATA = {
         "faqs": [
             ("Is 1.000 volgers te weinig voor een bureau?", "Voor een managementbureau meestal wel. Voor groei is het het perfecte moment om te beginnen."),
             ("Kan een kleine influencer verdienen aan merken?", "Ja, vooral aan lokale merken die een echt publiek in de buurt waarderen."),
-            ("Wat kost Sterr voor een kleine creator?", "Het bureaupakket kost $79.99 per maand: meestal 1.000–4.000 echte volgers, met likes en reacties van dezelfde mensen, meestal in vergelijkbare aantallen als de volgers."),
+            ("Wat kost Sterr voor een kleine creator?", "Het bureaupakket kost $79.99 per maand: meestal 1.000–4.000 echte volgers, met likes en reacties van dezelfde mensen, doorgaans in vergelijkbare aantallen."),
         ],
     },
 }

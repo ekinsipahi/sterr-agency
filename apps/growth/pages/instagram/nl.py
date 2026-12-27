@@ -246,7 +246,7 @@ DATA = {
             ("h2", "Wat één maand Starter Creator oplevert"),
             ("ul", [
                 "Meestal 1.000–4.000 nieuwe volgers.",
-                "Likes van de mensen die volgen, meestal ongeveer net zoveel als er nieuwe volgers zijn.",
+                "Likes van de mensen die volgen, meestal ongeveer evenveel als er nieuwe volgers bijkomen.",
                 "Reacties die echte mensen zelf schrijven, doorgaans in dezelfde orde van grootte.",
                 "Views van dezelfde mensen, en soms een save.",
             ]),
@@ -382,7 +382,7 @@ DATA = {
             ("ul", [
                 "Maand één: meestal 2.000–8.000 nieuwe volgers.",
                 "Maand twee: meestal de rest, als maand één er minder dan 3.000 bracht.",
-                "De hele tijd: we vragen de mensen ook om uw nieuwste post te liken en een reactie achter te laten.",
+                "De hele tijd: likes en reacties van de mensen die u volgen.",
             ]),
             ("h2", "Waarom 3.000 op één dag bots zouden zijn"),
             ("p", "Sites die 3.000 volgers op één dag verkopen, verkopen bots. Ze liken en reageren niet, ze worden in golven verwijderd, en wie blijft verlaagt stilletjes het bereik van uw posts."),
@@ -430,7 +430,7 @@ DATA = {
             ("ul", [
                 "Maand één: meestal 4.000–16.000 nieuwe volgers.",
                 "Maand twee en drie: we blijven uw profiel elke dag aan nieuwe mensen laten zien.",
-                "Op weg naar 10k: likes en reacties komen onderweg mee, meestal in vergelijkbare aantallen.",
+                "Op weg naar 10k: likes en reacties komen met de volgers mee, meestal in vergelijkbare aantallen.",
             ]),
             ("h2", "Waarom 10.000 op één dag bots zouden zijn"),
             ("p", "Sites die 10.000 volgers op één dag verkopen, verkopen bots. Ze liken en reageren niet, ze worden in golven verwijderd, en wie blijft verlaagt stilletjes het bereik van uw posts."),
@@ -507,7 +507,7 @@ DATA = {
             ("ul", [
                 "Eerste dagen: de eerste echte volgers, likes en reacties.",
                 "Eén maand: meestal 1.000–4.000 nieuwe volgers met Starter Creator, tot 4.000–16.000 met Pro Influencer.",
-                "Likes en reacties: die volgen het tempo van de nieuwe volgers, meestal in vergelijkbare aantallen.",
+                "Likes en reacties: die komen met de nieuwe volgers mee, meestal in vergelijkbare aantallen.",
             ]),
             ("h2", "Hoe dagelijkse groei eruitziet"),
             ("p", "Er komen dagelijks nieuwe volgers bij, de ene dag meer, de andere dag minder. Dat ongelijke ritme is hoe echte groei eruitziet."),
@@ -646,7 +646,7 @@ DATA = {
             ("h2", "Auto likes, zonder de bots"),
             ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste post willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische Instagram likes zonder dat er een bot aan te pas komt."),
             ("h2", "Waarom een maandabonnement past"),
-            ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe post online, dan vragen we ze om juist die te liken. Omdat we dezelfde mensen om een volg en een like vragen, liggen de likes en de nieuwe volgers meestal dicht bij elkaar. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
+            ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe post online, dan vragen we ze om juist die te liken. Omdat we dezelfde mensen vragen om te volgen en te liken, komen er meestal ongeveer evenveel likes als nieuwe volgers bij. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
             ("ul", [
                 "Starter Creator: elke maand nieuwe mensen op uw profiel.",
                 "Rising Influencer: sterkere promotie, dus meer mensen zien uw profiel.",
@@ -674,8 +674,9 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de eerste echte mensen zien uw profiel.",
                 "Week 1–2: de likes groeien elke dag terwijl nieuwe volgers binnenkomen.",
-                "Dag 30: de likes zijn de hele maand door op een natuurlijke manier binnengekomen, gelijk op met de nieuwe volgers en meestal in vergelijkbare aantallen.",
+                "Dag 30: meestal 1.000–4.000 nieuwe volgers met Starter Creator, meer met grotere pakketten.",
             ]),
+            ("p", "De likes komen met de volgers mee, meestal in vergelijkbare aantallen, omdat we dezelfde mensen om allebei vragen. De ene dag zijn het er meer, de andere dag minder."),
             ("h2", "No drop"),
             ("p", "Botlikes verdwijnen als Instagram nepaccounts verwijdert. Likes van echte mensen vallen niet in golven weg, omdat achter elke like een mens met een eigen account zit. Dat is no drop zonder belofte, gewoon als gevolg."),
             ("callout", "Kies geleidelijke, echte likes: begin met een van de influencerpakketten."),
@@ -703,7 +704,7 @@ DATA = {
         "faqs": [
             ("Kan ik kiezen welke Reels likes krijgen?", "Nee. We vragen bezoekers om uw nieuwste post te liken; is dat een Reel, dan krijgt die de likes. Een groter pakket brengt meer volgers en sterkere promotie."),
             ("Volgen die mensen mij ook?", "Velen wel: likes en volgers komen van dezelfde echte mensen."),
-            ("Hoeveel likes per Reel?", "Voor één losse Reel beloven we niets, want iedereen beslist zelf of hij liket. Over de hele maand komen er met de nieuwe volgers meestal vergelijkbaar veel likes bij."),
+            ("Hoeveel likes per Reel?", "Voor één losse Reel beloven we niets, want iedereen beslist zelf of hij liket. Over de hele maand komen er meestal ongeveer evenveel likes als nieuwe volgers bij."),
         ],
     },
     "views": {
@@ -787,7 +788,7 @@ DATA = {
         "lede": "Wie Instagram comments kopen gaat bij een botdienst, krijgt onder elke post dezelfde vijf zinnetjes. Onze pakketten brengen echte mensen, en met de volgers komen ook hun reacties, meestal in vergelijkbare aantallen.",
         "body": [
             ("h2", "Zo kunt u Instagram reacties krijgen die tellen"),
-            ("p", "Instagram reacties krijgen op de manier van een bureau: we laten uw profiel aan echte mensen zien en vragen of ze u willen volgen, uw nieuwste post willen liken en een reactie willen achterlaten. Sommigen schrijven dan iets, in hun eigen woorden. Zo krijgt u reacties op Instagram posts die gesprekken op gang brengen."),
+            ("p", "Instagram reacties krijgen op de manier van een bureau: we laten uw profiel aan echte mensen zien en vragen of ze u willen volgen, uw nieuwste post willen liken en een reactie willen achterlaten. Of ze iets schrijven, en wat, beslissen ze zelf. Zo krijgt u reacties op Instagram posts die gesprekken op gang brengen."),
             ("h2", "Wat elk pakket voor uw reacties doet"),
             ("ul", [
                 "Starter Creator: elke dag vragen we echte mensen om iets onder uw nieuwste post te schrijven; meestal komen er ongeveer evenveel reacties als nieuwe volgers.",
@@ -829,7 +830,7 @@ DATA = {
         "faqs": [
             ("Kan ik aangeven wat de reacties moeten zeggen?", "Nee. Echte mensen schrijven wat ze denken, en precies daarom passen de reacties."),
             ("Biedt u reacties van geverifieerde accounts?", "Nee. Reacties van geverifieerde accounts of bekende namen beloven zou misleidend zijn."),
-            ("Hoeveel reacties krijg ik?", "Meestal ongeveer net zoveel als u aan volgers wint, want dezelfde bezoekers krijgen beide vragen. Wie iets in uw post ziet, schrijft."),
+            ("Hoeveel reacties krijg ik?", "Meestal ongeveer net zoveel als u aan volgers wint, want dezelfde bezoekers krijgen beide vragen. Wie iets over uw post te zeggen heeft, schrijft."),
         ],
     },
     "instant": {

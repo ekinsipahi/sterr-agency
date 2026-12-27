@@ -249,7 +249,7 @@ DATA = {
             ("h2", "Wat één maand Starter Creator oplevert"),
             ("ul", [
                 "Meestal 1.000–4.000 nieuwe volgers.",
-                "Likes onder uw video's, meestal in ongeveer het aantal van uw nieuwe volgers.",
+                "Likes onder uw video's, meestal ongeveer net zoveel als nieuwe volgers.",
                 "Reacties die echte mensen zelf schrijven, doorgaans in dezelfde orde van grootte.",
                 "Views van dezelfde mensen.",
             ]),
@@ -293,7 +293,7 @@ DATA = {
             ("callout", "Echte TikTok volgers kopen: bureaupakketten met volgers, likes en reacties, vanaf $79.99 per maand."),
         ],
         "faqs": [
-            ("Geven echte volgers mij ook likes en views?", "Bij de likes wel: met de volgers komen ook likes en reacties, doorgaans ongeveer evenveel. We vragen ze om uw nieuwste video te bekijken, te liken en een reactie achter te laten, en iedereen beslist zelf. Voor views noemen we geen aantal. We verkopen geen losse likes of views, omdat aantallen zonder mensen erachter een nepsignaal zijn."),
+            ("Geven echte volgers mij ook likes en views?", "Ja. Met de volgers komen ook likes en reacties, doorgaans ongeveer evenveel: we vragen dezelfde mensen om uw nieuwste video te bekijken, te liken en een reactie achter te laten, en iedereen beslist zelf. Alleen voor views noemen we geen aantal. We verkopen geen losse likes of views, omdat aantallen zonder mensen erachter een nepsignaal zijn."),
             ("Wat zijn kwalitatieve TikTok volgers?", "Echte mensen die uw profiel zagen en ervoor kozen u te volgen. Kwaliteit gaat over wie de volger is, niet over hoe snel hij binnenkomt."),
             ("Kan ik op een specifieke stad richten?", "U kunt de stad, de regio of het land noemen dat voor u het belangrijkst is, en we proberen het daar eerst. We kunnen niet beloven dat iedereen van één plek komt."),
             ("Is TikTok volgers kopen betrouwbaar?",
@@ -349,7 +349,7 @@ DATA = {
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
             ("Hoe lang duren 1.000 echte volgers?", "Met Starter Creator meestal binnen de eerste maand. Echte mensen volgen in hun eigen tempo, dus elke maand is net iets anders."),
             ("Is het een eenmalig pakket van 1.000?", "Nee. We verkopen groei als maandelijkse bureaupakketten; Starter Creator kost $79.99 per maand en u kunt op elk moment opzeggen in uw account."),
-            ("Krijg ik ook likes en reacties?", "Ja, van dezelfde echte mensen, en meestal in vergelijkbare aantallen als de volgers, omdat we alles tegelijk vragen."),
+            ("Krijg ik ook likes en reacties?", "Ja, van dezelfde echte mensen, en meestal in aantallen die op die van de volgers lijken. We vragen ze om alle drie, en iedereen beslist zelf."),
             ("En na de eerste 1000 volgers: TikTok op eigen kracht of doorgaan?", "Dat kan allebei. Zegt u op, dan blijven de mensen die u volgen, tot ze zelf anders beslissen. Houdt u het pakket aan, dan laten we uw profiel ook daarna aan nieuwe mensen zien."),
         ],
     },
@@ -390,7 +390,7 @@ DATA = {
             ("ul", [
                 "Maand één: meestal 2.000–8.000 nieuwe volgers.",
                 "Maand twee: meestal de rest, als maand één er minder dan 3.000 bracht.",
-                "De hele tijd: we vragen de mensen ook om uw nieuwste video te liken en een reactie achter te laten.",
+                "De hele tijd: wie u volgt, vragen we ook om een like en een reactie.",
             ]),
             ("h2", "Waarom 3.000 op één dag bots zouden zijn"),
             ("p", "Sites die 3.000 volgers op één dag verkopen, verkopen bots. Ze liken en reageren niet, ze worden in golven verwijderd, en wie blijft verlaagt stilletjes het bereik van uw video's."),
@@ -515,7 +515,7 @@ DATA = {
             ("ul", [
                 "Eerste dagen: de eerste echte volgers, likes en reacties.",
                 "Eén maand: meestal 1.000–4.000 nieuwe volgers met Starter Creator, tot 4.000–16.000 met Pro Influencer.",
-                "Likes en reacties: meestal zo talrijk als de nieuwe volgers, en net zo geleidelijk.",
+                "Likes en reacties: meestal ongeveer zo talrijk als de nieuwe volgers, en net zo geleidelijk.",
             ]),
             ("h2", "Hoe dagelijkse groei eruitziet"),
             ("p", "Er komen dagelijks nieuwe volgers bij, meer op dagen dat een video goed loopt, minder op andere. Dat ongelijke ritme is hoe echte groei eruitziet."),
@@ -611,7 +611,7 @@ DATA = {
             ("Wat als het maandelijkse groeidoel niet wordt gehaald?", "De groei kan per maand verschillen. Halen we bijvoorbeeld het doel van 1.000 nieuwe volgers in een maand niet, dan houden we het verschil voor u bij als groei die nog volgt. Dat aantal gaat niet verloren: we vullen het in latere maanden aan, boven op de groei van die maanden. Daar betaalt u niets extra voor."),
             ("Wat zit er in elk pakket?", "Echte volgers, likes, views en reacties van dezelfde mensen, verspreid over 30 dagen. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
             ("Kan ik TikTok views en likes los kopen?", "Nee. We zijn een bureau en verkopen groei in pakketten, omdat likes en views die niet bij uw volgers passen een nepsignaal zijn."),
-            ("Liggen de aantallen vast?", "De volgersaantallen zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen, dus elke maand is net iets anders. Likes en reacties gaan met de nieuwe volgers mee, meestal in vergelijkbare aantallen: we vragen dezelfde bezoekers om alles."),
+            ("Liggen de aantallen vast?", "De volgersaantallen zijn typische maandbereiken. Echte mensen kiezen zelf of ze volgen, dus elke maand is net iets anders. Likes en reacties komen met de nieuwe volgers mee, meestal in vergelijkbare aantallen: we vragen dezelfde bezoekers om alle drie."),
             ("Hoe krijgt u veel volgers op TikTok?",
              "Door regelmatig video's te plaatsen en door nieuwe mensen uw profiel te laten zien. Met elk pakket laten we uw profiel aan echte bezoekers zien en vragen we of ze u willen volgen; iedereen beslist zelf. Hoe groter het pakket, hoe meer mensen uw profiel zien."),
             ("Kan ik TikTok auto views kopen?", "Nee. Auto views zijn kijkcijfers die een programma bij elke nieuwe video optelt. Wij laten uw profiel aan mensen zien en vragen of ze uw nieuwste video willen bekijken; een aantal views noemen we niet."),
@@ -657,7 +657,7 @@ DATA = {
             ("h2", "Auto likes, zonder de bots"),
             ("p", "De meeste diensten voor auto likes houden uw account in de gaten en vuren likes van bots af zodra u post. Wij werken anders: elke maand laten we uw profiel aan nieuwe echte mensen zien en vragen we of ze u willen volgen en uw nieuwste video willen liken. De likes komen van mensen die uw profiel echt hebben geopend. Zo krijgt u automatische TikTok likes, maar dan van mensen en niet van bots. Wie ergens TikTok auto likes kopen wil, kan dus het best eerst vragen wie er op het hartje tikt."),
             ("h2", "Waarom een maandabonnement past"),
-            ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe video online, dan vragen we ze om juist die te liken. Omdat we dezelfde mensen vragen te volgen en te liken, liggen nieuwe likes en nieuwe volgers meestal dicht bij elkaar. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
+            ("p", "Groei is geen eenmalige actie. Met een abonnement krijgen maand na maand nieuwe mensen uw profiel te zien. Staat er een nieuwe video online, dan vragen we ze om juist die te liken. Omdat we dezelfde mensen vragen te volgen en te liken, ligt het aantal likes meestal dicht bij het aantal nieuwe volgers. U kunt op elk moment opzeggen; de maand die u al betaald heeft loopt door tot het einde."),
             ("ul", [
                 "Starter Creator: elke maand nieuwe mensen op uw profiel.",
                 "Rising Influencer: sterkere promotie, dus meer mensen zien uw profiel.",
@@ -685,8 +685,9 @@ DATA = {
             ("ul", [
                 "Dag 1–3: de eerste echte mensen zien uw profiel.",
                 "Week 1–2: de likes groeien elke dag terwijl nieuwe volgers binnenkomen.",
-                "Dag 30: de likes zijn verspreid over de hele maand binnengekomen, meestal in vergelijkbare aantallen als de volgers.",
+                "Dag 30: meestal 1.000–4.000 nieuwe volgers met Starter Creator, meer met grotere pakketten.",
             ]),
+            ("p", "Samen met de volgers komen de likes, doorgaans ongeveer evenveel. Hoeveel het er op één dag zijn, verschilt."),
             ("h2", "No drop"),
             ("p", "Botlikes verdwijnen als TikTok nepaccounts verwijdert. Likes van echte mensen vallen niet in golven weg, omdat ze niet van zulke accounts komen. Dat is no drop zonder belofte, gewoon als gevolg."),
             ("callout", "Kies geleidelijke, echte likes: begin met een van de influencerpakketten."),
@@ -714,7 +715,7 @@ DATA = {
         "faqs": [
             ("Kan ik kiezen welke video's likes krijgen?", "Nee. We vragen bezoekers om uw nieuwste video te liken; wat ze verder liken, bepalen ze zelf. Een groter pakket brengt meer volgers en sterkere promotie."),
             ("Volgen die mensen mij ook?", "Velen wel: likes en volgers komen van dezelfde echte mensen."),
-            ("Hoeveel likes per video?", "Voor die ene video beloven we niets, want iedereen beslist zelf of hij liket. Alles samen komen er met de nieuwe volgers meestal vergelijkbaar veel likes."),
+            ("Hoeveel likes per video?", "Voor die ene video beloven we niets, want iedereen beslist zelf of hij liket. Over het hele pakket gezien komen er meestal ongeveer evenveel likes als nieuwe volgers."),
         ],
     },
     "views": {
@@ -798,7 +799,7 @@ DATA = {
         "lede": "Wie TikTok comments kopen gaat bij een botdienst, krijgt onder elke post dezelfde vijf zinnetjes. Onze pakketten brengen echte mensen, en met de volgers komen hun reacties, meestal in vergelijkbare aantallen.",
         "body": [
             ("h2", "Zo kunt u TikTok reacties krijgen die tellen"),
-            ("p", "TikTok reacties krijgen op de manier van een bureau: we laten uw profiel aan echte mensen zien en vragen of ze u willen volgen, uw nieuwste video willen liken en een reactie willen achterlaten. Sommigen schrijven dan iets, in hun eigen woorden. Zo krijgt u reacties op TikTok posts die gesprekken op gang brengen."),
+            ("p", "TikTok reacties krijgen op de manier van een bureau: we laten uw profiel aan echte mensen zien en vragen of ze u willen volgen, uw nieuwste video willen liken en een reactie willen achterlaten. Wat ze schrijven, is in hun eigen woorden. Zo krijgt u reacties op TikTok posts die gesprekken op gang brengen."),
             ("h2", "Wat elk pakket voor uw reacties doet"),
             ("ul", [
                 "Starter Creator: elke dag vragen we echte mensen om iets onder uw nieuwste video te schrijven; doorgaans komen er ongeveer evenveel reacties als nieuwe volgers.",
@@ -816,7 +817,7 @@ DATA = {
         "faqs": [
             ("Schrijft u de reacties?", "Nee. Echte mensen schrijven hun eigen reacties, en daarom klinken ze echt."),
             ("Kan ik de posts kiezen?", "Nee. We vragen bezoekers om op uw nieuwste video te reageren. Een groter pakket brengt meer volgers en sterkere promotie."),
-            ("Krijgt elke post reacties?", "Toegezegd is dat voor geen enkele losse post: echte mensen beslissen zelf of ze iets schrijven."),
+            ("Krijgt elke post reacties?", "Dat beloven we voor geen enkele losse post: echte mensen beslissen zelf of ze iets schrijven."),
         ],
     },
     "comments_custom": {
@@ -840,7 +841,7 @@ DATA = {
         "faqs": [
             ("Kan ik aangeven wat de reacties moeten zeggen?", "Nee. Echte mensen schrijven wat ze denken, en precies daarom passen de reacties."),
             ("Biedt u reacties van geverifieerde accounts?", "Nee. Reacties van geverifieerde accounts of bekende namen beloven zou misleidend zijn."),
-            ("Hoeveel reacties krijg ik?", "Doorgaans ongeveer evenveel als u volgers bijkrijgt, omdat we dezelfde bezoekers om beide vragen. Wie iets in uw video ziet, schrijft."),
+            ("Hoeveel reacties krijg ik?", "Doorgaans ongeveer evenveel als u volgers bijkrijgt, omdat we dezelfde bezoekers om beide vragen. Wie iets bij uw video te zeggen heeft, schrijft."),
         ],
     },
     "instant": {
