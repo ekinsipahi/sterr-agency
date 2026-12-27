@@ -22,7 +22,7 @@ UI = {
     "compare_cols": ("", "Direkta följare / bottar", "Äkta följare från Sterr"),
     # Influencer packages ({followers} is a monthly range)
     "packages_title": ("Influencerpaket. ", "Följare, likes, visningar och kommentarer i ett."),
-    "packages_lead": "Vi säljer tillväxt som paket, precis som en byrå arbetar. Med varje paket får riktiga människor se din profil, nya varje dag i 30 dagar, och vi frågar om de vill följa dig, gilla och kommentera. Månadsvis, säg upp när du vill.",
+    "packages_lead": "Vi säljer tillväxt som paket, precis som en byrå arbetar. Med varje paket får riktiga människor se din profil, nya varje dag i 30 dagar, och vi frågar om de vill följa dig, gilla och kommentera. Tillsammans med följarna kommer det oftast likes och kommentarer i ungefär samma mängd. Månadsvis, säg upp när du vill.",
     "plan_label": "Influencerpaket",
     "plan_starter": "Starter Creator",
     "plan_starter_for": "För nya och små konton",
@@ -32,8 +32,8 @@ UI = {
     "plan_pro_for": "För etablerade kreatörer och varumärken",
     "plan_items": [
         "{followers} nya följare",
-        "Likes som kommer naturligt från dem som följer dig",
-        "Kommentarer som kommer naturligt, skrivna av riktiga människor",
+        "Likes i ungefär samma antal, från dem som följer dig",
+        "Kommentarer i ungefär samma antal, skrivna av riktiga människor",
         "Visningar på dina inlägg från samma människor",
         "Utspritt över 30 dagar",
     ],
@@ -44,7 +44,7 @@ UI = {
     "per_month": "/ månad",
     "popular": "Rekommenderas",
     "from_price": "från {price} / månad",
-    "estimate_note": "Typiska siffror per månad, inget fast antal: varje följare är en riktig människa som själv väljer att följa, så varje månad blir lite olika.",
+    "estimate_note": "Intervallet för följare visar en vanlig månad, inget fast antal: varje följare är en riktig människa som själv väljer att följa, så varje månad blir lite olika.",
     # Order form
     "form_title": "Dina uppgifter",
     "f_handle": "Användarnamn på {platform}",
@@ -89,7 +89,7 @@ UI = {
     "canceled": "Betalningen avbröts. Din prenumeration är sparad i ditt konto och du kan starta den när du vill.",
     # Shared blocks on the money pages
     "engagement_title": ("Likes och kommentarer ingår. ", "Från samma riktiga människor."),
-    "engagement_text": "Vi säljer inte likes, visningar eller kommentarer separat. Likes som ingen människa står bakom straffas av {platform}s algoritm: du kanske inte märker det, men algoritmen har redan satt ett värde på ditt konto, så skapa inte ett värde som inte är äkta. I våra paket ber vi samma riktiga människor som följer dig att gilla det senaste du har publicerat och lämna en kommentar. Om de gör det är upp till dem.",
+    "engagement_text": "Vi säljer inte likes, visningar eller kommentarer separat. Likes som ingen människa står bakom straffas av {platform}s algoritm: du kanske inte märker det, men algoritmen har redan satt ett värde på ditt konto, så skapa inte ett värde som inte är äkta. I våra paket ber vi samma riktiga människor som följer dig att gilla det senaste du har publicerat och lämna en kommentar. Var och en bestämmer själv, och i regel hamnar likes och kommentarer i nivå med antalet nya följare.",
     "instant_title": ("Direkt betyder inte kvalitet. ", "Det betyder bottar."),
     "instant_text": "Ingen riktig människa följer ett konto sekunder efter en betalning. När följare dyker upp direkt är det bottar. Vår tillväxt sprids ut över månaden eftersom varje följare är en riktig människa som har sett din profil och valt att följa dig.",
     "bots_title": ("Det dolda straffet ", "för falska följare."),
