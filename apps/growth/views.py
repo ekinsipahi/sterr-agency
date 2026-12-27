@@ -21,7 +21,7 @@ from apps.core.languages import DEFAULT, LANG_BY_CODE, is_public
 from apps.core.visitor import client_ip, limit_key
 from apps.leads.ga4 import hashed_user_data
 
-from . import billing, evidence, gate, linksterr, promo
+from . import billing, evidence, gate, linksterr, promo, relay
 from .content import (has_page, ACCOUNT_NAV, AUDIENCE, CONTENT, CREATOR_PAGES, CREATORS, GROUPS, GUIDES, PAGE_PLAN, UI, PAGES,  # noqa: F401
                       PLATFORM_NAMES, PLATFORMS, alternates, creator_alternates, creator_lang_links, creator_path, lang_links,
                       page_path, ui_for)
@@ -643,4 +643,7 @@ def webhook(request):
         _, new = StripeEvent.objects.get_or_create(event_id=event["id"], defaults={"type": event["type"]})
         if new and handler:
             handler(event["data"]["object"])
+    # A payment of a site we work for goes on to it; until it has answered, Stripe keeps sending the event.
+    if handler and not relay.pass_on(event):
+        return HttpResponse("not passed on yet", status=503)
     return HttpResponse("ok" if new else "duplicate")
