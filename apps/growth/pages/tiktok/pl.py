@@ -358,8 +358,8 @@ DATA = {
             ("h2", "Co daje jeden miesiąc pakietu Starter Creator"),
             ("ul", [
                 "Zwykle 1000–4000 nowych obserwujących.",
-                "Polubienia przychodzą naturalnie, od osób, które Cię obserwują.",
-                "Komentarze piszą prawdziwi ludzie: pod jednymi filmami jest ich więcej, pod innymi mniej.",
+                "Z nowymi obserwującymi przychodzą też polubienia, zwykle w zbliżonej liczbie.",
+                "Komentarze piszą prawdziwi ludzie, a ich liczba jest zazwyczaj porównywalna.",
                 "Wyświetlenia od tych samych ludzi; tu nie podajemy żadnych liczb.",
             ]),
             ("p", "Rising Influencer przynosi zwykle mniej więcej dwa razy tylu obserwujących, a Pro Influencer około cztery razy tylu. To szacunki oparte na tym, co prawdziwi ludzie faktycznie robią. Każdy obserwujący to osoba, która sama zdecydowała się Cię obserwować, więc jeden miesiąc przynosi więcej, a inny mniej. TikTok obserwuje, jak zachowuje się Twoja publiczność; prawdziwi ludzie mogą oglądać, lajkować i komentować, a boty filmów nie oglądają."),
@@ -398,7 +398,7 @@ DATA = {
             ("h2", "Co u nas znaczy „prawdziwi”"),
             ("p", "Prawdziwi obserwujący to autentyczni ludzie z własnymi kontami, filmami i życiem. Nie tylko wyglądają na prawdziwych, oni są prawdziwi. Pokazujemy im Twój profil i prosimy, żeby Cię zaobserwowali, obejrzeli najnowszy film, polubili go i skomentowali. Część z nich może też zostać klientami. Każdy decyduje sam i właśnie dlatego to obserwujący wysokiej jakości."),
             ("h2", "Zaangażowani obserwujący na TikToku"),
-            ("p", "Prawdziwego zaangażowania nie da się podrobić, trzeba na nie zasłużyć. Nasi obserwujący to autentyczni ludzie, którzy sami decydują się Cię obserwować, więc są to aktywni obserwujący, którzy reagują na Twoje filmy: polubienia i komentarze od nich przychodzą naturalnie, raz więcej, raz mniej. Chcesz, żeby Twoje filmy widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
+            ("p", "Prawdziwego zaangażowania nie da się podrobić, trzeba na nie zasłużyć. Nasi obserwujący to autentyczni ludzie, którzy sami decydują się Cię obserwować, więc są to aktywni obserwujący, którzy reagują na Twoje filmy: polubień i komentarzy od nich zbiera się zwykle mniej więcej tyle, ilu ich jest. Chcesz, żeby Twoje filmy widzieli polscy obserwujący? Podaj Polskę lub swoje miasto, a my najpierw spróbujemy tam."),
             ("h2", "Organiczni, autentyczni, targetowani"),
             ("ul", [
                 "Organiczni: ludzie, którzy widzą Twój profil, sami decydują się Cię obserwować i reagują na to, co publikujesz.",
@@ -409,7 +409,7 @@ DATA = {
             ("callout", "Kup prawdziwych obserwujących na TikToku w pakiecie agencyjnym: obserwujący, polubienia i komentarze od $79.99 miesięcznie."),
         ],
         "faqs": [
-            ("Czy prawdziwi obserwujący dadzą mi też polubienia i wyświetlenia?", "Zwykle tak. Prosimy ich też, żeby obejrzeli Twój najnowszy film, polubili go i skomentowali, a czy to zrobią, zależy od nich. Dlatego liczby polubień nie podajemy: pod jednymi filmami jest ich więcej, pod innymi mniej. Nie sprzedajemy polubień ani wyświetleń osobno, bo liczby, za którymi nie stoją ludzie, to fałszywy sygnał."),
+            ("Czy prawdziwi obserwujący dadzą mi też polubienia i wyświetlenia?", "Zwykle tak. Prosimy ich też, żeby obejrzeli Twój najnowszy film, polubili go i skomentowali, a czy to zrobią, zależy od nich. Na ogół razem z obserwującymi przychodzą polubienia i komentarze w podobnej liczbie. Nie sprzedajemy polubień ani wyświetleń osobno, bo liczby, za którymi nie stoją ludzie, to fałszywy sygnał."),
             ("Co sprawia, że to obserwujący wysokiej jakości?", "To prawdziwi ludzie, którzy zobaczyli Twój profil i sami zdecydowali się Cię obserwować. Jakość to to, kim jest obserwujący, a nie to, jak szybko się pojawia."),
             ("Czy mogę targetować konkretne miasto?", "Możesz podać miasto, region lub kraj, na którym najbardziej Ci zależy, a my najpierw spróbujemy tam. Nie możemy obiecać, że wszyscy będą z jednego miejsca."),
         ],
@@ -421,7 +421,7 @@ DATA = {
         "lede": "Najtańsi obserwujący to boty. Nasze pakiety agencyjne w jednej niskiej miesięcznej cenie łączą obserwujących, polubienia i komentarze od prawdziwych ludzi.",
         "body": [
             ("h2", "Cennik"),
-            ("p", "Trzy pakiety dla influencerów, płatne miesięcznie: Starter Creator $79.99, Rising Influencer $149.99 i Pro Influencer $279.99. Miesiąc ze Starter zwykle przynosi 1000–4000 nowych obserwujących, z Rising 2000–8000, a z Pro 4000–16 000. Polubienia przychodzą naturalnie od tych samych osób; nie ma dodatków ani dopłat za polubienia, wyświetlenia czy komentarze."),
+            ("p", "Trzy pakiety dla influencerów, płatne miesięcznie: Starter Creator $79.99, Rising Influencer $149.99 i Pro Influencer $279.99. Miesiąc ze Starter zwykle przynosi 1000–4000 nowych obserwujących, z Rising 2000–8000, a z Pro 4000–16 000. Za obserwującymi idą zazwyczaj polubienia i komentarze w porównywalnej liczbie; nie ma dodatków ani dopłat za polubienia, wyświetlenia czy komentarze."),
             ("h2", "Dlaczego nie kupić tanio obserwujących gdzie indziej?"),
             ("p", "Pakiet 10 000 obserwujących za $5 to 10 000 botów. Nigdy nie oglądają, nie lajkują i nic nie kupują, wiele z nich znika w ciągu kilku tygodni, a te, które zostają, uczą algorytm, że Twoje filmy nie trafiają do ludzi. Niski koszt na początku, wysoki koszt później."),
             ("h2", "Płatność miesięcznie, rezygnacja w każdej chwili"),
@@ -460,7 +460,7 @@ DATA = {
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
             ("Ile trwa zdobycie 1000 prawdziwych obserwujących?", "Ze Starter Creator zwykle mieści się w pierwszym miesiącu. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 1k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Starter Creator kosztuje $79.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi. Przychodzą naturalnie razem z obserwacjami, więc liczby nie podajemy."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak, od tych samych prawdziwych ludzi, i zwykle mniej więcej tylu, ilu przybywa obserwujących. Tych samych widzów prosimy o obserwację, polubienie i komentarz, a wybór należy do każdego z nich."),
         ],
     },
     "pack_2k": {
@@ -484,7 +484,7 @@ DATA = {
         "faqs": [
             ("Ile trwa zdobycie 2000 prawdziwych obserwujących?", "Z Rising Influencer zwykle mieści się w pierwszym miesiącu. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 2k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Rising Influencer kosztuje $149.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak. Lajkują i piszą te same osoby, które przynosi pakiet: pod jednymi filmami więcej, pod innymi mniej."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak. Osoby, które przynosi pakiet, lajkują i piszą, i zazwyczaj zbiera się tego porównywalnie z liczbą nowych obserwujących."),
         ],
     },
     "pack_3k": {
@@ -508,7 +508,7 @@ DATA = {
         "faqs": [
             ("Ile trwa zdobycie 3000 prawdziwych obserwujących?", "Z Rising Influencer zwykle od jednego do dwóch miesięcy. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 3k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Rising Influencer kosztuje $149.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak, od osób, które Cię zaobserwują. Dzieje się to naturalnie, więc niczego nie liczymy z góry."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak. Z reguły polubień i komentarzy jest mniej więcej tyle samo, co nowych obserwujących: prosimy o nie te same osoby, a one decydują same."),
             ("„TikTok obserwujący PRO”: czy macie większy pakiet?", "Tak, nazywa się Pro Influencer. Ludzie są ci sami, inna jest skala: pokazujemy Twój profil większej liczbie osób, więc do 3000 zwykle dochodzi się szybciej. Rising Influencer wystarcza, jeśli masz na to jeden do dwóch miesięcy."),
         ],
     },
@@ -533,7 +533,7 @@ DATA = {
         "faqs": [
             ("Ile trwa zdobycie 5000 prawdziwych obserwujących?", "Z Pro Influencer zwykle od jednego do dwóch miesięcy. Prawdziwi ludzie obserwują we własnym tempie, więc każdy miesiąc wygląda trochę inaczej."),
             ("Czy to jednorazowa paczka 5k obserwujących?", "Nie. Sprzedajemy wzrost w miesięcznych pakietach agencyjnych; Pro Influencer kosztuje $279.99 miesięcznie i możesz go anulować w dowolnym momencie na swoim koncie."),
-            ("Czy dostanę też polubienia i komentarze?", "Tak. Polubienia i komentarze od nowych obserwujących przychodzą naturalnie i z góry nie da się ich policzyć."),
+            ("Czy dostanę też polubienia i komentarze?", "Tak. Zakres podajemy tylko dla obserwujących; razem z nimi przychodzą zwykle polubienia i komentarze w zbliżonej liczbie."),
         ],
     },
     "pack_10k": {
@@ -549,7 +549,7 @@ DATA = {
             ("ul", [
                 "Pierwszy miesiąc: zwykle 4000–16 000 nowych obserwujących.",
                 "Drugi i trzeci miesiąc: każdego dnia pokazujemy Twój profil kolejnym osobom.",
-                "W drodze do 10k: polubienia i komentarze od osób, które Cię obserwują.",
+                "W drodze do 10k: z obserwującymi idą polubienia i komentarze, zazwyczaj mniej więcej po równo.",
             ]),
             ("h2", "Dlaczego 10 000 w jeden dzień to boty"),
             ("p", "Strony, które sprzedają 10 000 obserwujących w jeden dzień, sprzedają boty. Nie lajkują, nie komentują, są usuwane falami, a te, które zostają, po cichu obniżają zasięg Twoich filmów."),
@@ -626,8 +626,8 @@ DATA = {
             ("ul", [
                 "Pierwsze dni: pierwsi prawdziwi obserwujący, polubienia i komentarze.",
                 "Jeden miesiąc: zwykle 1000–4000 nowych obserwujących ze Starter Creator, do 4000–16 000 z Pro Influencer.",
-                "Polubienia: przychodzą naturalnie, od osób, które Cię obserwują.",
-                "Komentarze: piszą je te same osoby, pod jednymi filmami więcej, pod innymi mniej.",
+                "Polubienia: idą razem z obserwującymi, zazwyczaj w porównywalnej liczbie.",
+                "Komentarze: piszą je te same osoby i zwykle zbiera się ich mniej więcej tyle samo.",
             ]),
             ("h2", "Jak wygląda codzienny wzrost"),
             ("p", "Nowi obserwujący przybywają codziennie, więcej w dni, gdy film dobrze idzie, mniej w pozostałe. Właśnie tak nierówny rytm ma prawdziwy wzrost."),
@@ -714,7 +714,7 @@ DATA = {
                 "Rising Influencer, $149.99 miesięcznie: zwykle 2000–8000 nowych obserwujących, plus wyświetlenia, z mocniejszą promocją profilu.",
                 "Pro Influencer, $279.99 miesięcznie: zwykle 4000–16 000 nowych obserwujących, plus wyświetlenia, priorytetowe miejsce w kolejce i bezpośrednia linia na WhatsAppie.",
             ]),
-            ("p", "Wszystkie trzy rozkładają wzrost na 30 dni i odnawiają się co miesiąc, dopóki nie zrezygnujesz. Polubienia i komentarze przychodzą naturalnie od tych samych osób. Chcesz polubienia i udostępnienia? Udostępnienia i zapisy mogą pochodzić od tych samych osób, ale o to nie prosimy, więc nie podajemy żadnej liczby."),
+            ("p", "Wszystkie trzy rozkładają wzrost na 30 dni i odnawiają się co miesiąc, dopóki nie zrezygnujesz. Polubienia i komentarze przychodzą razem z obserwującymi, od tych samych osób i zwykle w zbliżonej liczbie. Chcesz polubienia i udostępnienia? Udostępnienia i zapisy mogą pochodzić od tych samych osób, ale o to nie prosimy, więc nie podajemy żadnej liczby."),
             ("h2", "Dlaczego pakiety, a nie pojedyncze usługi"),
             ("p", "Jeśli osobno chcesz kupić komentarze i polubienia, a w innym miejscu kupić obserwujących i wyświetlenia, liczby do siebie nie pasują: 10 000 polubień pod postem konta z 800 obserwującymi to dla algorytmu czerwona flaga. W pakiecie polubienia, wyświetlenia i komentarze przybywają razem z obserwującymi, tak jak wygląda prawdziwy wzrost. Właśnie po to są pakiety dla influencerów."),
             ("h2", "Tanie polubienia i wyświetlenia?"),
@@ -725,20 +725,20 @@ DATA = {
             ("Co jeśli miesięczny cel wzrostu nie zostanie osiągnięty?", "Tempo wzrostu może się różnić w poszczególnych miesiącach. Jeśli na przykład nie osiągniemy celu 1 000 nowych obserwujących w danym miesiącu, zapisujemy różnicę jako wzrost do uzupełnienia. Ta liczba nie przepada: uzupełniamy ją w kolejnych miesiącach, dodatkowo do wzrostu z tych miesięcy, bez dodatkowych opłat."),
             ("Co jest w każdym pakiecie?", "Prawdziwi obserwujący, polubienia, wyświetlenia i komentarze od tych samych ludzi, rozłożone na 30 dni. Im większy pakiet, tym więcej osób widzi Twój profil."),
             ("Czy mogę kupić same wyświetlenia i polubienia na TikToku?", "Nie. Jesteśmy agencją i sprzedajemy wzrost w pakietach, bo polubienia i wyświetlenia, które nie pasują do liczby obserwujących, to fałszywy sygnał."),
-            ("Czy liczby są stałe?", "Dla obserwujących to typowe miesięczne zakresy. Prawdziwi ludzie sami decydują, czy obserwować i lajkować, więc każdy miesiąc wygląda trochę inaczej."),
+            ("Czy liczby są stałe?", "Zakres mają tylko obserwujący i jest to typowy miesiąc. Polubień i komentarzy zbiera się zazwyczaj mniej więcej tyle samo. Prawdziwi ludzie sami decydują, czy obserwować i lajkować, więc każdy miesiąc wygląda trochę inaczej."),
         ],
     },
     "likes": {
         "title": "Kup polubienia na TikToku od prawdziwych ludzi | Pakiety",
         "description": "Kup polubienia na TikToku od prawdziwych ludzi, nie botów: w pakietach zostawiają je osoby, które Cię obserwują. Prawdziwe konta, od $79.99 miesięcznie.",
         "h1": ("Polubienia na TikToku od prawdziwych ludzi. ", "W każdym pakiecie."),
-        "lede": "Polubienia na TikToku pomagają tylko wtedy, gdy za każdym stoi prawdziwa osoba. Nie sprzedajemy lajków na tysiące; są częścią naszych pakietów, razem z prawdziwymi obserwującymi, i przychodzą naturalnie: pod jednymi filmami więcej, pod innymi mniej.",
+        "lede": "Polubienia na TikToku pomagają tylko wtedy, gdy za każdym stoi prawdziwa osoba. Nie sprzedajemy lajków na tysiące; są częścią naszych pakietów, a z prawdziwymi obserwującymi przychodzi ich zazwyczaj porównywalna liczba.",
         "body": [
             ("h2", "Jak kupić polubienia online w Sterr"),
             ("p", "Wybierz pakiet dla influencerów, podaj nazwę użytkownika i miejsce, z którego ma pochodzić Twoja publiczność, i zapłać bezpiecznie online na naszej stronie. Od tej chwili codziennie pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali i polubili najnowszy film. Każdy decyduje sam. Możesz kupić lajki na TikToku dziś i zobaczyć pierwsze w ciągu kilku dni, nigdy sekund."),
             ("h2", "Co każdy pakiet robi dla polubień"),
             ("ul", [
-                "Starter Creator ($79.99 miesięcznie): polubienia od osób, które zaobserwują Cię w tym miesiącu.",
+                "Starter Creator ($79.99 miesięcznie): polubienia od osób, które zaobserwują Cię w tym miesiącu, z reguły mniej więcej tyle, ilu nowych obserwujących.",
                 "Rising Influencer ($149.99 miesięcznie): mocniejsza promocja, Twój profil widzi więcej osób.",
                 "Pro Influencer ($279.99 miesięcznie): najmocniejsza promocja i priorytetowe miejsce w kolejce.",
             ]),
@@ -779,7 +779,7 @@ DATA = {
             ("callout", "Miesięczne polubienia na TikToku w pakiecie, który sam się odnawia."),
         ],
         "faqs": [
-            ("Czy polubienia przychodzą pod każdy nowy post?", "Przez cały miesiąc prosimy nowych odwiedzających, żeby polubili Twój najnowszy film, więc każdy nowy film ma swoją kolej. Osoby, które już Cię obserwują, też mogą go zobaczyć i polubić. Polubienia przychodzą naturalnie, więc pod jednymi filmami jest ich więcej, pod innymi mniej."),
+            ("Czy polubienia przychodzą pod każdy nowy post?", "Przez cały miesiąc prosimy nowych odwiedzających, żeby polubili Twój najnowszy film, więc każdy nowy film ma swoją kolej. Osoby, które już Cię obserwują, też mogą go zobaczyć i polubić. Ile zbierze jeden film, nie obiecujemy; łącznie polubień z pakietu przychodzi zwykle mniej więcej tyle, co nowych obserwujących."),
             ("Czy mogę wstrzymać albo anulować?", "Anulujesz w dowolnym momencie na swoim koncie. Anulowanie zatrzymuje kolejną płatność."),
             ("Czy to subskrypcja?", "Tak, miesięczna. Pakiet odnawia się automatycznie, a polubienia pochodzą od prawdziwych ludzi."),
         ],
@@ -796,7 +796,7 @@ DATA = {
             ("ul", [
                 "Dni 1–3: pierwsi prawdziwi ludzie widzą Twój profil.",
                 "Tygodnie 1–2: polubień przybywa codziennie, razem z nowymi obserwującymi.",
-                "Dzień 30: miesiąc za Tobą, a polubienia przez cały ten czas przychodzą naturalnie, od osób, które Cię obserwują.",
+                "Dzień 30: miesiąc za Tobą; polubienia przez cały ten czas przychodziły razem z obserwującymi, zwykle w porównywalnej liczbie.",
             ]),
             ("h2", "Bez spadków"),
             ("p", "Polubienia od botów znikają, gdy TikTok usuwa fałszywe konta. Polubienia od prawdziwych ludzi nie spadają falami, bo nie pochodzą z takich kont."),
@@ -825,7 +825,7 @@ DATA = {
         "faqs": [
             ("Czy mogę wybrać, które filmy dostaną polubienia?", "Nie. Prosimy odwiedzających o polubienie najnowszego filmu. Co polubią poza tym, zależy od nich. Większy pakiet to więcej obserwujących i mocniejsza promocja profilu."),
             ("Czy ci ludzie też mnie obserwują?", "Wielu tak: polubienia i obserwowania pochodzą od tych samych prawdziwych ludzi."),
-            ("Ile polubień na jeden film?", "To zależy od filmu i pakietu; każdy sam decyduje, co polubi. Polubienia przychodzą naturalnie, więc nie da się ich policzyć z góry."),
+            ("Ile polubień na jeden film?", "Dla pojedynczego filmu nie ma liczby: wszystko zależy od niego i od widzów. W skali pakietu polubień zbiera się na ogół blisko tyle, ilu przybywa obserwujących, a każdy sam decyduje, co polubi."),
         ],
     },
     "views": {
@@ -906,13 +906,13 @@ DATA = {
         "title": "Kup komentarze na TikToku od prawdziwych ludzi | Pakiety",
         "description": "Kup komentarze na TikToku pisane przez prawdziwych ludzi: w pakietach pochodzą od osób, które Cię obserwują. Bez botów, bez kopiuj-wklej.",
         "h1": ("Komentarze na TikToku od prawdziwych ludzi. ", "Ich słowami, o Twoim poście."),
-        "lede": "Jeśli kupujesz komentarze na TikToku w usłudze z botami, dostajesz te same pięć zwrotów pod każdym postem. Nasze pakiety sprowadzają prawdziwych ludzi, a komentarze przychodzą naturalnie: jedni piszą, inni nie.",
+        "lede": "Jeśli kupujesz komentarze na TikToku w usłudze z botami, dostajesz te same pięć zwrotów pod każdym postem. Nasze pakiety sprowadzają prawdziwych ludzi, a z obserwującymi przychodzą też komentarze, zwykle w zbliżonej liczbie: pisze ten, kto ma coś do powiedzenia.",
         "body": [
             ("h2", "Jak zdobyć komentarze, które się liczą"),
             ("p", "Po agencyjnemu wygląda to tak: pokazujemy Twój profil prawdziwym ludziom i prosimy, żeby Cię zaobserwowali, polubili najnowszy film i zostawili komentarz. Część z nich coś pisze, własnymi słowami. Tak powstają komentarze pod postem, które zaczynają rozmowy."),
             ("h2", "Co każdy pakiet robi dla komentarzy"),
             ("ul", [
-                "Starter Creator: komentarze od osób, które zaczynają Cię obserwować w ciągu miesiąca.",
+                "Starter Creator: komentarze od osób, które zaczynają Cię obserwować w ciągu miesiąca, zazwyczaj liczbowo blisko nowych obserwujących.",
                 "Rising Influencer: mocniejsza promocja, Twój profil widzi więcej osób.",
                 "Pro Influencer: najmocniejsza promocja i priorytetowe miejsce w kolejce.",
             ]),
@@ -927,7 +927,7 @@ DATA = {
         "faqs": [
             ("Czy to Wy piszecie komentarze?", "Nie. Prawdziwi ludzie piszą własne komentarze i dlatego brzmią prawdziwie."),
             ("Czy mogę wybrać posty?", "Nie. Prosimy odwiedzających o komentarz pod Twoim najnowszym filmem. Większy pakiet to więcej obserwujących i mocniejsza promocja profilu."),
-            ("Czy każdy post dostanie komentarze?", "Nie obiecujemy żadnej liczby: każdy odwiedzający sam decyduje, czy coś napisze. Pod jednymi filmami jest ich więcej, pod innymi mniej."),
+            ("Czy każdy post dostanie komentarze?", "Komentarza pod każdym filmem nie obiecujemy: o tym, czy napisać, decyduje sam człowiek. W sumie komentarzy z obserwującymi przychodzi zwykle porównywalna liczba."),
         ],
     },
     "comments_custom": {
@@ -951,7 +951,7 @@ DATA = {
         "faqs": [
             ("Czy mogę powiedzieć, co mają zawierać komentarze?", "Nie. Prawdziwi ludzie piszą to, co myślą, i właśnie dlatego komentarze pasują."),
             ("Czy oferujecie komentarze od zweryfikowanych kont?", "Nie. Obiecywanie komentarzy od zweryfikowanych kont albo celebrytów wprowadzałoby w błąd."),
-            ("Ile komentarzy dostanę?", "Z góry nie wiadomo: komentarze przychodzą naturalnie od nowych osób, które chcą coś napisać."),
+            ("Ile komentarzy dostanę?", "Z reguły mniej więcej tyle, ilu nowych obserwujących. O komentarz prosimy te same osoby, a co napisać i czy w ogóle, każda wybiera sama."),
         ],
     },
     "instant": {
