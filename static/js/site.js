@@ -237,7 +237,8 @@
 
   /* ---------- Bot check on the forms (Cloudflare Turnstile, partials/bot_check.html) ----------
      Nothing is loaded before somebody touches a form. The check runs unseen and shows itself only when it has to ask.
-     A form sent before the answer is there waits for it and then goes out with the button that was pressed. */
+     A form sent before the answer is there waits for it and then goes out with the button that was pressed.
+     On login and sign-up (data-bot-show) it loads with the page and is always seen. */
   var checks = Array.prototype.map.call(document.querySelectorAll("[data-bot-check]"), function (box) {
     return { box: box, form: box.closest("form") };
   });
@@ -281,7 +282,8 @@
       if (c.id || !c.box.getClientRects().length) return;   // there already, or in a step that is not open yet
       try {
         c.id = window.turnstile.render(c.box, {
-          sitekey: c.box.dataset.botCheck, action: c.box.dataset.action, theme: "auto", appearance: "interaction-only",
+          sitekey: c.box.dataset.botCheck, action: c.box.dataset.action, theme: "auto",
+          appearance: c.box.hasAttribute("data-bot-show") ? "always" : "interaction-only",
           size: c.box.clientWidth < 300 ? "compact" : "flexible",
           callback: function () { c.answered = true; letGo(c); },
           "expired-callback": function () { c.answered = false; },
@@ -293,6 +295,7 @@
       } catch (err) { letGo(c); }
     };
     window.sterrBotCheck = function () { checks.forEach(function (c) { if (c.touched) start(c); }); };
+    checks.forEach(function (c) { if (c.box.hasAttribute("data-bot-show")) start(c); });
     ["pointerdown", "focusin", "change"].forEach(function (name) {
       document.addEventListener(name, function (e) {
         checks.forEach(function (c) { if (c.form.contains(e.target)) start(c); });
