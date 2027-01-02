@@ -261,6 +261,14 @@ def send(request):
     return response
 
 
+def not_found(request):
+    """The 404 page in English, for everyone whose browser does not ask for Turkish (apps/core/views.py)."""
+    ctx = _base_context(DEFAULT, "home")
+    ctx.update(p=ctx["c"]["home"], nav_cta_href=ctx["urls"]["home"] + "#contact")
+    del ctx["canonical_url"]   # not the home page's: the address that was asked for, from the context processor
+    return render(request, "intl/not_found.html", ctx, status=404)
+
+
 def thanks(request):
     code = request.GET.get("lang")
     if code not in CONTENT:

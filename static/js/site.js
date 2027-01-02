@@ -89,6 +89,12 @@
       toggle.setAttribute("aria-expanded", "false");
       toggle.focus();
     });
+    // "Services" and "Pricing" lead to a place on the home page itself: the open menu would stay and cover it.
+    nav.addEventListener("click", function (e) {
+      if (!nav.classList.contains("is-open") || !e.target.closest(".nav__links a")) return;
+      nav.classList.remove("is-open");
+      toggle.setAttribute("aria-expanded", "false");
+    });
   }
 
   /* ---------- Reveal on scroll ---------- */

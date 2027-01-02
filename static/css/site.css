@@ -12,7 +12,7 @@
   --line-strong: rgba(243, 240, 232, 0.18);
   --text: #f3f0e8;
   --muted: #a39f95;
-  --dim: #6f6b63;
+  --dim: #868279;  /* small grey text: 4.5 : 1 on every ground above */
   --signal: #d8ff3e;
   --signal-ink: #0a0a09;
   --signal-soft: rgba(216, 255, 62, 0.12);
@@ -355,7 +355,15 @@ a.chip:hover { color: var(--text); border-color: var(--signal); background: var(
 .prose th, .prose td { text-align: left; padding: 12px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
 .prose th { color: var(--text); font-weight: 600; background: var(--surface); }
 .prose .callout { border: 1px solid rgba(216,255,62,.3); background: var(--signal-soft); border-radius: var(--radius-sm); padding: 20px 22px; margin: 1.6em 0; color: var(--text); }
-.table-wrap { overflow-x: auto; }
+/* A table wider than a phone: a glow at the edge says that there is more to the side, and goes when its end is reached. */
+.table-wrap {
+  overflow-x: auto;
+  background:
+    linear-gradient(90deg, var(--bg) 50%, transparent) 0 0 / 40px 100% no-repeat local,
+    linear-gradient(270deg, var(--bg) 50%, transparent) 100% 0 / 40px 100% no-repeat local,
+    linear-gradient(90deg, rgba(216,255,62,.34), transparent) 0 0 / 12px 100% no-repeat scroll,
+    linear-gradient(270deg, rgba(216,255,62,.34), transparent) 100% 0 / 12px 100% no-repeat scroll;
+}
 .toc { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; font-size: 15px; }
 .toc b { display: block; margin-bottom: 12px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--dim); }
 .toc a:not(.btn) { display: block; padding: 6px 0; color: var(--muted); }
@@ -488,6 +496,7 @@ fieldset.field legend { font-size: 14px; color: var(--muted); margin-bottom: 8px
 .compare th:first-child { width: 22%; }
 .compare__bad { color: var(--muted); }
 .compare__good { color: var(--text); font-weight: 600; }
+@media (max-width: 400px) { .prose .compare { font-size: 14px; } .prose .compare th, .prose .compare td { padding: 10px 8px; } }
 .form-alert--ok { border-color: rgba(212,255,58,.35); background: rgba(212,255,58,.07); color: var(--text); }
 .bot-check.is-shown, .bot-check[data-bot-show] { margin: 14px 0; }
 .bot-check[data-bot-show] { min-height: 65px; }

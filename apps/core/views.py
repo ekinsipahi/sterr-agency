@@ -3,9 +3,10 @@ from django.http import Http404, HttpResponse, HttpResponsePermanentRedirect, Ht
 from django.templatetags.static import static
 from django.shortcuts import render
 from django.urls import reverse
+from django.utils.cache import patch_vary_headers
 from django.views.decorators.cache import cache_page
 
-from apps.core.languages import is_public
+from apps.core.languages import LANG_BY_CODE, is_public
 from apps.dental.languages import PAGES, alternates, page_path, public_langs
 from apps.intl.about import ABOUT, FOUNDER_INSTAGRAM
 from apps.intl.content import PAGE_KEYS as INTL_PAGE_KEYS
@@ -244,7 +245,16 @@ def sitemap_section(request, name):
 
 
 def page_not_found(request, exception):
-    return render(request, "404.html", status=404)
+    """Turkish below /tr/ and for a browser that asks for Turkish first, English for everybody else."""
+    first = request.headers.get("Accept-Language", "").split(",")[0].strip().lower()
+    section = request.path_info.strip("/").split("/")[0]
+    if section == "tr" or (section not in LANG_BY_CODE and first.startswith("tr")):
+        response = render(request, "404.html", status=404)
+    else:
+        from apps.intl.views import not_found
+        response = not_found(request)
+    patch_vary_headers(response, ["Accept-Language"])
+    return response
 
 
 def favicon_ico(request):

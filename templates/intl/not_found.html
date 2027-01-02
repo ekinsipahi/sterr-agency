@@ -1,0 +1,12 @@
+{% extends "intl/base.html" %}
+{% block ga_page %}{"content_group": "hata", "page_type": "404", "language": "{{ L.code }}"}{% endblock %}
+{% block meta %}{% include "partials/meta.html" with title="Page not found | Sterr Agency" description="There is no page at this address." robots="noindex" %}{% endblock %}
+{% block schema %}{% endblock %}
+{% block alternates %}{% endblock %}
+{% block content %}
+<section class="hero"><div class="container center">
+  <p class="eyebrow">404</p>
+  <h1 class="h1">There is no page here. <span class="serif">Your customers are out there.</span></h1>
+  <div class="btn-row mt-m" style="justify-content:center"><a class="btn btn--signal btn--lg" href="{{ urls.home }}">Home page</a>{% if followers_menu %}<a class="btn btn--ghost btn--lg" href="{{ followers_menu.0.1 }}">{{ followers_menu.0.0 }}</a>{% endif %}</div>
+</div></section>
+{% endblock %}

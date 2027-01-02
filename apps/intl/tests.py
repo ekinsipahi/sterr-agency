@@ -210,6 +210,22 @@ class PageTests(TestCase):
         self.assertEqual(self.client.get("/de/nope/").status_code, 404)
         self.assertEqual(self.client.get("/de/branchen/nope/").status_code, 404)
 
+    def test_missing_page_speaks_the_visitors_language(self):
+        english, turkish = "There is no page here.", "Bu sayfa yok."
+        for path, browser, words in (("/nope/", "en-US,en;q=0.9", english), ("/nope/", "", english), ("/nope/", "de-DE,de;q=0.9,tr;q=0.5", english),
+                                     ("/nope/", "tr-TR,tr;q=0.9", turkish), ("/tr/nope/", "en-US", turkish), ("/en/nope/", "tr-TR", english),
+                                     ("/ar/nope/", "ar", english)):
+            with self.subTest(path=path, browser=browser):
+                response = self.client.get(path, headers={"accept-language": browser})
+                html = response.content.decode()
+                self.assertEqual(response.status_code, 404)
+                self.assertIn(words, html)
+                self.assertIn(f'<html lang="{"tr" if words == turkish else "en"}"', html)
+                self.assertIn(f'<link rel="canonical" href="http://localhost:8000{path}">', html.replace("https://sterragency.com", "http://localhost:8000"))
+                self.assertIn("noindex", html)
+                self.assertNotIn('hreflang="x-default"', html)
+                self.assertIn("Accept-Language", response["Vary"])
+
     def test_turkish_pages_link_to_translations(self):
         html = self.client.get("/rehber/sosyal-medya-ajans-sozlesmesi/").content.decode()
         self.assertIn(f'hreflang="en" href="{page_path("en", "guide:sosyal-medya-ajans-sozlesmesi")}"', html.replace("https://sterragency.com", "").replace("http://localhost:8000", ""))
