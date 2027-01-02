@@ -16,7 +16,7 @@
 <section class="section section--line" id="{{ case.slug }}">
   <div class="container split">
     <div class="case__media reveal" style="border-radius:var(--radius);border:1px solid var(--line)">
-      {% if case.cover %}<img src="{{ case.cover.url }}" alt="{{ case.title }}" width="1280" height="800"{% if not forloop.first %} loading="lazy"{% endif %}>{% elif case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata"></video>{% endif %}
+      {% if case.cover %}<img src="{{ case.cover_src }}" alt="{{ case.title }}" width="1280" height="800"{% if not forloop.first %} loading="lazy"{% endif %}>{% elif case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata"></video>{% endif %}
     </div>
     <div class="reveal">
       <p class="eyebrow">{{ case.sector }}{% if case.city %} · {{ case.city }}{% endif %}</p>

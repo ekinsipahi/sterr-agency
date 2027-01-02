@@ -1,4 +1,8 @@
+from pathlib import PurePosixPath
+
+from django.conf import settings
 from django.db import models
+from django.templatetags.static import static
 from django.urls import reverse
 
 
@@ -32,6 +36,15 @@ class CaseStudy(models.Model):
 
     def get_absolute_url(self):
         return reverse("works:detail", args=[self.slug])
+
+    @property
+    def cover_src(self):
+        """Address of the cover. The pictures of the first works come with the code (static/img/works/) and are served from there:
+        the folder for uploads is empty again after every deploy on a server without a disk of its own."""
+        if not self.cover:
+            return ""
+        name = PurePosixPath(self.cover.name).name
+        return static(f"img/works/{name}") if (settings.BASE_DIR / "static" / "img" / "works" / name).exists() else self.cover.url
 
     @property
     def has_story(self):

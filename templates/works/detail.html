@@ -21,12 +21,12 @@
 {% if case.video or case.video_url %}
 <section class="section--tight"><div class="container reveal">
   <div class="video-frame">
-    {% if case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata" {% if case.cover %}poster="{{ case.cover.url }}"{% endif %}></video>
+    {% if case.video %}<video src="{{ case.video.url }}" controls playsinline preload="metadata" {% if case.cover %}poster="{{ case.cover_src }}"{% endif %}></video>
     {% else %}<iframe src="{{ case.video_url }}" title="{{ case.title }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>{% endif %}
   </div>
 </div></section>
 {% elif case.cover %}
-<section class="section--tight"><div class="container reveal"><img src="{{ case.cover.url }}" alt="{{ case.title }}" style="border-radius:var(--radius);border:1px solid var(--line)"></div></section>
+<section class="section--tight"><div class="container reveal"><img src="{{ case.cover_src }}" alt="{{ case.title }}" style="border-radius:var(--radius);border:1px solid var(--line)"></div></section>
 {% endif %}
 
 {% if case.has_story %}<section class="section">
