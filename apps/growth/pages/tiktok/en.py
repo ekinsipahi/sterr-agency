@@ -287,7 +287,7 @@ DATA = {
         "title": "Cheap TikTok Followers? Real Ones From $79.99 a Month",
         "description": "Cheap TikTok followers are bots that vanish. Real ones start at $79.99 a month: typically 1,000–4,000 followers, plus likes and comments. Cancel any time.",
         "h1": ("Cheap TikTok followers? ", "Here's what real ones cost."),
-        "lede": "The cheapest followers are bots. Our agency packages bring real people at a low monthly price: followers, likes and comments together.",
+        "lede": "If you buy cheap TikTok followers for the price of a coffee, you get a number and no viewers. Our agency packages bring real people at a low monthly price: followers, likes and comments together.",
         "body": [
             ("h2", "TikTok followers: price and range of each package"),
             ("ul", [
@@ -864,7 +864,7 @@ DATA = {
                 "Pro Influencer: typically 4,000–16,000 new followers a month, with priority placement.",
             ]),
             ("h2", "Why we don't sell TikTok comments on their own"),
-            ("p", "Sites that let you buy TikTok comments by the hundred post them from accounts with no videos and no followers. They land in the same minute, in the same tone, and TikTok removes many of them. We bring people instead. We ask them to follow you, watch your latest video and leave a comment, and those who have something to say write it in their own words."),
+            ("p", "Sites that let you buy TikTok comments cheap, a hundred at a time, post them from accounts with no videos and no followers. They land in the same minute, in the same tone, and TikTok removes many of them. We bring people instead. We ask them to follow you, watch your latest video and leave a comment, and those who have something to say write it in their own words."),
             ("h2", "Custom TikTok comments"),
             ("p", "People who want to buy custom TikTok comments want one thing: comments that fit the video. Only someone who watched it can write those, about your dish, your city, your outfit, your question. Compare that with \"Nice video 🔥\" or \"Great content!\", which could sit under anything. Everyone recognizes generic comments, TikTok included."),
             ("h2", "What about AI comments?"),
@@ -884,6 +884,7 @@ DATA = {
         "faqs": [
             ("Do you write the comments?", "No. The people who watch write them, which is why they are about your video."),
             ("Can I choose which videos get comments?", "No. We ask viewers to comment on your latest video. A bigger package brings more followers and stronger promotion."),
+            ("What is the best place to buy TikTok comments?", "One where somebody watches the video before writing. Ask who writes the comments, how long it takes until they arrive, and whether those accounts have videos of their own. A hundred comments within a few minutes were written by a script."),
             ("Do likes on comments come too?", "They can: people who read the thread like the comments they agree with. We don't ask visitors for those, and we don't sell them separately."),
             ("Can I tell you what the comments should say?", "No. Real people write what they think, which is exactly why the comments fit."),
             ("Do you offer comments from verified accounts?", "No. Promising comments from verified accounts or celebrities would be misleading."),

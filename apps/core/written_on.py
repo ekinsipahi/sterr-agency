@@ -339,5 +339,12 @@ LIKES_COMMENTS = """
     /uk/reklama-v-tiktok/ /uk/tiktok-pakety/
 """.split()
 
+# 2 January 2027: what people type when they look for a low price, for real followers and for comments, each on the page about it.
+CHEAP_AND_REAL = """
+    /en/instagram-comments-packages/ /en/instagram-followers/pricing/ /en/instagram-followers/real-active-followers/
+    /en/tiktok-comments-packages/ /en/tiktok-followers/pricing/ /instagram-takipci/ /instagram-takipci/fiyat/
+    /instagram-takipci/gercek-aktif-takipci/
+""".split()
+
 WRITTEN_ON = {**dict.fromkeys(FIRST, "2026-12-24"), **dict.fromkeys([*SECOND, *CITIES], "2026-12-25"), **dict.fromkeys(HEADLINES, "2026-12-26"),
-              **dict.fromkeys(LIKES_COMMENTS, "2026-12-27")}
+              **dict.fromkeys(LIKES_COMMENTS, "2026-12-27"), **dict.fromkeys(CHEAP_AND_REAL, "2027-01-02")}

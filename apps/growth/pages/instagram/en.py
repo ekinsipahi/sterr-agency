@@ -308,6 +308,7 @@ DATA = {
         "faqs": [
             ("Will real followers also give me likes?", "Yes. We also ask them to like your latest post and leave a comment, and each one decides. Likes and comments come along with the followers, usually in similar numbers. We don't sell likes separately, because likes without a person behind them are a fake signal."),
             ("What makes these high quality Instagram followers?", "They are real people who saw your profile and chose to follow. When you buy Instagram followers, high quality is about who the follower is, not how fast they arrive."),
+            ("Can I buy active Instagram followers only?", "Nobody can sort people into active and quiet before they follow you, whatever a seller says. What we leave out is accounts with no person behind them. Of the people who follow, some like and comment often and others mostly watch, as on every profile."),
             ("Can I buy Instagram followers targeted to a specific city?", "You can name it, and we try there first. We can't promise that everyone comes from one city: it depends on who is in our network, and the order form shows today's mix of languages."),
             ("Will I lose followers if I cancel?", "Not in waves. The people who followed you stay your followers; only new ones stop arriving. A few may unfollow over time, as on any account."),
             ("How can I check for real active followers?", "Open a few profiles from your followers list. Real active followers have their own photos, friends and a history, and some of them turn up under your posts. If you find rows of empty profiles that all joined on the same day, somebody sent you bots."),
@@ -318,7 +319,7 @@ DATA = {
         "title": "Cheap Instagram Followers? Real Ones From $79.99 a Month",
         "description": "Cheap Instagram followers are bots that vanish. Real ones start at $79.99 a month: typically 1,000–4,000 followers, plus likes and comments. Cancel any time.",
         "h1": ("Cheap Instagram followers? ", "Here's what real ones cost."),
-        "lede": "The cheapest followers are bots. Our agency packages bring real people at a low monthly price: followers, likes and comments together.",
+        "lede": "Buy cheap Instagram followers by the thousand and you get bots. Our agency packages bring real people at a low monthly price: followers, likes and comments together.",
         "body": [
             ("h2", "The price for Instagram followers here"),
             ("p", "How much to buy Instagram followers? Three prices, all monthly: $79.99, $149.99 and $279.99. A month of Starter Creator typically brings 1,000–4,000 new followers, Rising Influencer 2,000–8,000 and Pro Influencer 4,000–16,000. Likes, views and comments come from the same people and are part of the price, so there is nothing to add at the checkout."),
@@ -330,6 +331,8 @@ DATA = {
                 "What else is in the price? Followers who never like anything are half a product.",
                 "What happens next month? Bots disappear and have to be bought again. Real people don't vanish overnight.",
             ]),
+            ("h2", "What one follower really costs"),
+            ("p", "Divide the price by the people who will still follow you in two months. For a bot pack there is nothing to divide by: the accounts watch nothing, like nothing and go in the next sweep. A package can be worked out. Starter Creator is $79.99, a month of it typically brings 1,000–4,000 followers, and that makes roughly 2 to 8 cents for each person, likes and comments included. The range is wide because every one of them decides."),
             ("h2", "Why not buy Instagram followers cheap elsewhere?"),
             ("p", "A pack of 10,000 followers for $5 is 10,000 bots. They never watch, like or buy, many get deleted within weeks, and the ones that stay quietly lower your reach. Low cost up front, high cost later. Cheap and fast together is the surest sign: followers that are both cheap and fast have nobody behind them."),
             ("h2", "Monthly, cancel any time"),
@@ -340,7 +343,7 @@ DATA = {
         ],
         "faqs": [
             ("What if growth falls short of the monthly target?", "Growth can vary from month to month. For example, if we fall short of a target of 1,000 new followers in a month, we record the difference as growth carried forward for you. That number is not lost: we make it up in later months, on top of those months’ growth, at no extra charge."),
-            ("What's the cheapest way to get real followers?", "Starter Creator: $79.99 a month, typically 1,000–4,000 real followers with likes and comments included."),
+            ("Can I buy real Instagram followers cheap?", "Yes, but not at bot prices. The cheapest way to get real followers here is Starter Creator: $79.99 a month, typically 1,000–4,000 of them, with likes and comments included. Each person has to see your profile before they can follow it, and showing it to people every day is the part that costs money."),
             ("Do you sell 100 or 500 followers, or 50k?", "We don't sell fixed numbers. Real people decide whether to follow, so we sell monthly packages and show you what they bring. For bigger goals, keep it running month after month."),
             ("Is it a subscription?", "Yes, monthly. Cancel any time in your account; the paid month runs to its end."),
             ("Can I buy Instagram followers with Apple Pay or a debit card?", "Yes: card, Apple Pay and Google Pay, through Stripe. The payment is monthly, and you can cancel any time from your account."),
@@ -907,6 +910,15 @@ DATA = {
                 "Rising Influencer: typically 2,000–8,000 new followers a month, with stronger promotion.",
                 "Pro Influencer: typically 4,000–16,000 new followers a month, with priority placement.",
             ]),
+            ("h2", "How to buy Instagram comments here"),
+            ("ul", [
+                "Open an account, choose Instagram and enter your username. We never ask for your password.",
+                "Pick a package. The comments come from the same people as the followers and likes, so there is nothing to order separately.",
+                "Pay by card, Apple Pay or Google Pay.",
+                "Keep posting: visitors are asked to comment on your latest post, and a question in the caption gives them something to answer.",
+            ]),
+            ("h2", "Cheap Instagram comments: what is missing from them"),
+            ("p", "A shop where you can buy Instagram comments cheap, say 50 for a few dollars, has nobody reading your post. A script takes a line from a list and posts it from an empty account. You recognize them quickly: short, glowing and just as true under any other photo. If the budget is small, spend it on people rather than on lines. The visitors who comment are the same ones who follow and like, so one monthly price covers all three."),
             ("h2", "Why we don't sell Instagram comments on their own"),
             ("p", "Instant services post comments from accounts with no followers and no history. Instagram reads that pattern, and so do your real visitors. Comments only help when they come from people who are actually there. If you want to buy real Instagram comments, somebody has to bring the people who write them. That is what a package does."),
             ("h2", "Likes on comments"),
@@ -922,6 +934,7 @@ DATA = {
         "faqs": [
             ("Do you write the comments?", "No. Real people write their own comments, which is why they sound real."),
             ("Can I choose the posts?", "No. We ask visitors to comment on your latest post. A bigger package brings more followers and stronger promotion."),
+            ("Should I buy cheap Instagram comments for a launch post?", "We wouldn't. New people read a launch post more closely than any other, and five strangers writing \"amazing\" is what they notice first. End the caption with a question and answer everyone who writes."),
             ("Will every post get comments?", "We can't promise that for a single post: each visitor decides whether to write something. A post that asks a question gives them a reason to."),
         ],
     },
